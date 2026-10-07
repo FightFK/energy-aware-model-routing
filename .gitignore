@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Models
+models/
+*.gguf
+*.safetensors
+*.bin
+
+# Raw experimental data
+data/raw/
+
+# Temporary files
+tmp/
+logs/
+
+# Python build
+build/
+dist/
