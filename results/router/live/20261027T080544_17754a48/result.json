@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T080544_17754a48",
+  "query_id": "gsm8k_caa1aedb2a6ce96b",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nOn a certain day, the total cost of filling up 20 helium balloons was $900. Two days later, the cost of filling each balloon was increased by $20. How much did Bentley pay to fill 170 balloons if he went to fill them after the price increase?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 347,
+      "prompt_word_count": 64,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.02881844380403458,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 47,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:05:44.226250+00:00",
+  "request_end": "2026-10-27T08:06:27.520704+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 43.296788165999715,
+    "cpu_package_energy_j": 3499.35,
+    "cpu_core_energy_j": 3398.49,
+    "cpu_package_avg_power_w": 80.82239233505048,
+    "cpu_core_avg_power_w": 78.49288928708066,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1685.5309341763007,
+    "gpu_avg_power_w": 38.92969907407408,
+    "gpu_peak_power_w": 60.75,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000200445,
+    "preflight_health_model_residency_s": 0.005315852,
+    "measurement_setup_s": 0.001267213,
+    "switch_unload_s": 0.001055385,
+    "request_wall_s": 43.294454527,
+    "ollama_load_s": 0.00038588,
+    "ollama_total_s": 43.293480681,
+    "ollama_after_load_s": 43.293094800999995,
+    "http_minus_ollama_s": 0.0009738460000008331,
+    "measurement_finalize_s": 0.11518715,
+    "postflight_residency_s": 0.001048122,
+    "observed_decision_to_response_s": 43.302523687,
+    "minimal_hot_route_path_s": 43.294654972,
+    "minimal_route_path_with_unload_s": 43.295710357
+  },
+  "model_was_loaded_before": true,
+  "response": "To find out how much Bentley paid, we need to determine the new price per balloon after the increase and then multiply it by the number of balloons he filled.\n\n**Step 1: Calculate the original price per balloon.**\nThe total cost for 20 balloons was $900.\n$$ \\text{Original Price} = \\frac{\\text{Total Cost}}{\\text{Number of Balloons}} $$\n$$ \\text{Original Price} = \\frac{900}{20} = \\$45 $$\n\n**Step 2: Calculate the new price per balloon.**\nThe problem states that two days later, the cost increased by $20.\n$$ \\text{New Price} = \\text{Original Price} + \\text{Increase} $$\n$$ \\text{New Price} = 45 + 20 = \\$65 $$\n\n**Step 3: Calculate the total cost for Bentley's balloons.**\nBentley filled 170 balloons at the new price.\n$$ \\text{Total Cost for Bentley} = \\text{New Price} \\times \\text{Number of Balloons} $$\n$$ \\text{Total Cost for Bentley} = 65 \\times 170 $$\n\nLet's do the multiplication:\n$$ 65 \\times 100 = 6500 $$\n$$ 65 \\times 70 = 4550 $$\n$$ 6500 + 4550 = 11050 $$\n\nAlternatively:\n$$ 170 \\times 65 = 17 \\times 650 = (10 + 7) \\times 650 = 6500 + 4550 = 11050 $$\n\nSo, Bentley paid $11,050.\n\nFINAL ANSWER: 11050",
+  "latency_s": 43.29442381858826,
+  "ollama_load_duration_s": 0.00038588,
+  "ollama_total_duration_s": 43.293480681,
+  "prompt_tokens": 98,
+  "output_tokens": 410,
+  "attempt": 1,
+  "error": null
+}

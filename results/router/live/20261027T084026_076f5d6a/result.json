@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084026_076f5d6a",
+  "query_id": "gsm8k_e73cb135243c08ab",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nSarah went to buy books from the store and spent $300 on the books. If each book was $15 and she gave an equal number of books to her 4 kids, how many books did each child get?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 281,
+      "prompt_word_count": 55,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.021352313167259787,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 38,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:40:27.076541+00:00",
+  "request_end": "2026-10-27T08:40:53.876281+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 26.910568457999943,
+    "cpu_package_energy_j": 1803.72,
+    "cpu_core_energy_j": 1744.42,
+    "cpu_package_avg_power_w": 67.02645478541692,
+    "cpu_core_avg_power_w": 64.82285956621703,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1054.8509444358563,
+    "gpu_avg_power_w": 39.19838951310861,
+    "gpu_peak_power_w": 74.2,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000179557,
+    "preflight_health_model_residency_s": 0.004709703,
+    "measurement_setup_s": 0.001059414,
+    "switch_unload_s": 0.109756851,
+    "request_wall_s": 26.799738962,
+    "ollama_load_s": 5.62641315,
+    "ollama_total_s": 26.79885165,
+    "ollama_after_load_s": 21.1724385,
+    "http_minus_ollama_s": 0.0008873119999996959,
+    "measurement_finalize_s": 0.115082327,
+    "postflight_residency_s": 0.000978657,
+    "observed_decision_to_response_s": 26.915684593,
+    "minimal_hot_route_path_s": 26.799918519,
+    "minimal_route_path_with_unload_s": 26.90967537
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how many books each child got, we need to determine the total number of books Sarah bought first.\n\n1.  **Calculate the total number of books:**\n    Sarah spent a total of $300, and each book costs $15.\n    $$ \\text{Total Books} = \\frac{\\text{Total Spent}}{\\text{Cost per Book}} = \\frac{300}{15} = 20 \\text{ books} $$\n\n2.  **Calculate the number of books per child:**\n    Sarah gave an equal number of books to her 4 kids.\n    $$ \\text{Books per Child} = \\frac{\\text{Total Books}}{\\text{Number of Kids}} = \\frac{20}{4} = 5 \\text{ books} $$\n\nFINAL ANSWER: 5",
+  "latency_s": 26.799707889556885,
+  "ollama_load_duration_s": 5.62641315,
+  "ollama_total_duration_s": 26.79885165,
+  "prompt_tokens": 83,
+  "output_tokens": 182,
+  "attempt": 1,
+  "error": null
+}

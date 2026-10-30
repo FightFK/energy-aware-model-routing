@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062922_dbaf7874",
+  "query_id": "squad_v2_196987f6e6060fb4",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThere is also a growing number of new forms of procurement that involve relationship contracting where the emphasis is on a co-operative relationship between the principal and contractor and other stakeholders within a construction project. New forms include partnering such as Public-Private Partnering (PPPs) aka private finance initiatives (PFIs) and alliances such as \"pure\" or \"project\" alliances and \"impure\" or \"strategic\" alliances. The focus on co-operation is to ameliorate the many problems that arise from the often highly competitive and adversarial practices within the construction industry.\n\nQuestion: What relationship do finance initiatives involve?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:22.098136+00:00",
+  "request_end": "2026-10-30T06:29:22.341906+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.24515390797751024,
+    "cpu_package_energy_j": 10.79,
+    "cpu_core_energy_j": 10.18,
+    "cpu_package_avg_power_w": 44.01316743843155,
+    "cpu_core_avg_power_w": 41.52493461753783,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.625292914793246,
+    "gpu_avg_power_w": 63.73666666666667,
+    "gpu_peak_power_w": 64.12,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.318e-06,
+    "preflight_health_model_residency_s": 0.005535116,
+    "measurement_setup_s": 0.000685935,
+    "switch_unload_s": 0.000677113,
+    "request_wall_s": 0.243778874,
+    "ollama_load_s": 0.00039602,
+    "ollama_total_s": 0.242629439,
+    "ollama_after_load_s": 0.242233419,
+    "http_minus_ollama_s": 0.0011494350000000042,
+    "measurement_finalize_s": 0.11538062,
+    "postflight_residency_s": 0.001254782,
+    "observed_decision_to_response_s": 0.250853008,
+    "minimal_hot_route_path_s": 0.243783192,
+    "minimal_route_path_with_unload_s": 0.24446030500000002
+  },
+  "model_was_loaded_before": true,
+  "response": "Public-Private Partnering (PPPs)",
+  "latency_s": 0.24372076988220215,
+  "ollama_load_duration_s": 0.00039602,
+  "ollama_total_duration_s": 0.242629439,
+  "prompt_tokens": 162,
+  "output_tokens": 10,
+  "attempt": 1,
+  "error": null
+}

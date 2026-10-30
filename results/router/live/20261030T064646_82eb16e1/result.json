@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064646_82eb16e1",
+  "query_id": "squad_v2_858c3b9f19c6b534",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nDuring the Southern Song dynasty the descendant of Confucius at Qufu, the Duke Yansheng Kong Duanyou fled south with the Song Emperor to Quzhou, while the newly established Jin dynasty (1115–1234) in the north appointed Kong Duanyou's brother Kong Duancao who remained in Qufu as Duke Yansheng. From that time up until the Yuan dynasty, there were two Duke Yanshengs, once in the north in Qufu and the other in the south at Quzhou. During the Yuan dynasty, the Emperor Kublai Khan invited the southern Duke Yansheng Kong Zhu to return to Qufu. Kong Zhu refused, and gave up the title, so the northern branch of the family kept the title of Duke Yansheng. The southern branch still remained in Quzhou where they lived to this day. Confucius's descendants in Quzhou alone number 30,000. During the Yuan dynasty, one of Confucius' descendants moved from China to Goryeo era Korea and established a branch of the family there after marrying a Korean woman.\n\nQuestion: How many people in Quzhou are descended from Confucius?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:46.536665+00:00",
+  "request_end": "2026-10-30T06:46:46.797982+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.262648349016672,
+    "cpu_package_energy_j": 10.17,
+    "cpu_core_energy_j": 9.58,
+    "cpu_package_avg_power_w": 38.7209744057993,
+    "cpu_core_avg_power_w": 36.4746248581669,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 19.28801925728767,
+    "gpu_avg_power_w": 73.43666666666667,
+    "gpu_peak_power_w": 74.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.024e-06,
+    "preflight_health_model_residency_s": 0.004017175,
+    "measurement_setup_s": 0.000618284,
+    "switch_unload_s": 0.000702081,
+    "request_wall_s": 0.261320102,
+    "ollama_load_s": 0.00046013,
+    "ollama_total_s": 0.26059616,
+    "ollama_after_load_s": 0.26013603,
+    "http_minus_ollama_s": 0.0007239419999999774,
+    "measurement_finalize_s": 0.117665257,
+    "postflight_residency_s": 0.00204439,
+    "observed_decision_to_response_s": 0.266844691,
+    "minimal_hot_route_path_s": 0.261324126,
+    "minimal_route_path_with_unload_s": 0.262026207
+  },
+  "model_was_loaded_before": true,
+  "response": "30,000",
+  "latency_s": 0.2612934112548828,
+  "ollama_load_duration_s": 0.00046013,
+  "ollama_total_duration_s": 0.26059616,
+  "prompt_tokens": 289,
+  "output_tokens": 7,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085606_cfc7eb48",
+  "query_id": "squad_v2_050d4f073429024b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe party, or parties, that hold the majority of seats in the Parliament forms the Scottish Government. In contrast to many other parliamentary systems, Parliament elects a First Minister from a number of candidates at the beginning of each parliamentary term (after a general election). Any member can put their name forward to be First Minister, and a vote is taken by all members of Parliament. Normally, the leader of the largest party is returned as First Minister, and head of the Scottish Government. Theoretically, Parliament also elects the Scottish Ministers who form the government of Scotland and sit in the Scottish cabinet, but such ministers are, in practice, appointed to their roles by the First Minister. Junior ministers, who do not attend cabinet, are also appointed to assist Scottish ministers in their departments. Most ministers and their juniors are drawn from amongst the elected MSPs, with the exception of Scotland's Chief Law Officers: the Lord Advocate and the Solicitor General. Whilst the First Minister chooses the ministers – and may decide to remove them at any time – the formal appointment or dismissal is made by the Sovereign.\n\nQuestion: Parliament elects a second minister from whom?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1334,
+      "prompt_word_count": 212,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:56:06.326116+00:00",
+  "request_end": "2026-10-27T08:56:15.215258+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 9.002929492000476,
+    "cpu_package_energy_j": 358.31,
+    "cpu_core_energy_j": 341.09,
+    "cpu_package_avg_power_w": 39.79926759599475,
+    "cpu_core_avg_power_w": 37.886556848309695,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 400.68802160537444,
+    "gpu_avg_power_w": 44.506404494382025,
+    "gpu_peak_power_w": 76.2,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000180249,
+    "preflight_health_model_residency_s": 0.004167867,
+    "measurement_setup_s": 0.000875007,
+    "switch_unload_s": 0.112897057,
+    "request_wall_s": 8.889146307,
+    "ollama_load_s": 5.597795355,
+    "ollama_total_s": 8.888190317,
+    "ollama_after_load_s": 3.2903949619999997,
+    "http_minus_ollama_s": 0.0009559900000013499,
+    "measurement_finalize_s": 0.121743026,
+    "postflight_residency_s": 0.001028197,
+    "observed_decision_to_response_s": 9.007435671,
+    "minimal_hot_route_path_s": 8.889326556,
+    "minimal_route_path_with_unload_s": 9.002223613
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.889105558395386,
+  "ollama_load_duration_s": 5.597795355,
+  "ollama_total_duration_s": 8.888190317,
+  "prompt_tokens": 272,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

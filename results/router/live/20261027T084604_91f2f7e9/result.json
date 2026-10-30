@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084604_91f2f7e9",
+  "query_id": "mbpp_fc56dbc6d4652b31",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count the occurrence of a given character in a string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 187,
+      "prompt_word_count": 31,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:46:04.438878+00:00",
+  "request_end": "2026-10-27T08:46:09.918955+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.649154123000699,
+    "cpu_package_energy_j": 203.92,
+    "cpu_core_energy_j": 193.33,
+    "cpu_package_avg_power_w": 36.09743964494324,
+    "cpu_core_avg_power_w": 34.222822707713206,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 230.6640418398162,
+    "gpu_avg_power_w": 40.831607142857145,
+    "gpu_peak_power_w": 72.13,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000124359,
+    "preflight_health_model_residency_s": 0.005084384,
+    "measurement_setup_s": 0.000982087,
+    "switch_unload_s": 0.168062511,
+    "request_wall_s": 5.480092504,
+    "ollama_load_s": 3.503582258,
+    "ollama_total_s": 5.478357774,
+    "ollama_after_load_s": 1.9747755160000002,
+    "http_minus_ollama_s": 0.0017347299999999066,
+    "measurement_finalize_s": 0.065143852,
+    "postflight_residency_s": 0.001127416,
+    "observed_decision_to_response_s": 5.654518385,
+    "minimal_hot_route_path_s": 5.480216863,
+    "minimal_route_path_with_unload_s": 5.6482793739999995
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef count_char(s, char):\n    return s.count(char)\n```",
+  "latency_s": 5.480016469955444,
+  "ollama_load_duration_s": 3.503582258,
+  "ollama_total_duration_s": 5.478357774,
+  "prompt_tokens": 49,
+  "output_tokens": 20,
+  "attempt": 1,
+  "error": null
+}

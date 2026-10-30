@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062311_8e636bdd",
+  "query_id": "gsm8k_835cc509d6d86a3a",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJohn just started watching a new show.  Each episode is 20 minutes long, and there are half as many episodes in total as there are minutes per episode.  How many minutes will John spend watching the show if he watches every episode?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:11.544501+00:00",
+  "request_end": "2026-10-30T06:23:14.828095+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.285282175987959,
+    "cpu_package_energy_j": 47.35,
+    "cpu_core_energy_j": 41.49,
+    "cpu_package_avg_power_w": 14.412765011809308,
+    "cpu_core_avg_power_w": 12.629052171910626,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 258.9140838296644,
+    "gpu_avg_power_w": 78.81030303030303,
+    "gpu_peak_power_w": 82.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.209e-06,
+    "preflight_health_model_residency_s": 0.005355446,
+    "measurement_setup_s": 0.00077382,
+    "switch_unload_s": 0.00090045,
+    "request_wall_s": 3.283596282,
+    "ollama_load_s": 0.000527666,
+    "ollama_total_s": 3.282573743,
+    "ollama_after_load_s": 3.282046077,
+    "http_minus_ollama_s": 0.0010225390000000445,
+    "measurement_finalize_s": 0.068566276,
+    "postflight_residency_s": 0.004592768,
+    "observed_decision_to_response_s": 3.29089036,
+    "minimal_hot_route_path_s": 3.283600491,
+    "minimal_route_path_with_unload_s": 3.284500941
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the length of one episode:**\n    The problem states that each episode is **20 minutes** long.\n\n2.  **Determine the total number of episodes:**\n    The problem states there are \"half as many episodes in total as there are minutes per episode.\"\n    *   Minutes per episode = 20\n    *   Number of episodes = $20 / 2$\n    *   Number of episodes = 10\n\n3.  **Calculate the total time spent watching:**\n    The problem asks how many minutes John will spend watching if he watches every episode.\n    *   Total time = (Number of episodes) $\\times$ (Time per episode)\n    *   Total time = $10 \\times 20$\n    *   Total time = 200 minutes\n\n**Calculation:**\n*   Minutes per episode: 20\n*   Episodes per minute: $20 / 2 = 10$\n*   Total episodes: 10\n*   Total minutes: $10 \\times 20 = 200$\n\nFINAL ANSWER: 200",
+  "latency_s": 3.283555746078491,
+  "ollama_load_duration_s": 0.000527666,
+  "ollama_total_duration_s": 3.282573743,
+  "prompt_tokens": 86,
+  "output_tokens": 264,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064150_6a1f8156",
+  "query_id": "squad_v2_d4b1105d5322b0e6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThrough stream capture, the Rhine extended its watershed southward. By the Pliocene period, the Rhine had captured streams down to the Vosges Mountains, including the Mosel, the Main and the Neckar. The northern Alps were then drained by the Rhone. By the early Pleistocene period, the Rhine had captured most of its current Alpine watershed from the Rhône, including the Aar. Since that time, the Rhine has added the watershed above Lake Constance (Vorderrhein, Hinterrhein, Alpenrhein; captured from the Rhône), the upper reaches of the Main, beyond Schweinfurt and the Vosges Mountains, captured from the Meuse, to its watershed.\n\nQuestion: What mountain range contains Lake Constance?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:50.852327+00:00",
+  "request_end": "2026-10-30T06:41:51.029405+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.17828769702464342,
+    "cpu_package_energy_j": 10.35,
+    "cpu_core_energy_j": 9.86,
+    "cpu_package_avg_power_w": 58.05223900878249,
+    "cpu_core_avg_power_w": 55.303872137835306,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.847411447595805,
+    "gpu_avg_power_w": 72.06,
+    "gpu_peak_power_w": 72.8,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.668e-06,
+    "preflight_health_model_residency_s": 0.00498435,
+    "measurement_setup_s": 0.0005729,
+    "switch_unload_s": 0.000616201,
+    "request_wall_s": 0.17708876,
+    "ollama_load_s": 0.000567442,
+    "ollama_total_s": 0.175846413,
+    "ollama_after_load_s": 0.175278971,
+    "http_minus_ollama_s": 0.0012423470000000048,
+    "measurement_finalize_s": 0.115152788,
+    "postflight_residency_s": 0.001064356,
+    "observed_decision_to_response_s": 0.183438959,
+    "minimal_hot_route_path_s": 0.17709242800000002,
+    "minimal_route_path_with_unload_s": 0.177708629
+  },
+  "model_was_loaded_before": true,
+  "response": "The Alps.",
+  "latency_s": 0.17703747749328613,
+  "ollama_load_duration_s": 0.000567442,
+  "ollama_total_duration_s": 0.175846413,
+  "prompt_tokens": 194,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

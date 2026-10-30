@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084751_161ccaf3",
+  "query_id": "squad_v2_d7ad895ab3519cda",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nA term used originally in derision, Huguenot has unclear origins. Various hypotheses have been promoted. The nickname may have been a combined reference to the Swiss politician Besançon Hugues (died 1532) and the religiously conflicted nature of Swiss republicanism in his time, using a clever derogatory pun on the name Hugues by way of the Dutch word Huisgenoten (literally housemates), referring to the connotations of a somewhat related word in German Eidgenosse (Confederates as in \"a citizen of one of the states of the Swiss Confederacy\"). Geneva was John Calvin's adopted home and the centre of the Calvinist movement. In Geneva, Hugues, though Catholic, was a leader of the \"Confederate Party\", so called because it favoured independence from the Duke of Savoy through an alliance between the city-state of Geneva and the Swiss Confederation. The label Huguenot was purportedly first applied in France to those conspirators (all of them aristocratic members of the Reformed Church) involved in the Amboise plot of 1560: a foiled attempt to wrest power in France from the influential House of Guise. The move would have had the side effect of fostering relations with the Swiss. Thus, Hugues plus Eidgenosse by way of Huisgenoten supposedly became Huguenot, a nickname associating the Protestant cause with politics unpopular in France.[citation needed]\n\nQuestion: What Swiss city was the center of the Calvinist movement?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1541,
+      "prompt_word_count": 243,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.005191434133679429,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:47:51.747436+00:00",
+  "request_end": "2026-10-27T08:48:00.444073+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.81188613500126,
+    "cpu_package_energy_j": 359.74,
+    "cpu_core_energy_j": 343.04,
+    "cpu_package_avg_power_w": 40.82440404797044,
+    "cpu_core_avg_power_w": 38.92923657256846,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 391.11202109036736,
+    "gpu_avg_power_w": 44.384597701149424,
+    "gpu_peak_power_w": 74.21,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000189964,
+    "preflight_health_model_residency_s": 0.004606884,
+    "measurement_setup_s": 0.000823437,
+    "switch_unload_s": 0.114413743,
+    "request_wall_s": 8.69663443,
+    "ollama_load_s": 5.565242147,
+    "ollama_total_s": 8.695684537,
+    "ollama_after_load_s": 3.13044239,
+    "http_minus_ollama_s": 0.0009498929999995909,
+    "measurement_finalize_s": 0.067028763,
+    "postflight_residency_s": 0.000959135,
+    "observed_decision_to_response_s": 8.816846535,
+    "minimal_hot_route_path_s": 8.696824394,
+    "minimal_route_path_with_unload_s": 8.811238137
+  },
+  "model_was_loaded_before": false,
+  "response": "Geneva",
+  "latency_s": 8.696605205535889,
+  "ollama_load_duration_s": 5.565242147,
+  "ollama_total_duration_s": 8.695684537,
+  "prompt_tokens": 353,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

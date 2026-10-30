@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063950_a647ddf9",
+  "query_id": "squad_v2_0fae6c1a27b71539",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOn May 3, 1901, downtown Jacksonville was ravaged by a fire that started as a kitchen fire. Spanish moss at a nearby mattress factory was quickly engulfed in flames and enabling the fire to spread rapidly. In just eight hours, it swept through 146 city blocks, destroyed over 2,000 buildings, left about 10,000 homeless and killed 7 residents. The Confederate Monument in Hemming Park was one of the only landmarks to survive the fire. Governor Jennings declare martial law and sent the state militia to maintain order. On May 17 municipal authority resumed in Jacksonville. It is said the glow from the flames could be seen in Savannah, Georgia, and the smoke plumes seen in Raleigh, North Carolina. Known as the \"Great Fire of 1901\", it was one of the worst disasters in Florida history and the largest urban fire in the southeastern United States. Architect Henry John Klutho was a primary figure in the reconstruction of the city. The first multi-story structure built by Klutho was the Dyal-Upchurch Building in 1902. The St. James Building, built on the previous site of the St. James Hotel that burned down, was built in 1912 as Klutho's crowning achievement.\n\nQuestion: What caused the spread of the Jacksonville fire in 1901?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:50.194188+00:00",
+  "request_end": "2026-10-30T06:39:50.635271+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.4426506190211512,
+    "cpu_package_energy_j": 13.23,
+    "cpu_core_energy_j": 12.44,
+    "cpu_package_avg_power_w": 29.888131703635615,
+    "cpu_core_avg_power_w": 28.10342844997937,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 32.59679158471758,
+    "gpu_avg_power_w": 73.64,
+    "gpu_peak_power_w": 74.29,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.117e-06,
+    "preflight_health_model_residency_s": 0.005276784,
+    "measurement_setup_s": 0.000796203,
+    "switch_unload_s": 0.000754649,
+    "request_wall_s": 0.441087918,
+    "ollama_load_s": 0.000476463,
+    "ollama_total_s": 0.439984952,
+    "ollama_after_load_s": 0.439508489,
+    "http_minus_ollama_s": 0.0011029660000000385,
+    "measurement_finalize_s": 0.019005778,
+    "postflight_residency_s": 0.002693893,
+    "observed_decision_to_response_s": 0.448167933,
+    "minimal_hot_route_path_s": 0.44109203500000005,
+    "minimal_route_path_with_unload_s": 0.44184668400000005
+  },
+  "model_was_loaded_before": true,
+  "response": "Spanish moss at a nearby mattress factory was quickly engulfed in flames and enabling the fire to spread rapidly.",
+  "latency_s": 0.44104671478271484,
+  "ollama_load_duration_s": 0.000476463,
+  "ollama_total_duration_s": 0.439984952,
+  "prompt_tokens": 329,
+  "output_tokens": 22,
+  "attempt": 1,
+  "error": null
+}

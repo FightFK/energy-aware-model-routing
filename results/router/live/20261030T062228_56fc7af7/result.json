@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062228_56fc7af7",
+  "query_id": "gsm8k_0af7d7158becc6d0",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTwenty tourists discovered 700 shells in a strip mall parking lot. They had divided into three groups, Alphas, The finders, and Gogetters to find as many shells as possible. If team Alphas found 40% of the shells, and team The finders found 60% of the remaining shells, how many shells did team Gogetters find?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:28.509149+00:00",
+  "request_end": "2026-10-30T06:22:32.936716+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.428700014017522,
+    "cpu_package_energy_j": 70.54,
+    "cpu_core_energy_j": 62.71,
+    "cpu_package_avg_power_w": 15.9279246227403,
+    "cpu_core_avg_power_w": 14.1599114416224,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 351.44049613509094,
+    "gpu_avg_power_w": 79.35522727272728,
+    "gpu_peak_power_w": 82.71,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.132e-06,
+    "preflight_health_model_residency_s": 0.003936531,
+    "measurement_setup_s": 0.000522138,
+    "switch_unload_s": 0.000598969,
+    "request_wall_s": 4.427570244,
+    "ollama_load_s": 0.00045046,
+    "ollama_total_s": 4.426850815,
+    "ollama_after_load_s": 4.426400355,
+    "http_minus_ollama_s": 0.0007194290000001047,
+    "measurement_finalize_s": 0.019280523,
+    "postflight_residency_s": 0.002574277,
+    "observed_decision_to_response_s": 4.43279579,
+    "minimal_hot_route_path_s": 4.427574376,
+    "minimal_route_path_with_unload_s": 4.428173345
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we will break it down step by step:\n\n1.  **Calculate the total number of shells:**\n    We are given that there were 700 shells in total.\n\n2.  **Determine the number of shells found by Team Alphas:**\n    The problem states that Team Alphas found 40% of the shells.\n    $$ \\text{Shells by Alphas} = 700 \\times 0.40 = 280 $$\n\n3.  **Determine the number of remaining shells:**\n    Subtract the number of shells found by Alphas from the total number of shells.\n    $$ \\text{Remaining Shells} = 700 - 280 = 420 $$\n\n4.  **Determine the number of shells found by Team The Finders:**\n    The problem states that Team The Finders found 60% of the *remaining* shells.\n    $$ \\text{Shells by Finders} = 420 \\times 0.60 = 252 $$\n\n5.  **Calculate the number of shells found by Team Gogetters:**\n    Subtract the number of shells found by Alphas and The Finders from the total number of shells to find what was left for Gogetters.\n    $$ \\text{Shells by Gogetters} = 700 - (280 + 252) $$\n    $$ \\text{Shells by Gogetters} = 700 - 532 $$\n    $$ \\text{Shells by Gogetters} = 168 $$\n\n**Final Answer:**\n168",
+  "latency_s": 4.427542686462402,
+  "ollama_load_duration_s": 0.00045046,
+  "ollama_total_duration_s": 4.426850815,
+  "prompt_tokens": 115,
+  "output_tokens": 365,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T075822_f26af9ee",
+  "query_id": "mbpp_39fa9ec190eee7b6",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the maximum length of the subsequence with difference between adjacent elements for the given array.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 231,
+      "prompt_word_count": 36,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T07:58:22.506845+00:00",
+  "request_end": "2026-10-27T07:58:35.317698+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 12.81243214099959,
+    "cpu_package_energy_j": 110.03,
+    "cpu_core_energy_j": 89.57,
+    "cpu_package_avg_power_w": 8.587752800493332,
+    "cpu_core_avg_power_w": 6.990866294103314,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1086.1429046441488,
+    "gpu_avg_power_w": 84.772578125,
+    "gpu_peak_power_w": 86.48,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000137567,
+    "preflight_health_model_residency_s": 0.003796004,
+    "measurement_setup_s": 0.000860538,
+    "switch_unload_s": 0.000682775,
+    "request_wall_s": 12.810877772,
+    "ollama_load_s": 0.00045031,
+    "ollama_total_s": 12.808630319,
+    "ollama_after_load_s": 12.808180009,
+    "http_minus_ollama_s": 0.0022474529999989556,
+    "measurement_finalize_s": 0.115224121,
+    "postflight_residency_s": 0.001049818,
+    "observed_decision_to_response_s": 12.816510996,
+    "minimal_hot_route_path_s": 12.811015338999999,
+    "minimal_route_path_with_unload_s": 12.811698114
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef max_subseq_diff_length(arr):\n    \"\"\"\n    Find the maximum length of a subsequence such that the absolute difference \n    between adjacent elements is maximized.\n\n    A \"subsequence\" here means we can pick any elements from the array in their \n    original relative order, but not necessarily contiguous. The constraint is on \n    the differences between consecutive chosen elements.\n\n    Args:\n        arr (list of int or float): Input array.\n\n    Returns:\n        int: Maximum length of such a subsequence.\n    \"\"\"\n    if not arr:\n        return 0\n\n    n = len(arr)\n    # dp[i][j] would store the max length ending at index i with last element j,\n    # but since we only care about adjacent differences and can skip elements,\n    # a simpler greedy approach works: always extend the current chain if possible.\n    # However, to be precise and avoid ambiguity, let's use dynamic programming:\n    # dp[i] = max length of valid subsequence ending at index i (where last element is arr[i])\n    # But we need to track the previous element's value to compute diff.\n\n    # Alternative clear approach:\n    # We want to find a sequence a[i1], a[i2], ..., a[ik] such that |a[j+1]-a[j]| is maximized,\n    # and k is maximized.\n    # This can be solved greedily with DP:\n    # dp[i] = (max_len_ending_at_i, last_val)\n    # But since we want to maximize length, and transitions are always +1 if valid,\n    # we can just track the longest chain ending at each position.\n\n    # Let's define:\n    # best_len[i] = maximum length of a subsequence ending at index i (inclusive)\n    # such that the last element is arr[i].\n    # To compute this, we need to know what was the previous element in the optimal chain ending at i-1.\n    # Actually, for any two indices j < i, if |arr[j] - arr[i]| is maximized compared to all k < i,\n    # then we can extend that chain.\n\n    # Simpler correct DP:\n    # dp[i] = max length of a valid subsequence ending at index i (using arr[i] as last element)",
+  "latency_s": 12.810780763626099,
+  "ollama_load_duration_s": 0.00045031,
+  "ollama_total_duration_s": 12.808630319,
+  "prompt_tokens": 55,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062931_5175e1d3",
+  "query_id": "gsm8k_1b3c33580f2e2094",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTwo sports coaches went shopping together. The baseball coach bought 9 new baseballs for $3 each. The basketball coach bought 8 new basketballs for $14 each. How much more did the basketball coach spend than the baseball coach?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:31.957491+00:00",
+  "request_end": "2026-10-30T06:29:34.595366+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.63973604599596,
+    "cpu_package_energy_j": 41.88,
+    "cpu_core_energy_j": 37.09,
+    "cpu_package_avg_power_w": 15.865222609482107,
+    "cpu_core_avg_power_w": 14.050647244166461,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 206.60920728005271,
+    "gpu_avg_power_w": 78.2688888888889,
+    "gpu_peak_power_w": 83.1,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.977e-06,
+    "preflight_health_model_residency_s": 0.005646382,
+    "measurement_setup_s": 0.000886914,
+    "switch_unload_s": 0.00095868,
+    "request_wall_s": 2.63787775,
+    "ollama_load_s": 0.000943329,
+    "ollama_total_s": 2.636863988,
+    "ollama_after_load_s": 2.635920659,
+    "http_minus_ollama_s": 0.0010137619999999181,
+    "measurement_finalize_s": 0.115481855,
+    "postflight_residency_s": 0.001217916,
+    "observed_decision_to_response_s": 2.64562083,
+    "minimal_hot_route_path_s": 2.637881727,
+    "minimal_route_path_with_unload_s": 2.638840407
+  },
+  "model_was_loaded_before": true,
+  "response": "To find out how much more the basketball coach spent, we need to calculate the total cost for each team and then subtract the baseball coach's total from the basketball coach's total.\n\n**Step 1: Calculate the cost of the baseballs.**\n*   Number of baseballs: 9\n*   Price per baseball: $3\n*   Total cost for baseballs = $9 \\times 3 = \\$27$\n\n**Step 2: Calculate the cost of the basketballs.**\n*   Number of basketballs: 8\n*   Price per basketball: $14\n*   Total cost for basketballs = $8 \\times 14 = \\$112$\n\n**Step 3: Calculate the difference in spending.**\n*   Difference = Cost of basketballs - Cost of baseballs\n*   Difference = $112 - 27$\n*   Difference = $85$\n\nThe basketball coach spent $85 more than the baseball coach.\n\nFINAL ANSWER: 85",
+  "latency_s": 2.6378369331359863,
+  "ollama_load_duration_s": 0.000943329,
+  "ollama_total_duration_s": 2.636863988,
+  "prompt_tokens": 85,
+  "output_tokens": 217,
+  "attempt": 1,
+  "error": null
+}

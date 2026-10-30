@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T083334_e7c8a72e",
+  "query_id": "gsm8k_1a42d5267aba37d7",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIn a student council election, candidate A got 20% of the votes while candidate B got 50% more than candidate A's votes. The rest of the votes was given to candidate C. If there were 100 voters, how many votes did candidate C get?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 335,
+      "prompt_word_count": 62,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.020895522388059702,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 45,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:33:34.158349+00:00",
+  "request_end": "2026-10-27T08:34:06.306442+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 32.15015373799997,
+    "cpu_package_energy_j": 2631.68,
+    "cpu_core_energy_j": 2556.84,
+    "cpu_package_avg_power_w": 81.855907173765,
+    "cpu_core_avg_power_w": 79.52808004703054,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1252.5479552592005,
+    "gpu_avg_power_w": 38.95931464174455,
+    "gpu_peak_power_w": 60.9,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000199024,
+    "preflight_health_model_residency_s": 0.005999521,
+    "measurement_setup_s": 0.001037274,
+    "switch_unload_s": 0.001009628,
+    "request_wall_s": 32.14809393,
+    "ollama_load_s": 0.000466859,
+    "ollama_total_s": 32.146991651,
+    "ollama_after_load_s": 32.146524792,
+    "http_minus_ollama_s": 0.0011022790000012606,
+    "measurement_finalize_s": 0.115307619,
+    "postflight_residency_s": 0.000874648,
+    "observed_decision_to_response_s": 32.156589217,
+    "minimal_hot_route_path_s": 32.148292954,
+    "minimal_route_path_with_unload_s": 32.149302582000004
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the number of votes candidate C received, let's break down the information given:\n\n1.  **Total voters**: 100.\n2.  **Candidate A's votes**: 20% of the total votes.\n    $$ \\text{Votes for A} = 20\\% \\times 100 = 20 $$\n3.  **Candidate B's votes**: 50% more than candidate A's votes.\n    First, calculate 50% of A's votes:\n    $$ 50\\% \\times 20 = 0.50 \\times 20 = 10 $$\n    Then add this to A's votes to get B's total:\n    $$ \\text{Votes for B} = 20 + 10 = 30 $$\n4.  **Candidate C's votes**: The rest of the votes.\n    Subtract the votes for A and B from the total number of voters:\n    $$ \\text{Votes for C} = \\text{Total} - (\\text{Votes for A} + \\text{Votes for B}) $$\n    $$ \\text{Votes for C} = 100 - (20 + 30) $$\n    $$ \\text{Votes for C} = 100 - 50 = 50 $$\n\nFINAL ANSWER: 50",
+  "latency_s": 32.148054122924805,
+  "ollama_load_duration_s": 0.000466859,
+  "ollama_total_duration_s": 32.146991651,
+  "prompt_tokens": 95,
+  "output_tokens": 302,
+  "attempt": 1,
+  "error": null
+}

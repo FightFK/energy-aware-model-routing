@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081858_948f8db2",
+  "query_id": "gsm8k_6db6eb4af1e18ab8",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nSusan earns $5 every 10 minutes for an online task she does. If she works between 8 a.m. and 11 a.m. and pauses in between for half an hour, how much money does she earn for the online task?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 295,
+      "prompt_word_count": 58,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.020338983050847456,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 41,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:18:58.212842+00:00",
+  "request_end": "2026-10-27T08:19:39.276139+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 41.179084835999674,
+    "cpu_package_energy_j": 2922.58,
+    "cpu_core_energy_j": 2830.2,
+    "cpu_package_avg_power_w": 70.9724368970195,
+    "cpu_core_avg_power_w": 68.72906504045898,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1576.750178841198,
+    "gpu_avg_power_w": 38.29007334963325,
+    "gpu_peak_power_w": 74.1,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000195619,
+    "preflight_health_model_residency_s": 0.005069751,
+    "measurement_setup_s": 0.001001093,
+    "switch_unload_s": 0.114772774,
+    "request_wall_s": 41.063298389,
+    "ollama_load_s": 5.600582519,
+    "ollama_total_s": 41.062176611,
+    "ollama_after_load_s": 35.461594092,
+    "http_minus_ollama_s": 0.0011217780000052358,
+    "measurement_finalize_s": 0.033200539,
+    "postflight_residency_s": 0.00123938,
+    "observed_decision_to_response_s": 41.184515639,
+    "minimal_hot_route_path_s": 41.063494008000006,
+    "minimal_route_path_with_unload_s": 41.178266782
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how much Susan earns, we need to calculate the total time she works and then determine how many payment intervals fit into that time.\n\n**Step 1: Calculate the total duration of the work period.**\nThe work period is from 8 a.m. to 11 a.m.\nTotal time = $11 - 8 = 3$ hours.\n\n**Step 2: Convert the total time into minutes.**\nSince there are 60 minutes in an hour:\n$3 \\text{ hours} \\times 60 \\text{ minutes/hour} = 180 \\text{ minutes}$.\n\n**Step 3: Subtract the pause time.**\nSusan pauses for half an hour (30 minutes).\nWorking time = Total time - Pause time\nWorking time = $180 \\text{ minutes} - 30 \\text{ minutes} = 150 \\text{ minutes}$.\n\n**Step 4: Calculate the number of payment intervals.**\nSusan earns money every 10 minutes. We divide the working time by the interval duration:\nNumber of intervals = $150 \\text{ minutes} / 10 \\text{ minutes/interval} = 15$ intervals.\n\n**Step 5: Calculate the total earnings.**\nShe earns $5 for each interval.\nTotal earnings = $15 \\text{ intervals} \\times \\$5/\\text{interval} = \\$75$.\n\nFINAL ANSWER: 75",
+  "latency_s": 41.063260078430176,
+  "ollama_load_duration_s": 5.600582519,
+  "ollama_total_duration_s": 41.062176611,
+  "prompt_tokens": 88,
+  "output_tokens": 319,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064510_9de3bede",
+  "query_id": "squad_v2_dff019192d711900",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe biodiversity of plant species is the highest on Earth with one 2001 study finding a quarter square kilometer (62 acres) of Ecuadorian rainforest supports more than 1,100 tree species. A study in 1999 found one square kilometer (247 acres) of Amazon rainforest can contain about 90,790 tonnes of living plants. The average plant biomass is estimated at 356 ± 47 tonnes per hectare. To date, an estimated 438,000 species of plants of economic and social interest have been registered in the region with many more remaining to be discovered or catalogued. The total number of tree species in the region is estimated at 16,000.\n\nQuestion: How many plant species are of interest to society and manufacturers exist in the amazon rainforest?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:10.948628+00:00",
+  "request_end": "2026-10-30T06:45:11.147555+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2007226929999888,
+    "cpu_package_energy_j": 4.35,
+    "cpu_core_energy_j": 3.93,
+    "cpu_package_avg_power_w": 21.67169010631121,
+    "cpu_core_avg_power_w": 19.579251061563923,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.101371807854157,
+    "gpu_avg_power_w": 75.235,
+    "gpu_peak_power_w": 75.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.956e-06,
+    "preflight_health_model_residency_s": 0.005471302,
+    "measurement_setup_s": 0.000809305,
+    "switch_unload_s": 0.000974348,
+    "request_wall_s": 0.198925976,
+    "ollama_load_s": 0.000484263,
+    "ollama_total_s": 0.197988801,
+    "ollama_after_load_s": 0.19750453799999998,
+    "http_minus_ollama_s": 0.0009371750000000123,
+    "measurement_finalize_s": 0.064955014,
+    "postflight_residency_s": 0.000931753,
+    "observed_decision_to_response_s": 0.20643072,
+    "minimal_hot_route_path_s": 0.198929932,
+    "minimal_route_path_with_unload_s": 0.19990428000000002
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.19889545440673828,
+  "ollama_load_duration_s": 0.000484263,
+  "ollama_total_duration_s": 0.197988801,
+  "prompt_tokens": 220,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

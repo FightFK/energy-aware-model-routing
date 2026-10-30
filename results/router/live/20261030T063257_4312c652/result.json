@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063257_4312c652",
+  "query_id": "gsm8k_0252b081bda70b47",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nWendy is five times as old as Colin will be seven years from now. In 25 years, Colin will be a third as old as Wendy is now. How old is Colin now?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:57.547969+00:00",
+  "request_end": "2026-10-30T06:33:03.665709+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.119009287998779,
+    "cpu_package_energy_j": 93.44,
+    "cpu_core_energy_j": 82.53,
+    "cpu_package_avg_power_w": 15.270445851955806,
+    "cpu_core_avg_power_w": 13.48747748460951,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 493.85119600650734,
+    "gpu_avg_power_w": 80.70770491803279,
+    "gpu_peak_power_w": 84.06,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.613e-06,
+    "preflight_health_model_residency_s": 0.005517879,
+    "measurement_setup_s": 0.000645544,
+    "switch_unload_s": 0.000600878,
+    "request_wall_s": 6.117752806,
+    "ollama_load_s": 0.000424296,
+    "ollama_total_s": 6.11666733,
+    "ollama_after_load_s": 6.116243034,
+    "http_minus_ollama_s": 0.0010854760000000852,
+    "measurement_finalize_s": 0.065311339,
+    "postflight_residency_s": 0.001185169,
+    "observed_decision_to_response_s": 6.124719525,
+    "minimal_hot_route_path_s": 6.117756419,
+    "minimal_route_path_with_unload_s": 6.118357297
+  },
+  "model_was_loaded_before": true,
+  "response": "Let $C$ be the current age of Colin and $W$ be the current age of Wendy.\n\n**Step 1: Translate the first sentence into an equation.**\n\"Wendy is five times as old as Colin will be seven years from now.\"\nThis means in 7 years, Wendy's age will be $5C$.\n$$W + 7 = 5C$$\n\n**Step 2: Translate the second sentence into an equation.**\n\"In 25 years, Colin will be a third as old as Wendy is now.\"\nIn 25 years, Colin's age will be $C + 25$, and Wendy's age will be $W + 25$.\nThe relationship is that Colin's age is $\\frac{1}{3}$ of Wendy's current age.\n$$C + 25 = \\frac{1}{3}(W + 25)$$\n\n**Step 3: Solve the system of equations.**\nFrom Step 1, we have $W = 5C - 7$. Substitute this into the equation from Step 2:\n$$C + 25 = \\frac{1}{3}((5C - 7) + 25)$$\n$$C + 25 = \\frac{1}{3}(5C + 18)$$\n\nMultiply both sides by 3 to eliminate the fraction:\n$$3(C + 25) = 5C + 18$$\n$$3C + 75 = 5C + 18$$\n\nSubtract $3C$ from both sides:\n$$75 = 2C + 18$$\n\nSubtract 18 from both sides:\n$$57 = 2C$$\n\nDivide by 2:\n$$C = \\frac{57}{2} = 28.5$$\n\n**Step 4: Verify the solution.**\nIf Colin is currently 28.5 years old:\n1.  **Current Wendy's age**: $W = 5(28.5) - 7 = 142.5 - 7 = 135.5$.\n2.  **In 7 years, Colin's age**: $C + 7 = 28.5 + 7 = 35.5$. Check: Is Wendy five times this? $135.5 /",
+  "latency_s": 6.117696523666382,
+  "ollama_load_duration_s": 0.000424296,
+  "ollama_total_duration_s": 6.11666733,
+  "prompt_tokens": 77,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

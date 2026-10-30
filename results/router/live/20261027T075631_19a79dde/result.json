@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T075631_19a79dde",
+  "query_id": "squad_v2_92551357741637d0",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe main use for steam turbines is in electricity generation (in the 1990s about 90% of the world's electric production was by use of steam turbines) however the recent widespread application of large gas turbine units and typical combined cycle power plants has resulted in reduction of this percentage to the 80% regime for steam turbines. In electricity production, the high speed of turbine rotation matches well with the speed of modern electric generators, which are typically direct connected to their driving turbines. In marine service, (pioneered on the Turbinia), steam turbines with reduction gearing (although the Turbinia has direct turbines to propellers with no reduction gearbox) dominated large ship propulsion throughout the late 20th century, being more efficient (and requiring far less maintenance) than reciprocating steam engines. In recent decades, reciprocating Diesel engines, and gas turbines, have almost entirely supplanted steam propulsion for marine applications.\n\nQuestion: What engines, along with diesel engines, have overtaken steam engines for gas propulsion?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1207,
+      "prompt_word_count": 177,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.008285004142502071,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T07:56:31.774044+00:00",
+  "request_end": "2026-10-27T07:56:40.074225+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.414952316999916,
+    "cpu_package_energy_j": 339.41,
+    "cpu_core_energy_j": 323.35,
+    "cpu_package_avg_power_w": 40.33415606102993,
+    "cpu_core_avg_power_w": 38.42564851458127,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 368.0038968630856,
+    "gpu_avg_power_w": 43.732142857142854,
+    "gpu_peak_power_w": 78.37,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000182173,
+    "preflight_health_model_residency_s": 0.005720872,
+    "measurement_setup_s": 0.001156892,
+    "switch_unload_s": 0.113602531,
+    "request_wall_s": 8.30018052,
+    "ollama_load_s": 5.566167422,
+    "ollama_total_s": 8.299305661,
+    "ollama_after_load_s": 2.7331382389999996,
+    "http_minus_ollama_s": 0.000874858999999617,
+    "measurement_finalize_s": 0.064883873,
+    "postflight_residency_s": 0.000911289,
+    "observed_decision_to_response_s": 8.421093664,
+    "minimal_hot_route_path_s": 8.300362693,
+    "minimal_route_path_with_unload_s": 8.413965224
+  },
+  "model_was_loaded_before": false,
+  "response": "gas turbines",
+  "latency_s": 8.300150156021118,
+  "ollama_load_duration_s": 5.566167422,
+  "ollama_total_duration_s": 8.299305661,
+  "prompt_tokens": 251,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

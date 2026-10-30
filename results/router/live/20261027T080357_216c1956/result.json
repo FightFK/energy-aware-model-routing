@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080357_216c1956",
+  "query_id": "squad_v2_d2b8c0a403c64321",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe exodus of Huguenots from France created a brain drain, as many Huguenots had occupied important places in society. The kingdom did not fully recover for years. The French crown's refusal to allow non-Catholics to settle in New France may help to explain that colony's slow rate of population growth compared to that of the neighbouring British colonies, which opened settlement to religious dissenters. By the time of the French and Indian War (the North American front of the Seven Years' War), a sizeable population of Huguenot descent lived in the British colonies, and many participated in the British defeat of New France in 1759-60.\n\nQuestion: The French and Indian War was the New World aspect of what European conflict?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 842,
+      "prompt_word_count": 140,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.007125890736342043,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:03:57.698582+00:00",
+  "request_end": "2026-10-27T08:03:59.130538+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.433594551999704,
+    "cpu_package_energy_j": 94.12,
+    "cpu_core_energy_j": 91.13,
+    "cpu_package_avg_power_w": 65.65315128235744,
+    "cpu_core_avg_power_w": 63.56748487421624,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 72.27978931960794,
+    "gpu_avg_power_w": 50.41857142857143,
+    "gpu_peak_power_w": 69.38,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000161072,
+    "preflight_health_model_residency_s": 0.005419411,
+    "measurement_setup_s": 0.000935298,
+    "switch_unload_s": 0.000692223,
+    "request_wall_s": 1.431959182,
+    "ollama_load_s": 0.000452129,
+    "ollama_total_s": 1.431159335,
+    "ollama_after_load_s": 1.4307072060000001,
+    "http_minus_ollama_s": 0.0007998469999999092,
+    "measurement_finalize_s": 0.032758696,
+    "postflight_residency_s": 0.001009246,
+    "observed_decision_to_response_s": 1.439335585,
+    "minimal_hot_route_path_s": 1.432120254,
+    "minimal_route_path_with_unload_s": 1.432812477
+  },
+  "model_was_loaded_before": true,
+  "response": "the Seven Years' War",
+  "latency_s": 1.431931972503662,
+  "ollama_load_duration_s": 0.000452129,
+  "ollama_total_duration_s": 1.431159335,
+  "prompt_tokens": 193,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

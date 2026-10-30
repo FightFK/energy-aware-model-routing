@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063405_217378d1",
+  "query_id": "squad_v2_d9ded0ac8391a12b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe city is the seat of a Roman Catholic archdiocese (left bank of the Vistula) and diocese (right bank), and possesses various universities, most notably the Polish Academy of Sciences and the University of Warsaw, two opera houses, theatres, museums, libraries and monuments. The historic city-centre of Warsaw with its picturesque Old Town in 1980 was listed as a UNESCO World Heritage Site. Other main architectural attractions include the Castle Square with the Royal Castle and the iconic King Sigismund's Column, St. John's Cathedral, Market Square, palaces, churches and mansions all displaying a richness of colour and architectural detail. Buildings represent examples of nearly every European architectural style and historical period. Warsaw provides many examples of architecture from the gothic, renaissance, baroque and neoclassical periods, and around a quarter of the city is filled with luxurious parks and royal gardens.\n\nQuestion: What archdiocese is Market Square the seat of?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:05.581592+00:00",
+  "request_end": "2026-10-30T06:34:05.798327+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.21861170599004254,
+    "cpu_package_energy_j": 2.64,
+    "cpu_core_energy_j": 2.22,
+    "cpu_package_avg_power_w": 12.076206020368591,
+    "cpu_core_avg_power_w": 10.154991426219043,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.794695757780573,
+    "gpu_avg_power_w": 72.25,
+    "gpu_peak_power_w": 72.35,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.874e-06,
+    "preflight_health_model_residency_s": 0.004606052,
+    "measurement_setup_s": 0.00089286,
+    "switch_unload_s": 0.000942516,
+    "request_wall_s": 0.216761077,
+    "ollama_load_s": 0.000543913,
+    "ollama_total_s": 0.214712188,
+    "ollama_after_load_s": 0.214168275,
+    "http_minus_ollama_s": 0.002048888999999998,
+    "measurement_finalize_s": 0.065272182,
+    "postflight_residency_s": 0.001202065,
+    "observed_decision_to_response_s": 0.223448184,
+    "minimal_hot_route_path_s": 0.21676495099999998,
+    "minimal_route_path_with_unload_s": 0.217707467
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.21665716171264648,
+  "ollama_load_duration_s": 0.000543913,
+  "ollama_total_duration_s": 0.214712188,
+  "prompt_tokens": 239,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

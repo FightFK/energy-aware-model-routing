@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063852_3dd65014",
+  "query_id": "gsm8k_df56bc061e91023b",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nRob, Royce, and Pedro are contractors getting ready to put a new roof on three homes. If the three homes will need 250 cases of shingles, with the first house needing 1/2 of the second, and the third needing double the first. How many cases of shingles will the third house need?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:52.709603+00:00",
+  "request_end": "2026-10-30T06:38:58.952164+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.2442898400186095,
+    "cpu_package_energy_j": 89.94,
+    "cpu_core_energy_j": 78.95,
+    "cpu_package_avg_power_w": 14.403559460611449,
+    "cpu_core_avg_power_w": 12.643551472262331,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 502.45584626880066,
+    "gpu_avg_power_w": 80.46645161290323,
+    "gpu_peak_power_w": 82.72,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.089e-06,
+    "preflight_health_model_residency_s": 0.004903292,
+    "measurement_setup_s": 0.000774447,
+    "switch_unload_s": 0.000940028,
+    "request_wall_s": 6.242564707,
+    "ollama_load_s": 0.000654449,
+    "ollama_total_s": 6.241493269,
+    "ollama_after_load_s": 6.2408388200000005,
+    "http_minus_ollama_s": 0.001071437999999425,
+    "measurement_finalize_s": 0.009116674,
+    "postflight_residency_s": 0.001271785,
+    "observed_decision_to_response_s": 6.249428612,
+    "minimal_hot_route_path_s": 6.242568796,
+    "minimal_route_path_with_unload_s": 6.243508824
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's define the variables for the number of shingle cases needed for each house.\n\nLet $x$ be the number of cases needed for the **first** house.\nAccording to the problem:\n1.  The **second** house needs $\\frac{1}{2}$ of the first house. So, the second house needs $\\frac{x}{2}$.\n2.  The **third** house needs double the first house. So, the third house needs $2x$.\n\nThe total number of cases needed for all three homes is given as 250. We can set up an equation where the sum of these parts equals the total:\n\n$$x + \\frac{x}{2} + 2x = 250$$\n\nNow, let's simplify and solve for $x$:\nCombine like terms on the left side ($x$, $\\frac{1}{2}x$, and $2x$):\n$$3x + \\frac{1}{2}x = 250$$\n\nTo combine these, find a common denominator (which is 2):\n$$\\frac{6x}{2} + \\frac{x}{2} = 250$$\n$$\\frac{7x}{2} = 250$$\n\nMultiply both sides by 2 to clear the fraction:\n$$7x = 500$$\n\nDivide by 7 to solve for $x$:\n$$x = \\frac{500}{7}$$\n\nNow, calculate the value of $x$ and then find the number of cases for the third house ($2x$):\n$$x \\approx 71.428...$$\n$$2x = 2 \\times \\frac{500}{7} = \\frac{1000}{7}$$\n\nConverting $\\frac{1000}{7}$ to a decimal:\n$$\\frac{1000}{7} \\approx 142.857...$$\n\nSince the problem asks for \"how many cases,\" and typically in such word problems, if the result is not an integer, we round to the nearest whole number.\n$142.857...$ rounds to $143$.\n\nLet's double-check:\nHouse 1: $\\approx 71$\nHouse 2: $\\approx 36$ (",
+  "latency_s": 6.242526292800903,
+  "ollama_load_duration_s": 0.000654449,
+  "ollama_total_duration_s": 6.241493269,
+  "prompt_tokens": 104,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

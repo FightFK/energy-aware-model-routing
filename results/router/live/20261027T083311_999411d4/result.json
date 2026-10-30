@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083311_999411d4",
+  "query_id": "squad_v2_d592abd27106d073",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nBefore the foundation can be dug, contractors are typically required to verify and have existing utility lines marked, either by the utilities themselves or through a company specializing in such services. This lessens the likelihood of damage to the existing electrical, water, sewage, phone, and cable facilities, which could cause outages and potentially hazardous situations. During the construction of a building, the municipal building inspector inspects the building periodically to ensure that the construction adheres to the approved plans and the local building code. Once construction is complete and a final inspection has been passed, an occupancy permit may be issued.\n\nQuestion: What are some existing facilities?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 839,
+      "prompt_word_count": 123,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:33:11.047995+00:00",
+  "request_end": "2026-10-27T08:33:13.194137+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.147855793999952,
+    "cpu_package_energy_j": 150.83,
+    "cpu_core_energy_j": 146.19,
+    "cpu_package_avg_power_w": 70.2235226505171,
+    "cpu_core_avg_power_w": 68.06322864336732,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 116.95483913719072,
+    "gpu_avg_power_w": 54.451904761904764,
+    "gpu_peak_power_w": 70.76,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000158924,
+    "preflight_health_model_residency_s": 0.005295196,
+    "measurement_setup_s": 0.000972383,
+    "switch_unload_s": 0.000729558,
+    "request_wall_s": 2.146144817,
+    "ollama_load_s": 0.000478685,
+    "ollama_total_s": 2.145318683,
+    "ollama_after_load_s": 2.144839998,
+    "http_minus_ollama_s": 0.0008261339999999784,
+    "measurement_finalize_s": 0.016647709,
+    "postflight_residency_s": 0.001049152,
+    "observed_decision_to_response_s": 2.153468528,
+    "minimal_hot_route_path_s": 2.146303741,
+    "minimal_route_path_with_unload_s": 2.1470332990000003
+  },
+  "model_was_loaded_before": true,
+  "response": "electrical, water, sewage, phone, and cable facilities",
+  "latency_s": 2.146118402481079,
+  "ollama_load_duration_s": 0.000478685,
+  "ollama_total_duration_s": 2.145318683,
+  "prompt_tokens": 166,
+  "output_tokens": 13,
+  "attempt": 1,
+  "error": null
+}

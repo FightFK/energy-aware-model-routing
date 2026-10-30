@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064325_8f7494a0",
+  "query_id": "squad_v2_3eec0bd5b501e708",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOxygen presents two spectrophotometric absorption bands peaking at the wavelengths 687 and 760 nm. Some remote sensing scientists have proposed using the measurement of the radiance coming from vegetation canopies in those bands to characterize plant health status from a satellite platform. This approach exploits the fact that in those bands it is possible to discriminate the vegetation's reflectance from its fluorescence, which is much weaker. The measurement is technically difficult owing to the low signal-to-noise ratio and the physical structure of vegetation; but it has been proposed as a possible method of monitoring the carbon cycle from satellites on a global scale.\n\nQuestion: What peaks at 680 and 768 nm wavelengths?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:25.920538+00:00",
+  "request_end": "2026-10-30T06:43:26.660604+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.7415276829851791,
+    "cpu_package_energy_j": 15.15,
+    "cpu_core_energy_j": 13.84,
+    "cpu_package_avg_power_w": 20.430794894953102,
+    "cpu_core_avg_power_w": 18.664171706016564,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 55.67813573957288,
+    "gpu_avg_power_w": 75.08571428571429,
+    "gpu_peak_power_w": 76.13,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.746e-06,
+    "preflight_health_model_residency_s": 0.004825019,
+    "measurement_setup_s": 0.000677349,
+    "switch_unload_s": 0.000772296,
+    "request_wall_s": 0.740069802,
+    "ollama_load_s": 0.000545657,
+    "ollama_total_s": 0.739164613,
+    "ollama_after_load_s": 0.738618956,
+    "http_minus_ollama_s": 0.0009051890000000284,
+    "measurement_finalize_s": 0.016917457,
+    "postflight_residency_s": 0.001197179,
+    "observed_decision_to_response_s": 0.746523795,
+    "minimal_hot_route_path_s": 0.740073548,
+    "minimal_route_path_with_unload_s": 0.7408458440000001
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that oxygen presents two spectrophotometric absorption bands peaking at **687** and **760** nm, not 680 and 768. Therefore, the answer is NOT in the context.",
+  "latency_s": 0.7400362491607666,
+  "ollama_load_duration_s": 0.000545657,
+  "ollama_total_duration_s": 0.739164613,
+  "prompt_tokens": 184,
+  "output_tokens": 52,
+  "attempt": 1,
+  "error": null
+}

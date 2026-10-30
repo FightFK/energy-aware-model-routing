@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063809_c9a9ba0d",
+  "query_id": "mbpp_8bd9c0d453533757",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the count of inversion of two types are same or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:09.460961+00:00",
+  "request_end": "2026-10-30T06:38:12.247636+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.788014371006284,
+    "cpu_package_energy_j": 39.96,
+    "cpu_core_energy_j": 34.94,
+    "cpu_package_avg_power_w": 14.332781213597961,
+    "cpu_core_avg_power_w": 12.532216606684502,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 213.07897690124634,
+    "gpu_avg_power_w": 76.42678571428571,
+    "gpu_peak_power_w": 81.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.953e-06,
+    "preflight_health_model_residency_s": 0.005753268,
+    "measurement_setup_s": 0.000666668,
+    "switch_unload_s": 0.000645421,
+    "request_wall_s": 2.786691376,
+    "ollama_load_s": 0.00045394,
+    "ollama_total_s": 2.785257683,
+    "ollama_after_load_s": 2.7848037430000003,
+    "http_minus_ollama_s": 0.001433692999999625,
+    "measurement_finalize_s": 0.118502265,
+    "postflight_residency_s": 0.003665519,
+    "observed_decision_to_response_s": 2.79393105,
+    "minimal_hot_route_path_s": 2.7866953289999996,
+    "minimal_route_path_with_unload_s": 2.78734075
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_inversion_same(count1, count2):\n    \"\"\"\n    Check if the number of inversions in two arrays/lists are equal.\n    \n    Parameters:\n        count1 (int): Number of elements in the first array/list.\n        count2 (int): Number of elements in the second array/list.\n    \n    Returns:\n        bool: True if inversion counts are same, False otherwise.\n    \"\"\"\n    # If lengths differ, inversion counts cannot be equal\n    if count1 != count2:\n        return False\n    \n    # For arrays of equal length, we can compute inversions by counting pairs (i, j) where i < j and arr[i] > arr[j]\n    # This is O(n^2), which is acceptable for typical constraints.\n    inversion_count = 0\n    for i in range(count1):\n        for j in range(i + 1, count2):\n            if arr1[i] > arr2[j]:\n                inversion_count += 1\n    \n    return inversion_count == count2",
+  "latency_s": 2.7866218090057373,
+  "ollama_load_duration_s": 0.00045394,
+  "ollama_total_duration_s": 2.785257683,
+  "prompt_tokens": 52,
+  "output_tokens": 223,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064848_0fa40f4b",
+  "query_id": "gsm8k_bbb965ab0c80d653",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nDan plants 3 rose bushes. Each rose bush has 25 roses. Each rose has 8 thorns. How many thorns are there total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:48.573470+00:00",
+  "request_end": "2026-10-30T06:48:50.561325+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9898148050124291,
+    "cpu_package_energy_j": 30.89,
+    "cpu_core_energy_j": 27.27,
+    "cpu_package_avg_power_w": 15.52405777773226,
+    "cpu_core_avg_power_w": 13.704792994456417,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 154.56383951635294,
+    "gpu_avg_power_w": 77.6775,
+    "gpu_peak_power_w": 82.9,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.84e-06,
+    "preflight_health_model_residency_s": 0.005361917,
+    "measurement_setup_s": 0.000908647,
+    "switch_unload_s": 0.001037075,
+    "request_wall_s": 1.987856765,
+    "ollama_load_s": 0.000572132,
+    "ollama_total_s": 1.986781375,
+    "ollama_after_load_s": 1.986209243,
+    "http_minus_ollama_s": 0.0010753900000000094,
+    "measurement_finalize_s": 0.118887762,
+    "postflight_residency_s": 0.003709627,
+    "observed_decision_to_response_s": 1.995418311,
+    "minimal_hot_route_path_s": 1.987860605,
+    "minimal_route_path_with_unload_s": 1.98889768
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of thorns, we need to calculate the number of thorns for each rose bush and then multiply by the number of rose bushes.\n\n1.  **Number of rose bushes**: Dan plants 3 rose bushes.\n2.  **Thorns per rose bush**: Each rose bush has 25 roses, which means there are 25 thorns in one bush.\n3.  **Total thorns calculation**:\n    *   Total thorns = (Number of rose bushes) $\\times$ (Thorns per bush)\n    *   Total thorns = $3 \\times 25$\n    *   Total thorns = $75$\n\nThe total number of thorns is 75.\n\nFINAL ANSWER: 75",
+  "latency_s": 1.987816572189331,
+  "ollama_load_duration_s": 0.000572132,
+  "ollama_total_duration_s": 1.986781375,
+  "prompt_tokens": 68,
+  "output_tokens": 164,
+  "attempt": 1,
+  "error": null
+}

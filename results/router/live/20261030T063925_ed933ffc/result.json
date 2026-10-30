@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063925_ed933ffc",
+  "query_id": "gsm8k_865736a1c30a82dc",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTrent is 5 years older than Jane, and Jane is 3 years younger than Quinn. If Quinn is 30, how old is Trent?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:25.556640+00:00",
+  "request_end": "2026-10-30T06:39:28.402566+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.8471127880038694,
+    "cpu_package_energy_j": 44.0,
+    "cpu_core_energy_j": 38.97,
+    "cpu_package_avg_power_w": 15.454252527469665,
+    "cpu_core_avg_power_w": 13.68755047717029,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 222.5293186843867,
+    "gpu_avg_power_w": 78.15964285714286,
+    "gpu_peak_power_w": 82.66,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.194e-06,
+    "preflight_health_model_residency_s": 0.003842823,
+    "measurement_setup_s": 0.000602496,
+    "switch_unload_s": 0.000573486,
+    "request_wall_s": 2.845928187,
+    "ollama_load_s": 0.000397752,
+    "ollama_total_s": 2.845243611,
+    "ollama_after_load_s": 2.844845859,
+    "http_minus_ollama_s": 0.0006845760000002699,
+    "measurement_finalize_s": 0.019175956,
+    "postflight_residency_s": 0.002510342,
+    "observed_decision_to_response_s": 2.851123707,
+    "minimal_hot_route_path_s": 2.8459323810000003,
+    "minimal_route_path_with_unload_s": 2.8465058670000003
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the relationships between the ages of Trent, Jane, and Quinn step by step.\n\n1.  **Analyze the relationship between Jane and Quinn:**\n    The problem states that \"Jane is 3 years younger than Quinn.\"\n    Let $Q$ be Quinn's age.\n    If Quinn is 30, then Jane's age is:\n    $$Jane = 30 - 3 = 27$$\n\n2.  **Analyze the relationship between Trent and Jane:**\n    The problem states that \"Trent is 5 years older than Jane.\"\n    Let $T$ be Trent's age.\n    Since Jane is 27, Trent's age is:\n    $$Trent = 27 + 5 = 32$$\n\n**Calculation Summary:**\n*   Quinn = 30\n*   Jane = Quinn - 3 = 27\n*   Trent = Jane + 5 = 27 + 5 = 32\n\nThe final result is 32.\n\nFINAL ANSWER: 32",
+  "latency_s": 2.845902681350708,
+  "ollama_load_duration_s": 0.000397752,
+  "ollama_total_duration_s": 2.845243611,
+  "prompt_tokens": 68,
+  "output_tokens": 235,
+  "attempt": 1,
+  "error": null
+}

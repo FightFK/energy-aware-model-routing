@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084154_c9e487b7",
+  "query_id": "gsm8k_f00f2e7bca65e9f8",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTeresa sells large stuffed animals for three times the price of small stuffed animals. Today, she sold twice as many small stuffed animals as large ones and earned $120 from the sales. Each small stuffed animal costs $4. How many small stuffed animals did she sell?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 370,
+      "prompt_word_count": 63,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.010810810810810811,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 46,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:41:54.683899+00:00",
+  "request_end": "2026-10-27T08:42:36.729457+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 42.04729305100045,
+    "cpu_package_energy_j": 3367.74,
+    "cpu_core_energy_j": 3269.97,
+    "cpu_package_avg_power_w": 80.0940977559522,
+    "cpu_core_avg_power_w": 77.7688588902442,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1644.9503150759747,
+    "gpu_avg_power_w": 39.12143198090693,
+    "gpu_peak_power_w": 70.88,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000197932,
+    "preflight_health_model_residency_s": 0.005339503,
+    "measurement_setup_s": 0.001000477,
+    "switch_unload_s": 0.000722049,
+    "request_wall_s": 42.045561019,
+    "ollama_load_s": 0.000510286,
+    "ollama_total_s": 42.044665902,
+    "ollama_after_load_s": 42.044155616,
+    "http_minus_ollama_s": 0.0008951169999988906,
+    "measurement_finalize_s": 0.032732893,
+    "postflight_residency_s": 0.000939585,
+    "observed_decision_to_response_s": 42.053016611,
+    "minimal_hot_route_path_s": 42.045758950999996,
+    "minimal_route_path_with_unload_s": 42.046481
+  },
+  "model_was_loaded_before": true,
+  "response": "Let's break down the problem step by step:\n\n1.  **Identify the price of a small stuffed animal:**\n    The problem states, \"Each small stuffed animal costs $4.\"\n    Price of small ($P_s$) = $4.\n\n2.  **Determine the price of a large stuffed animal:**\n    Teresa sells large stuffed animals for three times the price of small ones.\n    Price of large ($P_l$) = $3 \\times P_s = 3 \\times 4 = \\$12$.\n\n3.  **Define the number of items sold:**\n    Let $x$ be the number of large stuffed animals sold.\n    The problem states she sold \"twice as many small stuffed animals as large ones.\"\n    Number of small ($N_s$) = $2 \\times x = 2x$.\n\n4.  **Set up the equation for total earnings:**\n    Total earnings = (Number of small $\\times$ Price of small) + (Number of large $\\times$ Price of large).\n    We know the total earnings are $120.\n    $$120 = (2x \\times 4) + (x \\times 12)$$\n\n5.  **Solve for $x$:**\n    $$120 = 8x + 12x$$\n    $$120 = 20x$$\n    $$x = \\frac{120}{20}$$\n    $$x = 6$$\n    So, she sold 6 large stuffed animals.\n\n6.  **Calculate the number of small stuffed animals:**\n    We defined $N_s = 2x$.\n    $$N_s = 2 \\times 6 = 12$$\n\nTeresa sold 12 small stuffed animals.\n\nFINAL ANSWER: 12",
+  "latency_s": 42.04552865028381,
+  "ollama_load_duration_s": 0.000510286,
+  "ollama_total_duration_s": 42.044665902,
+  "prompt_tokens": 92,
+  "output_tokens": 398,
+  "attempt": 1,
+  "error": null
+}

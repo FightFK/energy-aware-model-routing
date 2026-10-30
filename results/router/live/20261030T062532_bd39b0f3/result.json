@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062532_bd39b0f3",
+  "query_id": "gsm8k_fb5316204aa75301",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nLeo collects stickers. Two years ago, he had 100 stickers in his collection. Last year, Leo collected 50 stickers. This year, he collected twice the number of stickers as the previous year. How many stickers does Leo have in his collection?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:32.371427+00:00",
+  "request_end": "2026-10-30T06:25:35.510740+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.1407176640059333,
+    "cpu_package_energy_j": 47.98,
+    "cpu_core_energy_j": 42.3,
+    "cpu_package_avg_power_w": 15.276763190105507,
+    "cpu_core_avg_power_w": 13.468259336003813,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 242.4869590437381,
+    "gpu_avg_power_w": 77.2075,
+    "gpu_peak_power_w": 82.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.606e-06,
+    "preflight_health_model_residency_s": 0.003919196,
+    "measurement_setup_s": 0.000620356,
+    "switch_unload_s": 0.000764129,
+    "request_wall_s": 3.139314921,
+    "ollama_load_s": 0.000449956,
+    "ollama_total_s": 3.138604921,
+    "ollama_after_load_s": 3.138154965,
+    "http_minus_ollama_s": 0.0007099999999997664,
+    "measurement_finalize_s": 0.118420342,
+    "postflight_residency_s": 0.0034718,
+    "observed_decision_to_response_s": 3.144804033,
+    "minimal_hot_route_path_s": 3.139318527,
+    "minimal_route_path_with_unload_s": 3.140082656
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of stickers Leo has now, we can break down the problem step by step:\n\n1.  **Identify the starting amount (2 years ago):**\n    The problem states that two years ago, Leo had **100** stickers.\n\n2.  **Calculate the amount collected last year:**\n    Last year, Leo collected **50** stickers.\n\n3.  **Calculate the amount collected this year:**\n    This year, he collected twice the number of stickers as the previous year (last year).\n    Calculation: $50 \\times 2 = 100$.\n    So, this year he collected **100** stickers.\n\n4.  **Calculate the total current amount:**\n    Add the stickers from two years ago, last year, and this year together.\n    Total = (Stickers 2 years ago) + (Stickers last year) + (Stickers this year)\n    Total = $100 + 50 + 100$\n    Total = $250$\n\nThe total number of stickers Leo has in his collection is 250.\n\nFINAL ANSWER: 250",
+  "latency_s": 3.1392881870269775,
+  "ollama_load_duration_s": 0.000449956,
+  "ollama_total_duration_s": 3.138604921,
+  "prompt_tokens": 90,
+  "output_tokens": 253,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063654_a1074792",
+  "query_id": "squad_v2_f05cc5bde62c1a24",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nNew techniques of building construction are being researched, made possible by advances in 3D printing technology. In a form of additive building construction, similar to the additive manufacturing techniques for manufactured parts, building printing is making it possible to flexibly construct small commercial buildings and private habitations in around 20 hours, with built-in plumbing and electrical facilities, in one continuous build, using large 3D printers. Working versions of 3D-printing building technology are already printing 2 metres (6 ft 7 in) of building material per hour as of January 2013[update], with the next-generation printers capable of 3.5 metres (11 ft) per hour, sufficient to complete a building in a week. Dutch architect Janjaap Ruijssenaars's performative architecture 3D-printed building is scheduled to be built in 2014.\n\nQuestion: What is Janjaap Ruijssenaar going to build in 2013?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:54.296982+00:00",
+  "request_end": "2026-10-30T06:36:54.501539+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20587089599575847,
+    "cpu_package_energy_j": 13.87,
+    "cpu_core_energy_j": 13.39,
+    "cpu_package_avg_power_w": 67.3723205648542,
+    "cpu_core_avg_power_w": 65.04076224682032,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.205624378246721,
+    "gpu_avg_power_w": 73.86,
+    "gpu_peak_power_w": 74.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.897e-06,
+    "preflight_health_model_residency_s": 0.004092215,
+    "measurement_setup_s": 0.000612997,
+    "switch_unload_s": 0.000689635,
+    "request_wall_s": 0.204560331,
+    "ollama_load_s": 0.000494846,
+    "ollama_total_s": 0.203649792,
+    "ollama_after_load_s": 0.203154946,
+    "http_minus_ollama_s": 0.0009105390000000158,
+    "measurement_finalize_s": 0.067232299,
+    "postflight_residency_s": 0.002781439,
+    "observed_decision_to_response_s": 0.210131806,
+    "minimal_hot_route_path_s": 0.20456422800000001,
+    "minimal_route_path_with_unload_s": 0.205253863
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.20453214645385742,
+  "ollama_load_duration_s": 0.000494846,
+  "ollama_total_duration_s": 0.203649792,
+  "prompt_tokens": 243,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

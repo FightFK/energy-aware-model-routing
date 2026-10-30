@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T075335_15a98e68",
+  "query_id": "gsm8k_0c1a70e4512ee6f7",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe girls are trying to raise money for a carnival. Kim raises $320 more than Alexandra, who raises $430, and Maryam raises $400 more than Sarah, who raises $300. How much money, in dollars, did they all raise in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 324,
+      "prompt_word_count": 57,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.037037037037037035,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 40,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T07:53:35.752715+00:00",
+  "request_end": "2026-10-27T07:54:13.619666+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 37.86842925000019,
+    "cpu_package_energy_j": 2634.34,
+    "cpu_core_energy_j": 2547.34,
+    "cpu_package_avg_power_w": 69.56559995157409,
+    "cpu_core_avg_power_w": 67.26817167891872,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1494.6608756917913,
+    "gpu_avg_power_w": 39.46984084880636,
+    "gpu_peak_power_w": 59.52,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000180185,
+    "preflight_health_model_residency_s": 0.003981831,
+    "measurement_setup_s": 0.000879155,
+    "switch_unload_s": 0.000585982,
+    "request_wall_s": 37.866955717,
+    "ollama_load_s": 0.00053677,
+    "ollama_total_s": 37.866233671,
+    "ollama_after_load_s": 37.86569690100001,
+    "http_minus_ollama_s": 0.0007220459999999207,
+    "measurement_finalize_s": 0.016850689,
+    "postflight_residency_s": 0.001051478,
+    "observed_decision_to_response_s": 37.872749421,
+    "minimal_hot_route_path_s": 37.867135902,
+    "minimal_route_path_with_unload_s": 37.867721884000005
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount of money raised by Kim, Alexandra, Maryam, and Sarah, let's break down the information given for each person:\n\n1.  **Sarah**: The problem states directly that Sarah raises **$300**.\n2.  **Maryam**: Maryam raises $400 more than Sarah.\n    $$ \\text{Maryam} = 300 + 400 = 700 $$\n    So, Maryam raises **$700**.\n3.  **Alexandra**: The problem states that Alexandra raises **$430**.\n4.  **Kim**: Kim raises $320 more than Alexandra.\n    $$ \\text{Kim} = 430 + 320 = 750 $$\n    So, Kim raises **$750**.\n\nNow, we sum the amounts raised by all four individuals to find the total:\n$$ \\text{Total} = \\text{Sarah} + \\text{Maryam} + \\text{Alexandra} + \\text{Kim} $$\n$$ \\text{Total} = 300 + 700 + 430 + 750 $$\n\nLet's calculate the sum:\n- $300 + 700 = 1000$\n- $430 + 750 = 1180$\n- $1000 + 1180 = 2180$\n\nThe total amount raised is $2180.\n\nFINAL ANSWER: 2180",
+  "latency_s": 37.86692690849304,
+  "ollama_load_duration_s": 0.00053677,
+  "ollama_total_duration_s": 37.866233671,
+  "prompt_tokens": 97,
+  "output_tokens": 345,
+  "attempt": 1,
+  "error": null
+}

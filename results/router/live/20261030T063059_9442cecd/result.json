@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063059_9442cecd",
+  "query_id": "squad_v2_ef72adcbe639ee5f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOne of the principal advantages the Rankine cycle holds over others is that during the compression stage relatively little work is required to drive the pump, the working fluid being in its liquid phase at this point. By condensing the fluid, the work required by the pump consumes only 1% to 3% of the turbine power and contributes to a much higher efficiency for a real cycle. The benefit of this is lost somewhat due to the lower heat addition temperature. Gas turbines, for instance, have turbine entry temperatures approaching 1500 °C. Nonetheless, the efficiencies of actual large steam cycles and large modern gas turbines are fairly well matched.[citation needed]\n\nQuestion: What results in the work required by the pump to consume only 0.5% of the turbine power?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:59.128333+00:00",
+  "request_end": "2026-10-30T06:31:01.669007+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.54194925702177,
+    "cpu_package_energy_j": 38.92,
+    "cpu_core_energy_j": 34.43,
+    "cpu_package_avg_power_w": 15.311084551546058,
+    "cpu_core_avg_power_w": 13.544723563970472,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 193.96801356570882,
+    "gpu_avg_power_w": 76.30680000000001,
+    "gpu_peak_power_w": 80.98,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.936e-06,
+    "preflight_health_model_residency_s": 0.004780618,
+    "measurement_setup_s": 0.000498297,
+    "switch_unload_s": 0.000765529,
+    "request_wall_s": 2.540676825,
+    "ollama_load_s": 0.000444262,
+    "ollama_total_s": 2.539939844,
+    "ollama_after_load_s": 2.5394955820000003,
+    "http_minus_ollama_s": 0.0007369809999997479,
+    "measurement_finalize_s": 0.019513234,
+    "postflight_residency_s": 0.00263496,
+    "observed_decision_to_response_s": 2.54689348,
+    "minimal_hot_route_path_s": 2.540680761,
+    "minimal_route_path_with_unload_s": 2.5414462899999997
+  },
+  "model_was_loaded_before": true,
+  "response": "The context states that \"the benefit of this [condensing the fluid, which reduces the work consumed by the pump] is lost somewhat due to the lower heat addition temperature.\" It further notes that for gas turbines, turbine entry temperatures approach 1500 °C. While it does not explicitly state that a specific temperature or condition results in exactly 0.5% consumption, it implies that the efficiency benefit (which would be higher at higher temperatures) is lost because of this lower heat addition temperature. However, based strictly on the provided text, there is no direct sentence linking a specific temperature to an exact percentage reduction like \"0.5%.\" The text mentions that for gas turbines, efficiencies are well matched, and the pump work consumption is reduced by condensing (which lowers the heat addition temp), but it does not quantify this reduction as 0.5%.\n\nTherefore, based on the provided context, the answer is **absent**.",
+  "latency_s": 2.5406506061553955,
+  "ollama_load_duration_s": 0.000444262,
+  "ollama_total_duration_s": 2.539939844,
+  "prompt_tokens": 197,
+  "output_tokens": 193,
+  "attempt": 1,
+  "error": null
+}

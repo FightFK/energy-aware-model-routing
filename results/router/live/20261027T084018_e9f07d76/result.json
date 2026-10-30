@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084018_e9f07d76",
+  "query_id": "mbpp_eaa0689a095d4394",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to check whether the given month name contains 28 days or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 185,
+      "prompt_word_count": 31,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.010810810810810811,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:40:18.593022+00:00",
+  "request_end": "2026-10-27T08:40:26.778137+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.362426836999475,
+    "cpu_package_energy_j": 216.8,
+    "cpu_core_energy_j": 201.5,
+    "cpu_package_avg_power_w": 25.925488404965236,
+    "cpu_core_avg_power_w": 24.095875985242134,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 445.27706360149745,
+    "gpu_avg_power_w": 53.247349397590355,
+    "gpu_peak_power_w": 86.42,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000124018,
+    "preflight_health_model_residency_s": 0.00520625,
+    "measurement_setup_s": 0.000950416,
+    "switch_unload_s": 0.176348302,
+    "request_wall_s": 8.18511579,
+    "ollama_load_s": 3.503455949,
+    "ollama_total_s": 8.184160839,
+    "ollama_after_load_s": 4.68070489,
+    "http_minus_ollama_s": 0.0009549509999988715,
+    "measurement_finalize_s": 0.068154603,
+    "postflight_residency_s": 0.003506199,
+    "observed_decision_to_response_s": 8.367913031,
+    "minimal_hot_route_path_s": 8.185239807999999,
+    "minimal_route_path_with_unload_s": 8.36158811
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef has_28_days(month_name):\n    \"\"\"\n    Check if the given month name contains 28 days.\n    \n    Args:\n        month_name (str): Name of a month (e.g., \"January\", \"February\")\n    \n    Returns:\n        bool: True if the month has 28 days, False otherwise.\n    \"\"\"\n    months_with_28_days = {\n        'January', 'March', 'May', 'July', 'August', 'October', 'December'\n    }\n    return month_name.lower() in months_with_28_days\n```",
+  "latency_s": 8.185059070587158,
+  "ollama_load_duration_s": 3.503455949,
+  "ollama_total_duration_s": 8.184160839,
+  "prompt_tokens": 51,
+  "output_tokens": 133,
+  "attempt": 1,
+  "error": null
+}

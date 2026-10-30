@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085244_cd542f56",
+  "query_id": "squad_v2_6d7517aa9c30aa82",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\n2013 Economics Nobel prize winner Robert J. Shiller said that rising inequality in the United States and elsewhere is the most important problem. Increasing inequality harms economic growth. High and persistent unemployment, in which inequality increases, has a negative effect on subsequent long-run economic growth. Unemployment can harm growth not only because it is a waste of resources, but also because it generates redistributive pressures and subsequent distortions, drives people to poverty, constrains liquidity limiting labor mobility, and erodes self-esteem promoting social dislocation, unrest and conflict. Policies aiming at controlling unemployment and in particular at reducing its inequality-associated effects support economic growth.\n\nQuestion: Persistent unemployment has what effect on long-term economic growth?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 945,
+      "prompt_word_count": 132,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.004232804232804233,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:52:44.958247+00:00",
+  "request_end": "2026-10-27T08:52:46.202117+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.2459483589991578,
+    "cpu_package_energy_j": 80.01,
+    "cpu_core_energy_j": 77.5,
+    "cpu_package_avg_power_w": 64.2161446115393,
+    "cpu_core_avg_power_w": 62.20161489056738,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 54.72516679814051,
+    "gpu_avg_power_w": 43.92250000000001,
+    "gpu_peak_power_w": 62.06,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000163438,
+    "preflight_health_model_residency_s": 0.004788197,
+    "measurement_setup_s": 0.001149932,
+    "switch_unload_s": 0.000914941,
+    "request_wall_s": 1.243872071,
+    "ollama_load_s": 0.000495747,
+    "ollama_total_s": 1.242790053,
+    "ollama_after_load_s": 1.242294306,
+    "http_minus_ollama_s": 0.0010820179999999624,
+    "measurement_finalize_s": 0.016822507,
+    "postflight_residency_s": 0.001193762,
+    "observed_decision_to_response_s": 1.251124416,
+    "minimal_hot_route_path_s": 1.244035509,
+    "minimal_route_path_with_unload_s": 1.24495045
+  },
+  "model_was_loaded_before": true,
+  "response": "A negative effect",
+  "latency_s": 1.243833303451538,
+  "ollama_load_duration_s": 0.000495747,
+  "ollama_total_duration_s": 1.242790053,
+  "prompt_tokens": 181,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

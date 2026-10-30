@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064035_a3923113",
+  "query_id": "gsm8k_1090b9e9eba719a3",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe bananas at the supermarket cost $0.80 each, or a bunch for $3.00.  Jenny buys 10 bunches that average 4 bananas per bunch. How much money, in dollars, did she save by buying the bananas in bunches instead of individually?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:35.816722+00:00",
+  "request_end": "2026-10-30T06:40:39.988395+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.173505869985092,
+    "cpu_package_energy_j": 65.07,
+    "cpu_core_energy_j": 57.57,
+    "cpu_package_avg_power_w": 15.591208453297904,
+    "cpu_core_avg_power_w": 13.794158147477491,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 329.852042742398,
+    "gpu_avg_power_w": 79.03476190476191,
+    "gpu_peak_power_w": 82.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.934e-06,
+    "preflight_health_model_residency_s": 0.005476371,
+    "measurement_setup_s": 0.000906349,
+    "switch_unload_s": 0.00090657,
+    "request_wall_s": 4.171681261,
+    "ollama_load_s": 0.000476109,
+    "ollama_total_s": 4.170315904,
+    "ollama_after_load_s": 4.169839795,
+    "http_minus_ollama_s": 0.001365357000000067,
+    "measurement_finalize_s": 0.11523074,
+    "postflight_residency_s": 0.001160704,
+    "observed_decision_to_response_s": 4.179221567,
+    "minimal_hot_route_path_s": 4.1716861949999995,
+    "minimal_route_path_with_unload_s": 4.172592765
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total cost for both methods and find the difference.\n\n**Step 1: Calculate the total number of bananas.**\nJenny buys 10 bunches, and each bunch averages 4 bananas.\n$$ \\text{Total Bananas} = 10 \\text{ bunches} \\times 4 \\text{ bananas/bunch} = 40 \\text{ bananas} $$\n\n**Step 2: Calculate the cost of buying individually.**\nThe problem states that each banana costs $0.80.\n$$ \\text{Cost per banana} = \\$0.80 $$\n$$ \\text{Total Cost (Individual)} = 40 \\text{ bananas} \\times \\$0.80/\\text{banana} = \\$32.00 $$\n\n**Step 3: Calculate the cost of buying in bunches.**\nThe problem states that a bunch costs $3.00.\n$$ \\text{Cost per bunch} = \\$3.00 $$\n$$ \\text{Total Cost (Bunch)} = 10 \\text{ bunches} \\times \\$3.00/\\text{bunch} = \\$30.00 $$\n\n**Step 4: Calculate the savings.**\nSavings = Total Cost (Individual) - Total Cost (Bunch)\n$$ \\text{Savings} = \\$32.00 - \\$30.00 = \\$2.00 $$\n\nJenny saves $2.00 by buying in bunches instead of individually.\n\nFINAL ANSWER: 2",
+  "latency_s": 4.171621799468994,
+  "ollama_load_duration_s": 0.000476109,
+  "ollama_total_duration_s": 4.170315904,
+  "prompt_tokens": 96,
+  "output_tokens": 341,
+  "attempt": 1,
+  "error": null
+}

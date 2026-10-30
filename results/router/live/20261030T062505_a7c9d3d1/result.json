@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062505_a7c9d3d1",
+  "query_id": "gsm8k_400b6feaba943599",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJackie grew 3\" over the summer.  She is now 2\" shorter than Anne, who is twice the size of Albert.  If Albert is 36\" tall, how tall was Jackie before summer?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:05.627613+00:00",
+  "request_end": "2026-10-30T06:25:09.962128+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.335976489994209,
+    "cpu_package_energy_j": 62.97,
+    "cpu_core_energy_j": 55.34,
+    "cpu_package_avg_power_w": 14.52268021870296,
+    "cpu_core_avg_power_w": 12.762984330681626,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 337.03444420062436,
+    "gpu_avg_power_w": 77.72976744186047,
+    "gpu_peak_power_w": 82.8,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.043e-06,
+    "preflight_health_model_residency_s": 0.004371942,
+    "measurement_setup_s": 0.000588465,
+    "switch_unload_s": 0.000858001,
+    "request_wall_s": 4.334517328,
+    "ollama_load_s": 0.00047683,
+    "ollama_total_s": 4.33339653,
+    "ollama_after_load_s": 4.3329197,
+    "http_minus_ollama_s": 0.0011207979999996454,
+    "measurement_finalize_s": 0.009058801,
+    "postflight_residency_s": 0.001860997,
+    "observed_decision_to_response_s": 4.340522199,
+    "minimal_hot_route_path_s": 4.334521370999999,
+    "minimal_route_path_with_unload_s": 4.335379371999999
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Analyze the relationship between Albert and Anne:**\n    The problem states that \"Anne is twice the size of Albert.\"\n    Let $A$ be the height of Albert in inches.\n    Then, the height of Anne ($H_{Anne}$) is $2 \\times A$.\n\n2.  **Determine Jackie's relationship to Anne:**\n    The problem states that \"Jackie is now 2\" shorter than Anne.\"\n    Let $J$ be the height of Jackie in inches.\n    Then, $H_{Anne} = J + 2$.\n\n3.  **Calculate Albert's height:**\n    Substitute the expression for Anne into the equation for Albert:\n    $A = \\frac{1}{2} H_{Anne}$\n    $A = \\frac{1}{2} (J + 2)$\n\n4.  **Use the given value for Albert to find Jackie's height:**\n    We are told that \"Albert is 36\" tall.\"\n    So, $A = 36$.\n\n5.  **Solve for Jackie's height:**\n    Substitute $A = 36$ into the equation from step 3:\n    $36 = \\frac{1}{2} (J + 2)$\n    Multiply both sides by 2:\n    $72 = J + 2$\n    Subtract 2 from both sides:\n    $J = 70$\n\n**Conclusion:**\nJackie was 70 inches tall before summer.\n\nFINAL ANSWER: 70",
+  "latency_s": 4.334476470947266,
+  "ollama_load_duration_s": 0.00047683,
+  "ollama_total_duration_s": 4.33339653,
+  "prompt_tokens": 82,
+  "output_tokens": 350,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062901_c075d750",
+  "query_id": "squad_v2_f62df08503b60061",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSince its invention in 1269, the 'Phags-pa script, a unified script for spelling Mongolian, Tibetan, and Chinese languages, was preserved in the court until the end of the dynasty. Most of the Emperors could not master written Chinese, but they could generally converse well in the language. The Mongol custom of long standing quda/marriage alliance with Mongol clans, the Onggirat, and the Ikeres, kept the imperial blood purely Mongol until the reign of Tugh Temur, whose mother was a Tangut concubine. The Mongol Emperors had built large palaces and pavilions, but some still continued to live as nomads at times. Nevertheless, a few other Yuan emperors actively sponsored cultural activities; an example is Tugh Temur (Emperor Wenzong), who wrote poetry, painted, read Chinese classical texts, and ordered the compilation of books.\n\nQuestion: When was Phags-pa script invented?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:01.173461+00:00",
+  "request_end": "2026-10-30T06:29:01.372556+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20044633900397457,
+    "cpu_package_energy_j": 7.76,
+    "cpu_core_energy_j": 7.38,
+    "cpu_package_avg_power_w": 38.7136030448834,
+    "cpu_core_avg_power_w": 36.817833823613334,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.265993178542702,
+    "gpu_avg_power_w": 76.16,
+    "gpu_peak_power_w": 77.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.809e-06,
+    "preflight_health_model_residency_s": 0.004372901,
+    "measurement_setup_s": 0.000597915,
+    "switch_unload_s": 0.000740482,
+    "request_wall_s": 0.199099538,
+    "ollama_load_s": 0.000381771,
+    "ollama_total_s": 0.198186882,
+    "ollama_after_load_s": 0.197805111,
+    "http_minus_ollama_s": 0.0009126559999999839,
+    "measurement_finalize_s": 0.036520429,
+    "postflight_residency_s": 0.004057992,
+    "observed_decision_to_response_s": 0.204990786,
+    "minimal_hot_route_path_s": 0.199104347,
+    "minimal_route_path_with_unload_s": 0.199844829
+  },
+  "model_was_loaded_before": true,
+  "response": "1269",
+  "latency_s": 0.19906306266784668,
+  "ollama_load_duration_s": 0.000381771,
+  "ollama_total_duration_s": 0.198186882,
+  "prompt_tokens": 246,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

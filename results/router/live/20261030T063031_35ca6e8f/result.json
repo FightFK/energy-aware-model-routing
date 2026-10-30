@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063031_35ca6e8f",
+  "query_id": "squad_v2_06d46287f9817f6b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSoon after the Normans began to enter Italy, they entered the Byzantine Empire and then Armenia, fighting against the Pechenegs, the Bulgars, and especially the Seljuk Turks. Norman mercenaries were first encouraged to come to the south by the Lombards to act against the Byzantines, but they soon fought in Byzantine service in Sicily. They were prominent alongside Varangian and Lombard contingents in the Sicilian campaign of George Maniaces in 1038–40. There is debate whether the Normans in Greek service actually were from Norman Italy, and it now seems likely only a few came from there. It is also unknown how many of the \"Franks\", as the Byzantines called them, were Normans and not other Frenchmen.\n\nQuestion: Who did the Normans fight in Italy?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:31.877272+00:00",
+  "request_end": "2026-10-30T06:30:32.310065+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.434796493005706,
+    "cpu_package_energy_j": 10.57,
+    "cpu_core_energy_j": 9.78,
+    "cpu_package_avg_power_w": 24.310223679429,
+    "cpu_core_avg_power_w": 22.493281701496272,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 32.34885907962453,
+    "gpu_avg_power_w": 74.4,
+    "gpu_peak_power_w": 74.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.016e-06,
+    "preflight_health_model_residency_s": 0.004561682,
+    "measurement_setup_s": 0.000888334,
+    "switch_unload_s": 0.001104257,
+    "request_wall_s": 0.432794963,
+    "ollama_load_s": 0.000529369,
+    "ollama_total_s": 0.432006216,
+    "ollama_after_load_s": 0.431476847,
+    "http_minus_ollama_s": 0.0007887469999999785,
+    "measurement_finalize_s": 0.035591124,
+    "postflight_residency_s": 0.003685579,
+    "observed_decision_to_response_s": 0.439597719,
+    "minimal_hot_route_path_s": 0.432798979,
+    "minimal_route_path_with_unload_s": 0.43390323599999997
+  },
+  "model_was_loaded_before": true,
+  "response": "The Normans fought against the Pechenegs, the Bulgars, and especially the Seljuk Turks in Italy.",
+  "latency_s": 0.4327692985534668,
+  "ollama_load_duration_s": 0.000529369,
+  "ollama_total_duration_s": 0.432006216,
+  "prompt_tokens": 213,
+  "output_tokens": 25,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063036_4a078706",
+  "query_id": "squad_v2_ba35123639e4e5ca",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe success of any pathogen depends on its ability to elude host immune responses. Therefore, pathogens evolved several methods that allow them to successfully infect a host, while evading detection or destruction by the immune system. Bacteria often overcome physical barriers by secreting enzymes that digest the barrier, for example, by using a type II secretion system. Alternatively, using a type III secretion system, they may insert a hollow tube into the host cell, providing a direct route for proteins to move from the pathogen to the host. These proteins are often used to shut down host defenses.\n\nQuestion: What is used to shut down pathogen defenses?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:36.765635+00:00",
+  "request_end": "2026-10-30T06:30:37.221910+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.4579567899927497,
+    "cpu_package_energy_j": 9.43,
+    "cpu_core_energy_j": 8.47,
+    "cpu_package_avg_power_w": 20.591462352047,
+    "cpu_core_avg_power_w": 18.49519471069333,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 34.56108302717283,
+    "gpu_avg_power_w": 75.46799999999999,
+    "gpu_peak_power_w": 76.07,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.853e-06,
+    "preflight_health_model_residency_s": 0.004383963,
+    "measurement_setup_s": 0.000765208,
+    "switch_unload_s": 0.000890915,
+    "request_wall_s": 0.456287983,
+    "ollama_load_s": 0.000412928,
+    "ollama_total_s": 0.455172008,
+    "ollama_after_load_s": 0.45475908000000004,
+    "http_minus_ollama_s": 0.0011159749999999913,
+    "measurement_finalize_s": 0.114691614,
+    "postflight_residency_s": 0.00110233,
+    "observed_decision_to_response_s": 0.462578622,
+    "minimal_hot_route_path_s": 0.456291836,
+    "minimal_route_path_with_unload_s": 0.457182751
+  },
+  "model_was_loaded_before": true,
+  "response": "The text states that these proteins are \"often used to shut down host defenses.\" Therefore, the answer is **proteins**.",
+  "latency_s": 0.4562356472015381,
+  "ollama_load_duration_s": 0.000412928,
+  "ollama_total_duration_s": 0.455172008,
+  "prompt_tokens": 168,
+  "output_tokens": 27,
+  "attempt": 1,
+  "error": null
+}

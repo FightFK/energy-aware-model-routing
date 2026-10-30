@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081043_910abf35",
+  "query_id": "gsm8k_3b2252403733f1c1",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJen got 3 fish.  They each need $1 worth of food a day.  How much does she spend on food in the month of May?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 214,
+      "prompt_word_count": 42,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.009345794392523364,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 25,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:10:43.453599+00:00",
+  "request_end": "2026-10-27T08:10:50.754680+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 7.303363843000625,
+    "cpu_package_energy_j": 76.32,
+    "cpu_core_energy_j": 63.41,
+    "cpu_package_avg_power_w": 10.449979165852913,
+    "cpu_core_avg_power_w": 8.682300562195142,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 601.7681673000395,
+    "gpu_avg_power_w": 82.39602739726027,
+    "gpu_peak_power_w": 86.84,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000183812,
+    "preflight_health_model_residency_s": 0.005672903,
+    "measurement_setup_s": 0.0011983,
+    "switch_unload_s": 0.001045344,
+    "request_wall_s": 7.301104313,
+    "ollama_load_s": 0.000526982,
+    "ollama_total_s": 7.298971862,
+    "ollama_after_load_s": 7.29844488,
+    "http_minus_ollama_s": 0.002132450999999591,
+    "measurement_finalize_s": 0.065487098,
+    "postflight_residency_s": 0.001140592,
+    "observed_decision_to_response_s": 7.309439489,
+    "minimal_hot_route_path_s": 7.301288125,
+    "minimal_route_path_with_unload_s": 7.302333469
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total number of days in the month of May and then calculate the total cost based on the daily food requirement.\n\n1.  **Identify the given information:**\n    *   Number of fish: 3\n    *   Cost per fish per day: $1\n    *   Target month: May\n\n2.  **Determine the number of days in May:**\n    *   The months with 31 days are January, March, and May.\n    *   Therefore, there are 31 days in May.\n\n3.  **Calculate the total cost:**\n    *   Total fish = 3\n    *   Daily cost per fish = $1\n    *   Total daily cost for all fish = $3 \\times \\$1 = \\$3$\n    *   Total monthly cost = Total daily cost $\\times$ Number of days in May\n    *   Total monthly cost = $\\$3 \\times 31$\n\n4.  **Perform the multiplication:**\n    *   $3 \\times 30 = 90$\n    *   $3 \\times 1 = 3$\n    *   $90 + 3 = 93$\n\nThe total amount spent on food in May is $93.\n\nFINAL ANSWER: 93",
+  "latency_s": 7.300997018814087,
+  "ollama_load_duration_s": 0.000526982,
+  "ollama_total_duration_s": 7.298971862,
+  "prompt_tokens": 69,
+  "output_tokens": 285,
+  "attempt": 1,
+  "error": null
+}

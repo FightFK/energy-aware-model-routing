@@ -1,0 +1,45 @@
+{
+  "run_id": "router_smoke_original_20261027",
+  "manifest": "/home/chinnapong/fight/experiment/data/manifests/queries.json",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "config_checksum": "65037d4ed07320231cec7fda36356dbe19f76b20af023b152b6e81d0b60c8583",
+  "config": {
+    "ollama_url": "http://127.0.0.1:11434",
+    "timeout_s": 600,
+    "residency_policy": "single_model",
+    "seed": 42,
+    "development_fraction": 0.7,
+    "models": {
+      "small": "qwen3.5:0.8b-bf16",
+      "medium": "qwen3.5:2b-bf16",
+      "large": "qwen3.5:4b-bf16"
+    },
+    "profiles": {
+      "small": "active_full_qwen35_08b_20261021",
+      "medium": "active_full_qwen35_2b_20261021",
+      "large": "active_full_qwen35_4b_20261022"
+    },
+    "rules": {
+      "qa_large_prompt_words_at_least": 120,
+      "math_medium_question_words_at_most": 35,
+      "math_medium_numeric_literals_at_most": 3,
+      "code_model": "medium",
+      "fallback_model": "medium"
+    },
+    "inference": {
+      "temperature": 0,
+      "think": false,
+      "num_ctx": 4096,
+      "num_predict": 512,
+      "seed": 42,
+      "keep_alive": -1
+    },
+    "measurement": {
+      "gpu_interval_ms": 100
+    }
+  },
+  "repetitions": 1,
+  "limit": 1,
+  "planned": 1,
+  "scope": "live routed inference on original profiling questions; not an unbiased final test"
+}

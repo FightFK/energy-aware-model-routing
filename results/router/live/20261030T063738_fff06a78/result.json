@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063738_fff06a78",
+  "query_id": "mbpp_5316ca1c5ddca8e6",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to zip the two given tuples.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:38.678378+00:00",
+  "request_end": "2026-10-30T06:37:39.686121+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.0091912859934382,
+    "cpu_package_energy_j": 16.91,
+    "cpu_core_energy_j": 15.04,
+    "cpu_package_avg_power_w": 16.75599089557532,
+    "cpu_core_avg_power_w": 14.903022062061076,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 67.32819664505223,
+    "gpu_avg_power_w": 66.715,
+    "gpu_peak_power_w": 72.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.588e-06,
+    "preflight_health_model_residency_s": 0.00391672,
+    "measurement_setup_s": 0.000678253,
+    "switch_unload_s": 0.000748962,
+    "request_wall_s": 1.007755152,
+    "ollama_load_s": 0.000494689,
+    "ollama_total_s": 1.00652429,
+    "ollama_after_load_s": 1.006029601,
+    "http_minus_ollama_s": 0.0012308620000001103,
+    "measurement_finalize_s": 0.065228605,
+    "postflight_residency_s": 0.00123237,
+    "observed_decision_to_response_s": 1.013271313,
+    "minimal_hot_route_path_s": 1.00775874,
+    "minimal_route_path_with_unload_s": 1.0085077020000002
+  },
+  "model_was_loaded_before": true,
+  "response": "def zip_tuples(*tuples):\n    \"\"\"\n    Zip multiple tuples together into a single tuple of tuples.\n    \n    Parameters:\n        *tuples (tuple): Variable number of tuples to be zipped.\n    \n    Returns:\n        tuple: A new tuple containing all elements from the input tuples.\n    \"\"\"\n    return tuple(tup for tup in tuples)",
+  "latency_s": 1.0077002048492432,
+  "ollama_load_duration_s": 0.000494689,
+  "ollama_total_duration_s": 1.00652429,
+  "prompt_tokens": 43,
+  "output_tokens": 80,
+  "attempt": 1,
+  "error": null
+}

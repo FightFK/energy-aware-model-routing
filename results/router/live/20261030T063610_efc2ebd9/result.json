@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063610_efc2ebd9",
+  "query_id": "squad_v2_01d63665c24eef61",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nDuring the mid-Eocene, it is believed that the drainage basin of the Amazon was split along the middle of the continent by the Purus Arch. Water on the eastern side flowed toward the Atlantic, while to the west water flowed toward the Pacific across the Amazonas Basin. As the Andes Mountains rose, however, a large basin was created that enclosed a lake; now known as the Solimões Basin. Within the last 5–10 million years, this accumulating water broke through the Purus Arch, joining the easterly flow toward the Atlantic.\n\nQuestion: What split the Amazon drainage basin along the northern part of the continent?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:10.632262+00:00",
+  "request_end": "2026-10-30T06:36:10.817099+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18608020298415795,
+    "cpu_package_energy_j": 6.79,
+    "cpu_core_energy_j": 6.32,
+    "cpu_package_avg_power_w": 36.489642052776944,
+    "cpu_core_avg_power_w": 33.96384945118561,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.14674743187061,
+    "gpu_avg_power_w": 76.025,
+    "gpu_peak_power_w": 76.5,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.979e-06,
+    "preflight_health_model_residency_s": 0.004772898,
+    "measurement_setup_s": 0.000600904,
+    "switch_unload_s": 0.000627846,
+    "request_wall_s": 0.184843028,
+    "ollama_load_s": 0.00044401,
+    "ollama_total_s": 0.18399399,
+    "ollama_after_load_s": 0.18354998,
+    "http_minus_ollama_s": 0.0008490379999999964,
+    "measurement_finalize_s": 0.117981443,
+    "postflight_residency_s": 0.003266412,
+    "observed_decision_to_response_s": 0.191023458,
+    "minimal_hot_route_path_s": 0.18484700699999998,
+    "minimal_route_path_with_unload_s": 0.185474853
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.18480372428894043,
+  "ollama_load_duration_s": 0.00044401,
+  "ollama_total_duration_s": 0.18399399,
+  "prompt_tokens": 169,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

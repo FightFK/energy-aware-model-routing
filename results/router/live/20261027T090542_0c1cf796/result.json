@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T090542_0c1cf796",
+  "query_id": "squad_v2_9b0baddf3a6033f5",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIslamism, also known as Political Islam (Arabic: إسلام سياسي‎ islām siyāsī), is an Islamic revival movement often characterized by moral conservatism, literalism, and the attempt \"to implement Islamic values in all spheres of life.\" Islamism favors the reordering of government and society in accordance with the Shari'a. The different Islamist movements have been described as \"oscillating between two poles\": at one end is a strategy of Islamization of society through state power seized by revolution or invasion; at the other \"reformist\" pole Islamists work to Islamize society gradually \"from the bottom up\". The movements have \"arguably altered the Middle East more than any trend since the modern states gained independence\", redefining \"politics and even borders\" according to one journalist (Robin Wright).\n\nQuestion: What have the two different Islamist movements been described as oscillating between?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1023,
+      "prompt_word_count": 151,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T09:05:42.746962+00:00",
+  "request_end": "2026-10-27T09:05:51.124278+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.493168781998975,
+    "cpu_package_energy_j": 360.29,
+    "cpu_core_energy_j": 343.98,
+    "cpu_package_avg_power_w": 42.42115154518349,
+    "cpu_core_avg_power_w": 40.50078466932809,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 353.18235725029734,
+    "gpu_avg_power_w": 41.58428571428571,
+    "gpu_peak_power_w": 68.25,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000185199,
+    "preflight_health_model_residency_s": 0.005771716,
+    "measurement_setup_s": 0.001019719,
+    "switch_unload_s": 0.114817868,
+    "request_wall_s": 8.377319057,
+    "ollama_load_s": 5.583856609,
+    "ollama_total_s": 8.376336955,
+    "ollama_after_load_s": 2.7924803459999996,
+    "http_minus_ollama_s": 0.0009821020000000402,
+    "measurement_finalize_s": 0.121492264,
+    "postflight_residency_s": 0.00123044,
+    "observed_decision_to_response_s": 8.499361371,
+    "minimal_hot_route_path_s": 8.377504256,
+    "minimal_route_path_with_unload_s": 8.492322124
+  },
+  "model_was_loaded_before": false,
+  "response": "two poles",
+  "latency_s": 8.377280950546265,
+  "ollama_load_duration_s": 5.583856609,
+  "ollama_total_duration_s": 8.376336955,
+  "prompt_tokens": 221,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064131_f1c33eb5",
+  "query_id": "gsm8k_47c5fbf51c636da0",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nLauren is saving 20% of every paycheck. How many more years does Lauren need to work if she plans to save for a retirement period of 20 years, live with 40% of her current annual salary, and her current salary is $100,000?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:31.983648+00:00",
+  "request_end": "2026-10-30T06:41:36.406616+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.424203442991711,
+    "cpu_package_energy_j": 72.43,
+    "cpu_core_energy_j": 64.5,
+    "cpu_package_avg_power_w": 16.371308628389336,
+    "cpu_core_avg_power_w": 14.578895575467515,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 347.5302299540414,
+    "gpu_avg_power_w": 78.55204545454545,
+    "gpu_peak_power_w": 82.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.556e-06,
+    "preflight_health_model_residency_s": 0.003993615,
+    "measurement_setup_s": 0.000629843,
+    "switch_unload_s": 0.000586267,
+    "request_wall_s": 4.422976493,
+    "ollama_load_s": 0.000319477,
+    "ollama_total_s": 4.421859068,
+    "ollama_after_load_s": 4.421539591,
+    "http_minus_ollama_s": 0.0011174250000003383,
+    "measurement_finalize_s": 0.065255803,
+    "postflight_residency_s": 0.001120363,
+    "observed_decision_to_response_s": 4.428360975,
+    "minimal_hot_route_path_s": 4.422980049,
+    "minimal_route_path_with_unload_s": 4.4235663160000005
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total amount Lauren needs to save over the specified time period and then calculate how many additional years she needs to work based on that savings rate.\n\n**Step 1: Calculate Lauren's current annual salary.**\nThe problem states her current salary is $100,000.\n$$ \\text{Annual Salary} = \\$100,000 $$\n\n**Step 2: Determine the amount she needs to save per year.**\nLauren saves 20% of every paycheck.\n$$ \\text{Savings Rate} = 20\\% = 0.20 $$\n$$ \\text{Annual Savings} = \\$100,000 \\times 0.20 = \\$20,000 $$\n\n**Step 3: Calculate the total savings needed over 20 years.**\nThe retirement period is 20 years.\n$$ \\text{Total Savings Needed} = \\$20,000 \\times 20 = \\$400,000 $$\n\n**Step 4: Determine how many additional years she needs to work.**\nShe plans to save for a total of 20 years. She currently has $400,000 saved.\n$$ \\text{Years Needed} = \\frac{\\text{Total Savings Needed}}{\\text{Annual Savings}} $$\n$$ \\text{Years Needed} = \\frac{400,000}{20,000} = 20 $$\n\nSince the calculated years (20) matches the retirement period exactly, she needs to work for **20** additional years.\n\nFINAL ANSWER: 20",
+  "latency_s": 4.4229209423065186,
+  "ollama_load_duration_s": 0.000319477,
+  "ollama_total_duration_s": 4.421859068,
+  "prompt_tokens": 98,
+  "output_tokens": 364,
+  "attempt": 1,
+  "error": null
+}

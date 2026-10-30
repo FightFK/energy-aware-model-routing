@@ -1,0 +1,6 @@
+def count_char(s, char):
+    return s.count(char)
+
+assert count("abcc","c") == 2
+assert count("ababca","a") == 3
+assert count("mnmm0pm","m") == 4

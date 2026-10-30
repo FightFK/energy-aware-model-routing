@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063422_ce5af258",
+  "query_id": "squad_v2_8690c98d18544fcc",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nHighly combustible materials that leave little residue, such as wood or coal, were thought to be made mostly of phlogiston; whereas non-combustible substances that corrode, such as iron, contained very little. Air did not play a role in phlogiston theory, nor were any initial quantitative experiments conducted to test the idea; instead, it was based on observations of what happens when something burns, that most common objects appear to become lighter and seem to lose something in the process. The fact that a substance like wood gains overall weight in burning was hidden by the buoyancy of the gaseous combustion products. Indeed, one of the first clues that the phlogiston theory was incorrect was that metals, too, gain weight in rusting (when they were supposedly losing phlogiston).\n\nQuestion: What distinct quality of combustion was  absent from philogiston theory? \nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:22.197666+00:00",
+  "request_end": "2026-10-30T06:34:22.390056+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19407817799947225,
+    "cpu_package_energy_j": 5.27,
+    "cpu_core_energy_j": 4.9,
+    "cpu_package_avg_power_w": 27.154005949161014,
+    "cpu_core_avg_power_w": 25.247557713641175,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.596619767340309,
+    "gpu_avg_power_w": 75.21000000000001,
+    "gpu_peak_power_w": 75.79,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.29e-06,
+    "preflight_health_model_residency_s": 0.004800978,
+    "measurement_setup_s": 0.000735807,
+    "switch_unload_s": 0.000935401,
+    "request_wall_s": 0.192395799,
+    "ollama_load_s": 0.000486369,
+    "ollama_total_s": 0.191403278,
+    "ollama_after_load_s": 0.19091690900000002,
+    "http_minus_ollama_s": 0.0009925209999999962,
+    "measurement_finalize_s": 0.065024743,
+    "postflight_residency_s": 0.001269768,
+    "observed_decision_to_response_s": 0.199119364,
+    "minimal_hot_route_path_s": 0.192400089,
+    "minimal_route_path_with_unload_s": 0.19333549
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.19234967231750488,
+  "ollama_load_duration_s": 0.000486369,
+  "ollama_total_duration_s": 0.191403278,
+  "prompt_tokens": 218,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

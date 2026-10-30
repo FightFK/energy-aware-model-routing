@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064430_65294e74",
+  "query_id": "mbpp_f74efabef12ea619",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count the number of squares in a rectangle.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:44:30.126841+00:00",
+  "request_end": "2026-10-30T06:44:33.855092+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.7298404769971967,
+    "cpu_package_energy_j": 54.8,
+    "cpu_core_energy_j": 48.15,
+    "cpu_package_avg_power_w": 14.692317362623008,
+    "cpu_core_avg_power_w": 12.909399288509086,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 295.333809293607,
+    "gpu_avg_power_w": 79.18135135135135,
+    "gpu_peak_power_w": 82.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.125e-06,
+    "preflight_health_model_residency_s": 0.005632596,
+    "measurement_setup_s": 0.000687948,
+    "switch_unload_s": 0.000867319,
+    "request_wall_s": 3.728270365,
+    "ollama_load_s": 0.000462053,
+    "ollama_total_s": 3.726489107,
+    "ollama_after_load_s": 3.726027054,
+    "http_minus_ollama_s": 0.0017812580000002853,
+    "measurement_finalize_s": 0.065347759,
+    "postflight_residency_s": 0.001249691,
+    "observed_decision_to_response_s": 3.735708955,
+    "minimal_hot_route_path_s": 3.72827449,
+    "minimal_route_path_with_unload_s": 3.729141809
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_squares_in_rectangle(width, height):\n    \"\"\"\n    Count the total number of squares that can be formed within a rectangle.\n    \n    A square is defined by its top-left corner (x1, y1) and bottom-right corner (x2, y2).\n    The condition for forming a valid square is: x1 <= x2 and y1 <= y2.\n    \n    Parameters:\n        width (int): Width of the rectangle (columns).\n        height (int): Height of the rectangle (rows).\n    \n    Returns:\n        int: Total count of squares in the rectangle.\n    \n    Raises:\n        ValueError: If width or height is less than 1.\n    \"\"\"\n    if width < 1 or height < 1:\n        raise ValueError(\"Rectangle must have at least 1 row and column.\")\n    \n    total_squares = 0\n    \n    # Iterate over all possible top-left corners (x1, y1)\n    for x1 in range(width):\n        # Iterate over all possible bottom-right corners (x2, y2)\n        for x2 in range(x1 + 1, width):\n            # Check if the rectangle from (x1, y1) to (x2, y2) is a valid square\n            if x1 <= x2 and y1 <= y2:\n                total_squares += 1\n    \n    return total_squares",
+  "latency_s": 3.728177785873413,
+  "ollama_load_duration_s": 0.000462053,
+  "ollama_total_duration_s": 3.726489107,
+  "prompt_tokens": 47,
+  "output_tokens": 305,
+  "attempt": 1,
+  "error": null
+}

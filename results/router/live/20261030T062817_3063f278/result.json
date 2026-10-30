@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062817_3063f278",
+  "query_id": "gsm8k_a7f0b84de7a450ea",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA council met to vote on a new regulation. The vote passed with twice as many votes in favor of the new regulation as there were against it. If there are 33 people on the council, what was the number of votes in favor of the new regulation?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:17.462162+00:00",
+  "request_end": "2026-10-30T06:28:21.775915+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.315025503979996,
+    "cpu_package_energy_j": 65.94,
+    "cpu_core_energy_j": 58.33,
+    "cpu_package_avg_power_w": 15.281485576198738,
+    "cpu_core_avg_power_w": 13.517880704574953,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 343.2181320808721,
+    "gpu_avg_power_w": 79.54023255813954,
+    "gpu_peak_power_w": 82.72,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.01e-06,
+    "preflight_health_model_residency_s": 0.004351503,
+    "measurement_setup_s": 0.000652174,
+    "switch_unload_s": 0.000610482,
+    "request_wall_s": 4.313754078,
+    "ollama_load_s": 0.000516136,
+    "ollama_total_s": 4.312992396,
+    "ollama_after_load_s": 4.31247626,
+    "http_minus_ollama_s": 0.0007616819999993751,
+    "measurement_finalize_s": 0.008975577,
+    "postflight_residency_s": 0.001382576,
+    "observed_decision_to_response_s": 4.319549022,
+    "minimal_hot_route_path_s": 4.313758087999999,
+    "minimal_route_path_with_unload_s": 4.31436857
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the information given:\n\n1.  **Total number of people**: There are $33$ people on the council.\n2.  **Relationship between votes**: The number of votes in favor is twice the number of votes against.\n    *   Let $x$ be the number of votes in favor.\n    *   Then, the number of votes against is $\\frac{x}{2}$.\n3.  **Total votes**: The total number of votes is the sum of votes in favor and votes against.\n\nWe can set up the following equation:\n$$ \\text{Votes In Favor} + \\text{Votes Against} = \\text{Total Votes} $$\n\nSubstitute the expressions in terms of $x$:\n$$ x + \\frac{x}{2} = 33 $$\n\nTo solve for $x$, find a common denominator (which is $2$):\n$$ \\frac{2x}{2} + \\frac{x}{2} = 33 $$\n$$ \\frac{3x}{2} = 33 $$\n\nMultiply both sides by $2$:\n$$ 3x = 66 $$\n\nDivide by $3$:\n$$ x = 22 $$\n\nSo, there were $22$ votes in favor.\n\nLet's verify:\n*   Votes in favor: $22$\n*   Votes against: $\\frac{22}{2} = 11$\n*   Total: $22 + 11 = 33$ (Matches the total number of people)\n\nThe number of votes in favor is 22.\n\nFINAL ANSWER: 22",
+  "latency_s": 4.313727617263794,
+  "ollama_load_duration_s": 0.000516136,
+  "ollama_total_duration_s": 4.312992396,
+  "prompt_tokens": 90,
+  "output_tokens": 357,
+  "attempt": 1,
+  "error": null
+}

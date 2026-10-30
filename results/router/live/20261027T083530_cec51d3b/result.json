@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083530_cec51d3b",
+  "query_id": "mbpp_89aa1e580023722d",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the triplet with sum of the given array",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 170,
+      "prompt_word_count": 29,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:35:30.628679+00:00",
+  "request_end": "2026-10-27T08:35:37.624797+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.997687170999598,
+    "cpu_package_energy_j": 62.6,
+    "cpu_core_energy_j": 50.12,
+    "cpu_package_avg_power_w": 8.945812876493276,
+    "cpu_core_avg_power_w": 7.162366475556596,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 592.2942388493644,
+    "gpu_avg_power_w": 84.64142857142856,
+    "gpu_peak_power_w": 86.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000115678,
+    "preflight_health_model_residency_s": 0.00470019,
+    "measurement_setup_s": 0.000861875,
+    "switch_unload_s": 0.000696822,
+    "request_wall_s": 6.996120612,
+    "ollama_load_s": 0.000477045,
+    "ollama_total_s": 6.99534065,
+    "ollama_after_load_s": 6.994863605,
+    "http_minus_ollama_s": 0.0007799620000001894,
+    "measurement_finalize_s": 0.115628108,
+    "postflight_residency_s": 0.001171944,
+    "observed_decision_to_response_s": 7.002655142,
+    "minimal_hot_route_path_s": 6.996236290000001,
+    "minimal_route_path_with_unload_s": 6.996933112000001
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef three_sum(nums):\n    \"\"\"\n    Find all unique triplets in nums that sum up to zero.\n    \n    Args:\n        nums (List[int]): List of integers\n        \n    Returns:\n        List[List[int]]: List of unique triplets where each triplet sums to zero\n    \"\"\"\n    nums.sort()\n    result = []\n    n = len(nums)\n    \n    for i in range(n - 2):\n        if i > 0 and nums[i] == nums[i - 1]:\n            continue\n        \n        target = -(nums[i])\n        \n        left, right = i + 1, n - 1\n        \n        while left < right:\n            current_sum = nums[left] + nums[right]\n            \n            if current_sum == target:\n                result.append([nums[i], nums[left], nums[right]])\n                \n                # Skip duplicates for left and right pointers\n                while left < right and nums[left] == nums[left + 1]:\n                    left += 1\n                while left < right and nums[right] == nums[right - 1]:\n                    right -= 1\n                \n                left += 1\n                right -= 1\n            elif current_sum < target:\n                left += 1\n            else:\n                right -= 1\n    \n    return result\n```",
+  "latency_s": 6.996093988418579,
+  "ollama_load_duration_s": 0.000477045,
+  "ollama_total_duration_s": 6.99534065,
+  "prompt_tokens": 46,
+  "output_tokens": 282,
+  "attempt": 1,
+  "error": null
+}

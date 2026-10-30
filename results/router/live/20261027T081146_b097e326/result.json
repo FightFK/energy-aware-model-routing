@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081146_b097e326",
+  "query_id": "gsm8k_30e4c02268d49ca0",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nHannah has a mental breakdown while studying for finals and starts smashing windows in the high school's parking lot. She smashes a quarter of the students' cars' windows and 3/4ths of the teachers' cars' windows. If there are 64 students' cars with four windows each and 32 teachers' cars with two windows each, how many windows does Hannah smash?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 453,
+      "prompt_word_count": 78,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.013245033112582781,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 61,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:11:46.596448+00:00",
+  "request_end": "2026-10-27T08:12:16.222877+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 29.628135983999528,
+    "cpu_package_energy_j": 2302.44,
+    "cpu_core_energy_j": 2233.88,
+    "cpu_package_avg_power_w": 77.71126746695833,
+    "cpu_core_avg_power_w": 75.39725081612936,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1170.5021966505901,
+    "gpu_avg_power_w": 39.5064406779661,
+    "gpu_peak_power_w": 60.49,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00020935,
+    "preflight_health_model_residency_s": 0.004603308,
+    "measurement_setup_s": 0.000980545,
+    "switch_unload_s": 0.000714239,
+    "request_wall_s": 29.626433134,
+    "ollama_load_s": 0.000563131,
+    "ollama_total_s": 29.625648335,
+    "ollama_after_load_s": 29.625085204,
+    "http_minus_ollama_s": 0.0007847989999980598,
+    "measurement_finalize_s": 0.032877242,
+    "postflight_residency_s": 0.000978043,
+    "observed_decision_to_response_s": 29.633128561,
+    "minimal_hot_route_path_s": 29.626642483999998,
+    "minimal_route_path_with_unload_s": 29.627356723
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of windows Hannah smashes, we need to calculate the number of smashed windows for students and teachers separately and then sum them up.\n\n**Step 1: Calculate the number of student windows smashed.**\n*   Total student cars: 64\n*   Windows per student car: 4\n*   Total student windows available: $64 \\times 4 = 256$\n*   Fraction smashed: $1/4$ (a quarter)\n*   Student windows smashed: $256 \\times \\frac{1}{4} = 64$\n\n**Step 2: Calculate the number of teacher windows smashed.**\n*   Total teacher cars: 32\n*   Windows per teacher car: 2\n*   Total teacher windows available: $32 \\times 2 = 64$\n*   Fraction smashed: $3/4$ (three-fourths)\n*   Teacher windows smashed: $64 \\times \\frac{3}{4} = 48$\n\n**Step 3: Calculate the total number of windows smashed.**\n*   Total smashed = Student windows smashed + Teacher windows smashed\n*   Total smashed = $64 + 48 = 112$\n\nFINAL ANSWER: 112",
+  "latency_s": 29.626404762268066,
+  "ollama_load_duration_s": 0.000563131,
+  "ollama_total_duration_s": 29.625648335,
+  "prompt_tokens": 116,
+  "output_tokens": 276,
+  "attempt": 1,
+  "error": null
+}

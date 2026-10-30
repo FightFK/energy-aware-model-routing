@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064633_e032bf70",
+  "query_id": "squad_v2_eb3ef16284118d5a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe University of Warsaw was established in 1816, when the partitions of Poland separated Warsaw from the oldest and most influential Polish academic center, in Kraków. Warsaw University of Technology is the second academic school of technology in the country, and one of the largest in East-Central Europe, employing 2,000 professors. Other institutions for higher education include the Medical University of Warsaw, the largest medical school in Poland and one of the most prestigious, the National Defence University, highest military academic institution in Poland, the Fryderyk Chopin University of Music the oldest and largest music school in Poland, and one of the largest in Europe, the Warsaw School of Economics, the oldest and most renowned economic university in the country, and the Warsaw University of Life Sciences the largest agricultural university founded in 1818.\n\nQuestion: What year was the University of Economics established?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:33.171083+00:00",
+  "request_end": "2026-10-30T06:46:33.362680+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1929588599887211,
+    "cpu_package_energy_j": 6.67,
+    "cpu_core_energy_j": 6.27,
+    "cpu_package_avg_power_w": 34.566953807614105,
+    "cpu_core_avg_power_w": 32.493973069526305,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.029073915479966,
+    "gpu_avg_power_w": 72.705,
+    "gpu_peak_power_w": 73.42,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.71e-06,
+    "preflight_health_model_residency_s": 0.003955837,
+    "measurement_setup_s": 0.000618666,
+    "switch_unload_s": 0.00073121,
+    "request_wall_s": 0.191600911,
+    "ollama_load_s": 0.000442263,
+    "ollama_total_s": 0.190825785,
+    "ollama_after_load_s": 0.190383522,
+    "http_minus_ollama_s": 0.0007751260000000149,
+    "measurement_finalize_s": 0.067722351,
+    "postflight_residency_s": 0.003246608,
+    "observed_decision_to_response_s": 0.197109522,
+    "minimal_hot_route_path_s": 0.191604621,
+    "minimal_route_path_with_unload_s": 0.192335831
+  },
+  "model_was_loaded_before": true,
+  "response": "1816",
+  "latency_s": 0.1915748119354248,
+  "ollama_load_duration_s": 0.000442263,
+  "ollama_total_duration_s": 0.190825785,
+  "prompt_tokens": 220,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

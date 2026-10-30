@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063432_06e25820",
+  "query_id": "squad_v2_85b3e86d5af16525",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSome civil disobedients feel it is incumbent upon them to accept punishment because of their belief in the validity of the social contract, which is held to bind all to obey the laws that a government meeting certain standards of legitimacy has established, or else suffer the penalties set out in the law. Other civil disobedients who favor the existence of government still don't believe in the legitimacy of their particular government, or don't believe in the legitimacy of a particular law it has enacted. And still other civil disobedients, being anarchists, don't believe in the legitimacy of any government, and therefore see no need to accept punishment for a violation of criminal law that does not infringe the rights of others.\n\nQuestion: Why do anarchists want to accept punishment?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:32.804806+00:00",
+  "request_end": "2026-10-30T06:34:32.992381+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18884577200515196,
+    "cpu_package_energy_j": 6.83,
+    "cpu_core_energy_j": 6.43,
+    "cpu_package_avg_power_w": 36.167079238679854,
+    "cpu_core_avg_power_w": 34.04894868297386,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.186217667492455,
+    "gpu_avg_power_w": 64.53,
+    "gpu_peak_power_w": 64.78,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.889e-06,
+    "preflight_health_model_residency_s": 0.0038922,
+    "measurement_setup_s": 0.000645834,
+    "switch_unload_s": 0.000613588,
+    "request_wall_s": 0.187578273,
+    "ollama_load_s": 0.000360507,
+    "ollama_total_s": 0.186726659,
+    "ollama_after_load_s": 0.18636615199999998,
+    "http_minus_ollama_s": 0.0008516140000000005,
+    "measurement_finalize_s": 0.068173299,
+    "postflight_residency_s": 0.003694593,
+    "observed_decision_to_response_s": 0.192899478,
+    "minimal_hot_route_path_s": 0.187582162,
+    "minimal_route_path_with_unload_s": 0.18819575
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.18755173683166504,
+  "ollama_load_duration_s": 0.000360507,
+  "ollama_total_duration_s": 0.186726659,
+  "prompt_tokens": 188,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085557_50a119ca",
+  "query_id": "mbpp_227445a988500528",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the sum of geometric progression series.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 171,
+      "prompt_word_count": 27,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:55:57.281714+00:00",
+  "request_end": "2026-10-27T08:56:06.032029+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.752486925000994,
+    "cpu_package_energy_j": 77.92,
+    "cpu_core_energy_j": 62.44,
+    "cpu_package_avg_power_w": 8.902612556601008,
+    "cpu_core_avg_power_w": 7.133972382368673,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 744.0277868017569,
+    "gpu_avg_power_w": 85.00758620689655,
+    "gpu_peak_power_w": 87.32,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000113239,
+    "preflight_health_model_residency_s": 0.005453526,
+    "measurement_setup_s": 0.001128224,
+    "switch_unload_s": 0.00102967,
+    "request_wall_s": 8.75031781,
+    "ollama_load_s": 0.000503667,
+    "ollama_total_s": 8.749203345,
+    "ollama_after_load_s": 8.748699678,
+    "http_minus_ollama_s": 0.001114465000000564,
+    "measurement_finalize_s": 0.069045444,
+    "postflight_residency_s": 0.003997542,
+    "observed_decision_to_response_s": 8.758277374,
+    "minimal_hot_route_path_s": 8.750431049,
+    "minimal_route_path_with_unload_s": 8.751460719
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef sum_geometric_series(a, r, n):\n    \"\"\"\n    Calculate the sum of the first n terms of a geometric progression.\n    \n    Parameters:\n    a (float): First term of the series\n    r (float): Common ratio\n    n (int): Number of terms to include\n    \n    Returns:\n    float: Sum of the first n terms\n    \n    Raises:\n    ValueError: If n is negative or if r is 0 and n > 1\n    TypeError: If inputs are not of expected types\n    \"\"\"\n    # Type checking\n    if not isinstance(a, (int, float)) or not isinstance(r, (int, float)) or not isinstance(n, int):\n        raise TypeError(\"All arguments must be numeric.\")\n    \n    if n < 0:\n        raise ValueError(\"Number of terms cannot be negative.\")\n    \n    # Special case for r = 0 and n > 1\n    if r == 0 and n > 1:\n        return 0\n    \n    # Sum formula: a * (r^n - 1) / (r - 1)\n    if r == 1:\n        return n * a\n    else:\n        return a * (r ** n - 1) / (r - 1)\n\n\n# Example usage:\nif __name__ == \"__main__\":\n    # Sum of first 5 terms with a=2, r=3, n=5\n    result = sum_geometric_series(2, 3, 5)\n    print(f\"Sum of geometric series (a={2}, r={3}, n={5}): {result}\")\n```",
+  "latency_s": 8.750274896621704,
+  "ollama_load_duration_s": 0.000503667,
+  "ollama_total_duration_s": 8.749203345,
+  "prompt_tokens": 45,
+  "output_tokens": 359,
+  "attempt": 1,
+  "error": null
+}

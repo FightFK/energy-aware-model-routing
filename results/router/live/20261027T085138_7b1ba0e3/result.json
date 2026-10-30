@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085138_7b1ba0e3",
+  "query_id": "squad_v2_2e1db25e1d9c5d0a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nWhile constitutional law concerns the European Union's governance structure, administrative law binds EU institutions and member states to follow the law. Both member states and the Commission have a general legal right or \"standing\" (locus standi) to bring claims against EU institutions and other member states for breach of the treaties. From the EU's foundation, the Court of Justice also held that the Treaties allowed citizens or corporations to bring claims against EU and member state institutions for violation of the Treaties and Regulations, if they were properly interpreted as creating rights and obligations. However, under Directives, citizens or corporations were said in 1986 to not be allowed to bring claims against other non-state parties. This meant courts of member states were not bound to apply an EU law where a national rule conflicted, even though the member state government could be sued, if it would impose an obligation on another citizen or corporation. These rules on \"direct effect\" limit the extent to which member state courts are bound to administer EU law. All actions by EU institutions can be subject to judicial review, and judged by standards of proportionality, particularly where general principles of law, or fundamental rights are engaged. The remedy for a claimant where there has been a breach of the law is often monetary damages, but courts can also require specific performance or will grant an injunction, in order to ensure the law is effective as possible.\n\nQuestion: Which actions by EU institutions were not subject to judicial review?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1702,
+      "prompt_word_count": 272,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.0023501762632197414,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:51:39.097346+00:00",
+  "request_end": "2026-10-27T08:51:47.945087+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.961882432999118,
+    "cpu_package_energy_j": 363.64,
+    "cpu_core_energy_j": 346.56,
+    "cpu_package_avg_power_w": 40.57629663395471,
+    "cpu_core_avg_power_w": 38.67044703955381,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 411.97264346631437,
+    "gpu_avg_power_w": 45.96943181818182,
+    "gpu_peak_power_w": 81.77,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000187485,
+    "preflight_health_model_residency_s": 0.004082641,
+    "measurement_setup_s": 0.000919364,
+    "switch_unload_s": 0.113207453,
+    "request_wall_s": 8.84774235,
+    "ollama_load_s": 5.614631302,
+    "ollama_total_s": 8.846857177,
+    "ollama_after_load_s": 3.232225875,
+    "http_minus_ollama_s": 0.0008851730000003499,
+    "measurement_finalize_s": 0.064670896,
+    "postflight_residency_s": 0.001042623,
+    "observed_decision_to_response_s": 8.966332239,
+    "minimal_hot_route_path_s": 8.847929835,
+    "minimal_route_path_with_unload_s": 8.961137288000002
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.847710847854614,
+  "ollama_load_duration_s": 5.614631302,
+  "ollama_total_duration_s": 8.846857177,
+  "prompt_tokens": 336,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

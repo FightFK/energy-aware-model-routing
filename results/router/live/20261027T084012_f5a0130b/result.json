@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084012_f5a0130b",
+  "query_id": "squad_v2_ec24013ab763e35d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nMerit Network, Inc., an independent non-profit 501(c)(3) corporation governed by Michigan's public universities, was formed in 1966 as the Michigan Educational Research Information Triad to explore computer networking between three of Michigan's public universities as a means to help the state's educational and economic development. With initial support from the State of Michigan and the National Science Foundation (NSF), the packet-switched network was first demonstrated in December 1971 when an interactive host to host connection was made between the IBM mainframe computer systems at the University of Michigan in Ann Arbor and Wayne State University in Detroit. In October 1972 connections to the CDC mainframe at Michigan State University in East Lansing completed the triad. Over the next several years in addition to host to host interactive connections the network was enhanced to support terminal to host connections, host to host batch connections (remote job submission, remote printing, batch file transfer), interactive file transfer, gateways to the Tymnet and Telenet public data networks, X.25 host attachments, gateways to X.25 data networks, Ethernet attached hosts, and eventually TCP/IP and additional public universities in Michigan join the network. All of this set the stage for Merit's role in the NSFNET project starting in the mid-1980s.\n\nQuestion: Why was the Michigan Educational Research Information Trio formed?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1558,
+      "prompt_word_count": 241,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 7,
+      "numeric_character_ratio": 0.01540436456996149,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:40:12.074138+00:00",
+  "request_end": "2026-10-27T08:40:15.900411+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.8282717310003136,
+    "cpu_package_energy_j": 264.17,
+    "cpu_core_energy_j": 255.99,
+    "cpu_package_avg_power_w": 69.00502852522784,
+    "cpu_core_avg_power_w": 66.86829409915235,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 254.097506385429,
+    "gpu_avg_power_w": 66.37394736842106,
+    "gpu_peak_power_w": 89.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000198171,
+    "preflight_health_model_residency_s": 0.003995604,
+    "measurement_setup_s": 0.001060101,
+    "switch_unload_s": 0.000926654,
+    "request_wall_s": 3.826276275,
+    "ollama_load_s": 0.000487509,
+    "ollama_total_s": 3.825501403,
+    "ollama_after_load_s": 3.825013894,
+    "http_minus_ollama_s": 0.0007748720000000375,
+    "measurement_finalize_s": 0.032668672,
+    "postflight_residency_s": 0.000843302,
+    "observed_decision_to_response_s": 3.832626514,
+    "minimal_hot_route_path_s": 3.826474446,
+    "minimal_route_path_with_unload_s": 3.8274011000000003
+  },
+  "model_was_loaded_before": true,
+  "response": "to explore computer networking between three of Michigan's public universities as a means to help the state's educational and economic development",
+  "latency_s": 3.826246976852417,
+  "ollama_load_duration_s": 0.000487509,
+  "ollama_total_duration_s": 3.825501403,
+  "prompt_tokens": 326,
+  "output_tokens": 24,
+  "attempt": 1,
+  "error": null
+}

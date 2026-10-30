@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064106_f021972b",
+  "query_id": "gsm8k_02cca3803b564ede",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nOscar has 24 lollipops and eats 2 on his way to school.  He passes 14 out to his friends.  He buys twice as many lollipops on his way home as he gave to his friends.  He eats 3 more that night and 2 more in the morning.  How many lollipops does Oscar have?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:06.762302+00:00",
+  "request_end": "2026-10-30T06:41:10.993720+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.232790587993804,
+    "cpu_package_energy_j": 63.32,
+    "cpu_core_energy_j": 55.77,
+    "cpu_package_avg_power_w": 14.959398222913617,
+    "cpu_core_avg_power_w": 13.175704973024201,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 337.396745576269,
+    "gpu_avg_power_w": 79.7102380952381,
+    "gpu_peak_power_w": 82.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.885e-06,
+    "preflight_health_model_residency_s": 0.003844261,
+    "measurement_setup_s": 0.000646125,
+    "switch_unload_s": 0.000706474,
+    "request_wall_s": 4.231429374,
+    "ollama_load_s": 0.000454744,
+    "ollama_total_s": 4.230264096,
+    "ollama_after_load_s": 4.229809352,
+    "http_minus_ollama_s": 0.0011652780000002139,
+    "measurement_finalize_s": 0.064982213,
+    "postflight_residency_s": 0.00090962,
+    "observed_decision_to_response_s": 4.236795844,
+    "minimal_hot_route_path_s": 4.231433259,
+    "minimal_route_path_with_unload_s": 4.232139733
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the sequence of events step by step:\n\n1.  **Start with the initial amount:** Oscar starts with 24 lollipops.\n2.  **Eating on the way to school:** He eats 2 lollipops.\n    *   Current amount: $24 - 2 = 22$.\n3.  **Giving to friends:** He passes 14 lollipops to his friends.\n    *   Current amount: $22 - 14 = 8$.\n4.  **Buying on the way home:** He buys twice as many as he gave to friends.\n    *   Amount bought: $14 \\times 2 = 28$.\n    *   Current amount: $8 + 28 = 36$.\n5.  **Eating in the evening:** He eats 3 more lollipops than he gave to friends (which was 14).\n    *   Amount eaten: $14 + 3 = 17$.\n    *   Current amount: $36 - 17 = 19$.\n6.  **Eating in the morning:** He eats 2 more lollipops than he gave to friends (which was 14).\n    *   Amount eaten: $14 + 2 = 16$.\n    *   Final amount: $19 - 16 = 3$.\n\nThe calculation confirms that after all the eating and buying, Oscar has 3 lollipops.\n\nFINAL ANSWER: 3",
+  "latency_s": 4.231379985809326,
+  "ollama_load_duration_s": 0.000454744,
+  "ollama_total_duration_s": 4.230264096,
+  "prompt_tokens": 115,
+  "output_tokens": 344,
+  "attempt": 1,
+  "error": null
+}

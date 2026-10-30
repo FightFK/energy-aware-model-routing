@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063752_b919ec16",
+  "query_id": "gsm8k_05ada863a4cf9660",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nCharlie has three times as many Facebook friends as Dorothy. James has four times as many friends on Facebook as Dorothy. If Charlie has 12 friends on Facebook, how many Facebook friends does James have?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:52.500972+00:00",
+  "request_end": "2026-10-30T06:37:56.262693+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.7631523220043164,
+    "cpu_package_energy_j": 59.08,
+    "cpu_core_energy_j": 52.3,
+    "cpu_package_avg_power_w": 15.699603668589484,
+    "cpu_core_avg_power_w": 13.897922678863067,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 297.9772941919707,
+    "gpu_avg_power_w": 79.1828947368421,
+    "gpu_peak_power_w": 83.13,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.061e-06,
+    "preflight_health_model_residency_s": 0.005447333,
+    "measurement_setup_s": 0.000573749,
+    "switch_unload_s": 0.000838186,
+    "request_wall_s": 3.761727881,
+    "ollama_load_s": 0.000382906,
+    "ollama_total_s": 3.760444002,
+    "ollama_after_load_s": 3.760061096,
+    "http_minus_ollama_s": 0.0012838790000002653,
+    "measurement_finalize_s": 0.115633803,
+    "postflight_residency_s": 0.001277028,
+    "observed_decision_to_response_s": 3.768774441,
+    "minimal_hot_route_path_s": 3.761731942,
+    "minimal_route_path_with_unload_s": 3.762570128
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the relationship between Charlie and Dorothy:**\n    The problem states that Charlie has three times as many Facebook friends as Dorothy.\n    Let $D$ be the number of Facebook friends Dorothy has.\n    Then, $Charlie = 3 \\times D$.\n\n2.  **Identify the relationship between James and Dorothy:**\n    The problem states that James has four times as many friends on Facebook as Dorothy.\n    Therefore, $James = 4 \\times D$.\n\n3.  **Use the given value to find Dorothy's friends:**\n    We are told that Charlie has 12 friends on Facebook.\n    Substitute the expression for Charlie into the equation:\n    $$12 = 3 \\times D$$\n\n4.  **Solve for $D$ (Dorothy's friends):**\n    Divide both sides by 3:\n    $$D = \\frac{12}{3}$$\n    $$D = 4$$\n    So, Dorothy has 4 Facebook friends.\n\n5.  **Calculate James's friends:**\n    Now use the relationship for James ($James = 4 \\times D$) with $D = 4$:\n    $$James = 4 \\times 4$$\n    $$James = 16$$\n\n**Conclusion:**\nJames has 16 Facebook friends.\n\nFINAL ANSWER: 16",
+  "latency_s": 3.7616701126098633,
+  "ollama_load_duration_s": 0.000382906,
+  "ollama_total_duration_s": 3.760444002,
+  "prompt_tokens": 77,
+  "output_tokens": 309,
+  "attempt": 1,
+  "error": null
+}

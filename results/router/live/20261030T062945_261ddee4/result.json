@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062945_261ddee4",
+  "query_id": "gsm8k_51cfe39433c33d81",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTyler wants to buy a dictionary that costs $18, a dinosaur book that costs $13, and a children's cookbook that costs $8. He has saved $14 from his allowance. If Tyler earns $5 per hour, how many hours does he have to work to afford his books?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:45.110272+00:00",
+  "request_end": "2026-10-30T06:29:48.307818+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.198902211996028,
+    "cpu_package_energy_j": 54.2,
+    "cpu_core_energy_j": 48.45,
+    "cpu_package_avg_power_w": 16.943312551645857,
+    "cpu_core_avg_power_w": 15.145820906406675,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 248.2448082203043,
+    "gpu_avg_power_w": 77.603125,
+    "gpu_peak_power_w": 82.91,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.624e-06,
+    "preflight_health_model_residency_s": 0.004871244,
+    "measurement_setup_s": 0.000677839,
+    "switch_unload_s": 0.000661271,
+    "request_wall_s": 3.197554075,
+    "ollama_load_s": 0.000400699,
+    "ollama_total_s": 3.196627898,
+    "ollama_after_load_s": 3.196227199,
+    "http_minus_ollama_s": 0.0009261770000001945,
+    "measurement_finalize_s": 0.065050174,
+    "postflight_residency_s": 0.001055835,
+    "observed_decision_to_response_s": 3.203950712,
+    "minimal_hot_route_path_s": 3.197558699,
+    "minimal_route_path_with_unload_s": 3.1982199700000002
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total cost of Tyler's books and compare it to the amount of money he has saved.\n\n**Step 1: Calculate the total cost of the books.**\n*   Dictionary cost: $18\n*   Dinosaur book cost: $13\n*   Children's cookbook cost: $8\n\nTotal Cost = $18 + $13 + $8\nTotal Cost = $31 + $8\nTotal Cost = $39\n\n**Step 2: Calculate the total amount of money Tyler has saved.**\nTyler has saved $14.\n\n**Step 3: Determine how many hours he needs to work.**\nThe problem states that Tyler earns $5 per hour. We need to find the number of hours ($h$) such that his earnings equal the total cost of the books ($39).\n\nEquation: $5 \\times h = 39$\n$h = \\frac{39}{5}$\n$h = 7.8$\n\nSince Tyler cannot work a fraction of an hour in this context, he needs to round up to the nearest whole number to afford the books.\nHe needs at least 8 hours of work.\n\n**Final Answer:**\n<8>",
+  "latency_s": 3.197510004043579,
+  "ollama_load_duration_s": 0.000400699,
+  "ollama_total_duration_s": 3.196627898,
+  "prompt_tokens": 98,
+  "output_tokens": 264,
+  "attempt": 1,
+  "error": null
+}

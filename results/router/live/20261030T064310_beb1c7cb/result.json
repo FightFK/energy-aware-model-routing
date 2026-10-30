@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064310_beb1c7cb",
+  "query_id": "squad_v2_808dddb33ca06615",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSix of the seven lines of the commuter rail system, Metrolink, run out of Downtown Los Angeles, connecting Los Angeles, Ventura, San Bernardino, Riverside, Orange, and San Diego counties with the other line connecting San Bernardino, Riverside, and Orange counties directly.\n\nQuestion: What is the name of the Los Angeles rail system?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:10.650652+00:00",
+  "request_end": "2026-10-30T06:43:10.801623+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.15277616900857538,
+    "cpu_package_energy_j": 2.17,
+    "cpu_core_energy_j": 1.81,
+    "cpu_package_avg_power_w": 14.203785931287472,
+    "cpu_core_avg_power_w": 11.847397481857293,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 10.440723390046042,
+    "gpu_avg_power_w": 68.34,
+    "gpu_peak_power_w": 68.98,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.065e-06,
+    "preflight_health_model_residency_s": 0.005158489,
+    "measurement_setup_s": 0.000770682,
+    "switch_unload_s": 0.00101954,
+    "request_wall_s": 0.150973578,
+    "ollama_load_s": 0.000464784,
+    "ollama_total_s": 0.149850853,
+    "ollama_after_load_s": 0.149386069,
+    "http_minus_ollama_s": 0.001122724999999991,
+    "measurement_finalize_s": 0.118286471,
+    "postflight_residency_s": 0.003757961,
+    "observed_decision_to_response_s": 0.158108127,
+    "minimal_hot_route_path_s": 0.150977643,
+    "minimal_route_path_with_unload_s": 0.151997183
+  },
+  "model_was_loaded_before": true,
+  "response": "Metrolink",
+  "latency_s": 0.15093374252319336,
+  "ollama_load_duration_s": 0.000464784,
+  "ollama_total_duration_s": 0.149850853,
+  "prompt_tokens": 107,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

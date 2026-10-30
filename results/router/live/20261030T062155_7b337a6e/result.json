@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062155_7b337a6e",
+  "query_id": "gsm8k_73daa9289ddd08a5",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA train travels between 3 different cities.  It goes 75 miles from the first city to the second city, 100 miles from the second city to the third city, and 50 miles less than that combined distance to go from the third city to the first city.  It does this trip 3 times a day.  The train needs service every 18,000 miles so how many days does it go between services?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:55.029861+00:00",
+  "request_end": "2026-10-30T06:22:01.361208+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.333182723989012,
+    "cpu_package_energy_j": 86.45,
+    "cpu_core_energy_j": 75.37,
+    "cpu_package_avg_power_w": 13.650324610490426,
+    "cpu_core_avg_power_w": 11.900809322066667,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 503.45083167446177,
+    "gpu_avg_power_w": 79.49412698412699,
+    "gpu_peak_power_w": 82.69,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.124e-06,
+    "preflight_health_model_residency_s": 0.00510289,
+    "measurement_setup_s": 0.000762359,
+    "switch_unload_s": 0.001061094,
+    "request_wall_s": 6.331347357,
+    "ollama_load_s": 0.000485104,
+    "ollama_total_s": 6.330158086,
+    "ollama_after_load_s": 6.329672982,
+    "http_minus_ollama_s": 0.0011892710000003248,
+    "measurement_finalize_s": 0.068317809,
+    "postflight_residency_s": 0.004139919,
+    "observed_decision_to_response_s": 6.338515162,
+    "minimal_hot_route_path_s": 6.3313514810000004,
+    "minimal_route_path_with_unload_s": 6.332412575
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total distance traveled by the train and then calculate how many times the train can travel before needing a new service.\n\n**Step 1: Calculate the distances for each leg of the trip.**\n\n*   **Distance from City 1 to City 2:**\n    The problem states this is **75 miles**.\n\n*   **Distance from City 2 to City 3:**\n    The problem states this is **100 miles**.\n\n*   **Distance from City 3 to City 1 (combined with previous leg):**\n    The problem states this distance is \"50 miles less than that combined distance\" (referring to the distance from City 2 to City 3).\n    *   Distance(City 2, City 3) = 100 miles.\n    *   Combined distance (City 2, City 3) + Distance(City 3, City 1) = 100 miles.\n    *   Therefore, Distance(City 3, City 1) = $100 - 50 = 50$ miles.\n\n**Step 2: Calculate the total distance traveled per day.**\n\nThe train travels between cities every 3 days. We need to find the sum of distances for these three trips.\n*   Trip 1 (City 1 $\\to$ City 2): 75 miles\n*   Trip 2 (City 2 $\\to$ City 3): 100 miles\n*   Trip 3 (City 3 $\\to$ City 1): 50 miles\n\nTotal Distance per Day = $75 + 100 + 50 = 225$ miles.\n\n**Step 3: Calculate the number of days between services.**\n\nThe train needs service every **18,000 miles**.\nWe divide the total daily distance by the required service interval.\n\n$$ \\text{Number of Days} = \\frac{\\text{Total Distance per Day}}{\\text{Service Interval}} $$\n$$ \\text{Number of Days} = \\frac{225}{18,000} $$\n\nLet's simplify the fraction:\n$$ \\frac{225}{18,000} = \\frac{225 \\div 75}{18,000 \\div 75} $$\n$$",
+  "latency_s": 6.331308841705322,
+  "ollama_load_duration_s": 0.000485104,
+  "ollama_total_duration_s": 6.330158086,
+  "prompt_tokens": 131,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

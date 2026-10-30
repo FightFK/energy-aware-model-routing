@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064502_8fefde7e",
+  "query_id": "squad_v2_7a5d2d1d0a66f7e8",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn the late 17th century, Robert Boyle proved that air is necessary for combustion. English chemist John Mayow (1641–1679) refined this work by showing that fire requires only a part of air that he called spiritus nitroaereus or just nitroaereus. In one experiment he found that placing either a mouse or a lit candle in a closed container over water caused the water to rise and replace one-fourteenth of the air's volume before extinguishing the subjects. From this he surmised that nitroaereus is consumed in both respiration and combustion.\n\nQuestion: What English chemist showed that fire only needed nitoaereus?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:02.730474+00:00",
+  "request_end": "2026-10-30T06:45:02.911981+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18330557100125588,
+    "cpu_package_energy_j": 2.52,
+    "cpu_core_energy_j": 2.11,
+    "cpu_package_avg_power_w": 13.747536347287202,
+    "cpu_core_avg_power_w": 11.510834005069839,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.422550436566961,
+    "gpu_avg_power_w": 73.225,
+    "gpu_peak_power_w": 73.77,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.22e-06,
+    "preflight_health_model_residency_s": 0.005819198,
+    "measurement_setup_s": 0.00077119,
+    "switch_unload_s": 0.001013491,
+    "request_wall_s": 0.181508957,
+    "ollama_load_s": 0.000475968,
+    "ollama_total_s": 0.180520989,
+    "ollama_after_load_s": 0.180045021,
+    "http_minus_ollama_s": 0.0009879680000000057,
+    "measurement_finalize_s": 0.118854013,
+    "postflight_residency_s": 0.004468701,
+    "observed_decision_to_response_s": 0.189370233,
+    "minimal_hot_route_path_s": 0.181513177,
+    "minimal_route_path_with_unload_s": 0.182526668
+  },
+  "model_was_loaded_before": true,
+  "response": "John Mayow",
+  "latency_s": 0.1814711093902588,
+  "ollama_load_duration_s": 0.000475968,
+  "ollama_total_duration_s": 0.180520989,
+  "prompt_tokens": 186,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

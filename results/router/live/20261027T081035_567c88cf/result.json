@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081035_567c88cf",
+  "query_id": "squad_v2_d030540fa4f0ae63",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOn October 6, 1973, Syria and Egypt, with support from other Arab nations, launched a surprise attack on Israel, on Yom Kippur. This renewal of hostilities in the Arab–Israeli conflict released the underlying economic pressure on oil prices. At the time, Iran was the world's second-largest oil exporter and a close US ally. Weeks later, the Shah of Iran said in an interview: \"Of course [the price of oil] is going to rise... Certainly! And how!... You've [Western nations] increased the price of the wheat you sell us by 300 percent, and the same for sugar and cement... You buy our crude oil and sell it back to us, refined as petrochemicals, at a hundred times the price you've paid us... It's only fair that, from now on, you should pay more for oil. Let's say ten times more.\"\n\nQuestion: What holiday did Syria and Egypt launch an attack? \nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 956,
+      "prompt_word_count": 172,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.008368200836820083,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:10:35.359272+00:00",
+  "request_end": "2026-10-27T08:10:36.807989+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.450319151000258,
+    "cpu_package_energy_j": 94.31,
+    "cpu_core_energy_j": 91.31,
+    "cpu_package_avg_power_w": 65.02706658390062,
+    "cpu_core_avg_power_w": 62.9585563543205,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 72.27561894784715,
+    "gpu_avg_power_w": 49.83428571428572,
+    "gpu_peak_power_w": 69.9,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000179798,
+    "preflight_health_model_residency_s": 0.005334716,
+    "measurement_setup_s": 0.000890907,
+    "switch_unload_s": 0.000699365,
+    "request_wall_s": 1.448720216,
+    "ollama_load_s": 0.000444927,
+    "ollama_total_s": 1.447986309,
+    "ollama_after_load_s": 1.447541382,
+    "http_minus_ollama_s": 0.0007339069999998671,
+    "measurement_finalize_s": 0.018490655,
+    "postflight_residency_s": 0.000892912,
+    "observed_decision_to_response_s": 1.455993706,
+    "minimal_hot_route_path_s": 1.448900014,
+    "minimal_route_path_with_unload_s": 1.449599379
+  },
+  "model_was_loaded_before": true,
+  "response": "Yom Kippur",
+  "latency_s": 1.4486916065216064,
+  "ollama_load_duration_s": 0.000444927,
+  "ollama_total_duration_s": 1.447986309,
+  "prompt_tokens": 243,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

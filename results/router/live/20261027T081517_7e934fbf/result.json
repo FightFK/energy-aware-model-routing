@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081517_7e934fbf",
+  "query_id": "gsm8k_826e27285307a923",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nBecky bought 20 apples for 45 cents each and received a $1 discount. Kelly bought 20 apples for 50 cents each and received a 10 percent discount. How much more did Kelly pay than Becky?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 290,
+      "prompt_word_count": 52,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 6,
+      "numeric_character_ratio": 0.03793103448275862,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 35,
+      "question_numeric_literal_count": 6
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:15:17.184898+00:00",
+  "request_end": "2026-10-27T08:15:57.862642+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 40.79235673099993,
+    "cpu_package_energy_j": 2997.92,
+    "cpu_core_energy_j": 2906.17,
+    "cpu_package_avg_power_w": 73.49219903545674,
+    "cpu_core_avg_power_w": 71.2430031724907,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1590.1462015268062,
+    "gpu_avg_power_w": 38.9814742014742,
+    "gpu_peak_power_w": 78.6,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000191412,
+    "preflight_health_model_residency_s": 0.005734735,
+    "measurement_setup_s": 0.001165733,
+    "switch_unload_s": 0.113432275,
+    "request_wall_s": 40.677746296,
+    "ollama_load_s": 5.576238366,
+    "ollama_total_s": 40.676699556,
+    "ollama_after_load_s": 35.100461190000004,
+    "http_minus_ollama_s": 0.0010467399999996019,
+    "measurement_finalize_s": 0.115575424,
+    "postflight_residency_s": 0.001186967,
+    "observed_decision_to_response_s": 40.79850899,
+    "minimal_hot_route_path_s": 40.677937708,
+    "minimal_route_path_with_unload_s": 40.791369983
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how much more Kelly paid than Becky, let's calculate the total cost for each person step by step.\n\n**Step 1: Calculate Becky's total cost.**\n*   Number of apples: 20\n*   Price per apple: 45 cents = $0.45\n*   Subtotal: $20 \\times 0.45 = \\$9.00$\n*   Discount received: $1 (which is $1.00)\n*   Final Cost for Becky: $\\$9.00 - \\$1.00 = \\$8.00$\n\n**Step 2: Calculate Kelly's total cost.**\n*   Number of apples: 20\n*   Price per apple: 50 cents = $0.50\n*   Subtotal: $20 \\times 0.50 = \\$10.00$\n*   Discount received: 10 percent of the subtotal.\n    *   Calculation: $0.10 \\times 10.00 = \\$1.00$\n*   Final Cost for Kelly: $\\$10.00 - \\$1.00 = \\$9.00$\n\n**Step 3: Calculate the difference.**\n*   Difference = Kelly's Cost - Becky's Cost\n*   Difference = $\\$9.00 - \\$8.00 = \\$1.00$\n\nFINAL ANSWER: 1",
+  "latency_s": 40.6777069568634,
+  "ollama_load_duration_s": 5.576238366,
+  "ollama_total_duration_s": 40.676699556,
+  "prompt_tokens": 86,
+  "output_tokens": 315,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062728_10c733a4",
+  "query_id": "squad_v2_f41d9f0518c4d1b7",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nA construction project is a complex net of contracts and other legal obligations, each of which all parties must carefully consider. A contract is the exchange of a set of obligations between two or more parties, but it is not so simple a matter as trying to get the other side to agree to as much as possible in exchange for as little as possible. The time element in construction means that a delay costs money, and in cases of bottlenecks, the delay can be extremely expensive. Thus, the contracts must be designed to ensure that each side is capable of performing the obligations set out. Contracts that set out clear expectations and clear paths to accomplishing those expectations are far more likely to result in the project flowing smoothly, whereas poorly drafted contracts lead to confusion and collapse.\n\nQuestion: What is the time element in construction between two or more parties?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:28.043100+00:00",
+  "request_end": "2026-10-30T06:27:28.506635+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.4647816359938588,
+    "cpu_package_energy_j": 13.74,
+    "cpu_core_energy_j": 12.73,
+    "cpu_package_avg_power_w": 29.562269538940107,
+    "cpu_core_avg_power_w": 27.389206057547856,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 32.13593187588739,
+    "gpu_avg_power_w": 69.14200000000001,
+    "gpu_peak_power_w": 73.43,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.657e-06,
+    "preflight_health_model_residency_s": 0.003918059,
+    "measurement_setup_s": 0.000600992,
+    "switch_unload_s": 0.000627838,
+    "request_wall_s": 0.463543572,
+    "ollama_load_s": 0.000489555,
+    "ollama_total_s": 0.462561291,
+    "ollama_after_load_s": 0.462071736,
+    "http_minus_ollama_s": 0.0009822810000000293,
+    "measurement_finalize_s": 0.114908671,
+    "postflight_residency_s": 0.000909716,
+    "observed_decision_to_response_s": 0.468870087,
+    "minimal_hot_route_path_s": 0.463547229,
+    "minimal_route_path_with_unload_s": 0.464175067
+  },
+  "model_was_loaded_before": true,
+  "response": "The time element in construction means that a delay costs money, and in cases of bottlenecks, the delay can be extremely expensive.",
+  "latency_s": 0.4634988307952881,
+  "ollama_load_duration_s": 0.000489555,
+  "ollama_total_duration_s": 0.462561291,
+  "prompt_tokens": 208,
+  "output_tokens": 28,
+  "attempt": 1,
+  "error": null
+}

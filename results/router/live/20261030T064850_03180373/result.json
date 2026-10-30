@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064850_03180373",
+  "query_id": "gsm8k_d40fbd13d527595c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nBill is trying to figure out how many water bottles he needs to buy for his party.  He started out with 2 cases of water which have 24 bottles each. He has 70 guests that will be arriving, and he wants to have 2 bottles of water for each guest. How many additional bottles of water will he need to buy?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:50.805591+00:00",
+  "request_end": "2026-10-30T06:48:53.727631+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.9234182109939866,
+    "cpu_package_energy_j": 48.16,
+    "cpu_core_energy_j": 42.91,
+    "cpu_package_avg_power_w": 16.473866044511364,
+    "cpu_core_avg_power_w": 14.678023089077714,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 230.19297415940207,
+    "gpu_avg_power_w": 78.74103448275864,
+    "gpu_peak_power_w": 83.03,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.954e-06,
+    "preflight_health_model_residency_s": 0.004760643,
+    "measurement_setup_s": 0.000588694,
+    "switch_unload_s": 0.000754909,
+    "request_wall_s": 2.922063359,
+    "ollama_load_s": 0.000385217,
+    "ollama_total_s": 2.920442279,
+    "ollama_after_load_s": 2.920057062,
+    "http_minus_ollama_s": 0.0016210800000000525,
+    "measurement_finalize_s": 0.064853558,
+    "postflight_residency_s": 0.000920558,
+    "observed_decision_to_response_s": 2.928362245,
+    "minimal_hot_route_path_s": 2.922067313,
+    "minimal_route_path_with_unload_s": 2.922822222
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Calculate the total number of water bottles Bill currently has:**\n    *   He starts with 2 cases.\n    *   Each case contains 24 bottles.\n    *   Total bottles = $2 \\times 24 = 48$ bottles.\n\n2.  **Determine the number of guests and the required bottles per guest:**\n    *   Number of guests = 70.\n    *   Bottles needed per guest = 2.\n\n3.  **Calculate the total number of additional bottles needed:**\n    *   Total additional bottles = (Number of guests) $\\times$ (Bottles per guest).\n    *   Total additional bottles = $70 \\times 2 = 140$ bottles.\n\n4.  **Calculate the final answer:**\n    *   The question asks for the number of *additional* bottles he needs to buy.\n    *   Additional bottles = Total additional bottles needed.\n    *   Additional bottles = 140.\n\nFinal Answer: 140",
+  "latency_s": 2.921973943710327,
+  "ollama_load_duration_s": 0.000385217,
+  "ollama_total_duration_s": 2.920442279,
+  "prompt_tokens": 109,
+  "output_tokens": 240,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,771 @@
+{
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "policy": {
+    "qa_large_prompt_words_at_least": 120,
+    "math_medium_question_words_at_most": 35,
+    "math_medium_numeric_literals_at_most": 3,
+    "code_model": "medium",
+    "fallback_model": "medium"
+  },
+  "caveat": "Retrospective diagnostic on previously profiled questions; no model-switch/load cost. A fresh final query set is required for unbiased router claims.",
+  "split_counts": {
+    "development": 210,
+    "diagnostic_holdout": 90
+  },
+  "splits": {
+    "development": {
+      "squad_v2": {
+        "routes": {
+          "large": 51,
+          "small": 19
+        },
+        "scenarios": {
+          "router": {
+            "unique_queries": 70,
+            "requests": 210,
+            "exact_match": {
+              "mean": 0.22857142857142856,
+              "n": 70
+            },
+            "f1": {
+              "mean": 0.6568819835626558,
+              "n": 70
+            },
+            "no_answer_correct": {
+              "mean": 0.7571428571428571,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 1.559471161024911,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 109.91319047619048,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 99.71369302445301,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 209.62688350064346,
+              "n": 70
+            }
+          },
+          "small": {
+            "unique_queries": 70,
+            "requests": 210,
+            "exact_match": {
+              "mean": 0.2,
+              "n": 70
+            },
+            "f1": {
+              "mean": 0.5597456152133287,
+              "n": 70
+            },
+            "no_answer_correct": {
+              "mean": 0.6857142857142857,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 0.2654115404401507,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 13.16842857142857,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 19.713013821154433,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 32.881442392583004,
+              "n": 70
+            }
+          },
+          "medium": {
+            "unique_queries": 70,
+            "requests": 210,
+            "exact_match": {
+              "mean": 0.24285714285714285,
+              "n": 70
+            },
+            "f1": {
+              "mean": 0.4571700785577389,
+              "n": 70
+            },
+            "no_answer_correct": {
+              "mean": 0.5857142857142857,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 0.8519971609115601,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 13.441904761904762,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 72.86821729791195,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 86.31012205981672,
+              "n": 70
+            }
+          },
+          "large": {
+            "unique_queries": 70,
+            "requests": 210,
+            "exact_match": {
+              "mean": 0.24285714285714285,
+              "n": 70
+            },
+            "f1": {
+              "mean": 0.7656025487117925,
+              "n": 70
+            },
+            "no_answer_correct": {
+              "mean": 0.8571428571428571,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 1.8910306476411365,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 135.1997619047619,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 122.70286475013258,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 257.9026266548945,
+              "n": 70
+            }
+          }
+        }
+      },
+      "mbpp": {
+        "routes": {
+          "medium": 70
+        },
+        "scenarios": {
+          "router": {
+            "unique_queries": 70,
+            "requests": 210,
+            "pass_at_1": {
+              "mean": 0.04285714285714286,
+              "n": 70
+            },
+            "sandbox_valid": {
+              "mean": 1.0,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 4.061743189039684,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 34.41547619047619,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 347.88036646979737,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 382.29584266027354,
+              "n": 70
+            }
+          },
+          "small": {
+            "unique_queries": 70,
+            "requests": 210,
+            "pass_at_1": {
+              "mean": 0.014285714285714285,
+              "n": 70
+            },
+            "sandbox_valid": {
+              "mean": 1.0,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 2.010251653762091,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 83.33019047619048,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 168.17503402086456,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 251.50522449705505,
+              "n": 70
+            }
+          },
+          "medium": {
+            "unique_queries": 70,
+            "requests": 210,
+            "pass_at_1": {
+              "mean": 0.04285714285714286,
+              "n": 70
+            },
+            "sandbox_valid": {
+              "mean": 1.0,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 4.061743189039684,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 34.41547619047619,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 347.88036646979737,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 382.29584266027354,
+              "n": 70
+            }
+          },
+          "large": {
+            "unique_queries": 70,
+            "requests": 210,
+            "pass_at_1": {
+              "mean": 0.04285714285714286,
+              "n": 70
+            },
+            "sandbox_valid": {
+              "mean": 1.0,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 19.570227504911877,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 1695.6264285714285,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 737.5210316805702,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 2433.147460251999,
+              "n": 70
+            }
+          }
+        }
+      },
+      "gsm8k": {
+        "routes": {
+          "large": 63,
+          "medium": 7
+        },
+        "scenarios": {
+          "router": {
+            "unique_queries": 70,
+            "requests": 210,
+            "numeric_accuracy": {
+              "mean": 0.8714285714285714,
+              "n": 70
+            },
+            "extraction_success": {
+              "mean": 0.9142857142857143,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 32.31884103843144,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 2774.4609047619047,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 1208.4733275005856,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 3982.9342322624902,
+              "n": 70
+            }
+          },
+          "small": {
+            "unique_queries": 70,
+            "requests": 210,
+            "numeric_accuracy": {
+              "mean": 0.44285714285714284,
+              "n": 70
+            },
+            "extraction_success": {
+              "mean": 0.7857142857142857,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 3.9104878720783054,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 157.2355238095238,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 332.8077648024033,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 490.04328861192715,
+              "n": 70
+            }
+          },
+          "medium": {
+            "unique_queries": 70,
+            "requests": 210,
+            "numeric_accuracy": {
+              "mean": 0.6857142857142857,
+              "n": 70
+            },
+            "extraction_success": {
+              "mean": 0.8571428571428571,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 8.054940238453094,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 67.44423809523809,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 694.8074493636793,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 762.2516874589174,
+              "n": 70
+            }
+          },
+          "large": {
+            "unique_queries": 70,
+            "requests": 210,
+            "numeric_accuracy": {
+              "mean": 0.8714285714285714,
+              "n": 70
+            },
+            "extraction_success": {
+              "mean": 0.9142857142857143,
+              "n": 70
+            },
+            "latency_s": {
+              "mean": 33.8965362628301,
+              "n": 70
+            },
+            "cpu_package_energy_j": {
+              "mean": 2947.320761904762,
+              "n": 70
+            },
+            "gpu_device_energy_j": {
+              "mean": 1245.2149732204018,
+              "n": 70
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 4192.535735125164,
+              "n": 70
+            }
+          }
+        }
+      }
+    },
+    "diagnostic_holdout": {
+      "squad_v2": {
+        "routes": {
+          "large": 25,
+          "small": 5
+        },
+        "scenarios": {
+          "router": {
+            "unique_queries": 30,
+            "requests": 90,
+            "exact_match": {
+              "mean": 0.5333333333333333,
+              "n": 30
+            },
+            "f1": {
+              "mean": 0.74756110179839,
+              "n": 30
+            },
+            "no_answer_correct": {
+              "mean": 0.8,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 1.599573744667901,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 111.9088888888889,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 106.24062162152794,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 218.14951051041683,
+              "n": 30
+            }
+          },
+          "small": {
+            "unique_queries": 30,
+            "requests": 90,
+            "exact_match": {
+              "mean": 0.03333333333333333,
+              "n": 30
+            },
+            "f1": {
+              "mean": 0.29552174214221383,
+              "n": 30
+            },
+            "no_answer_correct": {
+              "mean": 0.7,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 0.4088796509636773,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 18.06511111111111,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 30.75350250888325,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 48.81861361999436,
+              "n": 30
+            }
+          },
+          "medium": {
+            "unique_queries": 30,
+            "requests": 90,
+            "exact_match": {
+              "mean": 0.2,
+              "n": 30
+            },
+            "f1": {
+              "mean": 0.4498000177102344,
+              "n": 30
+            },
+            "no_answer_correct": {
+              "mean": 0.6666666666666666,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 0.7780462265014648,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 11.975,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 67.35333324421306,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 79.32833324421306,
+              "n": 30
+            }
+          },
+          "large": {
+            "unique_queries": 30,
+            "requests": 90,
+            "exact_match": {
+              "mean": 0.5333333333333333,
+              "n": 30
+            },
+            "f1": {
+              "mean": 0.8574481074481074,
+              "n": 30
+            },
+            "no_answer_correct": {
+              "mean": 0.9,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 1.825155078040229,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 129.86944444444444,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 121.30556123927546,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 251.17500568371992,
+              "n": 30
+            }
+          }
+        }
+      },
+      "mbpp": {
+        "routes": {
+          "medium": 30
+        },
+        "scenarios": {
+          "router": {
+            "unique_queries": 30,
+            "requests": 90,
+            "pass_at_1": {
+              "mean": 0.03333333333333333,
+              "n": 30
+            },
+            "sandbox_valid": {
+              "mean": 1.0,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 3.0657282246483697,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 27.029,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 261.90825990852085,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 288.93725990852084,
+              "n": 30
+            }
+          },
+          "small": {
+            "unique_queries": 30,
+            "requests": 90,
+            "pass_at_1": {
+              "mean": 0.03333333333333333,
+              "n": 30
+            },
+            "sandbox_valid": {
+              "mean": 1.0,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 1.6846372048060099,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 71.00522222222222,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 140.86453676661517,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 211.8697589888374,
+              "n": 30
+            }
+          },
+          "medium": {
+            "unique_queries": 30,
+            "requests": 90,
+            "pass_at_1": {
+              "mean": 0.03333333333333333,
+              "n": 30
+            },
+            "sandbox_valid": {
+              "mean": 1.0,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 3.0657282246483697,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 27.029,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 261.90825990852085,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 288.93725990852084,
+              "n": 30
+            }
+          },
+          "large": {
+            "unique_queries": 30,
+            "requests": 90,
+            "pass_at_1": {
+              "mean": 0.03333333333333333,
+              "n": 30
+            },
+            "sandbox_valid": {
+              "mean": 1.0,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 18.807578470971848,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 1621.7723333333333,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 705.5673214534276,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 2327.339654786761,
+              "n": 30
+            }
+          }
+        }
+      },
+      "gsm8k": {
+        "routes": {
+          "large": 22,
+          "medium": 8
+        },
+        "scenarios": {
+          "router": {
+            "unique_queries": 30,
+            "requests": 90,
+            "numeric_accuracy": {
+              "mean": 0.8666666666666667,
+              "n": 30
+            },
+            "extraction_success": {
+              "mean": 0.9333333333333333,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 26.027452694045174,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 2105.577333333333,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 1050.2572485164915,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 3155.8345818498246,
+              "n": 30
+            }
+          },
+          "small": {
+            "unique_queries": 30,
+            "requests": 90,
+            "numeric_accuracy": {
+              "mean": 0.43333333333333335,
+              "n": 30
+            },
+            "extraction_success": {
+              "mean": 0.7666666666666667,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 3.7091222683588665,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 148.53933333333333,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 315.26550520552416,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 463.8048385388575,
+              "n": 30
+            }
+          },
+          "medium": {
+            "unique_queries": 30,
+            "requests": 90,
+            "numeric_accuracy": {
+              "mean": 0.7666666666666667,
+              "n": 30
+            },
+            "extraction_success": {
+              "mean": 0.8666666666666667,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 7.804455301496717,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 65.02055555555556,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 672.1893963339685,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 737.2099518895241,
+              "n": 30
+            }
+          },
+          "large": {
+            "unique_queries": 30,
+            "requests": 90,
+            "numeric_accuracy": {
+              "mean": 0.8666666666666667,
+              "n": 30
+            },
+            "extraction_success": {
+              "mean": 0.9333333333333333,
+              "n": 30
+            },
+            "latency_s": {
+              "mean": 31.20274301369985,
+              "n": 30
+            },
+            "cpu_package_energy_j": {
+              "mean": 2702.768,
+              "n": 30
+            },
+            "gpu_device_energy_j": {
+              "mean": 1151.4113208373217,
+              "n": 30
+            },
+            "cpu_package_plus_gpu_device_energy_j": {
+              "mean": 3854.1793208373215,
+              "n": 30
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063544_ed80eec4",
+  "query_id": "mbpp_6e82b8197ce29396",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to convert the given string to lower case.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:44.680891+00:00",
+  "request_end": "2026-10-30T06:35:44.898538+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.21877290701377206,
+    "cpu_package_energy_j": 5.48,
+    "cpu_core_energy_j": 5.01,
+    "cpu_package_avg_power_w": 25.04880551619231,
+    "cpu_core_avg_power_w": 22.90045905768676,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 16.0710577492317,
+    "gpu_avg_power_w": 73.46000000000001,
+    "gpu_peak_power_w": 73.49,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.581e-06,
+    "preflight_health_model_residency_s": 0.003888833,
+    "measurement_setup_s": 0.000486649,
+    "switch_unload_s": 0.000610839,
+    "request_wall_s": 0.217664719,
+    "ollama_load_s": 0.000387052,
+    "ollama_total_s": 0.216200002,
+    "ollama_after_load_s": 0.21581295,
+    "http_minus_ollama_s": 0.0014647170000000043,
+    "measurement_finalize_s": 0.06549943,
+    "postflight_residency_s": 0.001240729,
+    "observed_decision_to_response_s": 0.222847917,
+    "minimal_hot_route_path_s": 0.2176683,
+    "minimal_route_path_with_unload_s": 0.218279139
+  },
+  "model_was_loaded_before": true,
+  "response": "def to_lower(s):\n    return s.lower()",
+  "latency_s": 0.21758651733398438,
+  "ollama_load_duration_s": 0.000387052,
+  "ollama_total_duration_s": 0.216200002,
+  "prompt_tokens": 46,
+  "output_tokens": 12,
+  "attempt": 1,
+  "error": null
+}

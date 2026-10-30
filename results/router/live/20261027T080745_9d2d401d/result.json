@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080745_9d2d401d",
+  "query_id": "squad_v2_6d59d97bd5a8a27a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nGasquet (1908) claimed that the Latin name atra mors (Black Death) for the 14th-century epidemic first appeared in modern times in 1631 in a book on Danish history by J.I. Pontanus: \"Vulgo & ab effectu atram mortem vocatibant. (\"Commonly and from its effects, they called it the black death\"). The name spread through Scandinavia and then Germany, gradually becoming attached to the mid 14th-century epidemic as a proper name. In England, it was not until 1823 that the medieval epidemic was first called the Black Death.\n\nQuestion: Scandinavia started calling the plague the Black Death in what year?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 712,
+      "prompt_word_count": 116,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.02247191011235955,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:07:45.537634+00:00",
+  "request_end": "2026-10-27T08:07:50.204911+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.873269091999646,
+    "cpu_package_energy_j": 198.0,
+    "cpu_core_energy_j": 189.01,
+    "cpu_package_avg_power_w": 40.629810556747806,
+    "cpu_core_avg_power_w": 38.78505299662072,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 185.7933841324865,
+    "gpu_avg_power_w": 38.125,
+    "gpu_peak_power_w": 41.79,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000155273,
+    "preflight_health_model_residency_s": 0.005657114,
+    "measurement_setup_s": 0.001236784,
+    "switch_unload_s": 0.204742123,
+    "request_wall_s": 4.667277146,
+    "ollama_load_s": 2.969121878,
+    "ollama_total_s": 4.66636508,
+    "ollama_after_load_s": 1.6972432020000001,
+    "http_minus_ollama_s": 0.0009120659999997116,
+    "measurement_finalize_s": 0.068487613,
+    "postflight_residency_s": 0.003387774,
+    "observed_decision_to_response_s": 4.879308498,
+    "minimal_hot_route_path_s": 4.667432419,
+    "minimal_route_path_with_unload_s": 4.872174542
+  },
+  "model_was_loaded_before": false,
+  "response": "1631",
+  "latency_s": 4.667242527008057,
+  "ollama_load_duration_s": 2.969121878,
+  "ollama_total_duration_s": 4.66636508,
+  "prompt_tokens": 187,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

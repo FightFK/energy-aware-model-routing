@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064746_e377c1ca",
+  "query_id": "gsm8k_8590ac0625554934",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nEmil is 19 years old now. When he turns 24, he will be half the age of his dad but twice as old as his brother.  What is the sum of the ages of his dad and his brother now?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:47:46.741481+00:00",
+  "request_end": "2026-10-30T06:47:51.652573+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.912968196003931,
+    "cpu_package_energy_j": 74.58,
+    "cpu_core_energy_j": 65.91,
+    "cpu_package_avg_power_w": 15.180232605751705,
+    "cpu_core_avg_power_w": 13.415515299612427,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 392.0969731970794,
+    "gpu_avg_power_w": 79.80857142857143,
+    "gpu_peak_power_w": 83.36,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.213e-06,
+    "preflight_health_model_residency_s": 0.004879808,
+    "measurement_setup_s": 0.00086126,
+    "switch_unload_s": 0.000981363,
+    "request_wall_s": 4.911111632,
+    "ollama_load_s": 0.000531698,
+    "ollama_total_s": 4.909117563,
+    "ollama_after_load_s": 4.908585865,
+    "http_minus_ollama_s": 0.0019940690000002093,
+    "measurement_finalize_s": 0.033431492,
+    "postflight_residency_s": 0.001183696,
+    "observed_decision_to_response_s": 4.918081935,
+    "minimal_hot_route_path_s": 4.911115845,
+    "minimal_route_path_with_unload_s": 4.912097208
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's define the variables for the ages of Emil, his dad, and his brother.\n\nLet:\n*   $E$ be Emil's current age.\n*   $D$ be the current age of Emil's dad.\n*   $B$ be the current age of Emil's brother.\n\n**Step 1: Set up equations based on the problem statement.**\n\n1.  **Current Age:** We are told Emil is currently 19 years old.\n    $$E = 19$$\n\n2.  **Future Age Condition (When he turns 24):**\n    *   When Emil turns 24, his age will be $24$.\n    *   At that time, he will be half the age of his dad: $24 = \\frac{D}{2}$.\n        $$D = 2 \\times 24 = 48$$\n    *   At that time, he will be twice as old as his brother: $24 = 2B$.\n        $$B = \\frac{24}{2} = 12$$\n\n**Step 2: Calculate the sum of the ages.**\n\nWe need to find the sum of Emil's current age and his dad's current age.\n*   Current Age of Dad ($D$) = 48\n*   Current Age of Emil ($E$) = 19\n\nSum = $D + E$\n$$Sum = 48 + 19$$\n$$Sum = 67$$\n\n**Verification:**\n*   When Emil is 24:\n    *   His age is 24.\n    *   Dad's age is 48, so he is half of that (24). Correct.\n    *   Brother's age is 12, so he is twice that (24). Correct.\n\n**Final Answer:**\n67",
+  "latency_s": 4.91101598739624,
+  "ollama_load_duration_s": 0.000531698,
+  "ollama_total_duration_s": 4.909117563,
+  "prompt_tokens": 86,
+  "output_tokens": 409,
+  "attempt": 1,
+  "error": null
+}

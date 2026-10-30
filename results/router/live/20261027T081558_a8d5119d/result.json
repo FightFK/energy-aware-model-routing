@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081558_a8d5119d",
+  "query_id": "squad_v2_d3bb152b64c4585d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Harvard Business School and many of the university's athletics facilities, including Harvard Stadium, are located on a 358-acre (145 ha) campus opposite the Cambridge campus in Allston. The John W. Weeks Bridge is a pedestrian bridge over the Charles River connecting both campuses. The Harvard Medical School, Harvard School of Dental Medicine, and the Harvard School of Public Health are located on a 21-acre (8.5 ha) campus in the Longwood Medical and Academic Area approximately 3.3 miles (5.3 km) southwest of downtown Boston and 3.3 miles (5.3 km) south of the Cambridge campus.\n\nQuestion: Where are the Harvard medical, Dental and school of Public Health located?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 785,
+      "prompt_word_count": 131,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 8,
+      "numeric_character_ratio": 0.022929936305732482,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:15:58.097474+00:00",
+  "request_end": "2026-10-27T08:16:04.519048+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.423120415000085,
+    "cpu_package_energy_j": 514.59,
+    "cpu_core_energy_j": 499.83,
+    "cpu_package_avg_power_w": 80.11526590693586,
+    "cpu_core_avg_power_w": 77.81731739494306,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 311.2252744208752,
+    "gpu_avg_power_w": 48.45390625,
+    "gpu_peak_power_w": 70.5,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000153479,
+    "preflight_health_model_residency_s": 0.004816403,
+    "measurement_setup_s": 0.000872619,
+    "switch_unload_s": 0.000663184,
+    "request_wall_s": 6.421575734,
+    "ollama_load_s": 0.000470925,
+    "ollama_total_s": 6.420845845,
+    "ollama_after_load_s": 6.4203749199999995,
+    "http_minus_ollama_s": 0.0007298890000004832,
+    "measurement_finalize_s": 0.064953178,
+    "postflight_residency_s": 0.001024981,
+    "observed_decision_to_response_s": 6.428249207,
+    "minimal_hot_route_path_s": 6.421729213,
+    "minimal_route_path_with_unload_s": 6.422392397
+  },
+  "model_was_loaded_before": true,
+  "response": "on a 21-acre (8.5 ha) campus in the Longwood Medical and Academic Area approximately 3.3 miles (5.3 km) southwest of downtown Boston and 3.3 miles (5.3 km) south of the Cambridge campus",
+  "latency_s": 6.421547889709473,
+  "ollama_load_duration_s": 0.000470925,
+  "ollama_total_duration_s": 6.420845845,
+  "prompt_tokens": 190,
+  "output_tokens": 55,
+  "attempt": 1,
+  "error": null
+}

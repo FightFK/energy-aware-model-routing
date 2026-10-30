@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063134_b0c75413",
+  "query_id": "squad_v2_61016b7c479ac0f2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nNearby, in Ogród Saski (the Saxon Garden), the Summer Theatre was in operation from 1870 to 1939, and in the inter-war period, the theatre complex also included Momus, Warsaw's first literary cabaret, and Leon Schiller's musical theatre Melodram. The Wojciech Bogusławski Theatre (1922–26), was the best example of \"Polish monumental theatre\". From the mid-1930s, the Great Theatre building housed the Upati Institute of Dramatic Arts – the first state-run academy of dramatic art, with an acting department and a stage directing department.\n\nQuestion: What was Leon's first literary cabaret?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:34.316351+00:00",
+  "request_end": "2026-10-30T06:31:34.503947+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1888645879807882,
+    "cpu_package_energy_j": 7.41,
+    "cpu_core_energy_j": 6.95,
+    "cpu_package_avg_power_w": 39.2344593511292,
+    "cpu_core_avg_power_w": 36.79885188803616,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.379205405917311,
+    "gpu_avg_power_w": 76.135,
+    "gpu_peak_power_w": 77.26,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.943e-06,
+    "preflight_health_model_residency_s": 0.004133759,
+    "measurement_setup_s": 0.000617925,
+    "switch_unload_s": 0.00064061,
+    "request_wall_s": 0.187598334,
+    "ollama_load_s": 0.000330121,
+    "ollama_total_s": 0.186872975,
+    "ollama_after_load_s": 0.186542854,
+    "http_minus_ollama_s": 0.0007253590000000087,
+    "measurement_finalize_s": 0.118122417,
+    "postflight_residency_s": 0.003363609,
+    "observed_decision_to_response_s": 0.1931807,
+    "minimal_hot_route_path_s": 0.187602277,
+    "minimal_route_path_with_unload_s": 0.188242887
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.18757247924804688,
+  "ollama_load_duration_s": 0.000330121,
+  "ollama_total_duration_s": 0.186872975,
+  "prompt_tokens": 190,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

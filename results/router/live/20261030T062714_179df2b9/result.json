@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062714_179df2b9",
+  "query_id": "squad_v2_a3586ef585b96098",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nProblems that can be solved in theory (e.g., given large but finite time), but which in practice take too long for their solutions to be useful, are known as intractable problems. In complexity theory, problems that lack polynomial-time solutions are considered to be intractable for more than the smallest inputs. In fact, the Cobham–Edmonds thesis states that only those problems that can be solved in polynomial time can be feasibly computed on some computational device. Problems that are known to be intractable in this sense include those that are EXPTIME-hard. If NP is not the same as P, then the NP-complete problems are also intractable in this sense. To see why exponential-time algorithms might be unusable in practice, consider a program that makes 2n operations before halting. For small n, say 100, and assuming for the sake of example that the computer does 1012 operations each second, the program would run for about 4 × 1010 years, which is the same order of magnitude as the age of the universe. Even with a much faster computer, the program would only be useful for very small instances and in that sense the intractability of a problem is somewhat independent of technological progress. Nevertheless, a polynomial time algorithm is not always practical. If its running time is, say, n15, it is unreasonable to consider it efficient and it is still useless except on small instances.\n\nQuestion: Intractable problems lacking polynomial time solutions necessarily negate the practical efficacy of what type of algorithm?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:14.700005+00:00",
+  "request_end": "2026-10-30T06:27:15.148306+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.4501161360240076,
+    "cpu_package_energy_j": 6.24,
+    "cpu_core_energy_j": 5.53,
+    "cpu_package_avg_power_w": 13.863088879948933,
+    "cpu_core_avg_power_w": 12.285718190082948,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 30.773314929621343,
+    "gpu_avg_power_w": 68.3675,
+    "gpu_peak_power_w": 68.81,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.077e-06,
+    "preflight_health_model_residency_s": 0.005976992,
+    "measurement_setup_s": 0.000758923,
+    "switch_unload_s": 0.001024626,
+    "request_wall_s": 0.448318303,
+    "ollama_load_s": 0.000494336,
+    "ollama_total_s": 0.446526922,
+    "ollama_after_load_s": 0.446032586,
+    "http_minus_ollama_s": 0.0017913809999999808,
+    "measurement_finalize_s": 0.011285912,
+    "postflight_residency_s": 0.002217948,
+    "observed_decision_to_response_s": 0.456330689,
+    "minimal_hot_route_path_s": 0.44832237999999996,
+    "minimal_route_path_with_unload_s": 0.449347006
+  },
+  "model_was_loaded_before": true,
+  "response": "Intractable problems lacking polynomial time solutions necessarily negate the practical efficacy of **polynomial-time algorithms**.",
+  "latency_s": 0.44823694229125977,
+  "ollama_load_duration_s": 0.000494336,
+  "ollama_total_duration_s": 0.446526922,
+  "prompt_tokens": 362,
+  "output_tokens": 21,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062934_a59d395c",
+  "query_id": "gsm8k_6d6e1059500ddb11",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nFrom her science class study, Brady learned that each whale in the sea has 40 gallons of blood. She also learned that a shark has three times as much blood as a whale. Calculate the number of gallons of blood that ten sharks swimming in the sea have.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:34.833939+00:00",
+  "request_end": "2026-10-30T06:29:38.134077+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.302075126004638,
+    "cpu_package_energy_j": 48.08,
+    "cpu_core_energy_j": 42.21,
+    "cpu_package_avg_power_w": 14.560540922088174,
+    "cpu_core_avg_power_w": 12.782870888547045,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 259.99739039099677,
+    "gpu_avg_power_w": 78.73757575757577,
+    "gpu_peak_power_w": 82.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.879e-06,
+    "preflight_health_model_residency_s": 0.004979297,
+    "measurement_setup_s": 0.00083981,
+    "switch_unload_s": 0.001083315,
+    "request_wall_s": 3.300140517,
+    "ollama_load_s": 0.000485022,
+    "ollama_total_s": 3.299105569,
+    "ollama_after_load_s": 3.298620547,
+    "http_minus_ollama_s": 0.0010349480000000355,
+    "measurement_finalize_s": 0.068708667,
+    "postflight_residency_s": 0.004390037,
+    "observed_decision_to_response_s": 3.30729825,
+    "minimal_hot_route_path_s": 3.300144396,
+    "minimal_route_path_with_unload_s": 3.301227711
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total amount of blood for ten sharks based on the information provided about whales and sharks.\n\n**Step 1: Determine the blood volume of a single whale.**\nThe problem states that each whale has 40 gallons of blood.\n$$ \\text{Blood per Whale} = 40 \\text{ gallons} $$\n\n**Step 2: Determine the blood volume of a single shark.**\nThe problem states that a shark has three times as much blood as a whale.\n$$ \\text{Blood per Shark} = 3 \\times (\\text{Blood per Whale}) $$\n$$ \\text{Blood per Shark} = 3 \\times 40 = 120 \\text{ gallons} $$\n\n**Step 3: Calculate the total blood for ten sharks.**\nThe problem asks for the number of gallons of blood that ten sharks have.\n$$ \\text{Total Blood} = (\\text{Blood per Shark}) \\times 10 $$\n$$ \\text{Total Blood} = 120 \\times 10 = 1200 \\text{ gallons} $$\n\n**Step 4: Format the final answer.**\nThe result is a single number.\n\nFINAL ANSWER: 1200",
+  "latency_s": 3.3001015186309814,
+  "ollama_load_duration_s": 0.000485022,
+  "ollama_total_duration_s": 3.299105569,
+  "prompt_tokens": 90,
+  "output_tokens": 270,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061851_46e21a37",
+  "query_id": "gsm8k_5e968ce47ce4a17e",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nLani baked 55 cookies. She ate 5 five cookies and placed the rest equally into five jars. How many cookies were in each jar?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:51.014142+00:00",
+  "request_end": "2026-10-30T06:18:53.760737+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.7479191530146636,
+    "cpu_package_energy_j": 40.33,
+    "cpu_core_energy_j": 35.45,
+    "cpu_package_avg_power_w": 14.676559881958356,
+    "cpu_core_avg_power_w": 12.900670662420625,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 207.85871122103583,
+    "gpu_avg_power_w": 75.64222222222222,
+    "gpu_peak_power_w": 80.84,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.004e-06,
+    "preflight_health_model_residency_s": 0.003950706,
+    "measurement_setup_s": 0.000582054,
+    "switch_unload_s": 0.000720175,
+    "request_wall_s": 2.746607546,
+    "ollama_load_s": 0.000580532,
+    "ollama_total_s": 2.74535873,
+    "ollama_after_load_s": 2.744778198,
+    "http_minus_ollama_s": 0.0012488159999999304,
+    "measurement_finalize_s": 0.035407111,
+    "postflight_residency_s": 0.002352363,
+    "observed_decision_to_response_s": 2.75203938,
+    "minimal_hot_route_path_s": 2.74661155,
+    "minimal_route_path_with_unload_s": 2.747331725
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we will follow these steps:\n\n1.  **Calculate the total number of cookies baked.**\n    Lani baked a total of $55$ cookies.\n\n2.  **Determine how many cookies she ate.**\n    She ate $5$ cookies five times.\n    $$5 \\times 5 = 25$$ cookies were eaten.\n\n3.  **Calculate the remaining number of cookies.**\n    Subtract the number of cookies eaten from the total number of cookies baked.\n    $$55 - 25 = 30$$ cookies remain.\n\n4.  **Determine how many jars there are and divide the remaining cookies by the number of jars.**\n    The problem states she placed the rest equally into five jars.\n    There are $5$ jars.\n    To find the number of cookies in each jar, we divide the remaining cookies by the number of jars:\n    $$30 \\div 5 = 6$$\n\nEach jar contains 6 cookies.\n\nFINAL ANSWER: 6",
+  "latency_s": 2.7465453147888184,
+  "ollama_load_duration_s": 0.000580532,
+  "ollama_total_duration_s": 2.74535873,
+  "prompt_tokens": 67,
+  "output_tokens": 222,
+  "attempt": 1,
+  "error": null
+}

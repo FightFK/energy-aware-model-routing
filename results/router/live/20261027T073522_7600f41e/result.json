@@ -1,0 +1,72 @@
+{
+  "run_id": "20261027T073522_7600f41e",
+  "query_id": "squad_v2_facfd1db4f30b1e5",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOther important complexity classes include BPP, ZPP and RP, which are defined using probabilistic Turing machines; AC and NC, which are defined using Boolean circuits; and BQP and QMA, which are defined using quantum Turing machines. #P is an important complexity class of counting problems (not decision problems). Classes like IP and AM are defined using Interactive proof systems. ALL is the class of all decision problems.\n\nQuestion: BQP and QMA are examples of complexity classes most commonly associated with what type of Turing machine?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 654,
+      "prompt_word_count": 101,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "request_start": "2026-10-27T07:35:22.660893+00:00",
+  "request_end": "2026-10-27T07:35:23.190450+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16",
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16",
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.5303312750002078,
+    "cpu_package_energy_j": 16.52,
+    "cpu_core_energy_j": 15.56,
+    "cpu_package_avg_power_w": 31.15034088833159,
+    "cpu_core_avg_power_w": 29.340151587314747,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 9.254280748753626,
+    "gpu_avg_power_w": 17.45,
+    "gpu_peak_power_w": 21.14,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000137065,
+    "preflight_health_model_residency_s": 0.004819703,
+    "measurement_setup_s": 0.000752625,
+    "request_wall_s": 0.529568865,
+    "ollama_load_s": 0.000394055,
+    "ollama_total_s": 0.52844051,
+    "ollama_after_load_s": 0.528046455,
+    "http_minus_ollama_s": 0.0011283549999999698,
+    "measurement_finalize_s": 0.035640497,
+    "postflight_residency_s": 0.002617403,
+    "observed_decision_to_response_s": 0.535396285,
+    "minimal_hot_route_path_s": 0.52970593
+  },
+  "model_was_loaded_before": true,
+  "response": "BQP and QMA are defined using quantum Turing machines.",
+  "latency_s": 0.5295133590698242,
+  "ollama_load_duration_s": 0.000394055,
+  "ollama_total_duration_s": 0.52844051,
+  "prompt_tokens": 146,
+  "output_tokens": 13,
+  "attempt": 1,
+  "error": null
+}

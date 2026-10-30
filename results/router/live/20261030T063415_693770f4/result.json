@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063415_693770f4",
+  "query_id": "gsm8k_0f0b82fae280ae9f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nOne meatball sub sandwich contains 4 meatballs.  Sidney ordered 3 less than ten meatball sub sandwiches. Then Mark ate 4 of Sidney's meatball sub sandwiches. So Sidney ordered another three sub sandwiches.  How many meatballs were in the sub sandwiches that remained?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:15.285156+00:00",
+  "request_end": "2026-10-30T06:34:18.641816+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.357943081005942,
+    "cpu_package_energy_j": 47.79,
+    "cpu_core_energy_j": 41.75,
+    "cpu_package_avg_power_w": 14.23192676204729,
+    "cpu_core_avg_power_w": 12.433206577013484,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 265.2883673329668,
+    "gpu_avg_power_w": 79.00323529411764,
+    "gpu_peak_power_w": 82.69,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.763e-06,
+    "preflight_health_model_residency_s": 0.004802064,
+    "measurement_setup_s": 0.000610867,
+    "switch_unload_s": 0.000660064,
+    "request_wall_s": 3.356663675,
+    "ollama_load_s": 0.000455768,
+    "ollama_total_s": 3.355846221,
+    "ollama_after_load_s": 3.355390453,
+    "http_minus_ollama_s": 0.0008174539999998842,
+    "measurement_finalize_s": 0.118297539,
+    "postflight_residency_s": 0.003512726,
+    "observed_decision_to_response_s": 3.362922003,
+    "minimal_hot_route_path_s": 3.356667438,
+    "minimal_route_path_with_unload_s": 3.357327502
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Calculate the total number of meatball sub sandwiches:**\n    *   Sidney ordered $3$ less than ten meatball sub sandwiches.\n    *   Ten minus three equals seven.\n    *   So, Sidney ordered a total of **7** meatball sub sandwiches.\n\n2.  **Determine how many meatballs were eaten by Mark:**\n    *   Mark ate **4** of the meatballs from Sidney's sandwiches.\n    *   Number of meatballs remaining = Total - Eaten\n    *   Remaining meatballs = $7 - 4 = 3$.\n\n3.  **Calculate the number of meatballs in the remaining sub sandwiches:**\n    *   The problem states that after Mark ate his share, Sidney ordered \"another three sub sandwiches.\"\n    *   This means there are 3 more meatball sub sandwiches left for Sidney to eat.\n    *   Total meatballs in remaining sandwiches = Number of remaining sandwiches $\\times$ Meatballs per sandwich.\n    *   Remaining meatballs = $3 \\text{ (sandwiches)} \\times 4 \\text{ (meatballs/sandwich)} = 12$.\n\n**Final Answer:**\n12",
+  "latency_s": 3.3566341400146484,
+  "ollama_load_duration_s": 0.000455768,
+  "ollama_total_duration_s": 3.355846221,
+  "prompt_tokens": 94,
+  "output_tokens": 270,
+  "attempt": 1,
+  "error": null
+}

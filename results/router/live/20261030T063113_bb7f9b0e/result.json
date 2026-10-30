@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063113_bb7f9b0e",
+  "query_id": "squad_v2_b9cc2956953ab170",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nMuch of the city's tax base dissipated, leading to problems with funding education, sanitation, and traffic control within the city limits. In addition, residents in unincorporated suburbs had difficulty obtaining municipal services, such as sewage and building code enforcement. In 1958, a study recommended that the city of Jacksonville begin annexing outlying communities in order to create the needed tax base to improve services throughout the county. Voters outside the city limits rejected annexation plans in six referendums between 1960 and 1965.\n\nQuestion: In what part of the city did residents suffer from a lack of city services?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:13.897614+00:00",
+  "request_end": "2026-10-30T06:31:14.321486+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.42551670598913915,
+    "cpu_package_energy_j": 9.66,
+    "cpu_core_energy_j": 8.88,
+    "cpu_package_avg_power_w": 22.701811383749902,
+    "cpu_core_avg_power_w": 20.86874586829184,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 30.977616196009336,
+    "gpu_avg_power_w": 72.80000000000001,
+    "gpu_peak_power_w": 73.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.956e-06,
+    "preflight_health_model_residency_s": 0.004308559,
+    "measurement_setup_s": 0.000798051,
+    "switch_unload_s": 0.000825363,
+    "request_wall_s": 0.423884029,
+    "ollama_load_s": 0.000528779,
+    "ollama_total_s": 0.422627799,
+    "ollama_after_load_s": 0.42209902000000005,
+    "http_minus_ollama_s": 0.0012562299999999693,
+    "measurement_finalize_s": 0.035680504,
+    "postflight_residency_s": 0.002620868,
+    "observed_decision_to_response_s": 0.430064766,
+    "minimal_hot_route_path_s": 0.423887985,
+    "minimal_route_path_with_unload_s": 0.424713348
+  },
+  "model_was_loaded_before": true,
+  "response": "Residents in unincorporated suburbs suffered from a lack of city services, such as sewage and building code enforcement.",
+  "latency_s": 0.4238266944885254,
+  "ollama_load_duration_s": 0.000528779,
+  "ollama_total_duration_s": 0.422627799,
+  "prompt_tokens": 172,
+  "output_tokens": 24,
+  "attempt": 1,
+  "error": null
+}

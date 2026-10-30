@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063516_3c697a3d",
+  "query_id": "mbpp_bba58959c32abe68",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to calculate a dog's age in dog's years.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:16.942950+00:00",
+  "request_end": "2026-10-30T06:35:18.632640+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.6911140260053799,
+    "cpu_package_energy_j": 28.3,
+    "cpu_core_energy_j": 25.23,
+    "cpu_package_avg_power_w": 16.73453094517115,
+    "cpu_core_avg_power_w": 14.919159567020076,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 125.55128960950881,
+    "gpu_avg_power_w": 74.24176470588235,
+    "gpu_peak_power_w": 81.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.131e-06,
+    "preflight_health_model_residency_s": 0.004958672,
+    "measurement_setup_s": 0.000626881,
+    "switch_unload_s": 0.000783036,
+    "request_wall_s": 1.689693027,
+    "ollama_load_s": 0.000442681,
+    "ollama_total_s": 1.68865437,
+    "ollama_after_load_s": 1.688211689,
+    "http_minus_ollama_s": 0.0010386569999998319,
+    "measurement_finalize_s": 0.065264816,
+    "postflight_residency_s": 0.001224625,
+    "observed_decision_to_response_s": 1.696243674,
+    "minimal_hot_route_path_s": 1.689697158,
+    "minimal_route_path_with_unload_s": 1.6904801939999998
+  },
+  "model_was_loaded_before": true,
+  "response": "def get_dog_age(dog_name, birth_year):\n    \"\"\"\n    Calculate the age of a dog in dog's years based on its birth year.\n    \n    Parameters:\n    dog_name (str): Name of the dog\n    birth_year (int): Year the dog was born\n    \n    Returns:\n    int: Age of the dog in dog's years\n    \n    Raises:\n    ValueError: If birth_year is not a valid integer or negative\n    \"\"\"\n    if not isinstance(birth_year, int) or birth_year < 0:\n        raise ValueError(\"Birth year must be a non-negative integer\")\n    \n    return birth_year",
+  "latency_s": 1.6896512508392334,
+  "ollama_load_duration_s": 0.000442681,
+  "ollama_total_duration_s": 1.68865437,
+  "prompt_tokens": 47,
+  "output_tokens": 137,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064343_ed2a6ef2",
+  "query_id": "gsm8k_a6c2a2325dfd588f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTomorrow, 42 adults and 15 babies will be attending a function at Mia’s restaurant. The restaurant has 5 times as many regular chairs as high chairs. If there are 8 high chairs, how many more chairs does she have to get?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:43.837514+00:00",
+  "request_end": "2026-10-30T06:43:46.914509+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.078755860013189,
+    "cpu_package_energy_j": 74.28,
+    "cpu_core_energy_j": 68.65,
+    "cpu_package_avg_power_w": 24.12662886484341,
+    "cpu_core_avg_power_w": 22.297968114855955,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 246.64707712206953,
+    "gpu_avg_power_w": 80.1125806451613,
+    "gpu_peak_power_w": 84.55,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.183e-06,
+    "preflight_health_model_residency_s": 0.005067742,
+    "measurement_setup_s": 0.000828503,
+    "switch_unload_s": 0.000913677,
+    "request_wall_s": 3.077001173,
+    "ollama_load_s": 0.000469854,
+    "ollama_total_s": 3.075782722,
+    "ollama_after_load_s": 3.075312868,
+    "http_minus_ollama_s": 0.0012184510000001758,
+    "measurement_finalize_s": 0.114906885,
+    "postflight_residency_s": 0.001231011,
+    "observed_decision_to_response_s": 3.084059433,
+    "minimal_hot_route_path_s": 3.0770053560000004,
+    "minimal_route_path_with_unload_s": 3.077919033
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total number of chairs required and compare it to the available high chairs.\n\n**Step 1: Calculate the total number of chairs.**\n*   **Adults:** There are 42 adults. Assuming each adult needs one chair (standard assumption unless specified otherwise), the number of regular chairs needed is $42$.\n*   **Babies:** There are 15 babies. Assuming each baby needs one chair, the number of high chairs needed is $15$.\n*   **Total Chairs Needed:** $42 + 15 = 57$ chairs.\n\n**Step 2: Calculate the total number of regular chairs.**\n*   The problem states there are \"5 times as many regular chairs as high chairs.\"\n*   We know there are 8 high chairs.\n*   Regular chairs needed = $8 \\times 5 = 40$ chairs.\n\n**Step 3: Calculate the difference.**\n*   Total chairs needed (57) - Available high chairs (8) = Remaining chairs needed.\n*   Calculation: $57 - 8 = 49$.\n\nThe restaurant needs to get 49 more chairs.\n\nFINAL ANSWER: 49",
+  "latency_s": 3.076950788497925,
+  "ollama_load_duration_s": 0.000469854,
+  "ollama_total_duration_s": 3.075782722,
+  "prompt_tokens": 89,
+  "output_tokens": 263,
+  "attempt": 1,
+  "error": null
+}

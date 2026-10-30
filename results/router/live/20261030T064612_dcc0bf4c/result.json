@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064612_dcc0bf4c",
+  "query_id": "mbpp_06de973bb45531d5",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the maximum product subarray of the given array.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:12.741152+00:00",
+  "request_end": "2026-10-30T06:46:14.809459+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.0701125639898237,
+    "cpu_package_energy_j": 34.72,
+    "cpu_core_energy_j": 30.91,
+    "cpu_package_avg_power_w": 16.772034817798765,
+    "cpu_core_avg_power_w": 14.931555190615203,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 158.29953623252658,
+    "gpu_avg_power_w": 76.46904761904761,
+    "gpu_peak_power_w": 81.75,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.168e-06,
+    "preflight_health_model_residency_s": 0.005193003,
+    "measurement_setup_s": 0.000893818,
+    "switch_unload_s": 0.000897281,
+    "request_wall_s": 2.068310651,
+    "ollama_load_s": 0.000518708,
+    "ollama_total_s": 2.067322371,
+    "ollama_after_load_s": 2.066803663,
+    "http_minus_ollama_s": 0.0009882800000000636,
+    "measurement_finalize_s": 0.115154993,
+    "postflight_residency_s": 0.001294175,
+    "observed_decision_to_response_s": 2.075540647,
+    "minimal_hot_route_path_s": 2.068314819,
+    "minimal_route_path_with_unload_s": 2.0692121
+  },
+  "model_was_loaded_before": true,
+  "response": "def max_product_subarray(nums):\n    \"\"\"\n    Find the maximum product of any contiguous subarray in nums.\n    \n    Parameters:\n        nums (list[int]): List of integers.\n        \n    Returns:\n        int: Maximum product of a contiguous subarray.\n    \"\"\"\n    if not nums:\n        return 0\n\n    max_so_far = nums[0]\n    max_current = nums[0]\n\n    for num in nums[1:]:\n        # Handle negative numbers to avoid overflow issues\n        if num < 0:\n            max_current = max(num, max_so_far * num)\n        else:\n            max_current = num * max_so_far\n        max_so_far = max(max_so_far, max_current)\n\n    return max_so_far",
+  "latency_s": 2.068267583847046,
+  "ollama_load_duration_s": 0.000518708,
+  "ollama_total_duration_s": 2.067322371,
+  "prompt_tokens": 48,
+  "output_tokens": 167,
+  "attempt": 1,
+  "error": null
+}

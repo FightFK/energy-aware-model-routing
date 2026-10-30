@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081804_3504c0c3",
+  "query_id": "squad_v2_8499e46acc167c48",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nWithin the genitourinary and gastrointestinal tracts, commensal flora serve as biological barriers by competing with pathogenic bacteria for food and space and, in some cases, by changing the conditions in their environment, such as pH or available iron. This reduces the probability that pathogens will reach sufficient numbers to cause illness. However, since most antibiotics non-specifically target bacteria and do not affect fungi, oral antibiotics can lead to an \"overgrowth\" of fungi and cause conditions such as a vaginal candidiasis (a yeast infection). There is good evidence that re-introduction of probiotic flora, such as pure cultures of the lactobacilli normally found in unpasteurized yogurt, helps restore a healthy balance of microbial populations in intestinal infections in children and encouraging preliminary data in studies on bacterial gastroenteritis, inflammatory bowel diseases, urinary tract infection and post-surgical infections.\n\nQuestion: What does not compete with commensal flora for food and space?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1144,
+      "prompt_word_count": 166,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:18:04.343770+00:00",
+  "request_end": "2026-10-27T08:18:05.879630+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.5375049489994126,
+    "cpu_package_energy_j": 101.12,
+    "cpu_core_energy_j": 97.94,
+    "cpu_package_avg_power_w": 65.7688939901023,
+    "cpu_core_avg_power_w": 63.700607964701526,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 79.22859096253286,
+    "gpu_avg_power_w": 51.530625,
+    "gpu_peak_power_w": 62.49,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000172509,
+    "preflight_health_model_residency_s": 0.005584794,
+    "measurement_setup_s": 0.000927203,
+    "switch_unload_s": 0.000704008,
+    "request_wall_s": 1.535864778,
+    "ollama_load_s": 0.000522363,
+    "ollama_total_s": 1.53496092,
+    "ollama_after_load_s": 1.534438557,
+    "http_minus_ollama_s": 0.0009038580000000351,
+    "measurement_finalize_s": 0.115422262,
+    "postflight_residency_s": 0.001201997,
+    "observed_decision_to_response_s": 1.543421644,
+    "minimal_hot_route_path_s": 1.536037287,
+    "minimal_route_path_with_unload_s": 1.5367412950000001
+  },
+  "model_was_loaded_before": true,
+  "response": "pathogenic bacteria",
+  "latency_s": 1.5358283519744873,
+  "ollama_load_duration_s": 0.000522363,
+  "ollama_total_duration_s": 1.53496092,
+  "prompt_tokens": 233,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

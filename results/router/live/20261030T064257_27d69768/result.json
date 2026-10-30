@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064257_27d69768",
+  "query_id": "squad_v2_c8d49b6c90fcd0bf",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nStadtholder William III of Orange, who later became King of England, emerged as the strongest opponent of king Louis XIV after the French attacked the Dutch Republic in 1672. William formed the League of Augsburg as a coalition to oppose Louis and the French state. Consequently, many Huguenots considered the wealthy and Calvinist Dutch Republic, which led the opposition to Louis XIV, as the most attractive country for exile after the revocation of the Edict of Nantes. They also found many French-speaking Calvinist churches there.\n\nQuestion: What coalition rose up to oppose Louis XIV's France?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:57.886623+00:00",
+  "request_end": "2026-10-30T06:42:58.058619+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.17337162600597367,
+    "cpu_package_energy_j": 9.79,
+    "cpu_core_energy_j": 9.39,
+    "cpu_package_avg_power_w": 56.468294296684256,
+    "cpu_core_avg_power_w": 54.161111690078165,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 11.412187281843217,
+    "gpu_avg_power_w": 65.825,
+    "gpu_peak_power_w": 66.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.214e-06,
+    "preflight_health_model_residency_s": 0.003884318,
+    "measurement_setup_s": 0.000649859,
+    "switch_unload_s": 0.000714568,
+    "request_wall_s": 0.171999541,
+    "ollama_load_s": 0.000387428,
+    "ollama_total_s": 0.171202371,
+    "ollama_after_load_s": 0.170814943,
+    "http_minus_ollama_s": 0.0007971700000000137,
+    "measurement_finalize_s": 0.065166653,
+    "postflight_residency_s": 0.001098729,
+    "observed_decision_to_response_s": 0.177425928,
+    "minimal_hot_route_path_s": 0.172003755,
+    "minimal_route_path_with_unload_s": 0.172718323
+  },
+  "model_was_loaded_before": true,
+  "response": "League of Augsburg",
+  "latency_s": 0.17197155952453613,
+  "ollama_load_duration_s": 0.000387428,
+  "ollama_total_duration_s": 0.171202371,
+  "prompt_tokens": 161,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

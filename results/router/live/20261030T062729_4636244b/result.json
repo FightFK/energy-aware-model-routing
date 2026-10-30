@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062729_4636244b",
+  "query_id": "mbpp_4621c1d55fa4e86c",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the hamming distance between given two integers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:29.115565+00:00",
+  "request_end": "2026-10-30T06:27:30.968917+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.8549130379979033,
+    "cpu_package_energy_j": 30.86,
+    "cpu_core_energy_j": 27.4,
+    "cpu_package_avg_power_w": 16.63689853261729,
+    "cpu_core_avg_power_w": 14.771581976465125,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 138.92029503578297,
+    "gpu_avg_power_w": 74.89315789473685,
+    "gpu_peak_power_w": 80.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.84e-06,
+    "preflight_health_model_residency_s": 0.004966752,
+    "measurement_setup_s": 0.000595841,
+    "switch_unload_s": 0.000938357,
+    "request_wall_s": 1.853368242,
+    "ollama_load_s": 0.000463253,
+    "ollama_total_s": 1.851971159,
+    "ollama_after_load_s": 1.8515079060000001,
+    "http_minus_ollama_s": 0.0013970829999998546,
+    "measurement_finalize_s": 0.115494015,
+    "postflight_residency_s": 0.001160206,
+    "observed_decision_to_response_s": 1.860049676,
+    "minimal_hot_route_path_s": 1.853372082,
+    "minimal_route_path_with_unload_s": 1.854310439
+  },
+  "model_was_loaded_before": true,
+  "response": "def hamming_distance(a, b):\n    \"\"\"\n    Calculate the Hamming distance between two non-negative integers.\n    \n    The Hamming distance is the number of positions at which the corresponding bits are different.\n    \n    Parameters:\n        a (int): First integer\n        b (int): Second integer\n    \n    Returns:\n        int: Number of differing bits between a and b\n    \n    Raises:\n        ValueError: If either input is not an integer\n    \"\"\"\n    if not isinstance(a, int) or not isinstance(b, int):\n        raise ValueError(\"Both inputs must be integers\")\n    \n    return sum(x != y for x, y in zip(str(a), str(b)))",
+  "latency_s": 1.853294849395752,
+  "ollama_load_duration_s": 0.000463253,
+  "ollama_total_duration_s": 1.851971159,
+  "prompt_tokens": 48,
+  "output_tokens": 147,
+  "attempt": 1,
+  "error": null
+}

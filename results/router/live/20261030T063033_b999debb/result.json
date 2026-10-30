@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063033_b999debb",
+  "query_id": "gsm8k_aaee0ce51abf0849",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nLeila buys 3 cucumbers from the market. Cucumbers are $2 each. Jack buys 5 tomatoes from the grocery store.  Tomatoes are $1 each. Chase buys 1 head of lettuce from the farmer’s market.  Lettuce cost $3 each. Together, how much did the three of them spend to make a salad for the potluck?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:33.558341+00:00",
+  "request_end": "2026-10-30T06:30:36.596467+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.0395874259993434,
+    "cpu_package_energy_j": 50.81,
+    "cpu_core_energy_j": 45.44,
+    "cpu_package_avg_power_w": 16.716084415073173,
+    "cpu_core_avg_power_w": 14.949397280474805,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 236.27523618939833,
+    "gpu_avg_power_w": 77.73266666666667,
+    "gpu_peak_power_w": 83.09,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.491e-06,
+    "preflight_health_model_residency_s": 0.004747133,
+    "measurement_setup_s": 0.000665464,
+    "switch_unload_s": 0.000761469,
+    "request_wall_s": 3.038149114,
+    "ollama_load_s": 0.000475596,
+    "ollama_total_s": 3.036444418,
+    "ollama_after_load_s": 3.035968822,
+    "http_minus_ollama_s": 0.0017046960000000055,
+    "measurement_finalize_s": 0.035842662,
+    "postflight_residency_s": 0.003458678,
+    "observed_decision_to_response_s": 3.044492744,
+    "minimal_hot_route_path_s": 3.038152605,
+    "minimal_route_path_with_unload_s": 3.038914074
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount spent by Leila, Jack, and Chase, we need to calculate the cost for each person individually and then sum them up.\n\n**1. Calculate Leila's spending:**\n*   **Items:** 3 cucumbers\n*   **Price per item:** $2\n*   **Calculation:** $3 \\times \\$2 = \\$6$\n\n**2. Calculate Jack's spending:**\n*   **Items:** 5 tomatoes\n*   **Price per item:** $1\n*   **Calculation:** $5 \\times \\$1 = \\$5$\n\n**3. Calculate Chase's spending:**\n*   **Items:** 1 head of lettuce\n*   **Price per item:** $3\n*   **Calculation:** $1 \\times \\$3 = \\$3$\n\n**4. Calculate the total cost:**\n*   Total Cost = Leila's Spending + Jack's Spending + Chase's Spending\n*   Total Cost = $\\$6 + \\$5 + \\$3$\n*   Total Cost = $\\$14$\n\nThe three of them spent a total of $14.\n\nFINAL ANSWER: 14",
+  "latency_s": 3.038057565689087,
+  "ollama_load_duration_s": 0.000475596,
+  "ollama_total_duration_s": 3.036444418,
+  "prompt_tokens": 115,
+  "output_tokens": 250,
+  "attempt": 1,
+  "error": null
+}

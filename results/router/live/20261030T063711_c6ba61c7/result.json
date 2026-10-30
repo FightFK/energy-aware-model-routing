@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063711_c6ba61c7",
+  "query_id": "mbpp_5ec1a0c99d428601",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the sum of absolute differences in all pairs of the given array.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:11.708651+00:00",
+  "request_end": "2026-10-30T06:37:13.419229+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.7117024849867448,
+    "cpu_package_energy_j": 25.3,
+    "cpu_core_energy_j": 22.2,
+    "cpu_package_avg_power_w": 14.780605988426734,
+    "cpu_core_avg_power_w": 12.969543594587883,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 129.12781481595593,
+    "gpu_avg_power_w": 75.43823529411765,
+    "gpu_peak_power_w": 81.48,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.1e-06,
+    "preflight_health_model_residency_s": 0.003999603,
+    "measurement_setup_s": 0.000521743,
+    "switch_unload_s": 0.000583065,
+    "request_wall_s": 1.710588108,
+    "ollama_load_s": 0.000406334,
+    "ollama_total_s": 1.709569467,
+    "ollama_after_load_s": 1.709163133,
+    "http_minus_ollama_s": 0.0010186410000001533,
+    "measurement_finalize_s": 0.065403131,
+    "postflight_residency_s": 0.001215163,
+    "observed_decision_to_response_s": 1.715883123,
+    "minimal_hot_route_path_s": 1.710592208,
+    "minimal_route_path_with_unload_s": 1.711175273
+  },
+  "model_was_loaded_before": true,
+  "response": "def sum_of_absolute_differences(arr):\n    \"\"\"\n    Calculate the sum of absolute differences between every pair of elements in the array.\n    \n    Args:\n        arr (list[int]): A list of integers.\n        \n    Returns:\n        int: The total sum of absolute differences.\n    \"\"\"\n    n = len(arr)\n    if n < 2:\n        return 0\n    \n    total_sum = 0\n    for i in range(n):\n        for j in range(i + 1, n):\n            diff = abs(arr[i] - arr[j])\n            total_sum += diff\n    \n    return total_sum",
+  "latency_s": 1.710536241531372,
+  "ollama_load_duration_s": 0.000406334,
+  "ollama_total_duration_s": 1.709569467,
+  "prompt_tokens": 52,
+  "output_tokens": 136,
+  "attempt": 1,
+  "error": null
+}

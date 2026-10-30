@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063933_8e5a3ab0",
+  "query_id": "gsm8k_734d0759cdb4e0d0",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe marching band is ordering new uniforms. Each uniform comes with a hat that costs $25, a jacket that costs three times as much as the hat, and pants that cost the average of the costs of the hat and jacket. How much does each uniform cost total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:33.012841+00:00",
+  "request_end": "2026-10-30T06:39:39.261241+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.250249906006502,
+    "cpu_package_energy_j": 87.75,
+    "cpu_core_energy_j": 76.72,
+    "cpu_package_avg_power_w": 14.039438633593209,
+    "cpu_core_avg_power_w": 12.274709196231008,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 500.8829302094785,
+    "gpu_avg_power_w": 80.13806451612903,
+    "gpu_peak_power_w": 83.05,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.13e-06,
+    "preflight_health_model_residency_s": 0.005534282,
+    "measurement_setup_s": 0.000820265,
+    "switch_unload_s": 0.001017207,
+    "request_wall_s": 6.24840078,
+    "ollama_load_s": 0.000468096,
+    "ollama_total_s": 6.247239504,
+    "ollama_after_load_s": 6.246771408000001,
+    "http_minus_ollama_s": 0.0011612759999994893,
+    "measurement_finalize_s": 0.035834341,
+    "postflight_residency_s": 0.003634537,
+    "observed_decision_to_response_s": 6.256025347,
+    "minimal_hot_route_path_s": 6.24840491,
+    "minimal_route_path_with_unload_s": 6.249422117
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total cost of each uniform, we need to determine the cost of the hat, the jacket, and the pants separately based on the given relationships, then sum them up.\n\n**1. Determine the cost of the hat:**\nThe problem states that the hat costs **$25**.\n$$ \\text{Cost of Hat} = \\$25 $$\n\n**2. Determine the cost of the jacket:**\nThe problem states that the jacket costs three times as much as the hat.\n$$ \\text{Cost of Jacket} = 3 \\times (\\text{Cost of Hat}) $$\n$$ \\text{Cost of Jacket} = 3 \\times 25 = \\$75 $$\n\n**3. Determine the cost of the pants:**\nThe problem states that pants cost the average of the costs of the hat and jacket.\nFirst, we find the sum of the hat and jacket costs:\n$$ \\text{Sum} = \\text{Cost of Hat} + \\text{Cost of Jacket} $$\n$$ \\text{Sum} = 25 + 75 = 100 $$\n\nNext, we divide this sum by 2 to find the average cost for pants:\n$$ \\text{Average Cost} = \\frac{\\text{Sum}}{2} $$\n$$ \\text{Average Cost} = \\frac{100}{2} = \\$50 $$\n\n**4. Calculate the total cost of each uniform:**\nThe problem asks for the total cost of **each** uniform, which implies adding the costs of all three components (Hat + Jacket + Pants).\n$$ \\text{Total Cost} = \\text{Cost of Hat} + \\text{Cost of Jacket} + \\text{Average Cost of Pants} $$\n$$ \\text{Total Cost} = 25 + 75 + 50 $$\n\nLet's do the addition:\n$$ 25 + 75 = 100 $$\n$$ 100 + 50 = 150 $$\n\nAlternatively, we can calculate the total cost of one uniform as $25 + \\$75 + \\$50 = \\$150$. Since there are three uniforms in the order, the total for the entire batch is $3 \\times 150 = 450$. However, the question asks \"How much does each uniform cost total?\", which refers to the single unit price.",
+  "latency_s": 6.248361825942993,
+  "ollama_load_duration_s": 0.000468096,
+  "ollama_total_duration_s": 6.247239504,
+  "prompt_tokens": 91,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

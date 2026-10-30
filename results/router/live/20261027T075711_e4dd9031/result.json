@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T075711_e4dd9031",
+  "query_id": "gsm8k_8b940be7fb78aaa6",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMarilyn's first record sold 10 times as many copies as Harald's. If they sold 88,000 copies combined, how many copies did Harald sell?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 239,
+      "prompt_word_count": 43,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.029288702928870293,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 26,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T07:57:11.438516+00:00",
+  "request_end": "2026-10-27T07:57:21.144173+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 9.772274255000411,
+    "cpu_package_energy_j": 224.89,
+    "cpu_core_energy_j": 207.72,
+    "cpu_package_avg_power_w": 23.013066777666946,
+    "cpu_core_avg_power_w": 21.256055098301296,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 568.6294973303455,
+    "gpu_avg_power_w": 58.1880412371134,
+    "gpu_peak_power_w": 86.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000172312,
+    "preflight_health_model_residency_s": 0.004051093,
+    "measurement_setup_s": 0.000845525,
+    "switch_unload_s": 0.065727701,
+    "request_wall_s": 9.705684352,
+    "ollama_load_s": 3.511895275,
+    "ollama_total_s": 9.703462998,
+    "ollama_after_load_s": 6.191567722999999,
+    "http_minus_ollama_s": 0.002221354000001341,
+    "measurement_finalize_s": 0.115726509,
+    "postflight_residency_s": 0.001208943,
+    "observed_decision_to_response_s": 9.776640491,
+    "minimal_hot_route_path_s": 9.705856664,
+    "minimal_route_path_with_unload_s": 9.771584365
+  },
+  "model_was_loaded_before": false,
+  "response": "Let $H$ be the number of copies Harald sold and $M$ be the number of copies Marilyn sold.\n\nFrom the problem, we have two equations:\n1.  Marilyn's sales are 10 times Harald's: $M = 10H$\n2.  The total sales combined is 88,000: $M + H = 88,000$\n\nSubstitute the first equation into the second equation:\n$$10H + H = 88,000$$\n$$11H = 88,000$$\n\nNow, solve for $H$:\n$$H = \\frac{88,000}{11}$$\n$$H = 8,000$$\n\nSo, Harald sold 8,000 copies.\n\nFINAL ANSWER: 8000",
+  "latency_s": 9.705560445785522,
+  "ollama_load_duration_s": 3.511895275,
+  "ollama_total_duration_s": 9.703462998,
+  "prompt_tokens": 74,
+  "output_tokens": 188,
+  "attempt": 1,
+  "error": null
+}

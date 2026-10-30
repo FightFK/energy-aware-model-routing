@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062334_ee08abb7",
+  "query_id": "mbpp_2397346b45823e07",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count the number of integral co-ordinates that lie inside a square.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:34.086124+00:00",
+  "request_end": "2026-10-30T06:23:37.936869+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.8522078820096795,
+    "cpu_package_energy_j": 55.42,
+    "cpu_core_energy_j": 48.61,
+    "cpu_package_avg_power_w": 14.386554853080161,
+    "cpu_core_avg_power_w": 12.618737484811017,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 307.2875815311632,
+    "gpu_avg_power_w": 79.76921052631579,
+    "gpu_peak_power_w": 83.4,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.976e-06,
+    "preflight_health_model_residency_s": 0.004781481,
+    "measurement_setup_s": 0.00059509,
+    "switch_unload_s": 0.000828546,
+    "request_wall_s": 3.850768754,
+    "ollama_load_s": 0.00044848,
+    "ollama_total_s": 3.848768077,
+    "ollama_after_load_s": 3.8483195969999997,
+    "http_minus_ollama_s": 0.002000677000000284,
+    "measurement_finalize_s": 0.020082923,
+    "postflight_residency_s": 0.003261197,
+    "observed_decision_to_response_s": 3.857157327,
+    "minimal_hot_route_path_s": 3.85077273,
+    "minimal_route_path_with_unload_s": 3.8516012760000002
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef count_integers_in_square(x_min, y_min, x_max, y_max):\n    \"\"\"\n    Count the number of integer coordinates (x, y) such that:\n      x_min <= x <= x_max\n      y_min <= y <= y_max\n    \n    Returns the count.\n    \n    Parameters:\n        x_min (int): Minimum x-coordinate\n        y_min (int): Minimum y-coordinate\n        x_max (int): Maximum x-coordinate\n        y_max (int): Maximum y-coordinate\n    \n    Returns:\n        int: Number of integer points inside the square\n    \"\"\"\n    count = 0\n    for x in range(x_min, x_max + 1):\n        for y in range(y_min, y_max + 1):\n            if x >= 0 and x <= 999999999:\n                count += 1\n    return count\n\n\n# Example usage:\nif __name__ == \"__main__\":\n    # Test cases\n    print(count_integers_in_square(0, 0, 10, 10))  # Should be 100 (0 to 9 inclusive)\n    print(count_integers_in_square(-5, -5, 5, 5))   # Should be 11 (0 to 5 inclusive)\n    print(count_integers_in_square(10, 10, 20, 20)) # Should be 100\n```",
+  "latency_s": 3.8506643772125244,
+  "ollama_load_duration_s": 0.00044848,
+  "ollama_total_duration_s": 3.848768077,
+  "prompt_tokens": 52,
+  "output_tokens": 319,
+  "attempt": 1,
+  "error": null
+}

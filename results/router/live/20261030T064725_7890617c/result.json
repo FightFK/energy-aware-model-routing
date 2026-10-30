@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064725_7890617c",
+  "query_id": "gsm8k_5ec1a0c99d428601",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nKim has started his own housekeeping business and is calculating how much profit he will make from his clients. He already has 3 clients, but is talking to another 5 potential clients and feels confident enough to include them in his calculations. Each client’s home will need 2 bottles of bleach and a pack of cloths to clean. Bottles of bleach will cost $2 each and packs of cloths will cost $5 each. These are his only expenses. He calculates that his total income each week will be $92. Profit is the difference between total income and total expenses, so how much profit, in dollars, will Lucas make each week?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:47:25.346080+00:00",
+  "request_end": "2026-10-30T06:47:29.787723+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.44338340399554,
+    "cpu_package_energy_j": 62.35,
+    "cpu_core_energy_j": 54.42,
+    "cpu_package_avg_power_w": 14.03209994076455,
+    "cpu_core_avg_power_w": 12.247423877729059,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 352.6920765643447,
+    "gpu_avg_power_w": 79.37466666666667,
+    "gpu_peak_power_w": 82.79,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.367e-06,
+    "preflight_health_model_residency_s": 0.005787961,
+    "measurement_setup_s": 0.00070916,
+    "switch_unload_s": 0.001014613,
+    "request_wall_s": 4.441647057,
+    "ollama_load_s": 0.000486848,
+    "ollama_total_s": 4.44046902,
+    "ollama_after_load_s": 4.439982172,
+    "http_minus_ollama_s": 0.0011780369999998541,
+    "measurement_finalize_s": 0.118546095,
+    "postflight_residency_s": 0.004020756,
+    "observed_decision_to_response_s": 4.449428427,
+    "minimal_hot_route_path_s": 4.441651424,
+    "minimal_route_path_with_unload_s": 4.4426660369999995
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the profit, we need to calculate the total expenses first and then subtract the total income from that amount.\n\n**Step 1: Calculate the total number of clients.**\nKim has 3 existing clients and is talking to 5 potential clients.\n$$ \\text{Total Clients} = 3 + 5 = 8 $$\n\n**Step 2: Calculate the total expenses for each client.**\nEach client requires:\n*   2 bottles of bleach\n*   1 pack of cloths\n\nSince there are 8 clients, we multiply the number of clients by the cost per item.\n*   **Bottles of bleach:** $8 \\text{ clients} \\times 2 \\text{ bottles/client} = 16 \\text{ bottles}$\n*   **Packs of cloths:** $8 \\text{ clients} \\times 1 \\text{ pack/client} = 8 \\text{ packs}$\n\n**Step 3: Calculate the total expenses.**\n*   Cost for bleach: $16 \\text{ bottles} \\times \\$2/\\text{bottle} = \\$32$\n*   Cost for cloths: $8 \\text{ packs} \\times \\$5/\\text{pack} = \\$40$\n\n$$ \\text{Total Expenses} = \\$32 + \\$40 = \\$72 $$\n\n**Step 4: Calculate the profit.**\nProfit is Total Income minus Total Expenses.\n*   Total Income = $\\$92$\n*   Total Expenses = $\\$72$\n\n$$ \\text{Profit} = \\$92 - \\$72 = \\$20 $$\n\nFINAL ANSWER: 20",
+  "latency_s": 4.441599130630493,
+  "ollama_load_duration_s": 0.000486848,
+  "ollama_total_duration_s": 4.44046902,
+  "prompt_tokens": 169,
+  "output_tokens": 358,
+  "attempt": 1,
+  "error": null
+}

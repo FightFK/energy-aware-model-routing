@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T083929_463c06d9",
+  "query_id": "gsm8k_9a20ae78840d1a44",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJohn decides to get a loan by mortgaging his home.  His house is worth $250,000.  He gets a loan worth 40% of that.  He uses 60% of that to pay off his debts.  How much money did he have leftover after paying debt?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 319,
+      "prompt_word_count": 61,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.03134796238244514,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 44,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:39:29.461973+00:00",
+  "request_end": "2026-10-27T08:40:10.579539+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 41.23581509900032,
+    "cpu_package_energy_j": 2935.38,
+    "cpu_core_energy_j": 2842.73,
+    "cpu_package_avg_power_w": 71.18520618429979,
+    "cpu_core_avg_power_w": 68.93837294534082,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1585.6749935558437,
+    "gpu_avg_power_w": 38.45382926829268,
+    "gpu_peak_power_w": 72.96,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000180476,
+    "preflight_health_model_residency_s": 0.004325394,
+    "measurement_setup_s": 0.000890339,
+    "switch_unload_s": 0.117343972,
+    "request_wall_s": 41.117569441,
+    "ollama_load_s": 5.606331351,
+    "ollama_total_s": 41.116587796,
+    "ollama_after_load_s": 35.510256444999996,
+    "http_minus_ollama_s": 0.000981645000003084,
+    "measurement_finalize_s": 0.115297113,
+    "postflight_residency_s": 0.001196897,
+    "observed_decision_to_response_s": 41.240472865,
+    "minimal_hot_route_path_s": 41.117749917,
+    "minimal_route_path_with_unload_s": 41.235093889
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the amount of money John had leftover, we can break the problem down into steps:\n\n1.  **Calculate the loan amount:**\n    The house is worth $\\$250,000$. John gets a loan for $40\\%$ of this value.\n    $$ \\text{Loan Amount} = 250,000 \\times 0.40 = \\$100,000 $$\n\n2.  **Calculate the amount used to pay off debts:**\n    He uses $60\\%$ of the loan amount to pay off his debts.\n    $$ \\text{Debt Payment} = 100,000 \\times 0.60 = \\$60,000 $$\n\n3.  **Calculate the leftover money:**\n    The leftover amount is the total loan amount minus the amount used for debt payments.\n    $$ \\text{Leftover} = 100,000 - 60,000 = \\$40,000 $$\n\nAlternatively, since he uses $60\\%$ of the loan, he keeps $40\\%$ of the loan ($100\\% - 60\\% = 40\\%$).\n$$ \\text{Leftover} = 100,000 \\times 0.40 = \\$40,000 $$\n\nFINAL ANSWER: 40000",
+  "latency_s": 41.117531538009644,
+  "ollama_load_duration_s": 5.606331351,
+  "ollama_total_duration_s": 41.116587796,
+  "prompt_tokens": 103,
+  "output_tokens": 319,
+  "attempt": 1,
+  "error": null
+}

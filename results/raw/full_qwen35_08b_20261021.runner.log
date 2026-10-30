@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "/home/chinnapong/fight/experiment/scripts/run_batch_experiment.py", line 30, in stop_and_summarize
+    try: stdout,stderr=proc.communicate(timeout=5)
+                       ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/chinnapong/miniconda3/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chinnapong/miniconda3/lib/python3.13/subprocess.py", line 2129, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chinnapong/miniconda3/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['sudo', '-n', 'ecofloc', '--cpu', '-p', '16194', '-i', '100', '-t', '90', '-d', '-f', 'results/energy/full_qwen35_08b_20261021/rep_02/batch_003/cpu/']' timed out after 5 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/chinnapong/fight/experiment/scripts/run_batch_experiment.py", line 78, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "/home/chinnapong/fight/experiment/scripts/run_batch_experiment.py", line 76, in main
+    summary=stop_and_summarize(monitors,root); write_json(root/'batch_summary.json',{'batch_start':batch_start,'batch_end':stamp(),'pre_monitor_error':pre_error,'components':summary,'warning':'Do not allocate or divide batch energy into per-query values.'})
+  File "/home/chinnapong/fight/experiment/scripts/run_batch_experiment.py", line 35, in stop_and_summarize
+    stdout,stderr=proc.communicate(timeout=45)
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/chinnapong/miniconda3/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chinnapong/miniconda3/lib/python3.13/subprocess.py", line 2128, in _communicate
+    ready = selector.select(timeout)
+  File "/home/chinnapong/miniconda3/lib/python3.13/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083019_9d7d29ae",
+  "query_id": "mbpp_3c15285c04fff400",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to calculate the number of digits and letters in a string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 181,
+      "prompt_word_count": 30,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:30:19.231287+00:00",
+  "request_end": "2026-10-27T08:30:26.103234+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 7.059735101000115,
+    "cpu_package_energy_j": 205.45,
+    "cpu_core_energy_j": 192.48,
+    "cpu_package_avg_power_w": 29.101658498616327,
+    "cpu_core_avg_power_w": 27.264479084028576,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 310.0236627853542,
+    "gpu_avg_power_w": 43.91434782608696,
+    "gpu_peak_power_w": 84.87,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000123342,
+    "preflight_health_model_residency_s": 0.005399644,
+    "measurement_setup_s": 0.001227505,
+    "switch_unload_s": 0.186520948,
+    "request_wall_s": 6.871970574,
+    "ollama_load_s": 3.539435449,
+    "ollama_total_s": 6.869998742,
+    "ollama_after_load_s": 3.330563293,
+    "http_minus_ollama_s": 0.001971831999999729,
+    "measurement_finalize_s": 0.020068196,
+    "postflight_residency_s": 0.004099291,
+    "observed_decision_to_response_s": 7.065478746,
+    "minimal_hot_route_path_s": 6.872093916,
+    "minimal_route_path_with_unload_s": 7.058614864
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef count_chars(s):\n    if not isinstance(s, str):\n        raise TypeError(\"Input must be a string\")\n    \n    digit_count = sum(1 for c in s if c.isdigit())\n    letter_count = sum(1 for c in s if c.isalpha())\n    \n    return digit_count, letter_count\n```",
+  "latency_s": 6.871866703033447,
+  "ollama_load_duration_s": 3.539435449,
+  "ollama_total_duration_s": 6.869998742,
+  "prompt_tokens": 48,
+  "output_tokens": 74,
+  "attempt": 1,
+  "error": null
+}

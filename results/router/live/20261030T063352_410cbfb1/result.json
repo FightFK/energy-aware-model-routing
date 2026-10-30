@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063352_410cbfb1",
+  "query_id": "squad_v2_45cca48320d970d1",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nCurrent faculty include the anthropologist Marshall Sahlins, historian Dipesh Chakrabarty, paleontologists Neil Shubin and Paul Sereno, evolutionary biologist Jerry Coyne, Nobel prize winning physicist Yoichiro Nambu, Nobel prize winning physicist James Cronin, Nobel Prize winning economists Eugene Fama, James Heckman, Lars Peter Hansen, Roger Myerson and Robert Lucas, Jr., Freakonomics author and noted economist Steven Levitt, current governor of India's central bank Raghuram Rajan, the 74th United States Secretary of the Treasury and former Goldman Sachs Chairman and CEO Hank Paulson, former Chairman of President Barack Obama's Council of Economic Advisors Austan Goolsbee, Shakespeare scholar David Bevington, and renowned political scientists John Mearsheimer and Robert Pape.\n\nQuestion: What well known political scientists are currently on the university's faculty?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:52.321812+00:00",
+  "request_end": "2026-10-30T06:33:52.580520+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.26049503599642776,
+    "cpu_package_energy_j": 5.99,
+    "cpu_core_energy_j": 5.39,
+    "cpu_package_avg_power_w": 22.99468002178031,
+    "cpu_core_avg_power_w": 20.691373174857407,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 20.44538705857296,
+    "gpu_avg_power_w": 78.48666666666666,
+    "gpu_peak_power_w": 78.58,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.086e-06,
+    "preflight_health_model_residency_s": 0.004398311,
+    "measurement_setup_s": 0.000832762,
+    "switch_unload_s": 0.000927157,
+    "request_wall_s": 0.258721291,
+    "ollama_load_s": 0.000487909,
+    "ollama_total_s": 0.257200894,
+    "ollama_after_load_s": 0.256712985,
+    "http_minus_ollama_s": 0.0015203970000000067,
+    "measurement_finalize_s": 0.115771963,
+    "postflight_residency_s": 0.001302031,
+    "observed_decision_to_response_s": 0.265129889,
+    "minimal_hot_route_path_s": 0.25872537700000003,
+    "minimal_route_path_with_unload_s": 0.25965253400000005
+  },
+  "model_was_loaded_before": true,
+  "response": "John Mearsheimer and Robert Pape",
+  "latency_s": 0.2586503028869629,
+  "ollama_load_duration_s": 0.000487909,
+  "ollama_total_duration_s": 0.257200894,
+  "prompt_tokens": 218,
+  "output_tokens": 9,
+  "attempt": 1,
+  "error": null
+}

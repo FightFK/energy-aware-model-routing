@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062437_bc66545f",
+  "query_id": "squad_v2_20dc0781034025a4",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn general, there are three sectors of construction: buildings, infrastructure and industrial. Building construction is usually further divided into residential and non-residential (commercial/institutional). Infrastructure is often called heavy/highway, heavy civil or heavy engineering. It includes large public works, dams, bridges, highways, water/wastewater and utility distribution. Industrial includes refineries, process chemical, power generation, mills and manufacturing plants. There are other ways to break the industry into sectors or markets.\n\nQuestion: Building construction is usually further divided into what categories?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:37.177190+00:00",
+  "request_end": "2026-10-30T06:24:37.470758+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2949298150197137,
+    "cpu_package_energy_j": 5.56,
+    "cpu_core_energy_j": 4.98,
+    "cpu_package_avg_power_w": 18.851942790620736,
+    "cpu_core_avg_power_w": 16.885373218937282,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 20.278390981372116,
+    "gpu_avg_power_w": 68.75666666666666,
+    "gpu_peak_power_w": 69.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.43e-06,
+    "preflight_health_model_residency_s": 0.004171981,
+    "measurement_setup_s": 0.000624321,
+    "switch_unload_s": 0.000714452,
+    "request_wall_s": 0.293581246,
+    "ollama_load_s": 0.000525876,
+    "ollama_total_s": 0.29223648,
+    "ollama_after_load_s": 0.29171060400000004,
+    "http_minus_ollama_s": 0.0013447659999999972,
+    "measurement_finalize_s": 0.065544309,
+    "postflight_residency_s": 0.001186481,
+    "observed_decision_to_response_s": 0.299271362,
+    "minimal_hot_route_path_s": 0.293585676,
+    "minimal_route_path_with_unload_s": 0.294300128
+  },
+  "model_was_loaded_before": true,
+  "response": "Residential and non-residential (commercial/institutional).",
+  "latency_s": 0.2935214042663574,
+  "ollama_load_duration_s": 0.000525876,
+  "ollama_total_duration_s": 0.29223648,
+  "prompt_tokens": 149,
+  "output_tokens": 13,
+  "attempt": 1,
+  "error": null
+}

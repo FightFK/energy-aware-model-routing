@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064920_807c2a76",
+  "query_id": "mbpp_138d9e809e386a7b",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the maximum sum in the given right triangle of numbers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:20.097590+00:00",
+  "request_end": "2026-10-30T06:49:23.864544+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.768585723009892,
+    "cpu_package_energy_j": 53.36,
+    "cpu_core_energy_j": 46.59,
+    "cpu_package_avg_power_w": 14.159157817267976,
+    "cpu_core_avg_power_w": 12.362727936778768,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 300.46537276323863,
+    "gpu_avg_power_w": 79.72894736842105,
+    "gpu_peak_power_w": 82.54,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.654e-06,
+    "preflight_health_model_residency_s": 0.004464936,
+    "measurement_setup_s": 0.000800603,
+    "switch_unload_s": 0.0008192,
+    "request_wall_s": 3.766957277,
+    "ollama_load_s": 0.000417795,
+    "ollama_total_s": 3.766096483,
+    "ollama_after_load_s": 3.765678688,
+    "http_minus_ollama_s": 0.0008607939999998315,
+    "measurement_finalize_s": 0.118340097,
+    "postflight_residency_s": 0.003538987,
+    "observed_decision_to_response_s": 3.77327747,
+    "minimal_hot_route_path_s": 3.766960931,
+    "minimal_route_path_with_unload_s": 3.767780131
+  },
+  "model_was_loaded_before": true,
+  "response": "def max_right_triangle_sum(n):\n    \"\"\"\n    Find the maximum sum of numbers in a right-angled triangle with side length n.\n    \n    The triangle is defined by indices (0, 0), (1, 0), ..., (n-1, 0) and (0, i), (1, i), ..., (n-1, i).\n    For each row i, the numbers are:\n        Row 0: [a0]\n        Row 1: [a0, a1]\n        ...\n        Row n-1: [a0, a1, ..., an-1]\n    \n    The maximum sum is found by iterating through all rows and computing the sum of elements in that row.\n    \n    Parameters:\n        n (int): The side length of the right triangle.\n    \n    Returns:\n        int: The maximum sum of numbers in the triangle.\n    \"\"\"\n    max_sum = 0\n    for i in range(n):\n        current_row_sum = 0\n        for j in range(i + 1):\n            current_row_sum += a[i][j]\n        if current_row_sum > max_sum:\n            max_sum = current_row_sum\n    \n    return max_sum\n\n# Example usage:\n# triangle = [1, 2, 3, 4, 5]\n# print(max_right_triangle_sum(5))  # Output: 15",
+  "latency_s": 3.766923427581787,
+  "ollama_load_duration_s": 0.000417795,
+  "ollama_total_duration_s": 3.766096483,
+  "prompt_tokens": 49,
+  "output_tokens": 307,
+  "attempt": 1,
+  "error": null
+}

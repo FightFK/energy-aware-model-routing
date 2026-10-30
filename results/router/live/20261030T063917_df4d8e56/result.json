@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063917_df4d8e56",
+  "query_id": "squad_v2_bff8847eb3146e21",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFrench irregular forces (Canadian scouts and Indians) harassed Fort William Henry throughout the first half of 1757. In January they ambushed British rangers near Ticonderoga. In February they launched a daring raid against the position across the frozen Lake George, destroying storehouses and buildings outside the main fortification. In early August, Montcalm and 7,000 troops besieged the fort, which capitulated with an agreement to withdraw under parole. When the withdrawal began, some of Montcalm's Indian allies, angered at the lost opportunity for loot, attacked the British column, killing and capturing several hundred men, women, children, and slaves. The aftermath of the siege may have contributed to the transmission of smallpox into remote Indian populations; as some Indians were reported to have traveled from beyond the Mississippi to participate in the campaign and returned afterward having been exposed to European carriers.\n\nQuestion: On what lake did troops defend fort william henry in winter?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:17.375805+00:00",
+  "request_end": "2026-10-30T06:39:17.548774+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.17438366601709276,
+    "cpu_package_energy_j": 7.12,
+    "cpu_core_energy_j": 6.68,
+    "cpu_package_avg_power_w": 40.829512090324506,
+    "cpu_core_avg_power_w": 38.306339994855016,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 11.89035026737547,
+    "gpu_avg_power_w": 68.185,
+    "gpu_peak_power_w": 68.54,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.795e-06,
+    "preflight_health_model_residency_s": 0.003989281,
+    "measurement_setup_s": 0.000647526,
+    "switch_unload_s": 0.000756005,
+    "request_wall_s": 0.172968582,
+    "ollama_load_s": 0.000501276,
+    "ollama_total_s": 0.171980594,
+    "ollama_after_load_s": 0.171479318,
+    "http_minus_ollama_s": 0.000987988000000023,
+    "measurement_finalize_s": 0.118356837,
+    "postflight_residency_s": 0.003289204,
+    "observed_decision_to_response_s": 0.178541542,
+    "minimal_hot_route_path_s": 0.172972377,
+    "minimal_route_path_with_unload_s": 0.17372838200000001
+  },
+  "model_was_loaded_before": true,
+  "response": "Lake George",
+  "latency_s": 0.1729412078857422,
+  "ollama_load_duration_s": 0.000501276,
+  "ollama_total_duration_s": 0.171980594,
+  "prompt_tokens": 240,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

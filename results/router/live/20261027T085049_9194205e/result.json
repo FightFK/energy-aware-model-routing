@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085049_9194205e",
+  "query_id": "squad_v2_18adbf5f5ef2c78a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nEvolution of the adaptive immune system occurred in an ancestor of the jawed vertebrates. Many of the classical molecules of the adaptive immune system (e.g., immunoglobulins and T cell receptors) exist only in jawed vertebrates. However, a distinct lymphocyte-derived molecule has been discovered in primitive jawless vertebrates, such as the lamprey and hagfish. These animals possess a large array of molecules called Variable lymphocyte receptors (VLRs) that, like the antigen receptors of jawed vertebrates, are produced from only a small number (one or two) of genes. These molecules are believed to bind pathogenic antigens in a similar way to antibodies, and with the same degree of specificity.\n\nQuestion: What molecules of the adaptive immune system only exist in jawed vertebrates?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 903,
+      "prompt_word_count": 138,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:50:49.321598+00:00",
+  "request_end": "2026-10-27T08:50:58.250059+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 9.041178537998348,
+    "cpu_package_energy_j": 400.72,
+    "cpu_core_energy_j": 383.16,
+    "cpu_package_avg_power_w": 44.3216554474453,
+    "cpu_core_avg_power_w": 42.37943077770798,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 388.9616593322598,
+    "gpu_avg_power_w": 43.02112359550562,
+    "gpu_peak_power_w": 74.99,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000161718,
+    "preflight_health_model_residency_s": 0.005256547,
+    "measurement_setup_s": 0.001157942,
+    "switch_unload_s": 0.111544724,
+    "request_wall_s": 8.928462121,
+    "ollama_load_s": 5.590359323,
+    "ollama_total_s": 8.92747551,
+    "ollama_after_load_s": 3.3371161870000003,
+    "http_minus_ollama_s": 0.0009866110000000816,
+    "measurement_finalize_s": 0.065066657,
+    "postflight_residency_s": 0.001255784,
+    "observed_decision_to_response_s": 9.046755991,
+    "minimal_hot_route_path_s": 8.928623839,
+    "minimal_route_path_with_unload_s": 9.040168563
+  },
+  "model_was_loaded_before": false,
+  "response": "immunoglobulins and T cell receptors",
+  "latency_s": 8.928421974182129,
+  "ollama_load_duration_s": 5.590359323,
+  "ollama_total_duration_s": 8.92747551,
+  "prompt_tokens": 203,
+  "output_tokens": 9,
+  "attempt": 1,
+  "error": null
+}

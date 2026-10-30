@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063437_86df0b72",
+  "query_id": "squad_v2_ec366a848019647d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFor a long time, it was thought that the Amazon rainforest was only ever sparsely populated, as it was impossible to sustain a large population through agriculture given the poor soil. Archeologist Betty Meggers was a prominent proponent of this idea, as described in her book Amazonia: Man and Culture in a Counterfeit Paradise. She claimed that a population density of 0.2 inhabitants per square kilometre (0.52/sq mi) is the maximum that can be sustained in the rainforest through hunting, with agriculture needed to host a larger population. However, recent anthropological findings have suggested that the region was actually densely populated. Some 5 million people may have lived in the Amazon region in AD 1500, divided between dense coastal settlements, such as that at Marajó, and inland dwellers. By 1900 the population had fallen to 1 million and by the early 1980s it was less than 200,000.\n\nQuestion: What was the theorized maximum population density per square kilometre for the Amazon rainforest?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:37.717731+00:00",
+  "request_end": "2026-10-30T06:34:38.539660+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.8235256439947989,
+    "cpu_package_energy_j": 24.06,
+    "cpu_core_energy_j": 22.54,
+    "cpu_package_avg_power_w": 29.215847952576876,
+    "cpu_core_avg_power_w": 27.37012522240577,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 62.66824269389421,
+    "gpu_avg_power_w": 76.0975,
+    "gpu_peak_power_w": 76.96,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 5.182e-06,
+    "preflight_health_model_residency_s": 0.004428578,
+    "measurement_setup_s": 0.000617449,
+    "switch_unload_s": 0.000961225,
+    "request_wall_s": 0.821933504,
+    "ollama_load_s": 0.000427998,
+    "ollama_total_s": 0.820764046,
+    "ollama_after_load_s": 0.8203360479999999,
+    "http_minus_ollama_s": 0.001169458000000012,
+    "measurement_finalize_s": 0.019274001,
+    "postflight_residency_s": 0.002806755,
+    "observed_decision_to_response_s": 0.828146029,
+    "minimal_hot_route_path_s": 0.821938686,
+    "minimal_route_path_with_unload_s": 0.8228999109999999
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that Archeologist Betty Meggers claimed a population density of **0.2 inhabitants per square kilometre** (or 0.52/sq mi) as the maximum sustainable through hunting, noting that agriculture was needed to host a larger population.",
+  "latency_s": 0.8218863010406494,
+  "ollama_load_duration_s": 0.000427998,
+  "ollama_total_duration_s": 0.820764046,
+  "prompt_tokens": 268,
+  "output_tokens": 55,
+  "attempt": 1,
+  "error": null
+}

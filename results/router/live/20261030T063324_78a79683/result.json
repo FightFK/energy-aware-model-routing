@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063324_78a79683",
+  "query_id": "squad_v2_37ce1d2f0210fd62",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nRoyal assent: After the bill has been passed, the Presiding Officer submits it to the Monarch for royal assent and it becomes an Act of the Scottish Parliament. However he cannot do so until a 4-week period has elapsed, during which the Law Officers of the Scottish Government or UK Government can refer the bill to the Supreme Court of the United Kingdom for a ruling on whether it is within the powers of the Parliament. Acts of the Scottish Parliament do not begin with a conventional enacting formula. Instead they begin with a phrase that reads: \"The Bill for this Act of the Scottish Parliament was passed by the Parliament on [Date] and received royal assent on [Date]\".\n\nQuestion: Acts of Spanish Parliament begin with what phrase?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:24.697674+00:00",
+  "request_end": "2026-10-30T06:33:24.912832+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2171739139885176,
+    "cpu_package_energy_j": 3.04,
+    "cpu_core_energy_j": 2.61,
+    "cpu_package_avg_power_w": 13.997997937085255,
+    "cpu_core_avg_power_w": 12.018017965721222,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 16.266326157739968,
+    "gpu_avg_power_w": 74.9,
+    "gpu_peak_power_w": 75.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.006e-06,
+    "preflight_health_model_residency_s": 0.004700654,
+    "measurement_setup_s": 0.000890822,
+    "switch_unload_s": 0.001089997,
+    "request_wall_s": 0.215176398,
+    "ollama_load_s": 0.000580469,
+    "ollama_total_s": 0.213295421,
+    "ollama_after_load_s": 0.212714952,
+    "http_minus_ollama_s": 0.0018809769999999781,
+    "measurement_finalize_s": 0.065172562,
+    "postflight_residency_s": 0.000962405,
+    "observed_decision_to_response_s": 0.222109176,
+    "minimal_hot_route_path_s": 0.215180404,
+    "minimal_route_path_with_unload_s": 0.216270401
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.2150897979736328,
+  "ollama_load_duration_s": 0.000580469,
+  "ollama_total_duration_s": 0.213295421,
+  "prompt_tokens": 191,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

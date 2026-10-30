@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064618_8c5da3b0",
+  "query_id": "squad_v2_930841975c5c900e",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn what became known as the St. Bartholomew's Day Massacre of 24 August – 3 October 1572, Catholics killed thousands of Huguenots in Paris. Similar massacres took place in other towns in the weeks following. The main provincial towns and cities experiencing the Massacre were Aix, Bordeaux, Bourges, Lyons, Meaux, Orleans, Rouen, Toulouse, and Troyes. Nearly 3,000 Protestants were slaughtered in Toulouse alone. The exact number of fatalities throughout the country is not known. On 23–24 August, between about 2,000 and 3,000 Protestants were killed in Paris and between 3,000 and 7,000 more in the French provinces. By 17 September, almost 25,000 Protestants had been massacred in Paris alone. Beyond Paris, the killings continued until 3 October. An amnesty granted in 1573 pardoned the perpetrators.[citation needed]\n\nQuestion: What group killed thousands of Huguenots?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:18.215458+00:00",
+  "request_end": "2026-10-30T06:46:18.434810+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.22111442100140266,
+    "cpu_package_energy_j": 6.81,
+    "cpu_core_energy_j": 6.39,
+    "cpu_package_avg_power_w": 30.798533940745546,
+    "cpu_core_avg_power_w": 28.899064887131285,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 16.42437919198419,
+    "gpu_avg_power_w": 74.28,
+    "gpu_peak_power_w": 74.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.275e-06,
+    "preflight_health_model_residency_s": 0.005550581,
+    "measurement_setup_s": 0.00082328,
+    "switch_unload_s": 0.000928778,
+    "request_wall_s": 0.219328647,
+    "ollama_load_s": 0.000485991,
+    "ollama_total_s": 0.218573676,
+    "ollama_after_load_s": 0.218087685,
+    "http_minus_ollama_s": 0.0007549709999999932,
+    "measurement_finalize_s": 0.032768326,
+    "postflight_residency_s": 0.001037634,
+    "observed_decision_to_response_s": 0.226906114,
+    "minimal_hot_route_path_s": 0.21933292199999999,
+    "minimal_route_path_with_unload_s": 0.22026169999999998
+  },
+  "model_was_loaded_before": true,
+  "response": "Catholics",
+  "latency_s": 0.21930170059204102,
+  "ollama_load_duration_s": 0.000485991,
+  "ollama_total_duration_s": 0.218573676,
+  "prompt_tokens": 269,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

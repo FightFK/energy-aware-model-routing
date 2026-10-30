@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062103_34e583de",
+  "query_id": "gsm8k_38b2d03f3256502b",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMandy owes Benedict $100. They agreed to have monthly interest of 2%. If Mandy was able to pay it after 3 months, how much should she give to Benedict?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:03.401159+00:00",
+  "request_end": "2026-10-30T06:21:08.439858+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.040547487005824,
+    "cpu_package_energy_j": 73.84,
+    "cpu_core_energy_j": 64.99,
+    "cpu_package_avg_power_w": 14.649202331761444,
+    "cpu_core_avg_power_w": 12.893440676343122,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 402.15100826528305,
+    "gpu_avg_power_w": 79.7832,
+    "gpu_peak_power_w": 83.66,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.455e-06,
+    "preflight_health_model_residency_s": 0.005298075,
+    "measurement_setup_s": 0.000825027,
+    "switch_unload_s": 0.001012679,
+    "request_wall_s": 5.038698329,
+    "ollama_load_s": 0.000470898,
+    "ollama_total_s": 5.03783125,
+    "ollama_after_load_s": 5.037360352,
+    "http_minus_ollama_s": 0.0008670789999998263,
+    "measurement_finalize_s": 0.004705954,
+    "postflight_residency_s": 0.000856839,
+    "observed_decision_to_response_s": 5.046105411,
+    "minimal_hot_route_path_s": 5.038702784,
+    "minimal_route_path_with_unload_s": 5.039715462999999
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total amount owed after 3 months of compound interest.\n\n**1. Identify the given values:**\n*   Principal ($P$): $100\n*   Monthly Interest Rate ($r$): 2% or 0.02\n*   Time ($t$): 3 months\n\n**2. Determine the formula for compound interest:**\nThe formula for compound interest is:\n$$A = P(1 + r)^n$$\nWhere:\n*   $A$ is the total amount after time $n$.\n*   $P$ is the principal amount.\n*   $r$ is the monthly interest rate (as a decimal).\n*   $n$ is the number of months.\n\n**3. Substitute the values into the formula:**\n$$A = 100(1 + 0.02)^3$$\n$$A = 100(1.02)^3$$\n\n**4. Calculate the value:**\nFirst, calculate $1.02^3$:\n$$1.02 \\times 1.02 = 1.0404$$\n$$1.0404 \\times 1.02 = 1.061521$$\n\nNow multiply by the principal:\n$$A = 100 \\times 1.061521$$\n$$A = 106.1521$$\n\n**5. Interpret the result:**\nThe problem asks how much she should give to Benedict. Since interest is charged monthly, the final amount due includes the accumulated interest plus the principal. Therefore, the total amount owed is $106.1521$. In currency, this is rounded to two decimal places (cents).\n\n$$106.1521 \\approx 106.15$$\n\n**Final Answer:**\n<106.15>",
+  "latency_s": 5.038669586181641,
+  "ollama_load_duration_s": 0.000470898,
+  "ollama_total_duration_s": 5.03783125,
+  "prompt_tokens": 76,
+  "output_tokens": 418,
+  "attempt": 1,
+  "error": null
+}

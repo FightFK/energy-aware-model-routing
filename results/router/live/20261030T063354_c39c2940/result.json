@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063354_c39c2940",
+  "query_id": "squad_v2_e91d03b1ee080d92",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAfter strengthening his government in northern China, Kublai pursued an expansionist policy in line with the tradition of Mongol and Chinese imperialism. He renewed a massive drive against the Song dynasty to the south. Kublai besieged Xiangyang between 1268 and 1273, the last obstacle in his way to capture the rich Yangzi River basin. An unsuccessful naval expedition was undertaken against Japan in 1274. Kublai captured the Song capital of Hangzhou in 1276, the wealthiest city of China. Song loyalists escaped from the capital and enthroned a young child as Emperor Bing of Song. The Mongols defeated the loyalists at the battle of Yamen in 1279. The last Song emperor drowned, bringing an end to the Song dynasty. The conquest of the Song reunited northern and southern China for the first time in three hundred years.\n\nQuestion:  How did the final Song emperor begin?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:54.268053+00:00",
+  "request_end": "2026-10-30T06:33:54.873875+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.6076944159867708,
+    "cpu_package_energy_j": 9.86,
+    "cpu_core_energy_j": 8.74,
+    "cpu_package_avg_power_w": 16.2252601646658,
+    "cpu_core_avg_power_w": 14.382228584095245,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 44.058857983067526,
+    "gpu_avg_power_w": 72.50166666666667,
+    "gpu_peak_power_w": 73.05,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.739e-06,
+    "preflight_health_model_residency_s": 0.004393914,
+    "measurement_setup_s": 0.000877381,
+    "switch_unload_s": 0.000971622,
+    "request_wall_s": 0.60583272,
+    "ollama_load_s": 0.000443381,
+    "ollama_total_s": 0.604371982,
+    "ollama_after_load_s": 0.603928601,
+    "http_minus_ollama_s": 0.001460738000000017,
+    "measurement_finalize_s": 0.065178564,
+    "postflight_residency_s": 0.001190338,
+    "observed_decision_to_response_s": 0.612320487,
+    "minimal_hot_route_path_s": 0.605837459,
+    "minimal_route_path_with_unload_s": 0.606809081
+  },
+  "model_was_loaded_before": true,
+  "response": "The text states that \"Song loyalists escaped from the capital and enthroned a young child as Emperor Bing of Song.\" Therefore, the final Song emperor began as a child.",
+  "latency_s": 0.6057689189910889,
+  "ollama_load_duration_s": 0.000443381,
+  "ollama_total_duration_s": 0.604371982,
+  "prompt_tokens": 236,
+  "output_tokens": 37,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083056_ca742734",
+  "query_id": "mbpp_37b73510175057c6",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the frequency of the smallest value in a given array.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 191,
+      "prompt_word_count": 32,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:30:56.427547+00:00",
+  "request_end": "2026-10-27T08:31:02.746440+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.4805619959997784,
+    "cpu_package_energy_j": 190.96,
+    "cpu_core_energy_j": 178.91,
+    "cpu_package_avg_power_w": 29.46658023144796,
+    "cpu_core_avg_power_w": 27.607173592419116,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 279.1995599498138,
+    "gpu_avg_power_w": 43.08261538461538,
+    "gpu_peak_power_w": 81.88,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000123091,
+    "preflight_health_model_residency_s": 0.005072021,
+    "measurement_setup_s": 0.000983242,
+    "switch_unload_s": 0.160673178,
+    "request_wall_s": 6.318893457,
+    "ollama_load_s": 3.506074398,
+    "ollama_total_s": 6.318043026,
+    "ollama_after_load_s": 2.811968628,
+    "http_minus_ollama_s": 0.0008504309999999293,
+    "measurement_finalize_s": 0.118520433,
+    "postflight_residency_s": 0.003803285,
+    "observed_decision_to_response_s": 6.485924595,
+    "minimal_hot_route_path_s": 6.319016548,
+    "minimal_route_path_with_unload_s": 6.479689726
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef find_frequency_of_smallest_value(arr):\n    if not arr:\n        return 0\n    \n    min_val = min(arr)\n    count = sum(1 for x in arr if x == min_val)\n    return count\n```",
+  "latency_s": 6.318862676620483,
+  "ollama_load_duration_s": 3.506074398,
+  "ollama_total_duration_s": 6.318043026,
+  "prompt_tokens": 50,
+  "output_tokens": 55,
+  "attempt": 1,
+  "error": null
+}

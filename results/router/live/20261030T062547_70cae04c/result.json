@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062547_70cae04c",
+  "query_id": "squad_v2_473ac0f1330d703c",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSouthern California, often abbreviated SoCal, is a geographic and cultural region that generally comprises California's southernmost 10 counties. The region is traditionally described as \"eight counties\", based on demographics and economic ties: Imperial, Los Angeles, Orange, Riverside, San Bernardino, San Diego, Santa Barbara, and Ventura. The more extensive 10-county definition, including Kern and San Luis Obispo counties, is also used based on historical political divisions. Southern California is a major economic center for the state of California and the United States.\n\nQuestion: What additional two counties make ten counties into the traditional definition of SoCal include?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:47.163408+00:00",
+  "request_end": "2026-10-30T06:25:48.510096+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.348028147011064,
+    "cpu_package_energy_j": 24.74,
+    "cpu_core_energy_j": 22.35,
+    "cpu_package_avg_power_w": 18.352732511450256,
+    "cpu_core_avg_power_w": 16.579772499228508,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 100.70392425009729,
+    "gpu_avg_power_w": 74.70461538461538,
+    "gpu_peak_power_w": 81.74,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.942e-06,
+    "preflight_health_model_residency_s": 0.005077365,
+    "measurement_setup_s": 0.000698719,
+    "switch_unload_s": 0.000630791,
+    "request_wall_s": 1.346690783,
+    "ollama_load_s": 0.000379799,
+    "ollama_total_s": 1.345890982,
+    "ollama_after_load_s": 1.345511183,
+    "http_minus_ollama_s": 0.0007998009999998779,
+    "measurement_finalize_s": 0.019115509,
+    "postflight_residency_s": 0.002375237,
+    "observed_decision_to_response_s": 1.353272581,
+    "minimal_hot_route_path_s": 1.3466947249999999,
+    "minimal_route_path_with_unload_s": 1.347325516
+  },
+  "model_was_loaded_before": true,
+  "response": "Based on the provided text, the traditional definition of Southern California as \"eight counties\" includes Imperial, Los Angeles, Orange, Riverside, San Bernardino, San Diego, Santa Barbara, and Ventura. The text does not mention any additional two counties that would make ten counties; it only notes that a more extensive 10-county definition (including Kern and San Luis Obispo) is used based on historical political divisions. Therefore, the answer is not present in the context.\n\nUNANSWERABLE",
+  "latency_s": 1.3466639518737793,
+  "ollama_load_duration_s": 0.000379799,
+  "ollama_total_duration_s": 1.345890982,
+  "prompt_tokens": 167,
+  "output_tokens": 101,
+  "attempt": 1,
+  "error": null
+}

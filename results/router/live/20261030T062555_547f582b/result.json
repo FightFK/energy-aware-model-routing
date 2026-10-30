@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062555_547f582b",
+  "query_id": "gsm8k_23e8b0175874e1bb",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nSally buys one small pizza at $8 and one family-size pizza that costs 3 times as much as the small pizza. How much does she spend in all?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:55.762232+00:00",
+  "request_end": "2026-10-30T06:25:58.343205+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.582327635027468,
+    "cpu_package_energy_j": 37.82,
+    "cpu_core_energy_j": 33.15,
+    "cpu_package_avg_power_w": 14.645701609276125,
+    "cpu_core_avg_power_w": 12.837255641129126,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 196.10990622747832,
+    "gpu_avg_power_w": 75.94307692307692,
+    "gpu_peak_power_w": 81.32,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.915e-06,
+    "preflight_health_model_residency_s": 0.005652691,
+    "measurement_setup_s": 0.00057396,
+    "switch_unload_s": 0.000769775,
+    "request_wall_s": 2.580973224,
+    "ollama_load_s": 0.000469179,
+    "ollama_total_s": 2.580210226,
+    "ollama_after_load_s": 2.579741047,
+    "http_minus_ollama_s": 0.0007629979999999037,
+    "measurement_finalize_s": 0.118877545,
+    "postflight_residency_s": 0.004486286,
+    "observed_decision_to_response_s": 2.588154505,
+    "minimal_hot_route_path_s": 2.5809771390000003,
+    "minimal_route_path_with_unload_s": 2.581746914
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the cost of each type of pizza and then calculate the total amount Sally spends.\n\n1.  **Identify the cost of the small pizza:**\n    The problem states that the small pizza costs **$8**.\n\n2.  **Determine the cost of the family-size pizza:**\n    The problem states that the family-size pizza costs \"3 times as much as the small pizza.\"\n    $$ \\text{Cost of family-size pizza} = 3 \\times \\$8 = \\$24 $$\n\n3.  **Calculate the total amount spent:**\n    Sally buys one small pizza and one family-size pizza.\n    $$ \\text{Total Cost} = (\\text{Small Pizza Cost}) + (\\text{Family-Size Pizza Cost}) $$\n    $$ \\text{Total Cost} = \\$8 + \\$24 = \\$32 $$\n\nThe total amount she spends is $32.\n\nFINAL ANSWER: 32",
+  "latency_s": 2.580946207046509,
+  "ollama_load_duration_s": 0.000469179,
+  "ollama_total_duration_s": 2.580210226,
+  "prompt_tokens": 70,
+  "output_tokens": 206,
+  "attempt": 1,
+  "error": null
+}

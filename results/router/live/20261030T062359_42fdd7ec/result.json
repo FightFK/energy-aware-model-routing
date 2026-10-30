@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062359_42fdd7ec",
+  "query_id": "squad_v2_9d67f35396e6372e",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSouthern California includes the heavily built-up urban area stretching along the Pacific coast from Ventura, through the Greater Los Angeles Area and the Inland Empire, and down to Greater San Diego. Southern California's population encompasses seven metropolitan areas, or MSAs: the Los Angeles metropolitan area, consisting of Los Angeles and Orange counties; the Inland Empire, consisting of Riverside and San Bernardino counties; the San Diego metropolitan area; the Oxnard–Thousand Oaks–Ventura metropolitan area; the Santa Barbara metro area; the San Luis Obispo metropolitan area; and the El Centro area. Out of these, three are heavy populated areas: the Los Angeles area with over 12 million inhabitants, the Riverside-San Bernardino area with over four million inhabitants, and the San Diego area with over 3 million inhabitants. For CSA metropolitan purposes, the five counties of Los Angeles, Orange, Riverside, San Bernardino, and Ventura are all combined to make up the Greater Los Angeles Area with over 17.5 million people. With over 22 million people, southern California contains roughly 60 percent of California's population.\n\nQuestion: Which of the three heavily populated areas has the least number of inhabitants?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:59.196569+00:00",
+  "request_end": "2026-10-30T06:23:59.445858+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2505934229993727,
+    "cpu_package_energy_j": 9.22,
+    "cpu_core_energy_j": 8.78,
+    "cpu_package_avg_power_w": 36.792665544231305,
+    "cpu_core_avg_power_w": 35.03683334906191,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 18.939850910292588,
+    "gpu_avg_power_w": 75.58,
+    "gpu_peak_power_w": 75.94,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.117e-06,
+    "preflight_health_model_residency_s": 0.004021069,
+    "measurement_setup_s": 0.00058166,
+    "switch_unload_s": 0.000711565,
+    "request_wall_s": 0.249291197,
+    "ollama_load_s": 0.00061053,
+    "ollama_total_s": 0.24852145,
+    "ollama_after_load_s": 0.24791092,
+    "http_minus_ollama_s": 0.0007697469999999873,
+    "measurement_finalize_s": 0.008689509,
+    "postflight_residency_s": 0.001697997,
+    "observed_decision_to_response_s": 0.254783138,
+    "minimal_hot_route_path_s": 0.249295314,
+    "minimal_route_path_with_unload_s": 0.250006879
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.2492656707763672,
+  "ollama_load_duration_s": 0.00061053,
+  "ollama_total_duration_s": 0.24852145,
+  "prompt_tokens": 281,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063657_2314372f",
+  "query_id": "squad_v2_caaee4e8e458568a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nDuring the 20th century, historians John Gallagher (1919–1980) and Ronald Robinson (1920–1999) constructed a framework for understanding European imperialism. They claim that European imperialism was influential, and Europeans rejected the notion that \"imperialism\" required formal, legal control by one government over another country. \"In their view, historians have been mesmerized by formal empire and maps of the world with regions colored red. The bulk of British emigration, trade, and capital went to areas outside the formal British Empire. Key to their thinking is the idea of empire 'informally if possible and formally if necessary.'\"[attribution needed] Because of the resources made available by imperialism, the world's economy grew significantly and became much more interconnected in the decades before World War I, making the many imperial powers rich and prosperous.\n\nQuestion: When was John Gallagher born?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:57.139362+00:00",
+  "request_end": "2026-10-30T06:36:57.335484+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19747343499329872,
+    "cpu_package_energy_j": 3.78,
+    "cpu_core_energy_j": 3.38,
+    "cpu_package_avg_power_w": 19.14181520227404,
+    "cpu_core_avg_power_w": 17.116226291980492,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.370723335155198,
+    "gpu_avg_power_w": 62.644999999999996,
+    "gpu_peak_power_w": 63.11,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.202e-06,
+    "preflight_health_model_residency_s": 0.00494745,
+    "measurement_setup_s": 0.000628609,
+    "switch_unload_s": 0.000707395,
+    "request_wall_s": 0.196127286,
+    "ollama_load_s": 0.000445456,
+    "ollama_total_s": 0.195177955,
+    "ollama_after_load_s": 0.19473249899999998,
+    "http_minus_ollama_s": 0.0009493310000000255,
+    "measurement_finalize_s": 0.065429609,
+    "postflight_residency_s": 0.001056799,
+    "observed_decision_to_response_s": 0.202600883,
+    "minimal_hot_route_path_s": 0.19613148800000002,
+    "minimal_route_path_with_unload_s": 0.19683888300000002
+  },
+  "model_was_loaded_before": true,
+  "response": "1919",
+  "latency_s": 0.19608402252197266,
+  "ollama_load_duration_s": 0.000445456,
+  "ollama_total_duration_s": 0.195177955,
+  "prompt_tokens": 227,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

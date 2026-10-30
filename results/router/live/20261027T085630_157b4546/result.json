@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085630_157b4546",
+  "query_id": "squad_v2_c86aa78b219b0753",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nTymnet was an international data communications network headquartered in San Jose, CA that utilized virtual call packet switched technology and used X.25, SNA/SDLC, BSC and ASCII interfaces to connect host computers (servers)at thousands of large companies, educational institutions, and government agencies. Users typically connected via dial-up connections or dedicated async connections. The business consisted of a large public network that supported dial-up users and a private network business that allowed government agencies and large companies (mostly banks and airlines) to build their own dedicated networks. The private networks were often connected via gateways to the public network to reach locations not on the private network. Tymnet was also connected to dozens of other public networks in the U.S. and internationally via X.25/X.75 gateways. (Interesting note: Tymnet was not named after Mr. Tyme. Another employee suggested the name.)  \n\nQuestion: What did Tymnet connect \nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1103,
+      "prompt_word_count": 167,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.005439709882139619,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T08:56:30.628572+00:00",
+  "request_end": "2026-10-27T08:56:45.263959+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 14.700890416999755,
+    "cpu_package_energy_j": 795.54,
+    "cpu_core_energy_j": 764.85,
+    "cpu_package_avg_power_w": 54.115089456081975,
+    "cpu_core_avg_power_w": 52.02746080710499,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 603.0154212507919,
+    "gpu_avg_power_w": 41.01897260273972,
+    "gpu_peak_power_w": 58.08,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000158075,
+    "preflight_health_model_residency_s": 0.004142528,
+    "measurement_setup_s": 0.00085607,
+    "switch_unload_s": 0.064632878,
+    "request_wall_s": 14.635389555,
+    "ollama_load_s": 5.601292739,
+    "ollama_total_s": 14.634424943,
+    "ollama_after_load_s": 9.033132204000001,
+    "http_minus_ollama_s": 0.0009646119999988656,
+    "measurement_finalize_s": 0.065308208,
+    "postflight_residency_s": 0.000969572,
+    "observed_decision_to_response_s": 14.705342613,
+    "minimal_hot_route_path_s": 14.63554763,
+    "minimal_route_path_with_unload_s": 14.700180507999999
+  },
+  "model_was_loaded_before": false,
+  "response": "host computers (servers)at thousands of large companies, educational institutions, and government agencies; dozens of other public networks in the U.S. and internationally via X.25/X.75 gateways; locations not on the private network via gateways; and users via dial-up connections or dedicated async connections.",
+  "latency_s": 14.635350227355957,
+  "ollama_load_duration_s": 5.601292739,
+  "ollama_total_duration_s": 14.634424943,
+  "prompt_tokens": 230,
+  "output_tokens": 64,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061912_581b06b7",
+  "query_id": "gsm8k_7104741a92e73eb6",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThere are 220 castles in Scotland.  40 percent of them are ruins, and half of the ruined castles are unmanned.  How many unmanned ruined castles are there in Scotland?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:12.129367+00:00",
+  "request_end": "2026-10-30T06:19:14.474272+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.3461291920102667,
+    "cpu_package_energy_j": 39.52,
+    "cpu_core_energy_j": 35.2,
+    "cpu_package_avg_power_w": 16.844767174197056,
+    "cpu_core_avg_power_w": 15.003436349487256,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 175.80425834179934,
+    "gpu_avg_power_w": 74.93375,
+    "gpu_peak_power_w": 81.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.722e-06,
+    "preflight_health_model_residency_s": 0.004376064,
+    "measurement_setup_s": 0.000562179,
+    "switch_unload_s": 0.000634846,
+    "request_wall_s": 2.344922001,
+    "ollama_load_s": 0.000321284,
+    "ollama_total_s": 2.343419441,
+    "ollama_after_load_s": 2.343098157,
+    "http_minus_ollama_s": 0.0015025600000000416,
+    "measurement_finalize_s": 0.115302337,
+    "postflight_residency_s": 0.001167383,
+    "observed_decision_to_response_s": 2.35066749,
+    "minimal_hot_route_path_s": 2.3449257230000002,
+    "minimal_route_path_with_unload_s": 2.345560569
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the number of unmanned ruined castles, we can break down the problem step by step:\n\n1.  **Calculate the total number of ruined castles:**\n    There are 220 castles in total, and 40 percent are ruins.\n    $$ \\text{Ruined Castles} = 220 \\times 0.40 = 88 $$\n\n2.  **Calculate the number of unmanned ruined castles:**\n    Half of the ruined castles are unmanned.\n    $$ \\text{Unmanned Ruined Castles} = 88 \\times 0.50 = 44 $$\n\nThe calculation is:\n$$ 220 \\times 0.40 \\times 0.50 = 88 \\times 0.50 = 44 $$\n\nFINAL ANSWER: 44",
+  "latency_s": 2.3448498249053955,
+  "ollama_load_duration_s": 0.000321284,
+  "ollama_total_duration_s": 2.343419441,
+  "prompt_tokens": 79,
+  "output_tokens": 188,
+  "attempt": 1,
+  "error": null
+}

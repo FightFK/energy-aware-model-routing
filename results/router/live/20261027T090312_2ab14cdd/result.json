@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T090312_2ab14cdd",
+  "query_id": "squad_v2_3766b72962aeda87",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe length of the Rhine is conventionally measured in \"Rhine-kilometers\" (Rheinkilometer), a scale introduced in 1939 which runs from the Old Rhine Bridge at Constance (0 km) to Hoek van Holland (1036.20 km). The river length is significantly shortened from the river's natural course due to number of canalisation projects completed in the 19th and 20th century.[note 7] The \"total length of the Rhine\", to the inclusion of Lake Constance and the Alpine Rhine is more difficult to measure objectively; it was cited as 1,232 kilometres (766 miles) by the Dutch Rijkswaterstaat in 2010.[note 1]\n\nQuestion: Where does the Rhine river's measurement begin?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 763,
+      "prompt_word_count": 126,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 8,
+      "numeric_character_ratio": 0.03669724770642202,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T09:03:12.194498+00:00",
+  "request_end": "2026-10-27T09:03:13.876522+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.6836458609996043,
+    "cpu_package_energy_j": 118.59,
+    "cpu_core_energy_j": 114.99,
+    "cpu_package_avg_power_w": 70.43642772334049,
+    "cpu_core_avg_power_w": 68.2982108432998,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 85.19743246617115,
+    "gpu_avg_power_w": 50.60294117647059,
+    "gpu_peak_power_w": 69.51,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000161746,
+    "preflight_health_model_residency_s": 0.004869226,
+    "measurement_setup_s": 0.000917311,
+    "switch_unload_s": 0.000692019,
+    "request_wall_s": 1.682027909,
+    "ollama_load_s": 0.000420765,
+    "ollama_total_s": 1.68114298,
+    "ollama_after_load_s": 1.6807222149999999,
+    "http_minus_ollama_s": 0.0008849290000001453,
+    "measurement_finalize_s": 0.065114466,
+    "postflight_residency_s": 0.001262539,
+    "observed_decision_to_response_s": 1.688867896,
+    "minimal_hot_route_path_s": 1.6821896550000002,
+    "minimal_route_path_with_unload_s": 1.682881674
+  },
+  "model_was_loaded_before": true,
+  "response": "Old Rhine Bridge at Constance",
+  "latency_s": 1.681992769241333,
+  "ollama_load_duration_s": 0.000420765,
+  "ollama_total_duration_s": 1.68114298,
+  "prompt_tokens": 217,
+  "output_tokens": 8,
+  "attempt": 1,
+  "error": null
+}

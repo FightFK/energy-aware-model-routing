@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062901_0c8e4872",
+  "query_id": "squad_v2_911933a7a926f319",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Victorian Alps in the northeast are the coldest part of Victoria. The Alps are part of the Great Dividing Range mountain system extending east-west through the centre of Victoria. Average temperatures are less than 9 °C (48 °F) in winter and below 0 °C (32 °F) in the highest parts of the ranges. The state's lowest minimum temperature of −11.7 °C (10.9 °F) was recorded at Omeo on 13 June 1965, and again at Falls Creek on 3 July 1970. Temperature extremes for the state are listed in the table below:\n\nQuestion: What is the lowest recorded wind chill in Victoria?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:01.972863+00:00",
+  "request_end": "2026-10-30T06:29:02.157211+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18554128898540512,
+    "cpu_package_energy_j": 6.82,
+    "cpu_core_energy_j": 6.44,
+    "cpu_package_avg_power_w": 36.75731713029367,
+    "cpu_core_avg_power_w": 34.70925547200751,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 11.430271107945883,
+    "gpu_avg_power_w": 61.605000000000004,
+    "gpu_peak_power_w": 62.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.666e-06,
+    "preflight_health_model_residency_s": 0.004438467,
+    "measurement_setup_s": 0.000614396,
+    "switch_unload_s": 0.000565367,
+    "request_wall_s": 0.184353574,
+    "ollama_load_s": 0.000338184,
+    "ollama_total_s": 0.183517774,
+    "ollama_after_load_s": 0.18317959,
+    "http_minus_ollama_s": 0.0008357999999999977,
+    "measurement_finalize_s": 0.06833703,
+    "postflight_residency_s": 0.00338685,
+    "observed_decision_to_response_s": 0.190142876,
+    "minimal_hot_route_path_s": 0.18435724,
+    "minimal_route_path_with_unload_s": 0.184922607
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.18431997299194336,
+  "ollama_load_duration_s": 0.000338184,
+  "ollama_total_duration_s": 0.183517774,
+  "prompt_tokens": 190,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062913_cf63e507",
+  "query_id": "mbpp_23e8b0175874e1bb",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to search an element in the given array by using binary search.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:13.061814+00:00",
+  "request_end": "2026-10-30T06:29:15.999206+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.9392437579808757,
+    "cpu_package_energy_j": 41.12,
+    "cpu_core_energy_j": 35.92,
+    "cpu_package_avg_power_w": 13.989993136277862,
+    "cpu_core_avg_power_w": 12.220830580133775,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 231.54956912441202,
+    "gpu_avg_power_w": 78.77862068965517,
+    "gpu_peak_power_w": 81.92,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.249e-06,
+    "preflight_health_model_residency_s": 0.00505652,
+    "measurement_setup_s": 0.000770446,
+    "switch_unload_s": 0.001068348,
+    "request_wall_s": 2.937393138,
+    "ollama_load_s": 0.000489442,
+    "ollama_total_s": 2.936335208,
+    "ollama_after_load_s": 2.935845766,
+    "http_minus_ollama_s": 0.0010579299999999847,
+    "measurement_finalize_s": 0.036523737,
+    "postflight_residency_s": 0.004367967,
+    "observed_decision_to_response_s": 2.944542094,
+    "minimal_hot_route_path_s": 2.937397387,
+    "minimal_route_path_with_unload_s": 2.938465735
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef binary_search(arr, target):\n    \"\"\"\n    Search for an element in the given list using binary search.\n    \n    Parameters:\n    arr (list): The input list of integers\n    target (int): The integer to search for\n    \n    Returns:\n    int: Index of the element if found, -1 otherwise\n    \n    Raises:\n    ValueError: If the array is empty or target not in the array\n    \"\"\"\n    left = 0\n    right = len(arr) - 1\n\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n\n    return -1\n\n\n# Example usage:\nif __name__ == \"__main__\":\n    data = [5, 2, 9, 8, 4, 6]\n    print(binary_search(data, 8))  # Output: 3 (index of 8)\n```",
+  "latency_s": 2.937354326248169,
+  "ollama_load_duration_s": 0.000489442,
+  "ollama_total_duration_s": 2.936335208,
+  "prompt_tokens": 49,
+  "output_tokens": 238,
+  "attempt": 1,
+  "error": null
+}

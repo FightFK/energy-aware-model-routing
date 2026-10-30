@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061753_58d345e0",
+  "query_id": "gsm8k_8d23cf6c86e834a7",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA magazine costs half as much as a book. The book costs $4. A pen costs $1 less than a magazine. How much is the pen?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:17:53.800878+00:00",
+  "request_end": "2026-10-30T06:17:56.030112+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.2305866309907287,
+    "cpu_package_energy_j": 33.67,
+    "cpu_core_energy_j": 29.76,
+    "cpu_package_avg_power_w": 15.094683852312548,
+    "cpu_core_avg_power_w": 13.341781747692945,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 173.2263438597259,
+    "gpu_avg_power_w": 77.65954545454545,
+    "gpu_peak_power_w": 81.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.443e-06,
+    "preflight_health_model_residency_s": 0.00572708,
+    "measurement_setup_s": 0.000577243,
+    "switch_unload_s": 0.000761417,
+    "request_wall_s": 2.229236955,
+    "ollama_load_s": 0.000474871,
+    "ollama_total_s": 2.228340707,
+    "ollama_after_load_s": 2.227865836,
+    "http_minus_ollama_s": 0.0008962480000000994,
+    "measurement_finalize_s": 0.009206832,
+    "postflight_residency_s": 0.001886134,
+    "observed_decision_to_response_s": 2.236492924,
+    "minimal_hot_route_path_s": 2.229241398,
+    "minimal_route_path_with_unload_s": 2.230002815
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the price of the pen, let's break down the information given step by step:\n\n1.  **Book Price**: The problem states that \"The book costs $4.\"\n    *   Book = $4\n\n2.  **Magazine Price**: The problem states that \"A magazine costs half as much as a book.\"\n    *   Magazine = $\\frac{1}{2} \\times$ Book\n    *   Magazine = $\\frac{1}{2} \\times 4 = 2$\n    *   Magazine = $2\n\n3.  **Pen Price**: The problem states that \"A pen costs $1 less than a magazine.\"\n    *   Pen = Magazine - 1\n    *   Pen = $2 - 1 = 1$\n\nThe price of the pen is $1.\n\nFINAL ANSWER: 1",
+  "latency_s": 2.2291955947875977,
+  "ollama_load_duration_s": 0.000474871,
+  "ollama_total_duration_s": 2.228340707,
+  "prompt_tokens": 68,
+  "output_tokens": 182,
+  "attempt": 1,
+  "error": null
+}

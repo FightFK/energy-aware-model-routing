@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063939_b6b27731",
+  "query_id": "squad_v2_3a7f18dab9d20070",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nNear Tamins-Reichenau the Anterior Rhine and the Posterior Rhine join and form the Rhine. The river makes a distinctive turn to the north near Chur. This section is nearly 86 km long, and descends from a height of 599 m to 396 m. It flows through a wide glacial alpine valley known as the Rhine Valley (German: Rheintal). Near Sargans a natural dam, only a few metres high, prevents it from flowing into the open Seeztal valley and then through Lake Walen and Lake Zurich into the river Aare. The Alpine Rhine begins in the most western part of the Swiss canton of Graubünden, and later forms the border between Switzerland to the West and Liechtenstein and later Austria to the East.\n\nQuestion: What is the alpine valley that the Rhine flows through?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:39.819374+00:00",
+  "request_end": "2026-10-30T06:39:40.095448+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.27754300998640247,
+    "cpu_package_energy_j": 4.34,
+    "cpu_core_energy_j": 3.77,
+    "cpu_package_avg_power_w": 15.637216012799701,
+    "cpu_core_avg_power_w": 13.58348026918315,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 19.21800315482513,
+    "gpu_avg_power_w": 69.24333333333334,
+    "gpu_peak_power_w": 69.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.608e-06,
+    "preflight_health_model_residency_s": 0.005375384,
+    "measurement_setup_s": 0.000583336,
+    "switch_unload_s": 0.000870947,
+    "request_wall_s": 0.276076142,
+    "ollama_load_s": 0.000359709,
+    "ollama_total_s": 0.275028288,
+    "ollama_after_load_s": 0.274668579,
+    "http_minus_ollama_s": 0.0010478540000000147,
+    "measurement_finalize_s": 0.118824886,
+    "postflight_residency_s": 0.003537099,
+    "observed_decision_to_response_s": 0.283105114,
+    "minimal_hot_route_path_s": 0.27608075000000004,
+    "minimal_route_path_with_unload_s": 0.276951697
+  },
+  "model_was_loaded_before": true,
+  "response": "The Rhine Valley (German: Rheintal).",
+  "latency_s": 0.27603650093078613,
+  "ollama_load_duration_s": 0.000359709,
+  "ollama_total_duration_s": 0.275028288,
+  "prompt_tokens": 224,
+  "output_tokens": 12,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062044_07049e8d",
+  "query_id": "gsm8k_f8809aff4d69bece",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nBrinley is in Mr. Bert's math class. Mr. Bert gives six tests each semester. He allows the students to remove the lowest score from the average each semester. If Brinley has scores of 89, 71, 92, 100 and 86 on the first five tests, what score does she need on the sixth test to get an average of 93?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:44.455520+00:00",
+  "request_end": "2026-10-30T06:20:49.275006+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.8209453060117085,
+    "cpu_package_energy_j": 71.82,
+    "cpu_core_energy_j": 63.27,
+    "cpu_package_avg_power_w": 14.897493217863436,
+    "cpu_core_avg_power_w": 13.123982120498743,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 387.92339022986465,
+    "gpu_avg_power_w": 80.46625,
+    "gpu_peak_power_w": 83.01,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.124e-06,
+    "preflight_health_model_residency_s": 0.00534731,
+    "measurement_setup_s": 0.000574096,
+    "switch_unload_s": 0.000871239,
+    "request_wall_s": 4.819487967,
+    "ollama_load_s": 0.000470674,
+    "ollama_total_s": 4.818423873,
+    "ollama_after_load_s": 4.817953199000001,
+    "http_minus_ollama_s": 0.0010640939999992938,
+    "measurement_finalize_s": 0.068570613,
+    "postflight_residency_s": 0.003726097,
+    "observed_decision_to_response_s": 4.826471157,
+    "minimal_hot_route_path_s": 4.819492091,
+    "minimal_route_path_with_unload_s": 4.820363329999999
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the missing score for Brinley's sixth test, we need to determine her current average based on the given scores and then calculate the required score to achieve a target average.\n\n**Step 1: Identify the known scores.**\nThe scores are: $89, 71, 92, 100,$ and $86$.\nThere are currently **5** tests.\n\n**Step 2: Calculate Brinley's current average.**\nFirst, sum the scores:\n$$89 + 71 + 92 + 100 + 86 = 438$$\n\nNext, divide by the number of tests (5):\n$$\\text{Current Average} = \\frac{438}{5} = 87.6$$\n\n**Step 3: Determine the required score for the sixth test.**\nThe problem states that Brinley needs an average of **93**.\nLet $x$ be the score on the sixth test.\n\nThe formula for the new average is:\n$$\\frac{\\text{Sum of scores} + x}{6} = 93$$\n\nSubstitute the known values into the equation:\n$$\\frac{438 + x}{6} = 93$$\n\nMultiply both sides by 6:\n$$438 + x = 558$$\n\nSubtract 438 from both sides to solve for $x$:\n$$x = 558 - 438$$\n$$x = 120$$\n\n**Verification:**\nIf the sixth score is 120:\nNew Sum = $438 + 120 = 558$\nNew Average = $\\frac{558}{6} = 93$.\nThe target average is met.\n\nFINAL ANSWER: 120",
+  "latency_s": 4.819447755813599,
+  "ollama_load_duration_s": 0.000470674,
+  "ollama_total_duration_s": 4.818423873,
+  "prompt_tokens": 123,
+  "output_tokens": 400,
+  "attempt": 1,
+  "error": null
+}

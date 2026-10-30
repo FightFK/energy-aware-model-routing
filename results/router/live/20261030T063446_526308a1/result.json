@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063446_526308a1",
+  "query_id": "mbpp_e0850a775c17a870",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the frequency of each digit is less than or equal to the digit itself.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:46.092767+00:00",
+  "request_end": "2026-10-30T06:34:47.505574+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.414641176990699,
+    "cpu_package_energy_j": 29.35,
+    "cpu_core_energy_j": 26.78,
+    "cpu_package_avg_power_w": 20.747310680178916,
+    "cpu_core_avg_power_w": 18.93059557121606,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 101.7834326844808,
+    "gpu_avg_power_w": 71.95,
+    "gpu_peak_power_w": 82.0,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.842e-06,
+    "preflight_health_model_residency_s": 0.005530082,
+    "measurement_setup_s": 0.000899212,
+    "switch_unload_s": 0.000921445,
+    "request_wall_s": 1.41280826,
+    "ollama_load_s": 0.000459194,
+    "ollama_total_s": 1.411827525,
+    "ollama_after_load_s": 1.411368331,
+    "http_minus_ollama_s": 0.0009807349999999548,
+    "measurement_finalize_s": 0.036227258,
+    "postflight_residency_s": 0.0042489,
+    "observed_decision_to_response_s": 1.420402311,
+    "minimal_hot_route_path_s": 1.412812102,
+    "minimal_route_path_with_unload_s": 1.413733547
+  },
+  "model_was_loaded_before": true,
+  "response": "def check_digit_frequency(digits):\n    \"\"\"\n    Check if the frequency of each digit is less than or equal to its value.\n    \n    Parameters:\n        digits (list of int): List of integers representing digits.\n        \n    Returns:\n        bool: True if condition holds, False otherwise.\n    \"\"\"\n    # Count frequencies of each digit\n    from collections import Counter\n    freq = Counter(digits)\n    \n    for digit in freq:\n        if freq[digit] > digit:\n            return False\n    \n    return True",
+  "latency_s": 1.4127702713012695,
+  "ollama_load_duration_s": 0.000459194,
+  "ollama_total_duration_s": 1.411827525,
+  "prompt_tokens": 55,
+  "output_tokens": 114,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062111_40c7561a",
+  "query_id": "squad_v2_16ba072d9b96c15b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nMost early Greeks did not even consider 1 to be a number, so they could not consider it to be a prime. By the Middle Ages and Renaissance many mathematicians included 1 as the first prime number. In the mid-18th century Christian Goldbach listed 1 as the first prime in his famous correspondence with Leonhard Euler -- who did not agree. In the 19th century many mathematicians still considered the number 1 to be a prime. For example, Derrick Norman Lehmer's list of primes up to 10,006,721, reprinted as late as 1956, started with 1 as its first prime. Henri Lebesgue is said to be the last professional mathematician to call 1 prime. By the early 20th century, mathematicians began to accept that 1 is not a prime number, but rather forms its own special category as a \"unit\".\n\nQuestion: What type of number did the early Greeks consider 1 to be?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:11.549670+00:00",
+  "request_end": "2026-10-30T06:21:11.757273+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20949350998853333,
+    "cpu_package_energy_j": 4.18,
+    "cpu_core_energy_j": 3.76,
+    "cpu_package_avg_power_w": 19.95288541506032,
+    "cpu_core_avg_power_w": 17.948050038427464,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.83037708228352,
+    "gpu_avg_power_w": 75.565,
+    "gpu_peak_power_w": 75.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.96e-06,
+    "preflight_health_model_residency_s": 0.004830696,
+    "measurement_setup_s": 0.000887853,
+    "switch_unload_s": 0.000986516,
+    "request_wall_s": 0.207606262,
+    "ollama_load_s": 0.000546459,
+    "ollama_total_s": 0.206380053,
+    "ollama_after_load_s": 0.205833594,
+    "http_minus_ollama_s": 0.0012262090000000059,
+    "measurement_finalize_s": 0.065019614,
+    "postflight_residency_s": 0.000984985,
+    "observed_decision_to_response_s": 0.214557494,
+    "minimal_hot_route_path_s": 0.207610222,
+    "minimal_route_path_with_unload_s": 0.208596738
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.20756244659423828,
+  "ollama_load_duration_s": 0.000546459,
+  "ollama_total_duration_s": 0.206380053,
+  "prompt_tokens": 251,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

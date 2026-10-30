@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064709_ab2201b9",
+  "query_id": "gsm8k_71a1c003a2b855d8",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA cobra, which has 70 spots, has twice as many spots as a mamba. If there are 40 cobras and 60 mambas in a snake park, what is half the number of spots they all have combined?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:47:09.268770+00:00",
+  "request_end": "2026-10-30T06:47:13.412248+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.144706667982973,
+    "cpu_package_energy_j": 63.85,
+    "cpu_core_energy_j": 56.56,
+    "cpu_package_avg_power_w": 15.405191516501862,
+    "cpu_core_avg_power_w": 13.646321568885597,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 329.85294200719613,
+    "gpu_avg_power_w": 79.58414634146341,
+    "gpu_peak_power_w": 82.6,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.714e-06,
+    "preflight_health_model_residency_s": 0.00411628,
+    "measurement_setup_s": 0.000564803,
+    "switch_unload_s": 0.000652128,
+    "request_wall_s": 4.143482148,
+    "ollama_load_s": 0.000725019,
+    "ollama_total_s": 4.142690838,
+    "ollama_after_load_s": 4.141965819,
+    "http_minus_ollama_s": 0.0007913100000003226,
+    "measurement_finalize_s": 0.035786635,
+    "postflight_residency_s": 0.003324716,
+    "observed_decision_to_response_s": 4.148987507,
+    "minimal_hot_route_path_s": 4.143485862,
+    "minimal_route_path_with_unload_s": 4.14413799
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to follow these steps:\n\n1.  **Calculate the number of spots per cobra:**\n    The problem states that a cobra has 70 spots and has twice as many spots as a mamba.\n    $$ \\text{Spots per Cobra} = 70 $$\n    $$ \\text{Spots per Mamba} = \\frac{\\text{Spots per Cobra}}{2} = \\frac{70}{2} = 35 $$\n\n2.  **Calculate the total number of spots for each species:**\n    *   **Cobras:** There are 40 cobras.\n        $$ \\text{Total Cobras} = 40 \\times 70 = 2800 $$\n    *   **Mambas:** There are 60 mambas.\n        $$ \\text{Total Mambas} = 60 \\times 35 = 2100 $$\n\n3.  **Calculate the combined total number of spots:**\n    Add the total number of spots from both species together.\n    $$ \\text{Combined Total} = 2800 + 2100 = 4900 $$\n\n4.  **Calculate half of the combined total:**\n    The question asks for \"half the number of spots they all have combined\".\n    $$ \\text{Half Combined Total} = \\frac{4900}{2} = 2450 $$\n\nThe final result is 2450.\n\nFINAL ANSWER: 2450",
+  "latency_s": 4.143455505371094,
+  "ollama_load_duration_s": 0.000725019,
+  "ollama_total_duration_s": 4.142690838,
+  "prompt_tokens": 88,
+  "output_tokens": 341,
+  "attempt": 1,
+  "error": null
+}

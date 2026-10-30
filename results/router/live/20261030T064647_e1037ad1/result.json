@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064647_e1037ad1",
+  "query_id": "squad_v2_ce7c8b97cc40c4de",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOne of the more notable applications of printing technology was the chao, the paper money of the Yuan. Chao were made from the bark of mulberry trees. The Yuan government used woodblocks to print paper money, but switched to bronze plates in 1275. The Mongols experimented with establishing the Chinese-style paper monetary system in Mongol-controlled territories outside of China. The Yuan minister Bolad was sent to Iran, where he explained Yuan paper money to the Il-khanate court of Gaykhatu. The Il-khanate government issued paper money in 1294, but public distrust of the exotic new currency doomed the experiment.\n\nQuestion:  When did the Il-khanate stop experimenting with paper money?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:47.893229+00:00",
+  "request_end": "2026-10-30T06:46:48.240148+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.3480063179740682,
+    "cpu_package_energy_j": 12.33,
+    "cpu_core_energy_j": 11.53,
+    "cpu_package_avg_power_w": 35.43039124053711,
+    "cpu_core_avg_power_w": 33.131582400923996,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 22.908385896437977,
+    "gpu_avg_power_w": 65.8275,
+    "gpu_peak_power_w": 70.58,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.212e-06,
+    "preflight_health_model_residency_s": 0.003865952,
+    "measurement_setup_s": 0.000488045,
+    "switch_unload_s": 0.000580347,
+    "request_wall_s": 0.34692917,
+    "ollama_load_s": 0.000503064,
+    "ollama_total_s": 0.345949671,
+    "ollama_after_load_s": 0.345446607,
+    "http_minus_ollama_s": 0.0009794989999999948,
+    "measurement_finalize_s": 0.115108595,
+    "postflight_residency_s": 0.000958402,
+    "observed_decision_to_response_s": 0.35204373,
+    "minimal_hot_route_path_s": 0.346933382,
+    "minimal_route_path_with_unload_s": 0.347513729
+  },
+  "model_was_loaded_before": true,
+  "response": "The Il-khanate stopped experimenting with paper money in 1294.",
+  "latency_s": 0.34688282012939453,
+  "ollama_load_duration_s": 0.000503064,
+  "ollama_total_duration_s": 0.345949671,
+  "prompt_tokens": 190,
+  "output_tokens": 18,
+  "attempt": 1,
+  "error": null
+}

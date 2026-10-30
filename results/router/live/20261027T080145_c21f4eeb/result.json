@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080145_c21f4eeb",
+  "query_id": "mbpp_61a229bae1e90331",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the focus of a parabola.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 155,
+      "prompt_word_count": 26,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:01:45.578885+00:00",
+  "request_end": "2026-10-27T08:02:01.125344+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 15.717658035000568,
+    "cpu_package_energy_j": 258.38,
+    "cpu_core_energy_j": 231.75,
+    "cpu_package_avg_power_w": 16.4388358255811,
+    "cpu_core_avg_power_w": 14.744563056654618,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1061.6109253712075,
+    "gpu_avg_power_w": 67.5425641025641,
+    "gpu_peak_power_w": 87.23,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000124353,
+    "preflight_health_model_residency_s": 0.005082054,
+    "measurement_setup_s": 0.000982103,
+    "switch_unload_s": 0.17020464,
+    "request_wall_s": 15.54645949,
+    "ollama_load_s": 3.49556603,
+    "ollama_total_s": 15.545564632,
+    "ollama_after_load_s": 12.049998601999999,
+    "http_minus_ollama_s": 0.0008948580000005535,
+    "measurement_finalize_s": 0.011468795,
+    "postflight_residency_s": 0.002242254,
+    "observed_decision_to_response_s": 15.723023272,
+    "minimal_hot_route_path_s": 15.546583843,
+    "minimal_route_path_with_unload_s": 15.716788483
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef find_focus(parabola):\n    \"\"\"\n    Find the focus of a parabola given in string format.\n    \n    The parabola is defined as: y^2 = 4ax, where a > 0.\n    The focus is at (a, 0).\n    \n    Args:\n        parabola (str): String representation of the parabola equation.\n                        Expected format: \"y^2 = 4ax\" or \"x^2 = 4ay\".\n    \n    Returns:\n        tuple: (focus_x, focus_y) as floats.\n    \n    Raises:\n        ValueError: If the input string does not match a valid parabola form.\n    \"\"\"\n    import re\n    \n    s = parabola.strip()\n    \n    # Match y^2 = 4ax or x^2 = 4ay\n    pattern_y2 = r'^y\\^2\\s*=\\s*(?:4a|4A)\\s*x$'\n    pattern_x2 = r'^x\\^2\\s*=\\s*(?:4a|4A)\\s*y$'\n    \n    if not re.match(pattern_y2, s):\n        if not re.match(pattern_x2, s):\n            raise ValueError(\"Invalid parabola format. Expected 'y^2 = 4ax' or 'x^2 = 4ay'.\")\n    \n    # Extract coefficient (a)\n    match_y2 = re.search(r'y\\^2\\s*=\\s*(?:4a|4A)\\s*x$', s)\n    match_x2 = re.search(r'^x\\^2\\s*=\\s*(?:4a|4A)\\s*y$', s)\n    \n    if not match_y2:\n        raise ValueError(\"Could not parse 'y^2 = 4ax' format.\")\n    \n    a = float(match_y2.group(1))\n    \n    # Focus is at (a, 0)\n    return (a, 0.0)\n```",
+  "latency_s": 15.546426773071289,
+  "ollama_load_duration_s": 3.49556603,
+  "ollama_total_duration_s": 15.545564632,
+  "prompt_tokens": 45,
+  "output_tokens": 433,
+  "attempt": 1,
+  "error": null
+}

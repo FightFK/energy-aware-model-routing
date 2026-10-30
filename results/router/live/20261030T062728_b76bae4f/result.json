@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062728_b76bae4f",
+  "query_id": "squad_v2_42b9f1a11bfe06be",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe University of Chicago has been the site of some important experiments and academic movements. In economics, the university has played an important role in shaping ideas about the free market and is the namesake of the Chicago school of economics, the school of economic thought supported by Milton Friedman and other economists. The university's sociology department was the first independent sociology department in the United States and gave birth to the Chicago school of sociology. In physics, the university was the site of the Chicago Pile-1 (the first self-sustained man-made nuclear reaction, part of the Manhattan Project), of Robert Millikan's oil-drop experiment that calculated the charge of the electron, and of the development of radiocarbon dating by Willard F. Libby in 1947. The chemical experiment that tested how life originated on early Earth, the Miller–Urey experiment, was conducted at the university. REM sleep was discovered at the university in 1953 by Nathaniel Kleitman and Eugene Aserinsky.\n\nQuestion: What kind of sleep was discovered at the U of C in 1947?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:28.739215+00:00",
+  "request_end": "2026-10-30T06:27:28.953309+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.21577806200366467,
+    "cpu_package_energy_j": 2.93,
+    "cpu_core_energy_j": 2.57,
+    "cpu_package_avg_power_w": 13.578766871815905,
+    "cpu_core_avg_power_w": 11.910385959237841,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.568255856177421,
+    "gpu_avg_power_w": 67.515,
+    "gpu_peak_power_w": 67.78,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.944e-06,
+    "preflight_health_model_residency_s": 0.00574273,
+    "measurement_setup_s": 0.000746253,
+    "switch_unload_s": 0.000917728,
+    "request_wall_s": 0.214101222,
+    "ollama_load_s": 0.000445555,
+    "ollama_total_s": 0.212715162,
+    "ollama_after_load_s": 0.21226960700000003,
+    "http_minus_ollama_s": 0.0013860599999999945,
+    "measurement_finalize_s": 0.0355583,
+    "postflight_residency_s": 0.002424153,
+    "observed_decision_to_response_s": 0.221763427,
+    "minimal_hot_route_path_s": 0.214105166,
+    "minimal_route_path_with_unload_s": 0.21502289400000002
+  },
+  "model_was_loaded_before": true,
+  "response": "REM sleep",
+  "latency_s": 0.21404528617858887,
+  "ollama_load_duration_s": 0.000445555,
+  "ollama_total_duration_s": 0.212715162,
+  "prompt_tokens": 265,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

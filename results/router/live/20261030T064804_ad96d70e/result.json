@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064804_ad96d70e",
+  "query_id": "gsm8k_df4865fca1f15916",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJamaar loves fresh fruit and is headed to the store with $10 he earned mowing lawns. Including tax, peaches and pears are $.5 each, apples are $.75 each, kiwis are $1, and plums cost $.25 each. If he has already purchased 3 peaches, 4 pears, 2 kiwis, and 5 apples, how many plums can he buy?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:04.255900+00:00",
+  "request_end": "2026-10-30T06:48:09.212628+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.958598756988067,
+    "cpu_package_energy_j": 70.27,
+    "cpu_core_energy_j": 61.57,
+    "cpu_package_avg_power_w": 14.171342236749789,
+    "cpu_core_avg_power_w": 12.416814309330931,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 399.26839583053913,
+    "gpu_avg_power_w": 80.5204081632653,
+    "gpu_peak_power_w": 83.43,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.753e-06,
+    "preflight_health_model_residency_s": 0.005540553,
+    "measurement_setup_s": 0.000884288,
+    "switch_unload_s": 0.000965768,
+    "request_wall_s": 4.956736521,
+    "ollama_load_s": 0.000435435,
+    "ollama_total_s": 4.95542926,
+    "ollama_after_load_s": 4.954993825,
+    "http_minus_ollama_s": 0.001307261000000004,
+    "measurement_finalize_s": 0.019988772,
+    "postflight_residency_s": 0.003003858,
+    "observed_decision_to_response_s": 4.964375678,
+    "minimal_hot_route_path_s": 4.9567402739999995,
+    "minimal_route_path_with_unload_s": 4.957706042
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total amount of money Jamaar has after purchasing the fruits mentioned so far, and then subtract that from his initial earnings to find out how much is left for plums.\n\n**Step 1: Calculate the cost of the purchased fruits.**\n*   **Peaches**: He bought 3 peaches at $\\$0.50$ each.\n    $$3 \\times \\$0.50 = \\$1.50$$\n*   **Pears**: He bought 4 pears at $\\$0.75$ each.\n    $$4 \\times \\$0.75 = \\$3.00$$\n*   **Kiwis**: He bought 2 kiwis at $\\$1.00$ each.\n    $$2 \\times \\$1.00 = \\$2.00$$\n*   **Apples**: He bought 5 apples at $\\$0.75$ each.\n    $$5 \\times \\$0.75 = \\$3.75$$\n\n**Step 2: Calculate the total cost of these fruits.**\nAdd the costs calculated above:\n$$\\$1.50 + \\$3.00 + \\$2.00 + \\$3.75 = \\$10.25$$\n\n**Step 3: Determine Jamaar's remaining money.**\n*   Initial earnings: $\\$10.00$\n*   Total cost of purchased fruits: $\\$10.25$\n*   Remaining money: $$\\$10.00 - \\$10.25 = -\\$0.25$$\n\n**Step 4: Analyze the result.**\nSince Jamaar has a negative balance ($-\\$0.25$), he cannot buy any more fruits, including plums (which cost $\\$0.25$ each). Therefore, he can buy **0** plums.\n\nFinal Answer: 0",
+  "latency_s": 4.956678152084351,
+  "ollama_load_duration_s": 0.000435435,
+  "ollama_total_duration_s": 4.95542926,
+  "prompt_tokens": 127,
+  "output_tokens": 417,
+  "attempt": 1,
+  "error": null
+}

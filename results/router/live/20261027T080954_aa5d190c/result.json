@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T080954_aa5d190c",
+  "query_id": "gsm8k_0f2cb44170f42cc9",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nRandy has 9 oatmeal cookies, 4 chocolate chip cookies, and 5 sugar cookies. He ate 3 cookies for an early day snack, one of each flavor. He ate 2 oatmeal cookies for lunch. He gives 2 sugar cookies to his friends. Then, he bakes 4 of each flavor for dinner. How many cookies does he have now?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 397,
+      "prompt_word_count": 74,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 7,
+      "numeric_character_ratio": 0.017632241813602016,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 57,
+      "question_numeric_literal_count": 7
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:09:54.135449+00:00",
+  "request_end": "2026-10-27T08:10:35.129496+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 40.99586769400048,
+    "cpu_package_energy_j": 3240.98,
+    "cpu_core_energy_j": 3145.61,
+    "cpu_package_avg_power_w": 79.056260601463,
+    "cpu_core_avg_power_w": 76.72992857424855,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1604.1201903564756,
+    "gpu_avg_power_w": 39.12882640586797,
+    "gpu_peak_power_w": 61.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000203691,
+    "preflight_health_model_residency_s": 0.005692603,
+    "measurement_setup_s": 0.000984039,
+    "switch_unload_s": 0.000825266,
+    "request_wall_s": 40.994045927,
+    "ollama_load_s": 0.000448139,
+    "ollama_total_s": 40.992941672,
+    "ollama_after_load_s": 40.992493533,
+    "http_minus_ollama_s": 0.0011042550000013307,
+    "measurement_finalize_s": 0.117543398,
+    "postflight_residency_s": 0.001157833,
+    "observed_decision_to_response_s": 41.001925416,
+    "minimal_hot_route_path_s": 40.994249618000005,
+    "minimal_route_path_with_unload_s": 40.995074884000005
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the final number of cookies Randy has, let's track the count of each cookie type step by step.\n\n**Initial Counts:**\n- Oatmeal: 9\n- Chocolate chip: 4\n- Sugar: 5\n- **Total Initial**: $9 + 4 + 5 = 18$\n\n**Step 1: Ate 3 cookies (one of each flavor)**\n- Oatmeal: $9 - 1 = 8$\n- Chocolate chip: $4 - 1 = 3$\n- Sugar: $5 - 1 = 4$\n- **Total after Step 1**: $8 + 3 + 4 = 15$\n\n**Step 2: Ate 2 oatmeal cookies for lunch**\n- Oatmeal: $8 - 2 = 6$\n- Chocolate chip: $3$ (unchanged)\n- Sugar: $4$ (unchanged)\n- **Total after Step 2**: $6 + 3 + 4 = 13$\n\n**Step 3: Gives 2 sugar cookies to friends**\n- Oatmeal: $6$ (unchanged)\n- Chocolate chip: $3$ (unchanged)\n- Sugar: $4 - 2 = 2$\n- **Total after Step 3**: $6 + 3 + 2 = 11$\n\n**Step 4: Bakes 4 of each flavor for dinner**\n- Oatmeal: $6 + 4 = 10$\n- Chocolate chip: $3 + 4 = 7$\n- Sugar: $2 + 4 = 6$\n- **Final Total**: $10 + 7 + 6 = 23$\n\nFINAL ANSWER: 23",
+  "latency_s": 40.99401545524597,
+  "ollama_load_duration_s": 0.000448139,
+  "ollama_total_duration_s": 40.992941672,
+  "prompt_tokens": 114,
+  "output_tokens": 387,
+  "attempt": 1,
+  "error": null
+}

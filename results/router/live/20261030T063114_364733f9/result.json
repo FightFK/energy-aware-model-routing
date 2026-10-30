@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063114_364733f9",
+  "query_id": "gsm8k_a1e8154bd1a4c96e",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe bakers at the Beverly Hills Bakery baked 200 loaves of bread on Monday morning. They sold 93 loaves in the morning and 39 loaves in the afternoon. A grocery store returned 6 unsold loaves. How many loaves of bread did they have left?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:14.484211+00:00",
+  "request_end": "2026-10-30T06:31:17.650204+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.167221428011544,
+    "cpu_package_energy_j": 47.72,
+    "cpu_core_energy_j": 42.04,
+    "cpu_package_avg_power_w": 15.066834158784955,
+    "cpu_core_avg_power_w": 13.27346412479714,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 247.17193975541343,
+    "gpu_avg_power_w": 78.040625,
+    "gpu_peak_power_w": 82.25,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.868e-06,
+    "preflight_health_model_residency_s": 0.004123589,
+    "measurement_setup_s": 0.000595964,
+    "switch_unload_s": 0.000618082,
+    "request_wall_s": 3.16599853,
+    "ollama_load_s": 0.000382393,
+    "ollama_total_s": 3.165165745,
+    "ollama_after_load_s": 3.1647833519999997,
+    "http_minus_ollama_s": 0.0008327850000000581,
+    "measurement_finalize_s": 0.119109141,
+    "postflight_residency_s": 0.003924506,
+    "observed_decision_to_response_s": 3.171520553,
+    "minimal_hot_route_path_s": 3.166003398,
+    "minimal_route_path_with_unload_s": 3.16662148
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the number of loaves of bread left, we need to follow these steps:\n\n1.  **Calculate the total number of loaves baked:**\n    The bakers baked $200$ loaves on Monday morning.\n\n2.  **Calculate the number of loaves sold:**\n    *   Morning sales: $93$ loaves\n    *   Afternoon sales: $39$ loaves\n    *   Total sold = $93 + 39 = 132$ loaves.\n\n3.  **Determine the number of unsold loaves:**\n    The problem states that a grocery store returned $6$ unsold loaves. These are not part of the remaining inventory to be calculated, but they confirm the total sales were less than the initial stock.\n\n4.  **Calculate the final amount left:**\n    *   Initial loaves - Sold loaves = Remaining loaves\n    *   $200 - 132 = 68$ loaves.\n\nThe calculation is:\n$$200 - (93 + 39) = 200 - 132 = 68$$\n\nFINAL ANSWER: 68",
+  "latency_s": 3.165961742401123,
+  "ollama_load_duration_s": 0.000382393,
+  "ollama_total_duration_s": 3.165165745,
+  "prompt_tokens": 99,
+  "output_tokens": 260,
+  "attempt": 1,
+  "error": null
+}

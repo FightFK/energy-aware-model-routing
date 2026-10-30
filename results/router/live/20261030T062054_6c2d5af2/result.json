@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062054_6c2d5af2",
+  "query_id": "gsm8k_d536a8c1664fec0b",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA pencil cost $0.50, and an eraser cost $0.25. If you bought 6 pencils and 8 erasers and paid $10, how much change would you get?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:54.404279+00:00",
+  "request_end": "2026-10-30T06:20:57.610179+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.207226773025468,
+    "cpu_package_energy_j": 45.42,
+    "cpu_core_energy_j": 39.68,
+    "cpu_package_avg_power_w": 14.161767537614445,
+    "cpu_core_avg_power_w": 12.372059354745511,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 249.75376462405916,
+    "gpu_avg_power_w": 77.8721875,
+    "gpu_peak_power_w": 81.3,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.803e-06,
+    "preflight_health_model_residency_s": 0.004002837,
+    "measurement_setup_s": 0.000689087,
+    "switch_unload_s": 0.000628157,
+    "request_wall_s": 3.205901499,
+    "ollama_load_s": 0.000376141,
+    "ollama_total_s": 3.20513724,
+    "ollama_after_load_s": 3.204761099,
+    "http_minus_ollama_s": 0.0007642589999998783,
+    "measurement_finalize_s": 0.067924991,
+    "postflight_residency_s": 0.003506201,
+    "observed_decision_to_response_s": 3.211395892,
+    "minimal_hot_route_path_s": 3.2059053019999997,
+    "minimal_route_path_with_unload_s": 3.206533459
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the change received, we first need to calculate the total cost of the items purchased.\n\n**Step 1: Calculate the cost of pencils.**\nThere are 6 pencils, and each pencil costs $0.50.\n$$ \\text{Cost of pencils} = 6 \\times 0.50 = 3.00 $$\n\n**Step 2: Calculate the cost of erasers.**\nThere are 8 erasers, and each eraser costs $0.25.\n$$ \\text{Cost of erasers} = 8 \\times 0.25 = 2.00 $$\n\n**Step 3: Calculate the total cost.**\nAdd the cost of pencils and erasers together to find the total amount paid.\n$$ \\text{Total Cost} = 3.00 + 2.00 = 5.00 $$\n\n**Step 4: Calculate the change.**\nSubtract the total cost from the amount paid ($10).\n$$ \\text{Change} = 10 - 5.00 = 5.00 $$\n\nThe change received is $5.00.\n\nFINAL ANSWER: 5",
+  "latency_s": 3.205876350402832,
+  "ollama_load_duration_s": 0.000376141,
+  "ollama_total_duration_s": 3.20513724,
+  "prompt_tokens": 80,
+  "output_tokens": 255,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062210_6ac34518",
+  "query_id": "gsm8k_a05198938c6ca8cd",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nSophia and Rose went together to the market to buy onions and potatoes. Rose bought 4 times the number of onions and potatoes Sophia bought. If Rose bought 12 onions and 4 potatoes, how many onions and potatoes in total did Sophia buy at the market?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:10.752677+00:00",
+  "request_end": "2026-10-30T06:22:15.176872+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.425438656995539,
+    "cpu_package_energy_j": 66.34,
+    "cpu_core_energy_j": 58.49,
+    "cpu_package_avg_power_w": 14.990604354018704,
+    "cpu_core_avg_power_w": 13.216768897596532,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 352.2246858363267,
+    "gpu_avg_power_w": 79.5909090909091,
+    "gpu_peak_power_w": 82.16,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.495e-06,
+    "preflight_health_model_residency_s": 0.003930268,
+    "measurement_setup_s": 0.00064913,
+    "switch_unload_s": 0.000558402,
+    "request_wall_s": 4.424220162,
+    "ollama_load_s": 0.000494805,
+    "ollama_total_s": 4.422401717,
+    "ollama_after_load_s": 4.421906912,
+    "http_minus_ollama_s": 0.0018184450000005015,
+    "measurement_finalize_s": 0.035537503,
+    "postflight_residency_s": 0.001978993,
+    "observed_decision_to_response_s": 4.429526502,
+    "minimal_hot_route_path_s": 4.424223657,
+    "minimal_route_path_with_unload_s": 4.424782059
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the given information:**\n    *   Let $O$ be the number of onions Sophia bought.\n    *   Let $P$ be the number of potatoes Sophia bought.\n    *   The relationship between the quantities is: Rose bought 4 times as many items as Sophia. So, $R = 4O$.\n    *   We are given specific values for Rose's purchase:\n        *   Number of onions ($R_{\\text{onions}}$) = 12\n        *   Number of potatoes ($R_{\\text{potatoes}}$) = 4\n\n2.  **Determine Sophia's quantities:**\n    *   Since the total number of items for Rose is $12 + 4 = 16$, and she bought 4 times as many onions as Sophia, we can find the number of onions Sophia bought:\n        $$O = \\frac{R_{\\text{onions}}}{4} = \\frac{12}{4} = 3$$\n    *   Now, calculate the number of potatoes Sophia bought ($P$):\n        $$P = R_{\\text{potatoes}} - O = 4 - 3 = 1$$\n\n3.  **Calculate the total:**\n    *   Total onions for Sophia: $O = 3$\n    *   Total potatoes for Sophia: $P = 1$\n    *   Total items = $O + P = 3 + 1 = 4$\n\nThe question asks for the number of onions and potatoes in total.\n\nFINAL ANSWER: 4",
+  "latency_s": 4.42411994934082,
+  "ollama_load_duration_s": 0.000494805,
+  "ollama_total_duration_s": 4.422401717,
+  "prompt_tokens": 91,
+  "output_tokens": 358,
+  "attempt": 1,
+  "error": null
+}

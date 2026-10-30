@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064535_92de7bdc",
+  "query_id": "squad_v2_4fe75b2e464abc70",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe name Rijn, from here on, is used only for smaller streams farther to the north, which together formed the main river Rhine in Roman times. Though they retained the name, these streams no longer carry water from the Rhine, but are used for draining the surrounding land and polders. From Wijk bij Duurstede, the old north branch of the Rhine is called Kromme Rijn (\"Bent Rhine\") past Utrecht, first Leidse Rijn (\"Rhine of Leiden\") and then, Oude Rijn (\"Old Rhine\"). The latter flows west into a sluice at Katwijk, where its waters can be discharged into the North Sea. This branch once formed the line along which the Limes Germanicus were built. During periods of lower sea levels within the various ice ages, the Rhine took a left turn, creating the Channel River, the course of which now lies below the English Channel.\n\nQuestion: What is the name of the old north branch of the Rhine?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:35.056115+00:00",
+  "request_end": "2026-10-30T06:45:35.264587+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20983127399813384,
+    "cpu_package_energy_j": 10.27,
+    "cpu_core_energy_j": 9.82,
+    "cpu_package_avg_power_w": 48.944086381000275,
+    "cpu_core_avg_power_w": 46.79950615982695,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.845408655969077,
+    "gpu_avg_power_w": 75.515,
+    "gpu_peak_power_w": 76.0,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.883e-06,
+    "preflight_health_model_residency_s": 0.004931355,
+    "measurement_setup_s": 0.00062922,
+    "switch_unload_s": 0.000716535,
+    "request_wall_s": 0.208477618,
+    "ollama_load_s": 0.000339668,
+    "ollama_total_s": 0.207651667,
+    "ollama_after_load_s": 0.20731199900000002,
+    "http_minus_ollama_s": 0.0008259509999999914,
+    "measurement_finalize_s": 0.065156347,
+    "postflight_residency_s": 0.001134369,
+    "observed_decision_to_response_s": 0.214929607,
+    "minimal_hot_route_path_s": 0.208481501,
+    "minimal_route_path_with_unload_s": 0.209198036
+  },
+  "model_was_loaded_before": true,
+  "response": "Kromme Rijn",
+  "latency_s": 0.20844197273254395,
+  "ollama_load_duration_s": 0.000339668,
+  "ollama_total_duration_s": 0.207651667,
+  "prompt_tokens": 248,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

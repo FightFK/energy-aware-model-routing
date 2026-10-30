@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064900_146da664",
+  "query_id": "squad_v2_7f9137dcbc7ee39f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOn March 17, 1752, the Governor-General of New France, Marquis de la Jonquière, died and was temporarily replaced by Charles le Moyne de Longueuil. His permanent replacement, the Marquis Duquesne, did not arrive in New France until 1752 to take over the post. The continuing British activity in the Ohio territories prompted Longueuil to dispatch another expedition to the area under the command of Charles Michel de Langlade, an officer in the Troupes de la Marine. Langlade was given 300 men, including French-Canadians and warriors of the Ottawa. His objective was to punish the Miami people of Pickawillany for not following Céloron's orders to cease trading with the British. On June 21, the French war party attacked the trading centre at Pickawillany, capturing three traders and killing 14 people of the Miami nation, including Old Briton. He was reportedly ritually cannibalized by some aboriginal members of the expedition.\n\nQuestion: What Governor in charge of New France died in 1752?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:00.940920+00:00",
+  "request_end": "2026-10-30T06:49:01.212251+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2726730660069734,
+    "cpu_package_energy_j": 14.29,
+    "cpu_core_energy_j": 13.63,
+    "cpu_package_avg_power_w": 52.40708299232805,
+    "cpu_core_avg_power_w": 49.986601902409475,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 20.048741633272726,
+    "gpu_avg_power_w": 73.52666666666666,
+    "gpu_peak_power_w": 74.27,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.004e-06,
+    "preflight_health_model_residency_s": 0.005170042,
+    "measurement_setup_s": 0.000551935,
+    "switch_unload_s": 0.000767834,
+    "request_wall_s": 0.271343067,
+    "ollama_load_s": 0.000513984,
+    "ollama_total_s": 0.270002038,
+    "ollama_after_load_s": 0.269488054,
+    "http_minus_ollama_s": 0.0013410289999999936,
+    "measurement_finalize_s": 0.115377815,
+    "postflight_residency_s": 0.00122796,
+    "observed_decision_to_response_s": 0.278011914,
+    "minimal_hot_route_path_s": 0.271347071,
+    "minimal_route_path_with_unload_s": 0.272114905
+  },
+  "model_was_loaded_before": true,
+  "response": "Marquis de la Jonquière",
+  "latency_s": 0.2712829113006592,
+  "ollama_load_duration_s": 0.000513984,
+  "ollama_total_duration_s": 0.270002038,
+  "prompt_tokens": 273,
+  "output_tokens": 8,
+  "attempt": 1,
+  "error": null
+}

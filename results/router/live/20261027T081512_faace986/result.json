@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081512_faace986",
+  "query_id": "mbpp_865736a1c30a82dc",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the volume of a cone.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 152,
+      "prompt_word_count": 26,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:15:12.984202+00:00",
+  "request_end": "2026-10-27T08:15:16.888897+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.9063800439998886,
+    "cpu_package_energy_j": 38.74,
+    "cpu_core_energy_j": 31.77,
+    "cpu_package_avg_power_w": 9.917109846878255,
+    "cpu_core_avg_power_w": 8.132849247168872,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 327.60205175664396,
+    "gpu_avg_power_w": 83.86333333333333,
+    "gpu_peak_power_w": 86.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000119578,
+    "preflight_health_model_residency_s": 0.005050006,
+    "measurement_setup_s": 0.001026128,
+    "switch_unload_s": 0.00061873,
+    "request_wall_s": 3.904723188,
+    "ollama_load_s": 0.000380069,
+    "ollama_total_s": 3.902843922,
+    "ollama_after_load_s": 3.902463853,
+    "http_minus_ollama_s": 0.0018792659999999906,
+    "measurement_finalize_s": 0.065410272,
+    "postflight_residency_s": 0.001237052,
+    "observed_decision_to_response_s": 3.911705214,
+    "minimal_hot_route_path_s": 3.9048427660000002,
+    "minimal_route_path_with_unload_s": 3.905461496
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\nimport math\n\ndef calculate_cone_volume(radius, height):\n    \"\"\"\n    Calculate the volume of a cone given its radius and height.\n\n    Parameters:\n        radius (float): The radius of the base of the cone.\n        height (float): The height of the cone.\n\n    Returns:\n        float: The volume of the cone.\n    \"\"\"\n    return (1/3) * math.pi * radius**2 * height\n\n# Example usage:\nif __name__ == \"__main__\":\n    r = 5\n    h = 10\n    volume = calculate_cone_volume(r, h)\n    print(f\"The volume of the cone is: {volume:.2f}\")\n```",
+  "latency_s": 3.904620409011841,
+  "ollama_load_duration_s": 0.000380069,
+  "ollama_total_duration_s": 3.902843922,
+  "prompt_tokens": 44,
+  "output_tokens": 157,
+  "attempt": 1,
+  "error": null
+}

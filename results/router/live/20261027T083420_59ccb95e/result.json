@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083420_59ccb95e",
+  "query_id": "squad_v2_3e9ff8c3baad33cb",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nPrivate schooling in the United States has been debated by educators, lawmakers and parents, since the beginnings of compulsory education in Massachusetts in 1852. The Supreme Court precedent appears to favor educational choice, so long as states may set standards for educational accomplishment. Some of the most relevant Supreme Court case law on this is as follows: Runyon v. McCrary, 427 U.S. 160 (1976); Wisconsin v. Yoder, 406 U.S. 205 (1972); Pierce v. Society of Sisters, 268 U.S. 510 (1925); Meyer v. Nebraska, 262 U.S. 390 (1923).\n\nQuestion: What became compulsory in Massachusetts in 1976?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 711,
+      "prompt_word_count": 115,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 14,
+      "numeric_character_ratio": 0.06751054852320675,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:34:20.219518+00:00",
+  "request_end": "2026-10-27T08:34:24.955102+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.84608161000051,
+    "cpu_package_energy_j": 186.2,
+    "cpu_core_energy_j": 177.25,
+    "cpu_package_avg_power_w": 38.42279494752058,
+    "cpu_core_avg_power_w": 36.57594202174018,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 209.35880235470535,
+    "gpu_avg_power_w": 43.20166666666666,
+    "gpu_peak_power_w": 73.54,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000166535,
+    "preflight_health_model_residency_s": 0.004847227,
+    "measurement_setup_s": 0.000877427,
+    "switch_unload_s": 0.109609246,
+    "request_wall_s": 4.735583445,
+    "ollama_load_s": 3.037604706,
+    "ollama_total_s": 4.734737718,
+    "ollama_after_load_s": 1.6971330119999997,
+    "http_minus_ollama_s": 0.0008457269999997408,
+    "measurement_finalize_s": 0.118817632,
+    "postflight_residency_s": 0.003456643,
+    "observed_decision_to_response_s": 4.851247728,
+    "minimal_hot_route_path_s": 4.73574998,
+    "minimal_route_path_with_unload_s": 4.845359225999999
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 4.735552549362183,
+  "ollama_load_duration_s": 3.037604706,
+  "ollama_total_duration_s": 4.734737718,
+  "prompt_tokens": 214,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

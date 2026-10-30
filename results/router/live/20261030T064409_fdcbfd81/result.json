@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064409_fdcbfd81",
+  "query_id": "gsm8k_4ec9599fc203d176",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nClaire makes a 3 egg omelet every morning for breakfast.  How many dozens of eggs will she eat in 4 weeks?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:44:09.169810+00:00",
+  "request_end": "2026-10-30T06:44:12.944272+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.7763618290191516,
+    "cpu_package_energy_j": 65.92,
+    "cpu_core_energy_j": 59.04,
+    "cpu_package_avg_power_w": 17.45595443038403,
+    "cpu_core_avg_power_w": 15.63409510876628,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 302.39217345870856,
+    "gpu_avg_power_w": 80.075,
+    "gpu_peak_power_w": 83.56,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.222e-06,
+    "preflight_health_model_residency_s": 0.004796715,
+    "measurement_setup_s": 0.000811041,
+    "switch_unload_s": 0.001069219,
+    "request_wall_s": 3.774468555,
+    "ollama_load_s": 0.000599051,
+    "ollama_total_s": 3.773101572,
+    "ollama_after_load_s": 3.772502521,
+    "http_minus_ollama_s": 0.0013669830000000438,
+    "measurement_finalize_s": 0.115260508,
+    "postflight_residency_s": 0.001207368,
+    "observed_decision_to_response_s": 3.781402477,
+    "minimal_hot_route_path_s": 3.7744727769999997,
+    "minimal_route_path_with_unload_s": 3.775541996
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to break it down into steps: calculating the total number of eggs eaten per week and then determining how many weeks are in a year (or simply counting the days in the given timeframe) to find the final count.\n\n**Step 1: Calculate the number of eggs eaten per week.**\nClaire makes 3 eggs every morning.\nThere are 7 days in a week.\nTotal eggs per week = $3 \\text{ eggs/morning} \\times 7 \\text{ days/week} = 21 \\text{ eggs/week}$.\n\n**Step 2: Determine the number of weeks.**\nThe problem asks for the result in \"4 weeks\".\nNumber of weeks = 4.\n\n**Step 3: Calculate the total number of eggs.**\nTotal eggs = (Eggs per week) $\\times$ (Number of weeks)\nTotal eggs = $21 \\text{ eggs/week} \\times 4 \\text{ weeks}$\nTotal eggs = $84 \\text{ eggs}$.\n\n**Step 4: Convert to dozens.**\nThe question asks for the result in \"dozens\".\nThere are 12 eggs in a dozen.\nDozens = $\\frac{\\text{Total eggs}}{12}$\nDozens = $\\frac{84}{12}$\n$84 \\div 12 = 7$\n\n**Conclusion:**\nClaire will eat 7 dozens of eggs.\n\nFINAL ANSWER: 7",
+  "latency_s": 3.774411916732788,
+  "ollama_load_duration_s": 0.000599051,
+  "ollama_total_duration_s": 3.773101572,
+  "prompt_tokens": 65,
+  "output_tokens": 321,
+  "attempt": 1,
+  "error": null
+}

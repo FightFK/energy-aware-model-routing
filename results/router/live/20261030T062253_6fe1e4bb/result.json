@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062253_6fe1e4bb",
+  "query_id": "gsm8k_a5ccb1c538e34663",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nColby works for a manufacturing company in the packaging division.  He gets paid $0.20 for every package he completes. If he completes 10 less than 50 packages per hour, how much money, in dollars, does he earn in a typical eight-hour workday?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:53.963310+00:00",
+  "request_end": "2026-10-30T06:22:57.312447+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.350660563010024,
+    "cpu_package_energy_j": 48.39,
+    "cpu_core_energy_j": 42.47,
+    "cpu_package_avg_power_w": 14.441928416804313,
+    "cpu_core_avg_power_w": 12.675112623717279,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 261.0865171247983,
+    "gpu_avg_power_w": 77.92090909090909,
+    "gpu_peak_power_w": 82.45,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.325e-06,
+    "preflight_health_model_residency_s": 0.005286777,
+    "measurement_setup_s": 0.000600923,
+    "switch_unload_s": 0.000900207,
+    "request_wall_s": 3.349145446,
+    "ollama_load_s": 0.000500304,
+    "ollama_total_s": 3.347839676,
+    "ollama_after_load_s": 3.347339372,
+    "http_minus_ollama_s": 0.001305770000000095,
+    "measurement_finalize_s": 0.019991586,
+    "postflight_residency_s": 0.003790355,
+    "observed_decision_to_response_s": 3.356120263,
+    "minimal_hot_route_path_s": 3.349149771,
+    "minimal_route_path_with_unload_s": 3.350049978
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total number of packages Colby completes in an eight-hour workday and then calculate his earnings based on the rate given.\n\n**Step 1: Determine the number of packages completed per hour.**\nColby works for a typical eight-hour workday. He completes 10 less than 50 packages per hour.\n$$ \\text{Packages per hour} = 50 - 10 = 40 $$\n\n**Step 2: Calculate the total number of packages in an eight-hour workday.**\nSince he works for 8 hours at a rate of 40 packages per hour:\n$$ \\text{Total Packages} = 40 \\text{ packages/hour} \\times 8 \\text{ hours} $$\n$$ \\text{Total Packages} = 320 $$\n\n**Step 3: Calculate the total earnings.**\nHe is paid $0.20 for every package completed.\n$$ \\text{Total Earnings} = 320 \\text{ packages} \\times \\$0.20/\\text{package} $$\n$$ \\text{Total Earnings} = \\$64.00 $$\n\nThe question asks for the answer in dollars.\n\nFINAL ANSWER: 64",
+  "latency_s": 3.3490850925445557,
+  "ollama_load_duration_s": 0.000500304,
+  "ollama_total_duration_s": 3.347839676,
+  "prompt_tokens": 96,
+  "output_tokens": 271,
+  "attempt": 1,
+  "error": null
+}

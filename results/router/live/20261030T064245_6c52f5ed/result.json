@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064245_6c52f5ed",
+  "query_id": "gsm8k_1cfafff6d51a0366",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA fruit vendor bought 50 watermelons for $80. He sold all of them at a profit of 25%. How much was each watermelon sold?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:45.931140+00:00",
+  "request_end": "2026-10-30T06:42:52.080842+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.150996794021921,
+    "cpu_package_energy_j": 92.66,
+    "cpu_core_energy_j": 81.78,
+    "cpu_package_avg_power_w": 15.064225052117589,
+    "cpu_core_avg_power_w": 13.295406051825777,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 494.35057053489095,
+    "gpu_avg_power_w": 80.36918032786885,
+    "gpu_peak_power_w": 82.92,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.335e-06,
+    "preflight_health_model_residency_s": 0.004809432,
+    "measurement_setup_s": 0.000618177,
+    "switch_unload_s": 0.000665462,
+    "request_wall_s": 6.149703011,
+    "ollama_load_s": 0.000450169,
+    "ollama_total_s": 6.148985899,
+    "ollama_after_load_s": 6.148535730000001,
+    "http_minus_ollama_s": 0.0007171119999993536,
+    "measurement_finalize_s": 0.036085343,
+    "postflight_residency_s": 0.003736022,
+    "observed_decision_to_response_s": 6.155982396,
+    "minimal_hot_route_path_s": 6.149707346,
+    "minimal_route_path_with_unload_s": 6.150372807999999
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the selling price of each watermelon, we can follow these steps:\n\n1.  **Calculate the total cost price**: The vendor bought 50 watermelons for a total cost of $80.\n    $$ \\text{Total Cost} = \\$80 $$\n\n2.  **Determine the profit amount**: The profit is 25% of the total cost.\n    $$ \\text{Profit} = 25\\% \\times \\$80 = 0.25 \\times 80 = \\$20 $$\n\n3.  **Calculate the selling price per watermelon**: Subtract the profit from the total cost to find the amount sold for each item.\n    $$ \\text{Selling Price} = \\text{Total Cost} - \\text{Profit} $$\n    $$ \\text{Selling Price} = \\$80 - \\$20 = \\$60 $$\n\nAlternatively, you can calculate the selling price per unit directly:\n$$ \\text{Selling Price per unit} = \\frac{\\text{Total Selling Price}}{\\text{Number of units}} $$\nSince the profit is 25%, the selling price must be $100\\% + 25\\% = 125\\%$ of the cost.\n$$ \\text{Selling Price} = \\$80 \\times 1.25 = \\$100 $$\nThen divide by the number of units:\n$$ \\frac{\\$100}{50} = \\$2 \\text{ per watermelon} $$\n\nWait, let me re-read the problem carefully. \"He sold all of them at a profit of 25%.\"\nThis means the selling price is $1 + 0.25 = 1.25$ times the cost.\nCost = $80.\nSelling Price = $80 \\times 1.25 = 100$.\nNumber of items = 50.\nPrice per item = $100 / 50 = \\$2$.\n\nLet's double check my initial calculation in step 3.\nTotal Cost = $80.\nProfit = $20.\nSelling Price = $80 - 20 = 60$.\nWhy did I get 100 before?\nAh, \"profit of 25%\" usually means profit *is* the amount",
+  "latency_s": 6.149676322937012,
+  "ollama_load_duration_s": 0.000450169,
+  "ollama_total_duration_s": 6.148985899,
+  "prompt_tokens": 72,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064326_5d17cbac",
+  "query_id": "squad_v2_01e22332075747c7",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOther forms of plague have been implicated by modern scientists. The modern bubonic plague has a mortality rate of 30–75% and symptoms including fever of 38–41 °C (100–106 °F), headaches, painful aching joints, nausea and vomiting, and a general feeling of malaise. Left untreated, of those that contract the bubonic plague, 80 percent die within eight days. Pneumonic plague has a mortality rate of 90 to 95 percent. Symptoms include fever, cough, and blood-tinged sputum. As the disease progresses, sputum becomes free flowing and bright red. Septicemic plague is the least common of the three forms, with a mortality rate near 100%. Symptoms are high fevers and purple skin patches (purpura due to disseminated intravascular coagulation). In cases of pneumonic and particularly septicemic plague, the progress of the disease is so rapid that there would often be no time for the development of the enlarged lymph nodes that were noted as buboes.\n\nQuestion: How fast does pneumonic plague usually kill most people when left untreated?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:26.795624+00:00",
+  "request_end": "2026-10-30T06:43:27.068275+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.27417552800034173,
+    "cpu_package_energy_j": 3.44,
+    "cpu_core_energy_j": 2.96,
+    "cpu_package_avg_power_w": 12.546706940218648,
+    "cpu_core_avg_power_w": 10.79600364623465,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 20.631708482025715,
+    "gpu_avg_power_w": 75.25,
+    "gpu_peak_power_w": 78.12,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.163e-06,
+    "preflight_health_model_residency_s": 0.005239712,
+    "measurement_setup_s": 0.000582491,
+    "switch_unload_s": 0.000930938,
+    "request_wall_s": 0.272649025,
+    "ollama_load_s": 0.00051548,
+    "ollama_total_s": 0.27170056,
+    "ollama_after_load_s": 0.27118507999999997,
+    "http_minus_ollama_s": 0.0009484650000000094,
+    "measurement_finalize_s": 0.067880725,
+    "postflight_residency_s": 0.00346092,
+    "observed_decision_to_response_s": 0.279596985,
+    "minimal_hot_route_path_s": 0.272653188,
+    "minimal_route_path_with_unload_s": 0.273584126
+  },
+  "model_was_loaded_before": true,
+  "response": "90 to 95 percent",
+  "latency_s": 0.27261996269226074,
+  "ollama_load_duration_s": 0.00051548,
+  "ollama_total_duration_s": 0.27170056,
+  "prompt_tokens": 285,
+  "output_tokens": 8,
+  "attempt": 1,
+  "error": null
+}

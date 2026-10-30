@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T090015_52325447",
+  "query_id": "gsm8k_9d693eeee1d1899c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nKalinda is working on a 360 piece puzzle with her mom. Kalinda can normally add 4 pieces per minute. Her mom can typically place half as many pieces per minute as Kalinda.  How many hours will it take them to complete this puzzle?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 335,
+      "prompt_word_count": 60,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.011940298507462687,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 43,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T09:00:15.962896+00:00",
+  "request_end": "2026-10-27T09:00:50.081814+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 34.18633548899925,
+    "cpu_package_energy_j": 2346.04,
+    "cpu_core_energy_j": 2269.89,
+    "cpu_package_avg_power_w": 68.62507977068579,
+    "cpu_core_avg_power_w": 66.3975815931024,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1290.5753894083996,
+    "gpu_avg_power_w": 37.75120588235294,
+    "gpu_peak_power_w": 53.84,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000181007,
+    "preflight_health_model_residency_s": 0.00448473,
+    "measurement_setup_s": 0.000939317,
+    "switch_unload_s": 0.066464868,
+    "request_wall_s": 34.118918428,
+    "ollama_load_s": 5.613113354,
+    "ollama_total_s": 34.118055745,
+    "ollama_after_load_s": 28.504942391,
+    "http_minus_ollama_s": 0.000862683000001141,
+    "measurement_finalize_s": 0.064736998,
+    "postflight_residency_s": 0.001232873,
+    "observed_decision_to_response_s": 34.19115209,
+    "minimal_hot_route_path_s": 34.119099435,
+    "minimal_route_path_with_unload_s": 34.185564303
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the total time required to complete the puzzle, we first determine the rate at which Kalinda and her mom work together.\n\n1.  **Calculate Kalinda's rate:**\n    Kalinda adds 4 pieces per minute.\n\n2.  **Calculate Mom's rate:**\n    Her mom places half as many pieces per minute as Kalinda.\n    $4 \\text{ pieces/minute} / 2 = 2 \\text{ pieces/minute}$.\n\n3.  **Calculate the combined rate:**\n    Together, they place $4 + 2 = 6$ pieces per minute.\n\n4.  **Calculate the total time in minutes:**\n    The puzzle has 360 pieces.\n    $\\text{Time (minutes)} = \\frac{\\text{Total Pieces}}{\\text{Combined Rate}} = \\frac{360}{6} = 60 \\text{ minutes}$.\n\n5.  **Convert minutes to hours:**\n    There are 60 minutes in an hour.\n    $\\text{Time (hours)} = \\frac{60}{60} = 1 \\text{ hour}$.\n\nFINAL ANSWER: 1",
+  "latency_s": 34.118884563446045,
+  "ollama_load_duration_s": 5.613113354,
+  "ollama_total_duration_s": 34.118055745,
+  "prompt_tokens": 91,
+  "output_tokens": 252,
+  "attempt": 1,
+  "error": null
+}

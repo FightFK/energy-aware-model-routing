@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T090531_553f8459",
+  "query_id": "squad_v2_d123a141e0142ab6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFrom 2005 to 2014, there were two Major League Soccer teams in Los Angeles — the LA Galaxy and Chivas USA — that both played at the StubHub Center and were local rivals. However, Chivas were suspended following the 2014 MLS season, with a second MLS team scheduled to return in 2018.\n\nQuestion: When is a second MSL team scheduled to return?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 452,
+      "prompt_word_count": 76,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.035398230088495575,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T09:05:31.619126+00:00",
+  "request_end": "2026-10-27T09:05:36.343743+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.900207625998519,
+    "cpu_package_energy_j": 191.93,
+    "cpu_core_energy_j": 183.0,
+    "cpu_package_avg_power_w": 39.16772811455929,
+    "cpu_core_avg_power_w": 37.34535635369327,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 185.70535785693704,
+    "gpu_avg_power_w": 37.89744680851064,
+    "gpu_peak_power_w": 39.6,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000149099,
+    "preflight_health_model_residency_s": 0.005166452,
+    "measurement_setup_s": 0.000915296,
+    "switch_unload_s": 0.174663673,
+    "request_wall_s": 4.724617227,
+    "ollama_load_s": 3.009219759,
+    "ollama_total_s": 4.723762651,
+    "ollama_after_load_s": 1.7145428920000003,
+    "http_minus_ollama_s": 0.0008545760000000513,
+    "measurement_finalize_s": 0.00493281,
+    "postflight_residency_s": 0.00108554,
+    "observed_decision_to_response_s": 4.905698309,
+    "minimal_hot_route_path_s": 4.724766326,
+    "minimal_route_path_with_unload_s": 4.8994299990000005
+  },
+  "model_was_loaded_before": false,
+  "response": "2018",
+  "latency_s": 4.724587917327881,
+  "ollama_load_duration_s": 3.009219759,
+  "ollama_total_duration_s": 4.723762651,
+  "prompt_tokens": 129,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

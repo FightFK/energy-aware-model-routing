@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063033_bd1a04b4",
+  "query_id": "squad_v2_ddb395052f54104a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFresno (/ˈfrɛznoʊ/ FREZ-noh), the county seat of Fresno County, is a city in the U.S. state of California. As of 2015, the city's population was 520,159, making it the fifth-largest city in California, the largest inland city in California and the 34th-largest in the nation. Fresno is in the center of the San Joaquin Valley and is the largest city in the Central Valley, which contains the San Joaquin Valley. It is approximately 220 miles (350 km) northwest of Los Angeles, 170 miles (270 km) south of the state capital, Sacramento, or 185 miles (300 km) south of San Francisco. The name Fresno means \"ash tree\" in Spanish, and an ash leaf is featured on the city's flag.\n\nQuestion: How far is Fresno from Los Angeles?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:33.046912+00:00",
+  "request_end": "2026-10-30T06:30:33.315450+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.269842341018375,
+    "cpu_package_energy_j": 8.91,
+    "cpu_core_energy_j": 8.31,
+    "cpu_package_avg_power_w": 33.01928068950925,
+    "cpu_core_avg_power_w": 30.795760104357115,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 18.52917408326175,
+    "gpu_avg_power_w": 68.66666666666667,
+    "gpu_peak_power_w": 69.01,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.916e-06,
+    "preflight_health_model_residency_s": 0.003959775,
+    "measurement_setup_s": 0.00063535,
+    "switch_unload_s": 0.000656311,
+    "request_wall_s": 0.268542355,
+    "ollama_load_s": 0.000452709,
+    "ollama_total_s": 0.267821203,
+    "ollama_after_load_s": 0.267368494,
+    "http_minus_ollama_s": 0.0007211520000000027,
+    "measurement_finalize_s": 0.118295862,
+    "postflight_residency_s": 0.003319908,
+    "observed_decision_to_response_s": 0.27396976,
+    "minimal_hot_route_path_s": 0.268546271,
+    "minimal_route_path_with_unload_s": 0.269202582
+  },
+  "model_was_loaded_before": true,
+  "response": "220 miles (350 km).",
+  "latency_s": 0.26851511001586914,
+  "ollama_load_duration_s": 0.000452709,
+  "ollama_total_duration_s": 0.267821203,
+  "prompt_tokens": 245,
+  "output_tokens": 11,
+  "attempt": 1,
+  "error": null
+}

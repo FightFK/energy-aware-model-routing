@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083047_74ee8b39",
+  "query_id": "squad_v2_fe4e07c8c8a627cb",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe owner produces a list of requirements for a project, giving an overall view of the project's goals. Several D&B contractors present different ideas about how to accomplish these goals. The owner selects the ideas he or she likes best and hires the appropriate contractor. Often, it is not just one contractor, but a consortium of several contractors working together. Once these have been hired, they begin building the first phase of the project. As they build phase 1, they design phase 2. This is in contrast to a design-bid-build contract, where the project is completely designed by the owner, then bid on, then completed.\n\nQuestion: Who is usually hired for a design-bid-build contract?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 807,
+      "prompt_word_count": 136,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.0024783147459727386,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:30:47.611959+00:00",
+  "request_end": "2026-10-27T08:30:56.138077+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.6378215550003,
+    "cpu_package_energy_j": 356.1,
+    "cpu_core_energy_j": 339.62,
+    "cpu_package_avg_power_w": 41.225672205957906,
+    "cpu_core_avg_power_w": 39.31778375340473,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 359.49698719040725,
+    "gpu_avg_power_w": 41.61894117647059,
+    "gpu_peak_power_w": 72.5,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000159401,
+    "preflight_health_model_residency_s": 0.005238623,
+    "measurement_setup_s": 0.001228682,
+    "switch_unload_s": 0.110460805,
+    "request_wall_s": 8.526119658,
+    "ollama_load_s": 5.551773635,
+    "ollama_total_s": 8.525130196,
+    "ollama_after_load_s": 2.9733565609999992,
+    "http_minus_ollama_s": 0.0009894620000014953,
+    "measurement_finalize_s": 0.008752643,
+    "postflight_residency_s": 0.001214975,
+    "observed_decision_to_response_s": 8.643437823,
+    "minimal_hot_route_path_s": 8.526279059,
+    "minimal_route_path_with_unload_s": 8.636739864
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.526080846786499,
+  "ollama_load_duration_s": 5.551773635,
+  "ollama_total_duration_s": 8.525130196,
+  "prompt_tokens": 181,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062610_1d4f4079",
+  "query_id": "mbpp_1e68ed4e3d58a510",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to check whether all items of a list are equal to a given string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:10.794986+00:00",
+  "request_end": "2026-10-30T06:26:11.322978+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.5293091200001072,
+    "cpu_package_energy_j": 9.61,
+    "cpu_core_energy_j": 8.65,
+    "cpu_package_avg_power_w": 18.15574233823527,
+    "cpu_core_avg_power_w": 16.342057359597824,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 38.20659089984773,
+    "gpu_avg_power_w": 72.18199999999999,
+    "gpu_peak_power_w": 73.72,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.73e-06,
+    "preflight_health_model_residency_s": 0.004038958,
+    "measurement_setup_s": 0.000671827,
+    "switch_unload_s": 0.000628137,
+    "request_wall_s": 0.52800044,
+    "ollama_load_s": 0.000326889,
+    "ollama_total_s": 0.527032691,
+    "ollama_after_load_s": 0.5267058020000001,
+    "http_minus_ollama_s": 0.0009677489999999622,
+    "measurement_finalize_s": 0.035478104,
+    "postflight_residency_s": 0.002682176,
+    "observed_decision_to_response_s": 0.533525471,
+    "minimal_hot_route_path_s": 0.52800417,
+    "minimal_route_path_with_unload_s": 0.528632307
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_all_equal(lst, target):\n    \"\"\"Check if all items in the list are equal to the given string.\"\"\"\n    return all(item == target for item in lst)",
+  "latency_s": 0.5279562473297119,
+  "ollama_load_duration_s": 0.000326889,
+  "ollama_total_duration_s": 0.527032691,
+  "prompt_tokens": 51,
+  "output_tokens": 38,
+  "attempt": 1,
+  "error": null
+}

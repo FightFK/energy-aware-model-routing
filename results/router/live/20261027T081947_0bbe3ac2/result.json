@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081947_0bbe3ac2",
+  "query_id": "gsm8k_8def3488486c17df",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nEmma can make and upload 72 vlogs per month. But she was only able to make 18 vlogs for the first week, 21 vlogs for the second week, and 15 vlogs for the third week. How many vlogs should she do to complete the 72 vlogs per month?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 336,
+      "prompt_word_count": 65,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.02976190476190476,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 48,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:19:47.870135+00:00",
+  "request_end": "2026-10-27T08:20:13.254623+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 25.497000977000425,
+    "cpu_package_energy_j": 1693.35,
+    "cpu_core_energy_j": 1637.3,
+    "cpu_package_avg_power_w": 66.41369318405276,
+    "cpu_core_avg_power_w": 64.21539542932625,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1014.3831265859204,
+    "gpu_avg_power_w": 39.7844094488189,
+    "gpu_peak_power_w": 78.55,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000199614,
+    "preflight_health_model_residency_s": 0.005785149,
+    "measurement_setup_s": 0.001209379,
+    "switch_unload_s": 0.111288183,
+    "request_wall_s": 25.384490482,
+    "ollama_load_s": 5.544686764,
+    "ollama_total_s": 25.383556568,
+    "ollama_after_load_s": 19.838869803999998,
+    "http_minus_ollama_s": 0.0009339140000008683,
+    "measurement_finalize_s": 0.115490467,
+    "postflight_residency_s": 0.001299509,
+    "observed_decision_to_response_s": 25.503208278,
+    "minimal_hot_route_path_s": 25.384690096,
+    "minimal_route_path_with_unload_s": 25.495978279
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how many more vlogs Emma needs to make, we first calculate the total number of vlogs she has already made in the first three weeks.\n\n1.  **Calculate the sum of vlogs made so far:**\n    $$18 \\text{ (Week 1)} + 21 \\text{ (Week 2)} + 15 \\text{ (Week 3)} = 54 \\text{ vlogs}$$\n\n2.  **Determine the remaining number of vlogs needed:**\n    Emma's monthly goal is 72 vlogs. She has made 54.\n    $$72 - 54 = 18$$\n\nEmma needs to make 18 more vlogs to reach her goal.\n\nFINAL ANSWER: 18",
+  "latency_s": 25.384451866149902,
+  "ollama_load_duration_s": 5.544686764,
+  "ollama_total_duration_s": 25.383556568,
+  "prompt_tokens": 105,
+  "output_tokens": 169,
+  "attempt": 1,
+  "error": null
+}

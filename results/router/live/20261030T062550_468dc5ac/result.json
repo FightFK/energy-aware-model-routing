@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062550_468dc5ac",
+  "query_id": "squad_v2_22ef84652c18aba6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nBefore the foundation can be dug, contractors are typically required to verify and have existing utility lines marked, either by the utilities themselves or through a company specializing in such services. This lessens the likelihood of damage to the existing electrical, water, sewage, phone, and cable facilities, which could cause outages and potentially hazardous situations. During the construction of a building, the municipal building inspector inspects the building periodically to ensure that the construction adheres to the approved plans and the local building code. Once construction is complete and a final inspection has been passed, an occupancy permit may be issued.\n\nQuestion: What does digging a foundation prevent damage to?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:50.606735+00:00",
+  "request_end": "2026-10-30T06:25:50.939536+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.33452177100116387,
+    "cpu_package_energy_j": 4.52,
+    "cpu_core_energy_j": 3.94,
+    "cpu_package_avg_power_w": 13.511826110666721,
+    "cpu_core_avg_power_w": 11.778007715935152,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 24.524906104665327,
+    "gpu_avg_power_w": 73.31333333333333,
+    "gpu_peak_power_w": 74.17,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.122e-06,
+    "preflight_health_model_residency_s": 0.005746518,
+    "measurement_setup_s": 0.000735755,
+    "switch_unload_s": 0.000967799,
+    "request_wall_s": 0.332806019,
+    "ollama_load_s": 0.000469288,
+    "ollama_total_s": 0.331633063,
+    "ollama_after_load_s": 0.331163775,
+    "http_minus_ollama_s": 0.0011729560000000028,
+    "measurement_finalize_s": 0.036367754,
+    "postflight_residency_s": 0.004171955,
+    "observed_decision_to_response_s": 0.340555058,
+    "minimal_hot_route_path_s": 0.332810141,
+    "minimal_route_path_with_unload_s": 0.33377794
+  },
+  "model_was_loaded_before": true,
+  "response": "damage to existing electrical, water, sewage, phone, and cable facilities.",
+  "latency_s": 0.33275604248046875,
+  "ollama_load_duration_s": 0.000469288,
+  "ollama_total_duration_s": 0.331633063,
+  "prompt_tokens": 169,
+  "output_tokens": 16,
+  "attempt": 1,
+  "error": null
+}

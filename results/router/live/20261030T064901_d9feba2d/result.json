@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064901_d9feba2d",
+  "query_id": "mbpp_02e6295d8f522840",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find number of elements with odd factors in a given range.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:01.442541+00:00",
+  "request_end": "2026-10-30T06:49:04.740805+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.2999377160158474,
+    "cpu_package_energy_j": 47.46,
+    "cpu_core_energy_j": 41.57,
+    "cpu_package_avg_power_w": 14.382089628437122,
+    "cpu_core_avg_power_w": 12.597207455839257,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 253.69221173941588,
+    "gpu_avg_power_w": 76.87787878787879,
+    "gpu_peak_power_w": 82.05,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.952e-06,
+    "preflight_health_model_residency_s": 0.004043686,
+    "measurement_setup_s": 0.000780399,
+    "switch_unload_s": 0.000880348,
+    "request_wall_s": 3.298265983,
+    "ollama_load_s": 0.000550468,
+    "ollama_total_s": 3.297307324,
+    "ollama_after_load_s": 3.296756856,
+    "http_minus_ollama_s": 0.0009586589999996953,
+    "measurement_finalize_s": 0.068957355,
+    "postflight_residency_s": 0.004370968,
+    "observed_decision_to_response_s": 3.30415018,
+    "minimal_hot_route_path_s": 3.298269935,
+    "minimal_route_path_with_unload_s": 3.299150283
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_odd_factors(n):\n    \"\"\"\n    Count the number of integers x such that 1 <= x < n and x has an odd factor.\n    \n    A number has an odd factor if there exists any integer y > 1 such that y divides n.\n    This is equivalent to saying that n is not a prime number.\n    \n    Parameters:\n        n (int): The upper bound of the range to check.\n        \n    Returns:\n        int: Number of integers with odd factors in [1, n-1].\n    \"\"\"\n    count = 0\n    for i in range(2, n):\n        if n % i == 0:\n            # If i divides n, then i is a factor.\n            # Since i >= 2, it's an odd factor (or even).\n            # We count all such factors.\n            count += 1\n    return count\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_cases = [5, 6, 9, 10, 12]\n    for n in test_cases:\n        print(f\"Number of elements with odd factors in range [1, {n}]: {count_odd_factors(n)}\")",
+  "latency_s": 3.298227071762085,
+  "ollama_load_duration_s": 0.000550468,
+  "ollama_total_duration_s": 3.297307324,
+  "prompt_tokens": 50,
+  "output_tokens": 268,
+  "attempt": 1,
+  "error": null
+}

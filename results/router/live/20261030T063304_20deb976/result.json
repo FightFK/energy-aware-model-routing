@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063304_20deb976",
+  "query_id": "gsm8k_f53f2fb9b99180ea",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA hotel in the Philippines charges 1000 pesos for a 12-hour stay or 1600 pesos for a 24-hour stay. After 12 hours, visitors have the option to add 70 pesos for every additional hour. Cameron arrives at 5 pm at the hotel and wants to leave at 10 am the next morning. He decides to go with the option of adding on 70 pesos for every hour after the 12-hour mark instead of paying for 24 hours. How much money would Cameron save?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:04.263950+00:00",
+  "request_end": "2026-10-30T06:33:09.087730+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.8256082959997,
+    "cpu_package_energy_j": 68.28,
+    "cpu_core_energy_j": 59.78,
+    "cpu_package_avg_power_w": 14.14951148368223,
+    "cpu_core_avg_power_w": 12.388075519837782,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 384.81370188340793,
+    "gpu_avg_power_w": 79.74408163265306,
+    "gpu_peak_power_w": 83.33,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.306e-06,
+    "preflight_health_model_residency_s": 0.005165403,
+    "measurement_setup_s": 0.000840873,
+    "switch_unload_s": 0.00097667,
+    "request_wall_s": 4.823778817,
+    "ollama_load_s": 0.000487516,
+    "ollama_total_s": 4.822822089,
+    "ollama_after_load_s": 4.822334573,
+    "http_minus_ollama_s": 0.0009567280000002398,
+    "measurement_finalize_s": 0.004745973,
+    "postflight_residency_s": 0.000930986,
+    "observed_decision_to_response_s": 4.83101885,
+    "minimal_hot_route_path_s": 4.823783123,
+    "minimal_route_path_with_unload_s": 4.824759793
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total cost for two scenarios: the standard 24-hour stay and the discounted option (adding on a 12-hour mark). Then, we will find the difference between these two costs.\n\n**Step 1: Calculate the cost of the standard 24-hour stay.**\n*   Duration: 24 hours\n*   Base rate: 1600 pesos\n*   Discounted rate for additional hours: 70 pesos per hour\n*   Hours after the 12-hour mark: $24 - 12 = 12$ hours\n*   Cost of discounted stay: $12 \\text{ hours} \\times 70 \\text{ pesos/hour} = 840 \\text{ pesos}$\n*   Total cost for standard stay: $1600 + 840 = 2440 \\text{ pesos}$\n\n**Step 2: Calculate the cost of the discounted option.**\n*   Duration: 12 hours (from 5 pm to 10 am)\n*   Base rate: 1000 pesos\n*   Discounted rate for additional hours: 70 pesos per hour\n*   Hours after the 12-hour mark: $12 - 12 = 0$ hours\n*   Cost of discounted stay: $1000 + (0 \\times 70) = 1000 \\text{ pesos}$\n\n**Step 3: Calculate the savings.**\n*   Savings = Total cost of standard stay - Cost of discounted option\n*   Savings = $2440 - 1000$\n*   Savings = $1440 \\text{ pesos}$\n\nCameron would save 1440 pesos.\n\nFINAL ANSWER: 1440",
+  "latency_s": 4.823747634887695,
+  "ollama_load_duration_s": 0.000487516,
+  "ollama_total_duration_s": 4.822822089,
+  "prompt_tokens": 153,
+  "output_tokens": 396,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062558_0f5fbc34",
+  "query_id": "mbpp_377adeb4cd4096ad",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the first maximum length of even word.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:58.581106+00:00",
+  "request_end": "2026-10-30T06:26:00.372055+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.7923149460111745,
+    "cpu_package_energy_j": 28.42,
+    "cpu_core_energy_j": 25.19,
+    "cpu_package_avg_power_w": 15.856588186830203,
+    "cpu_core_avg_power_w": 14.05444955757399,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 135.4203472069254,
+    "gpu_avg_power_w": 75.55611111111111,
+    "gpu_peak_power_w": 81.47,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.663e-06,
+    "preflight_health_model_residency_s": 0.004081158,
+    "measurement_setup_s": 0.000637413,
+    "switch_unload_s": 0.000718547,
+    "request_wall_s": 1.790951017,
+    "ollama_load_s": 0.000435612,
+    "ollama_total_s": 1.790192603,
+    "ollama_after_load_s": 1.789756991,
+    "http_minus_ollama_s": 0.0007584140000000961,
+    "measurement_finalize_s": 0.067925855,
+    "postflight_residency_s": 0.003414262,
+    "observed_decision_to_response_s": 1.796557497,
+    "minimal_hot_route_path_s": 1.79095468,
+    "minimal_route_path_with_unload_s": 1.791673227
+  },
+  "model_was_loaded_before": true,
+  "response": "def find_first_max_length_of_even_word(word):\n    \"\"\"\n    Find the first occurrence of a word that has an even length and return its length.\n    \n    Parameters:\n        word (str): The input string to analyze.\n        \n    Returns:\n        int: The length of the first even word, or 0 if no such word exists.\n    \"\"\"\n    # Check if the word is empty\n    if not word:\n        return 0\n    \n    # Calculate the length of the word\n    length = len(word)\n    \n    # Check if the length is even\n    if length % 2 == 0:\n        return length\n    \n    return 0",
+  "latency_s": 1.7909252643585205,
+  "ollama_load_duration_s": 0.000435612,
+  "ollama_total_duration_s": 1.790192603,
+  "prompt_tokens": 47,
+  "output_tokens": 145,
+  "attempt": 1,
+  "error": null
+}

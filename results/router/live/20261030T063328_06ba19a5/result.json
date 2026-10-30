@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063328_06ba19a5",
+  "query_id": "gsm8k_084917af148384c1",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJen decides to travel to 3 different countries.  He has to pay $400 for the supplies he needs, in total.  The tickets for travel cost, in total, 50% more than the supplies.  How much does travel cost?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:28.238260+00:00",
+  "request_end": "2026-10-30T06:33:31.694845+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.4578987789864186,
+    "cpu_package_energy_j": 49.88,
+    "cpu_core_energy_j": 43.76,
+    "cpu_package_avg_power_w": 14.424945086050453,
+    "cpu_core_avg_power_w": 12.655084141250356,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 273.10687962245265,
+    "gpu_avg_power_w": 78.98058823529412,
+    "gpu_peak_power_w": 82.81,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.104e-06,
+    "preflight_health_model_residency_s": 0.003980099,
+    "measurement_setup_s": 0.000614539,
+    "switch_unload_s": 0.00069026,
+    "request_wall_s": 3.456586791,
+    "ollama_load_s": 0.000350965,
+    "ollama_total_s": 3.455821125,
+    "ollama_after_load_s": 3.45547016,
+    "http_minus_ollama_s": 0.0007656659999999427,
+    "measurement_finalize_s": 0.019263855,
+    "postflight_residency_s": 0.002127608,
+    "observed_decision_to_response_s": 3.46204576,
+    "minimal_hot_route_path_s": 3.4565908949999997,
+    "minimal_route_path_with_unload_s": 3.457281155
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the cost of supplies:**\n    The problem states that Jen has to pay $400 for the supplies.\n    $$ \\text{Cost of supplies} = \\$400 $$\n\n2.  **Determine the cost of tickets:**\n    The problem states that the tickets cost \"50% more than\" the supplies.\n    To find the cost of tickets, we need to calculate 150% (or $1.50) of the supply cost.\n    $$ \\text{Cost of tickets} = \\$400 \\times 1.50 $$\n    $$ \\text{Cost of tickets} = \\$600 $$\n\n3.  **Calculate the total travel cost:**\n    The problem asks for the total cost, which is the sum of the supplies and the tickets.\n    $$ \\text{Total Cost} = \\text{Cost of supplies} + \\text{Cost of tickets} $$\n    $$ \\text{Total Cost} = \\$400 + \\$600 $$\n    $$ \\text{Total Cost} = \\$1000 $$\n\nThe total cost for travel is $1000.\n\nFINAL ANSWER: 1000",
+  "latency_s": 3.456562042236328,
+  "ollama_load_duration_s": 0.000350965,
+  "ollama_total_duration_s": 3.455821125,
+  "prompt_tokens": 91,
+  "output_tokens": 279,
+  "attempt": 1,
+  "error": null
+}

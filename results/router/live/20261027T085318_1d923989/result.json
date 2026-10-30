@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085318_1d923989",
+  "query_id": "gsm8k_6719009a76851c4b",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTed starts with $200. He buys 3 books for 16 dollars each and 3 pencils for 6 dollars each. How much did he spend in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 228,
+      "prompt_word_count": 43,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.03508771929824561,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 26,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:53:18.013696+00:00",
+  "request_end": "2026-10-27T08:53:41.938272+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 23.92642050700124,
+    "cpu_package_energy_j": 1826.51,
+    "cpu_core_energy_j": 1771.09,
+    "cpu_package_avg_power_w": 76.33862321635344,
+    "cpu_core_avg_power_w": 74.0223553072534,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 974.1229931593291,
+    "gpu_avg_power_w": 40.71327731092437,
+    "gpu_peak_power_w": 62.35,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000189908,
+    "preflight_health_model_residency_s": 0.005067522,
+    "measurement_setup_s": 0.000970753,
+    "switch_unload_s": 0.000861541,
+    "request_wall_s": 23.924576306,
+    "ollama_load_s": 0.000376234,
+    "ollama_total_s": 23.923650507,
+    "ollama_after_load_s": 23.923274273,
+    "http_minus_ollama_s": 0.0009257989999973404,
+    "measurement_finalize_s": 0.008656385,
+    "postflight_residency_s": 0.001042766,
+    "observed_decision_to_response_s": 23.931842104,
+    "minimal_hot_route_path_s": 23.924766213999998,
+    "minimal_route_path_with_unload_s": 23.925627754999997
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount Ted spent, we need to calculate the cost of the books and the cost of the pencils separately and then add them together.\n\n1.  **Calculate the cost of the books:**\n    *   Number of books: 3\n    *   Price per book: $16\n    *   Total cost for books = $3 \\times 16 = 48$ dollars.\n\n2.  **Calculate the cost of the pencils:**\n    *   Number of pencils: 3\n    *   Price per pencil: $6\n    *   Total cost for pencils = $3 \\times 6 = 18$ dollars.\n\n3.  **Calculate the total spending:**\n    *   Total spent = Cost of books + Cost of pencils\n    *   Total spent = $48 + 18 = 66$ dollars.\n\n(Note: The initial amount of $200 Ted started with is not needed to answer how much he spent, only how much he has left.)\n\nFINAL ANSWER: 66",
+  "latency_s": 23.924545764923096,
+  "ollama_load_duration_s": 0.000376234,
+  "ollama_total_duration_s": 23.923650507,
+  "prompt_tokens": 73,
+  "output_tokens": 225,
+  "attempt": 1,
+  "error": null
+}

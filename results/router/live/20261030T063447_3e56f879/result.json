@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063447_3e56f879",
+  "query_id": "mbpp_3d914f9348c9cc0f",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to filter even numbers using lambda function.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:47.673188+00:00",
+  "request_end": "2026-10-30T06:34:48.376215+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.7042116280063055,
+    "cpu_package_energy_j": 11.05,
+    "cpu_core_energy_j": 9.73,
+    "cpu_package_avg_power_w": 15.691305795792765,
+    "cpu_core_avg_power_w": 13.816869266340596,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 52.866172931044794,
+    "gpu_avg_power_w": 75.07142857142857,
+    "gpu_peak_power_w": 75.81,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.666e-06,
+    "preflight_health_model_residency_s": 0.005016484,
+    "measurement_setup_s": 0.000600746,
+    "switch_unload_s": 0.000572308,
+    "request_wall_s": 0.70303023,
+    "ollama_load_s": 0.000413488,
+    "ollama_total_s": 0.702311382,
+    "ollama_after_load_s": 0.701897894,
+    "http_minus_ollama_s": 0.0007188479999999942,
+    "measurement_finalize_s": 0.065049461,
+    "postflight_residency_s": 0.000931253,
+    "observed_decision_to_response_s": 0.70939502,
+    "minimal_hot_route_path_s": 0.703033896,
+    "minimal_route_path_with_unload_s": 0.703606204
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_even(n):\n    return n % 2 == 0\n\n# Example usage:\nprint(is_even(4))   # True\nprint(is_even(5))   # False\nprint(is_even(-3))  # False",
+  "latency_s": 0.7030036449432373,
+  "ollama_load_duration_s": 0.000413488,
+  "ollama_total_duration_s": 0.702311382,
+  "prompt_tokens": 44,
+  "output_tokens": 51,
+  "attempt": 1,
+  "error": null
+}

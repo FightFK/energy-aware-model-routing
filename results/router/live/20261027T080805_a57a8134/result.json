@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T080805_a57a8134",
+  "query_id": "gsm8k_10e35e8e93e91e58",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nLast year there were 50 students enrolled in a calligraphy class. This year, there was a 20% increase in enrollment. How many students are enrolled this year in the calligraphy class?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 288,
+      "prompt_word_count": 48,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.013888888888888888,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 31,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T08:08:05.596158+00:00",
+  "request_end": "2026-10-27T08:08:14.368876+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.844230044999676,
+    "cpu_package_energy_j": 216.65,
+    "cpu_core_energy_j": 200.51,
+    "cpu_package_avg_power_w": 24.4961968308919,
+    "cpu_core_avg_power_w": 22.671278220919152,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 477.54064325617617,
+    "gpu_avg_power_w": 53.994597701149424,
+    "gpu_peak_power_w": 87.07,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000177776,
+    "preflight_health_model_residency_s": 0.004580928,
+    "measurement_setup_s": 0.000955214,
+    "switch_unload_s": 0.070516386,
+    "request_wall_s": 8.772742544,
+    "ollama_load_s": 3.520512424,
+    "ollama_total_s": 8.770676745,
+    "ollama_after_load_s": 5.250164321,
+    "http_minus_ollama_s": 0.002065799000000368,
+    "measurement_finalize_s": 0.036460336,
+    "postflight_residency_s": 0.002410814,
+    "observed_decision_to_response_s": 8.849164362,
+    "minimal_hot_route_path_s": 8.772920319999999,
+    "minimal_route_path_with_unload_s": 8.843436706
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the number of students enrolled this year, we need to calculate 20% of the original number and add it to the original number.\n\n1.  **Identify the original number**: 50 students.\n2.  **Calculate the increase**: $50 \\times 0.20 = 10$ students.\n3.  **Add the increase to the original number**: $50 + 10 = 60$.\n\nAlternatively, you can calculate the new total directly:\n$$50 \\times (1 + 0.20) = 50 \\times 1.20 = 60$$\n\nFINAL ANSWER: 60",
+  "latency_s": 8.772637844085693,
+  "ollama_load_duration_s": 3.520512424,
+  "ollama_total_duration_s": 8.770676745,
+  "prompt_tokens": 78,
+  "output_tokens": 148,
+  "attempt": 1,
+  "error": null
+}

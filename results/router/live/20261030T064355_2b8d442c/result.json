@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064355_2b8d442c",
+  "query_id": "gsm8k_4b8ba4b13094beae",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJames delivers 600 newspapers in a day. He delivers 198 newspapers to District A, some to District B and 209 newspapers to District C. How many newspapers does he deliver to District B?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:55.744993+00:00",
+  "request_end": "2026-10-30T06:43:58.949672+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.2057442130171694,
+    "cpu_package_energy_j": 69.8,
+    "cpu_core_energy_j": 64.05,
+    "cpu_package_avg_power_w": 21.773415270180248,
+    "cpu_core_avg_power_w": 19.97976000078861,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 255.56393225186187,
+    "gpu_avg_power_w": 79.720625,
+    "gpu_peak_power_w": 84.16,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.744e-06,
+    "preflight_health_model_residency_s": 0.003739803,
+    "measurement_setup_s": 0.000517587,
+    "switch_unload_s": 0.000530189,
+    "request_wall_s": 3.204687339,
+    "ollama_load_s": 0.00036238,
+    "ollama_total_s": 3.203699258,
+    "ollama_after_load_s": 3.203336878,
+    "http_minus_ollama_s": 0.0009880810000000295,
+    "measurement_finalize_s": 0.065008321,
+    "postflight_residency_s": 0.001243469,
+    "observed_decision_to_response_s": 3.209651723,
+    "minimal_hot_route_path_s": 3.2046910829999997,
+    "minimal_route_path_with_unload_s": 3.2052212719999997
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the number of newspapers delivered to District B, we can use the total amount of newspapers James delivers in a day and subtract the amounts already known for District A and District C.\n\n1.  **Identify the total newspapers**: James delivers $600$ newspapers in a day.\n2.  **Identify newspapers for District A**: He delivers $198$ newspapers to District A.\n3.  **Identify newspapers for District C**: He delivers $209$ newspapers to District C.\n4.  **Calculate the remaining newspapers for District B**: Subtract the known amounts from the total.\n    $$600 - 198 - 209$$\n\nFirst, subtract District A's amount from the total:\n$$600 - 198 = 402$$\n\nNext, subtract District C's amount from the remaining amount:\n$$402 - 209 = 193$$\n\nAlternatively, you can group the subtractions:\n$$(600 - 209) - 198 = 391 - 198 = 193$$\n\nThe number of newspapers delivered to District B is $193$.\n\nFINAL ANSWER: 193",
+  "latency_s": 3.2046396732330322,
+  "ollama_load_duration_s": 0.00036238,
+  "ollama_total_duration_s": 3.203699258,
+  "prompt_tokens": 82,
+  "output_tokens": 272,
+  "attempt": 1,
+  "error": null
+}

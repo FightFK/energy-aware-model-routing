@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063618_f756b0d8",
+  "query_id": "squad_v2_0fa5a680cdd8660d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nDuring the mass high school education movement from 1910–1940, there was an increase in skilled workers, which led to a decrease in the price of skilled labor. High school education during the period was designed to equip students with necessary skill sets to be able to perform at work. In fact, it differs from the present high school education, which is regarded as a stepping-stone to acquire college and advanced degrees. This decrease in wages caused a period of compression and decreased inequality between skilled and unskilled workers. Education is very important for the growth of the economy, however educational inequality in gender also influence towards the economy. Lagerlof and Galor stated that gender inequality in education can result to low economic growth, and continued gender inequality in education, thus creating a poverty trap. It is suggested that a large gap in male and female education may indicate backwardness and so may be associated with lower economic growth, which can explain why there is economic inequality between countries.\n\nQuestion: What impact did the high school education movement have on the wages of skilled workers?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:18.841304+00:00",
+  "request_end": "2026-10-30T06:36:19.518305+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.678230060992064,
+    "cpu_package_energy_j": 17.33,
+    "cpu_core_energy_j": 15.96,
+    "cpu_package_avg_power_w": 25.551801662478624,
+    "cpu_core_avg_power_w": 23.531838115012054,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 48.74730118376103,
+    "gpu_avg_power_w": 71.87428571428572,
+    "gpu_peak_power_w": 73.94,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.313e-06,
+    "preflight_health_model_residency_s": 0.004506229,
+    "measurement_setup_s": 0.000528303,
+    "switch_unload_s": 0.000683455,
+    "request_wall_s": 0.677007534,
+    "ollama_load_s": 0.000449539,
+    "ollama_total_s": 0.676013323,
+    "ollama_after_load_s": 0.6755637840000001,
+    "http_minus_ollama_s": 0.000994210999999967,
+    "measurement_finalize_s": 0.114995772,
+    "postflight_residency_s": 0.000988752,
+    "observed_decision_to_response_s": 0.68291865,
+    "minimal_hot_route_path_s": 0.677011847,
+    "minimal_route_path_with_unload_s": 0.677695302
+  },
+  "model_was_loaded_before": true,
+  "response": "The context states that during the mass high school education movement from 1910–1940, there was an increase in skilled workers, which led to a decrease in the price of skilled labor.",
+  "latency_s": 0.67696213722229,
+  "ollama_load_duration_s": 0.000449539,
+  "ollama_total_duration_s": 0.676013323,
+  "prompt_tokens": 258,
+  "output_tokens": 44,
+  "attempt": 1,
+  "error": null
+}

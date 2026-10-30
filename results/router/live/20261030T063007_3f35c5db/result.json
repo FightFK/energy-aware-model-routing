@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063007_3f35c5db",
+  "query_id": "mbpp_d6a4031733610bb0",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the given number can be represented as sum of non-zero powers of 2 or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:07.801669+00:00",
+  "request_end": "2026-10-30T06:30:11.828184+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.0277084310073406,
+    "cpu_package_energy_j": 59.37,
+    "cpu_core_energy_j": 52.2,
+    "cpu_package_avg_power_w": 14.74039171826333,
+    "cpu_core_avg_power_w": 12.960223137836381,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 319.15662300012946,
+    "gpu_avg_power_w": 79.24025,
+    "gpu_peak_power_w": 82.23,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.089e-06,
+    "preflight_health_model_residency_s": 0.003839924,
+    "measurement_setup_s": 0.00054998,
+    "switch_unload_s": 0.000602911,
+    "request_wall_s": 4.026543562,
+    "ollama_load_s": 0.000777298,
+    "ollama_total_s": 4.024462347,
+    "ollama_after_load_s": 4.023685049,
+    "http_minus_ollama_s": 0.002081214999999581,
+    "measurement_finalize_s": 0.065424773,
+    "postflight_residency_s": 0.001249518,
+    "observed_decision_to_response_s": 4.031711031,
+    "minimal_hot_route_path_s": 4.026547651,
+    "minimal_route_path_with_unload_s": 4.027150561999999
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_power_of_two(n):\n    \"\"\"Check if n is a power of two.\"\"\"\n    return (n > 0) and ((n & (n - 1)) == 0)\n\n\ndef can_be_represented_as_sum_of_nonzero_powers_of_2(n):\n    \"\"\"\n    Check if n can be represented as the sum of non-zero powers of 2.\n    \n    This is equivalent to checking if n > 0 and (n & (n - 1)) == 0,\n    which means n is a power of two. If it's not a power of two, we return False.\n    \"\"\"\n    return is_power_of_two(n)\n\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_cases = [\n        (1, True),   # 2^0\n        (3, False),  # Not a power of two\n        (7, True),   # 2^3 + 2^0\n        (15, False), # 2^4 + 2^0 + 2^1 + 2^2 = 16+1+2+4 = 23 != 15\n    ]\n\n    for n, expected in test_cases:\n        result = can_be_represented_as_sum_of_nonzero_powers_of_2(n)\n        status = \"✓\" if result == expected else \"✗\"\n        print(f\"{status} {n}: {result} (expected {expected})\")",
+  "latency_s": 4.02642822265625,
+  "ollama_load_duration_s": 0.000777298,
+  "ollama_total_duration_s": 4.024462347,
+  "prompt_tokens": 58,
+  "output_tokens": 328,
+  "attempt": 1,
+  "error": null
+}

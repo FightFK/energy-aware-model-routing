@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080318_b1406d69",
+  "query_id": "squad_v2_fc6c4fae0989f18d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nLouis XIV gained the throne in 1643 and acted increasingly aggressively to force the Huguenots to convert. At first he sent missionaries, backed by a fund to financially reward converts to Catholicism. Then he imposed penalties, closed Huguenot schools and excluded them from favored professions. Escalating, he instituted dragonnades, which included the occupation and looting of Huguenot homes by military troops, in an effort to forcibly convert them. In 1685, he issued the Edict of Fontainebleau, revoking the Edict of Nantes and declaring Protestantism illegal.[citation needed]\n\nQuestion: In what year was the Edict of Nantes issued?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 751,
+      "prompt_word_count": 113,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.010652463382157125,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:03:18.483044+00:00",
+  "request_end": "2026-10-27T08:03:23.184622+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.815782008999122,
+    "cpu_package_energy_j": 186.95,
+    "cpu_core_energy_j": 178.18,
+    "cpu_package_avg_power_w": 38.82027875237117,
+    "cpu_core_avg_power_w": 36.99918303341801,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 208.05305376793206,
+    "gpu_avg_power_w": 43.202340425531915,
+    "gpu_peak_power_w": 74.49,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000157101,
+    "preflight_health_model_residency_s": 0.005129699,
+    "measurement_setup_s": 0.001137579,
+    "switch_unload_s": 0.113053338,
+    "request_wall_s": 4.701577817,
+    "ollama_load_s": 2.989436289,
+    "ollama_total_s": 4.700729364,
+    "ollama_after_load_s": 1.711293075,
+    "http_minus_ollama_s": 0.0008484530000005819,
+    "measurement_finalize_s": 0.019692002,
+    "postflight_residency_s": 0.004429162,
+    "observed_decision_to_response_s": 4.82123153,
+    "minimal_hot_route_path_s": 4.7017349180000005,
+    "minimal_route_path_with_unload_s": 4.814788256000001
+  },
+  "model_was_loaded_before": false,
+  "response": "1685",
+  "latency_s": 4.701546907424927,
+  "ollama_load_duration_s": 2.989436289,
+  "ollama_total_duration_s": 4.700729364,
+  "prompt_tokens": 180,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062057_351fb8a1",
+  "query_id": "gsm8k_2452984f72ef1195",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe cell-phone recharges at the rate of 1 percentage-point of charge per 3 minutes. Now, the phone is at 60% charged. How long will it take to fully charge, in hours?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:57.802945+00:00",
+  "request_end": "2026-10-30T06:21:02.317813+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.5160246409941465,
+    "cpu_package_energy_j": 67.64,
+    "cpu_core_energy_j": 59.58,
+    "cpu_package_avg_power_w": 14.977774785814699,
+    "cpu_core_avg_power_w": 13.193019245104075,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 356.28223022143555,
+    "gpu_avg_power_w": 78.89288888888889,
+    "gpu_peak_power_w": 82.4,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.728e-06,
+    "preflight_health_model_residency_s": 0.004691368,
+    "measurement_setup_s": 0.000518044,
+    "switch_unload_s": 0.000618237,
+    "request_wall_s": 4.514878759,
+    "ollama_load_s": 0.000459806,
+    "ollama_total_s": 4.513726328,
+    "ollama_after_load_s": 4.5132665219999994,
+    "http_minus_ollama_s": 0.0011524310000003979,
+    "measurement_finalize_s": 0.065202001,
+    "postflight_residency_s": 0.001250451,
+    "observed_decision_to_response_s": 4.520914814,
+    "minimal_hot_route_path_s": 4.514882487,
+    "minimal_route_path_with_unload_s": 4.515500724
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine how many percentage points of charge are needed to reach a full charge (100%) and then calculate the time required based on the given recharge rate.\n\n**Step 1: Calculate the total percentage points needed.**\nThe phone is currently at $60\\%$ charged. To fully charge it, we need to add $(100\\% - 60\\%)$.\n$$ \\text{Total Percentage Points} = 100\\% - 60\\% = 40\\% $$\n\n**Step 2: Determine the recharge rate.**\nThe problem states that the phone recharges at a rate of $1$ percentage-point per $3$ minutes.\n$$ \\text{Rate} = \\frac{1 \\text{ percentage point}}{3 \\text{ minutes}} $$\n\n**Step 3: Calculate the time required.**\nWe need to find the time ($t$) corresponding to $40\\%$. We can set up a proportion or use the formula:\n$$ t = \\frac{\\text{Total Percentage Points}}{\\text{Rate}} $$\n$$ t = \\frac{40}{\\frac{1}{3} \\text{ minutes}} $$\n$$ t = 40 \\times 3 \\text{ minutes} $$\n$$ t = 120 \\text{ minutes} $$\n\n**Step 4: Convert the time to hours.**\nThere are $60$ minutes in an hour.\n$$ \\text{Time in hours} = \\frac{120}{60} = 2 \\text{ hours} $$\n\nThe phone will take 2 hours to fully charge.\n\nFINAL ANSWER: 2",
+  "latency_s": 4.5148231983184814,
+  "ollama_load_duration_s": 0.000459806,
+  "ollama_total_duration_s": 4.513726328,
+  "prompt_tokens": 80,
+  "output_tokens": 366,
+  "attempt": 1,
+  "error": null
+}

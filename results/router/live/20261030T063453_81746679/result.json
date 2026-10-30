@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063453_81746679",
+  "query_id": "squad_v2_61688131d00655f5",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nStructural geologists use microscopic analysis of oriented thin sections of geologic samples to observe the fabric within the rocks which gives information about strain within the crystalline structure of the rocks. They also plot and combine measurements of geological structures in order to better understand the orientations of faults and folds in order to reconstruct the history of rock deformation in the area. In addition, they perform analog and numerical experiments of rock deformation in large and small settings.\n\nQuestion: What kind of experiments of rock deformation do structural geologists perform?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:53.645422+00:00",
+  "request_end": "2026-10-30T06:34:54.000416+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.35686634498415515,
+    "cpu_package_energy_j": 7.71,
+    "cpu_core_energy_j": 6.95,
+    "cpu_package_avg_power_w": 21.604727115251855,
+    "cpu_core_avg_power_w": 19.475078268612243,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 24.462295782801373,
+    "gpu_avg_power_w": 68.5475,
+    "gpu_peak_power_w": 70.03,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.892e-06,
+    "preflight_health_model_residency_s": 0.005039993,
+    "measurement_setup_s": 0.000905094,
+    "switch_unload_s": 0.000944159,
+    "request_wall_s": 0.35500393,
+    "ollama_load_s": 0.000413629,
+    "ollama_total_s": 0.353663957,
+    "ollama_after_load_s": 0.35325032799999995,
+    "http_minus_ollama_s": 0.0013399730000000498,
+    "measurement_finalize_s": 0.115542734,
+    "postflight_residency_s": 0.001192237,
+    "observed_decision_to_response_s": 0.362148104,
+    "minimal_hot_route_path_s": 0.35500782200000003,
+    "minimal_route_path_with_unload_s": 0.35595198100000003
+  },
+  "model_was_loaded_before": true,
+  "response": "Structural geologists perform analog and numerical experiments of rock deformation in large and small settings.",
+  "latency_s": 0.35494232177734375,
+  "ollama_load_duration_s": 0.000413629,
+  "ollama_total_duration_s": 0.353663957,
+  "prompt_tokens": 142,
+  "output_tokens": 19,
+  "attempt": 1,
+  "error": null
+}

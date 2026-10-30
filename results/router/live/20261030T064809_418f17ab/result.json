@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064809_418f17ab",
+  "query_id": "mbpp_9e11c362bc3d3572",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the minimum number of squares whose sum is equal to a given number.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:09.352178+00:00",
+  "request_end": "2026-10-30T06:48:15.480426+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.1296840669820085,
+    "cpu_package_energy_j": 90.39,
+    "cpu_core_energy_j": 79.59,
+    "cpu_package_avg_power_w": 14.746273871910029,
+    "cpu_core_avg_power_w": 12.984355984791673,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 497.13647029081017,
+    "gpu_avg_power_w": 81.10311475409836,
+    "gpu_peak_power_w": 83.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.136e-06,
+    "preflight_health_model_residency_s": 0.005904237,
+    "measurement_setup_s": 0.000593071,
+    "switch_unload_s": 0.000828294,
+    "request_wall_s": 6.12824962,
+    "ollama_load_s": 0.000425807,
+    "ollama_total_s": 6.127149881,
+    "ollama_after_load_s": 6.126724074,
+    "http_minus_ollama_s": 0.001099738999999822,
+    "measurement_finalize_s": 0.036401349,
+    "postflight_residency_s": 0.004099536,
+    "observed_decision_to_response_s": 6.135761491,
+    "minimal_hot_route_path_s": 6.128253756,
+    "minimal_route_path_with_unload_s": 6.12908205
+  },
+  "model_was_loaded_before": true,
+  "response": "import math\n\ndef min_squares_sum(target):\n    \"\"\"\n    Find the minimum number of squares that can form a target number.\n    \n    This problem is equivalent to finding the smallest k such that there exist \n    integers x1, x2, ..., xk where:\n        x1^2 + x2^2 + ... + xk^2 = target\n    \n    We use dynamic programming with memoization.\n    \n    Args:\n        target (int): The target number to form using squares.\n        \n    Returns:\n        int: Minimum number of squares needed.\n    \"\"\"\n    if target < 0:\n        raise ValueError(\"Target must be non-negative.\")\n    \n    # Precompute squared values up to a reasonable limit\n    MAX_SQ = 10**6\n    sq_values = [i * i for i in range(1, int(math.sqrt(MAX_SQ)) + 1)]\n    \n    # dp[i] = minimum squares needed to form sum 'i'\n    dp = [float('inf')] * (target + 1)\n    dp[0] = 0\n    \n    # Fill DP table\n    for i in range(1, target + 1):\n        for j in sq_values:\n            if i - j >= 0 and dp[i - j] != float('inf'):\n                dp[i] = min(dp[i], dp[i - j] + 1)\n    \n    return dp[target]\n\n# Example usage:\nif __name__ == \"__main__\":\n    print(min_squares_sum(25))  # Output: 3 (1^2 + 2^2 + 2^2 = 1+4+4=9? No, need sum=25)\n    # Correct example: 1^2 + 2^2 + 2^2 = 1+4+4=9 != 25. \n    # Try: 3^2 + 2^2 + 2^2 = 9+4+4=17. \n    # Try: 5^2 + 2^2 + 2^2 = 25+4+4=33.\n    # Actually, let's find a valid combination for 25:\n    # 1^2 + 2^2 + 2^2 = 9 (too small)",
+  "latency_s": 6.1282055377960205,
+  "ollama_load_duration_s": 0.000425807,
+  "ollama_total_duration_s": 6.127149881,
+  "prompt_tokens": 53,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

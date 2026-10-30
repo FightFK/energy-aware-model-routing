@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063703_f6594931",
+  "query_id": "gsm8k_0f78540965a86402",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nAlice is 7 years older than Beth, who is 5 years older than Erica. What is the difference between the ages of Alice and Erica, if Erica is 30 years old?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:03.900788+00:00",
+  "request_end": "2026-10-30T06:37:09.755299+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.856393307010876,
+    "cpu_package_energy_j": 86.54,
+    "cpu_core_energy_j": 76.26,
+    "cpu_package_avg_power_w": 14.777012994738621,
+    "cpu_core_avg_power_w": 13.021666408351829,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 468.9385773830882,
+    "gpu_avg_power_w": 80.07293103448275,
+    "gpu_peak_power_w": 83.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.948e-06,
+    "preflight_health_model_residency_s": 0.004958646,
+    "measurement_setup_s": 0.000883627,
+    "switch_unload_s": 0.000986597,
+    "request_wall_s": 5.854511164,
+    "ollama_load_s": 0.000487729,
+    "ollama_total_s": 5.853559588,
+    "ollama_after_load_s": 5.853071859000001,
+    "http_minus_ollama_s": 0.0009515759999993989,
+    "measurement_finalize_s": 0.019886099,
+    "postflight_residency_s": 0.003730062,
+    "observed_decision_to_response_s": 5.861591209,
+    "minimal_hot_route_path_s": 5.854515112,
+    "minimal_route_path_with_unload_s": 5.855501708999999
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the difference between the ages of Alice and Erica, let's break down the information step by step:\n\n1.  **Find Beth's age:**\n    The problem states that Alice is 7 years older than Beth.\n    Let $A$ be Alice's age, $B$ be Beth's age, and $E$ be Erica's age.\n    We know $A = B + 7$.\n\n2.  **Find Erica's age:**\n    The problem states that Beth is 5 years older than Erica.\n    Let $C$ be the difference between Alice and Erica ($A - E$).\n    From step 1, we have:\n    $B = A - 7$\n    Substitute this into the second statement:\n    $B = (A - 7) + 5$\n    $B = A - 2$\n    \n    Now, let's express Erica's age ($E$) in terms of Alice's age ($A$).\n    Since $B = A - 2$, and we know $B = E + 5$:\n    $E + 5 = A - 2$\n    $E = A - 7$\n\n3.  **Calculate the difference between Alice and Erica:**\n    We need to find $A - E$.\n    Substitute the expression for $E$ derived above:\n    $A - E = A - (A - 7)$\n    $A - E = 7$\n\n    Alternatively, we can calculate the ages directly using the given values.\n    Given: Erica is 30 years old ($E = 30$).\n    \n    From step 1: Alice is 7 years older than Beth.\n    Since $B = E + 5$, then $B = 30 + 5 = 35$.\n    Therefore, Alice's age ($A$) is $B + 7 = 35 + 7 = 42$.\n\n    Now calculate the difference:\n    Difference = $A - E$\n    Difference = $42 - 30$\n    Difference = $12$\n\nThe difference between Alice's age and Erica's age is 12.\n\nFINAL ANSWER: 12",
+  "latency_s": 5.8544816970825195,
+  "ollama_load_duration_s": 0.000487729,
+  "ollama_total_duration_s": 5.853559588,
+  "prompt_tokens": 75,
+  "output_tokens": 483,
+  "attempt": 1,
+  "error": null
+}

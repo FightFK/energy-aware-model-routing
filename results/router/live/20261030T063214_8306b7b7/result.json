@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063214_8306b7b7",
+  "query_id": "gsm8k_ffd560d182369b08",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nNate is feeding his livestock hay. Each goat needs 5 pounds, and each sheep needs 3 pounds less than twice the amount each goat needs. If there are 15 goats and 12 sheep, how many pounds of hay does Nate need?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:14.359429+00:00",
+  "request_end": "2026-10-30T06:32:18.139610+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.7815126779896673,
+    "cpu_package_energy_j": 61.95,
+    "cpu_core_energy_j": 55.15,
+    "cpu_package_avg_power_w": 16.382333017308287,
+    "cpu_core_avg_power_w": 14.584110829774849,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 304.082380921217,
+    "gpu_avg_power_w": 80.4128947368421,
+    "gpu_peak_power_w": 83.47,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.815e-06,
+    "preflight_health_model_residency_s": 0.004080576,
+    "measurement_setup_s": 0.000616773,
+    "switch_unload_s": 0.000703194,
+    "request_wall_s": 3.780185226,
+    "ollama_load_s": 0.000450983,
+    "ollama_total_s": 3.779397579,
+    "ollama_after_load_s": 3.778946596,
+    "http_minus_ollama_s": 0.0007876470000001135,
+    "measurement_finalize_s": 0.118279906,
+    "postflight_residency_s": 0.003262893,
+    "observed_decision_to_response_s": 3.785759321,
+    "minimal_hot_route_path_s": 3.780189041,
+    "minimal_route_path_with_unload_s": 3.780892235
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the amount of hay required for each type of animal based on the given information and then sum them up.\n\n**Step 1: Determine the amount each goat needs.**\nThe problem states that each goat needs **5 pounds**.\nSo, $Cost_{goat} = 5$ pounds.\n\n**Step 2: Determine the amount each sheep needs.**\nThe problem states that each sheep needs **3 pounds less than twice the amount each goat needs**.\nFirst, calculate \"twice the amount each goat needs\":\n$$2 \\times 5 = 10 \\text{ pounds}$$\nNext, subtract 3 pounds from this result:\n$$10 - 3 = 7 \\text{ pounds}$$\nSo, each sheep needs **7 pounds**.\n\n**Step 3: Calculate the total number of goats.**\nThere are **15 goats**.\nTotal cost for goats = $15 \\times 5 = 75$ pounds.\n\n**Step 4: Calculate the total number of sheep.**\nThere are **12 sheep**.\nTotal cost for sheep = $12 \\times 7 = 84$ pounds.\n\n**Step 5: Calculate the total amount of hay needed.**\nAdd the cost for all goats and all sheep together:\n$$\\text{Total Cost} = 75 + 84 = 159 \\text{ pounds}$$\n\nFINAL ANSWER: 159",
+  "latency_s": 3.7801573276519775,
+  "ollama_load_duration_s": 0.000450983,
+  "ollama_total_duration_s": 3.779397579,
+  "prompt_tokens": 89,
+  "output_tokens": 315,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063716_6b63b3c1",
+  "query_id": "gsm8k_0a1f1256f9bac68e",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nDora wants to buy a skipping rope that costs $6, a board game that costs $11, and a playground ball that costs $2. She has saved $2 from her allowance, and her mother gave her $16. How much more money does Dora need to buy the skipping rope, the game, and the ball?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:16.575052+00:00",
+  "request_end": "2026-10-30T06:37:19.612354+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.0387989340233617,
+    "cpu_package_energy_j": 42.32,
+    "cpu_core_energy_j": 36.98,
+    "cpu_package_avg_power_w": 13.926554839206961,
+    "cpu_core_avg_power_w": 12.16928161516714,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 239.31858418305384,
+    "gpu_avg_power_w": 78.75433333333334,
+    "gpu_peak_power_w": 81.52,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.456e-06,
+    "preflight_health_model_residency_s": 0.005114691,
+    "measurement_setup_s": 0.000626437,
+    "switch_unload_s": 0.000857734,
+    "request_wall_s": 3.037303184,
+    "ollama_load_s": 0.000550796,
+    "ollama_total_s": 3.03623139,
+    "ollama_after_load_s": 3.035680594,
+    "http_minus_ollama_s": 0.0010717940000000148,
+    "measurement_finalize_s": 0.036009245,
+    "postflight_residency_s": 0.003660368,
+    "observed_decision_to_response_s": 3.044086066,
+    "minimal_hot_route_path_s": 3.0373076400000003,
+    "minimal_route_path_with_unload_s": 3.038165374
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine how much money Dora needs to spend on the items she wants to buy.\n\n**Step 1: Calculate the total cost of the items.**\n*   Cost of skipping rope: $6\n*   Cost of board game: $11\n*   Cost of playground ball: $2\n\nTotal Cost = $6 + $11 + $2\nTotal Cost = $19\n\n**Step 2: Calculate the total amount Dora has.**\n*   Money saved from allowance: $2\n*   Money given by mother: $16\n*   Total Available Money = $2 + $16\nTotal Available Money = $18\n\n**Step 3: Determine how much more money is needed.**\nThe question asks for the amount Dora needs to buy the items. This is the difference between her total available money and the total cost of the items.\n\nAmount Needed = Total Cost - Total Available Money\nAmount Needed = $19 - $18\nAmount Needed = $1\n\n**Conclusion:**\nDora needs $1 more to buy all three items.\n\nFINAL ANSWER: 1",
+  "latency_s": 3.0372653007507324,
+  "ollama_load_duration_s": 0.000550796,
+  "ollama_total_duration_s": 3.03623139,
+  "prompt_tokens": 106,
+  "output_tokens": 244,
+  "attempt": 1,
+  "error": null
+}

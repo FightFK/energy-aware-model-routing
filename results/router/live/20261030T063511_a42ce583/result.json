@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063511_a42ce583",
+  "query_id": "squad_v2_6cdd4048109aea62",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe relationship of ctenophores to the rest of Metazoa is very important to our understanding of the early evolution of animals and the origin of multicellularity. It has been the focus of debate for many years. Ctenophores have been purported to be the sister lineage to the Bilateria, sister to the Cnidaria, sister to Cnidaria, Placozoa and Bilateria, and sister to all other animal phyla. A series of studies that looked at the presence and absence of members of gene families and signalling pathways (e.g., homeoboxes, nuclear receptors, the Wnt signaling pathway, and sodium channels) showed evidence congruent with the latter two scenarios, that ctenophores are either sister to Cnidaria, Placozoa and Bilateria or sister to all other animal phyla. Several more recent studies comparing complete sequenced genomes of ctenophores with other sequenced animal genomes have also supported ctenophores as the sister lineage to all other animals. This position would suggest that neural and muscle cell types were either lost in major animal lineages (e.g., Porifera) or that they evolved independently in the ctenophore lineage. However, other researchers have argued that the placement of Ctenophora as sister to all other animals is a statistical anomaly caused by the high rate of evolution in ctenophore genomes, and that Porifera (sponges) is the earliest-diverging animal phylum instead. Ctenophores and sponges are also the only known animal phyla that lack any true hox genes.\n\nQuestion: Recent studies believe  that ctenophores are the sister lineage to what?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:11.229853+00:00",
+  "request_end": "2026-10-30T06:35:11.587708+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.35981203999836,
+    "cpu_package_energy_j": 5.95,
+    "cpu_core_energy_j": 5.23,
+    "cpu_package_avg_power_w": 16.536411622098917,
+    "cpu_core_avg_power_w": 14.535366854382746,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 25.399131903484232,
+    "gpu_avg_power_w": 70.59,
+    "gpu_peak_power_w": 75.36,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.063e-06,
+    "preflight_health_model_residency_s": 0.004804625,
+    "measurement_setup_s": 0.00087051,
+    "switch_unload_s": 0.001072518,
+    "request_wall_s": 0.357857402,
+    "ollama_load_s": 0.000434959,
+    "ollama_total_s": 0.356830774,
+    "ollama_after_load_s": 0.356395815,
+    "http_minus_ollama_s": 0.001026627999999974,
+    "measurement_finalize_s": 0.118916725,
+    "postflight_residency_s": 0.004592104,
+    "observed_decision_to_response_s": 0.364855408,
+    "minimal_hot_route_path_s": 0.357861465,
+    "minimal_route_path_with_unload_s": 0.358933983
+  },
+  "model_was_loaded_before": true,
+  "response": "Ctenophores are the sister lineage to all other animals.",
+  "latency_s": 0.357820987701416,
+  "ollama_load_duration_s": 0.000434959,
+  "ollama_total_duration_s": 0.356830774,
+  "prompt_tokens": 386,
+  "output_tokens": 14,
+  "attempt": 1,
+  "error": null
+}

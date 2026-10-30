@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084243_939edd19",
+  "query_id": "mbpp_09895de0407bcb03",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the list of lists with maximum length.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 169,
+      "prompt_word_count": 28,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:42:43.115799+00:00",
+  "request_end": "2026-10-27T08:42:48.358397+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.244253186000606,
+    "cpu_package_energy_j": 52.55,
+    "cpu_core_energy_j": 43.29,
+    "cpu_package_avg_power_w": 10.020492553693026,
+    "cpu_core_avg_power_w": 8.254750193137415,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 439.73062964615076,
+    "gpu_avg_power_w": 83.85,
+    "gpu_peak_power_w": 86.42,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000113407,
+    "preflight_health_model_residency_s": 0.004076328,
+    "measurement_setup_s": 0.000912278,
+    "switch_unload_s": 0.000732319,
+    "request_wall_s": 5.242600688,
+    "ollama_load_s": 0.000486379,
+    "ollama_total_s": 5.241790764,
+    "ollama_after_load_s": 5.241304385,
+    "http_minus_ollama_s": 0.0008099239999994623,
+    "measurement_finalize_s": 0.036125869,
+    "postflight_residency_s": 0.003451298,
+    "observed_decision_to_response_s": 5.248596307,
+    "minimal_hot_route_path_s": 5.242714094999999,
+    "minimal_route_path_with_unload_s": 5.243446413999999
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef find_max_length_lists(data):\n    \"\"\"\n    Find the list of lists with the maximum length in the given data.\n\n    Parameters:\n        data (list of list or iterable): A collection containing lists to evaluate.\n\n    Returns:\n        list of list: The list of lists with the maximum length.\n                      If there are multiple such lists, returns the first one found.\n                      If no lists are provided, returns an empty list.\n    \"\"\"\n    if not data:\n        return []\n\n    max_length = -1\n    result_list = []\n\n    for item in data:\n        if isinstance(item, list):\n            length = len(item)\n            if length > max_length:\n                max_length = length\n                result_list = [item]\n            elif length == max_length:\n                result_list.append(item)\n        else:\n            # If non-list items are encountered, they are ignored for this task\n            continue\n\n    return result_list\n```",
+  "latency_s": 5.242573261260986,
+  "ollama_load_duration_s": 0.000486379,
+  "ollama_total_duration_s": 5.241790764,
+  "prompt_tokens": 46,
+  "output_tokens": 213,
+  "attempt": 1,
+  "error": null
+}

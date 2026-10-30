@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064944_e10bffe1",
+  "query_id": "gsm8k_a73b320dc0d3a57c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTyson decided to make muffaletta sandwiches for the big game.  Each sandwich required 1 pound each of meat and cheese and would serve 4 people.  There would be 20 people in total watching the game.  The meat cost $7.00 per pound and the cheese cost $3.00 per pound.  How much money would he spend on the meat and cheese to make enough sandwiches to serve 20 people?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:44.295173+00:00",
+  "request_end": "2026-10-30T06:49:49.125390+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.8315846220066305,
+    "cpu_package_energy_j": 78.31,
+    "cpu_core_energy_j": 69.68,
+    "cpu_package_avg_power_w": 16.2079330336714,
+    "cpu_core_avg_power_w": 14.421769554159406,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 379.1747084940437,
+    "gpu_avg_power_w": 78.47833333333334,
+    "gpu_peak_power_w": 81.32,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.106e-06,
+    "preflight_health_model_residency_s": 0.00404699,
+    "measurement_setup_s": 0.000691767,
+    "switch_unload_s": 0.000665196,
+    "request_wall_s": 4.830219913,
+    "ollama_load_s": 0.000392312,
+    "ollama_total_s": 4.82952794,
+    "ollama_after_load_s": 4.829135628,
+    "http_minus_ollama_s": 0.0006919729999994573,
+    "measurement_finalize_s": 0.067942993,
+    "postflight_residency_s": 0.003343297,
+    "observed_decision_to_response_s": 4.83580577,
+    "minimal_hot_route_path_s": 4.830224018999999,
+    "minimal_route_path_with_unload_s": 4.830889215
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total number of sandwiches needed and then calculate the total cost for both the meat and the cheese based on their respective prices per pound.\n\n**Step 1: Calculate the number of sandwiches required.**\nThe problem states that there are 20 people watching the game, and each sandwich serves 4 people.\n$$ \\text{Number of sandwiches} = \\frac{\\text{Total number of people}}{\\text{People served per sandwich}} $$\n$$ \\text{Number of sandwiches} = \\frac{20}{4} = 5 \\text{ sandwiches} $$\n\n**Step 2: Calculate the cost of the meat.**\nEach sandwich requires 1 pound of meat. Since there are 5 sandwiches, we need 5 pounds of meat.\nThe price per pound of meat is $7.00.\n$$ \\text{Cost of meat} = 5 \\text{ pounds} \\times \\$7.00/\\text{pound} = \\$35.00 $$\n\n**Step 3: Calculate the cost of the cheese.**\nEach sandwich requires 1 pound of cheese. Since there are 5 sandwiches, we need 5 pounds of cheese.\nThe price per pound of cheese is $3.00.\n$$ \\text{Cost of cheese} = 5 \\text{ pounds} \\times \\$3.00/\\text{pound} = \\$15.00 $$\n\n**Step 4: Calculate the total cost.**\nAdd the cost of the meat and the cost of the cheese together.\n$$ \\text{Total Cost} = \\$35.00 + \\$15.00 = \\$50.00 $$\n\nFINAL ANSWER: 50",
+  "latency_s": 4.830191612243652,
+  "ollama_load_duration_s": 0.000392312,
+  "ollama_total_duration_s": 4.82952794,
+  "prompt_tokens": 129,
+  "output_tokens": 373,
+  "attempt": 1,
+  "error": null
+}

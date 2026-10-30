@@ -1,0 +1,18 @@
+experiment_id: pilot_qwen35_08b
+model: qwen3.5:0.8b-bf16
+ollama_url: http://127.0.0.1:11434
+temperature: 0
+think: false
+num_ctx: 4096
+num_predict: 512
+keep_alive: -1
+concurrent_requests: 1
+repetitions: 3
+seed: 42
+timeout_s: 180
+measurement:
+  mode: process
+  interval_ms: 100
+  monitor_startup_s: 0.2
+  use_sudo: true
+  components: [cpu, gpu, ram]

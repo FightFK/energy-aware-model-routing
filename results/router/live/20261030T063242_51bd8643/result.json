@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063242_51bd8643",
+  "query_id": "gsm8k_a2cc73deb383356e",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJo has been making face masks. She can make 4 small masks with 2 yards of material and 3 large masks with 2.25 yards of material. How much material would she need to make 20 small and 8 large masks for her class?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:42.419379+00:00",
+  "request_end": "2026-10-30T06:32:45.950799+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.5327889890177175,
+    "cpu_package_energy_j": 58.61,
+    "cpu_core_energy_j": 52.18,
+    "cpu_package_avg_power_w": 16.590291744624224,
+    "cpu_core_avg_power_w": 14.770200021062823,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 275.2651047215133,
+    "gpu_avg_power_w": 77.91722222222222,
+    "gpu_peak_power_w": 83.31,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.128e-06,
+    "preflight_health_model_residency_s": 0.004340037,
+    "measurement_setup_s": 0.000587993,
+    "switch_unload_s": 0.000761062,
+    "request_wall_s": 3.531431075,
+    "ollama_load_s": 0.000392476,
+    "ollama_total_s": 3.530355354,
+    "ollama_after_load_s": 3.529962878,
+    "http_minus_ollama_s": 0.001075720999999863,
+    "measurement_finalize_s": 0.115300753,
+    "postflight_residency_s": 0.001125164,
+    "observed_decision_to_response_s": 3.537305267,
+    "minimal_hot_route_path_s": 3.531435203,
+    "minimal_route_path_with_unload_s": 3.532196265
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total amount of material required for both the small and large masks based on the given rates.\n\n**1. Calculate the material needed for one small mask:**\n*   Small masks require 2 yards of material.\n*   Number of small masks = 4\n*   Total material for small masks = $4 \\times 2 = 8$ yards.\n\n**2. Calculate the material needed for one large mask:**\n*   Large masks require 2.25 yards of material.\n*   Number of large masks = 3\n*   Total material for large masks = $3 \\times 2.25 = 6.75$ yards.\n\n**3. Calculate the total material needed for 20 small and 8 large masks:**\n*   Total number of masks = $20 + 8 = 28$ masks.\n*   Total material = (Material per small mask) $\\times$ (Number of small masks) + (Material per large mask) $\\times$ (Number of large masks)\n*   Total material = $(4 \\times 2) + (3 \\times 2.25)$\n*   Total material = $8 + 6.75$\n*   Total material = $14.75$ yards\n\n**Final Answer:**\n14.75",
+  "latency_s": 3.531381845474243,
+  "ollama_load_duration_s": 0.000392476,
+  "ollama_total_duration_s": 3.530355354,
+  "prompt_tokens": 92,
+  "output_tokens": 292,
+  "attempt": 1,
+  "error": null
+}

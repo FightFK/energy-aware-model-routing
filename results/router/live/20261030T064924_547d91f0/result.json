@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064924_547d91f0",
+  "query_id": "squad_v2_ebf7fac6dca4433f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nTrade liberalization may shift economic inequality from a global to a domestic scale. When rich countries trade with poor countries, the low-skilled workers in the rich countries may see reduced wages as a result of the competition, while low-skilled workers in the poor countries may see increased wages. Trade economist Paul Krugman estimates that trade liberalisation has had a measurable effect on the rising inequality in the United States. He attributes this trend to increased trade with poor countries and the fragmentation of the means of production, resulting in low skilled jobs becoming more tradeable. However, he concedes that the effect of trade on inequality in America is minor when compared to other causes, such as technological innovation, a view shared by other experts. Empirical economists Max Roser and Jesus Crespo-Cuaresma find support in the data that international trade is increasing income inequality. They empirically confirm the predictions of the Stolper–Samuelson theorem regarding the effects of international trade on the distribution of incomes. Lawrence Katz estimates that trade has only accounted for 5-15% of rising income inequality. Robert Lawrence argues that technological innovation and automation has meant that low-skilled jobs have been replaced by machine labor in wealthier nations, and that wealthier countries no longer have significant numbers of low-skilled manufacturing workers that could be affected by competition from poor countries.\n\nQuestion: What effect does trade with poorer countries have on the workers in richer countries?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:24.108787+00:00",
+  "request_end": "2026-10-30T06:49:24.870639+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.7631310849974398,
+    "cpu_package_energy_j": 21.14,
+    "cpu_core_energy_j": 19.61,
+    "cpu_package_avg_power_w": 27.701662814680027,
+    "cpu_core_avg_power_w": 25.696764796399023,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 56.004282500249616,
+    "gpu_avg_power_w": 73.3875,
+    "gpu_peak_power_w": 74.1,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.096e-06,
+    "preflight_health_model_residency_s": 0.004950956,
+    "measurement_setup_s": 0.000608034,
+    "switch_unload_s": 0.000653263,
+    "request_wall_s": 0.761860976,
+    "ollama_load_s": 0.000493474,
+    "ollama_total_s": 0.760798348,
+    "ollama_after_load_s": 0.760304874,
+    "http_minus_ollama_s": 0.00106262800000001,
+    "measurement_finalize_s": 0.115213478,
+    "postflight_residency_s": 0.000971428,
+    "observed_decision_to_response_s": 0.768248701,
+    "minimal_hot_route_path_s": 0.761865072,
+    "minimal_route_path_with_unload_s": 0.762518335
+  },
+  "model_was_loaded_before": true,
+  "response": "According to the text, trade liberalization may shift economic inequality from a global to a domestic scale. When rich countries trade with poor countries, the low-skilled workers in the rich countries may see reduced wages as a result of competition.",
+  "latency_s": 0.7618176937103271,
+  "ollama_load_duration_s": 0.000493474,
+  "ollama_total_duration_s": 0.760798348,
+  "prompt_tokens": 328,
+  "output_tokens": 48,
+  "attempt": 1,
+  "error": null
+}

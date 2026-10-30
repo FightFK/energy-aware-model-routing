@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063950_d8a20e88",
+  "query_id": "squad_v2_ebd11b69ed452681",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOrientalism, as theorized by Edward Said, refers to how the West developed an imaginative geography of the East. This imaginative geography relies on an essentializing discourse that represents neither the diversity nor the social reality of the East. Rather, by essentializing the East, this discourse uses the idea of place-based identities to create difference and distance between \"we\" the West and \"them\" the East, or \"here\" in the West and \"there\" in the East. This difference was particularly apparent in textual and visual works of early European studies of the Orient that positioned the East as irrational and backward in opposition to the rational and progressive West. Defining the East as a negative vision of itself, as its inferior, not only increased the West’s sense of self, but also was a way of ordering the East and making it known to the West so that it could be dominated and controlled. The discourse of Orientalism therefore served as an ideological justification of early Western imperialism, as it formed a body of knowledge and ideas that rationalized social, cultural, political, and economic control of other territories.\n\nQuestion: The North saw the South as what?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:50.785546+00:00",
+  "request_end": "2026-10-30T06:39:51.949291+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.1657310619775672,
+    "cpu_package_energy_j": 17.18,
+    "cpu_core_energy_j": 15.07,
+    "cpu_package_avg_power_w": 14.737533004272477,
+    "cpu_core_avg_power_w": 12.927510033433425,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 88.00298075378983,
+    "gpu_avg_power_w": 75.49166666666666,
+    "gpu_peak_power_w": 83.6,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.87e-06,
+    "preflight_health_model_residency_s": 0.0052828,
+    "measurement_setup_s": 0.000904885,
+    "switch_unload_s": 0.001067705,
+    "request_wall_s": 1.163745712,
+    "ollama_load_s": 0.000488974,
+    "ollama_total_s": 1.162698577,
+    "ollama_after_load_s": 1.162209603,
+    "http_minus_ollama_s": 0.0010471350000000879,
+    "measurement_finalize_s": 0.118372023,
+    "postflight_residency_s": 0.003541268,
+    "observed_decision_to_response_s": 1.171264096,
+    "minimal_hot_route_path_s": 1.1637495820000001,
+    "minimal_route_path_with_unload_s": 1.1648172870000002
+  },
+  "model_was_loaded_before": true,
+  "response": "The text states that Orientalism \"uses the idea of place-based identities to create difference and distance between 'we' the West and 'them' the East.\" It further explains that this discourse \"positioned the East as irrational and backward in opposition to the rational and progressive West,\" framing the South (as part of the East) as inferior. Therefore, the North saw the South as irrational and backward.",
+  "latency_s": 1.1637098789215088,
+  "ollama_load_duration_s": 0.000488974,
+  "ollama_total_duration_s": 1.162698577,
+  "prompt_tokens": 271,
+  "output_tokens": 82,
+  "attempt": 1,
+  "error": null
+}

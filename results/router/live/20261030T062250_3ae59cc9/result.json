@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062250_3ae59cc9",
+  "query_id": "mbpp_188c1fdca79d927f",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to compute the sum of digits of each number of a given list.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:50.537519+00:00",
+  "request_end": "2026-10-30T06:22:51.947485+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.4111146210052539,
+    "cpu_package_energy_j": 22.66,
+    "cpu_core_energy_j": 20.11,
+    "cpu_package_avg_power_w": 16.05822777447902,
+    "cpu_core_avg_power_w": 14.251145655109136,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 107.72146635049607,
+    "gpu_avg_power_w": 76.33785714285715,
+    "gpu_peak_power_w": 80.88,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.921e-06,
+    "preflight_health_model_residency_s": 0.003811008,
+    "measurement_setup_s": 0.000522077,
+    "switch_unload_s": 0.000614222,
+    "request_wall_s": 1.409971215,
+    "ollama_load_s": 0.000501798,
+    "ollama_total_s": 1.409245058,
+    "ollama_after_load_s": 1.40874326,
+    "http_minus_ollama_s": 0.0007261570000001161,
+    "measurement_finalize_s": 0.068161819,
+    "postflight_residency_s": 0.003452335,
+    "observed_decision_to_response_s": 1.415092367,
+    "minimal_hot_route_path_s": 1.4099751360000001,
+    "minimal_route_path_with_unload_s": 1.4105893580000002
+  },
+  "model_was_loaded_before": true,
+  "response": "def sum_of_digits(n):\n    \"\"\"Compute the sum of all digits of integer n.\"\"\"\n    if n < 0:\n        raise ValueError(\"Input must be non-negative\")\n    return sum(int(d) for d in str(abs(n)))\n\n# Example usage:\nif __name__ == \"__main__\":\n    numbers = [123, -456, 789, 10]\n    results = [sum_of_digits(num) for num in numbers]\n    print(results)",
+  "latency_s": 1.409942865371704,
+  "ollama_load_duration_s": 0.000501798,
+  "ollama_total_duration_s": 1.409245058,
+  "prompt_tokens": 50,
+  "output_tokens": 111,
+  "attempt": 1,
+  "error": null
+}

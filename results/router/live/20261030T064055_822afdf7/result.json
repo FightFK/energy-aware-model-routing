@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064055_822afdf7",
+  "query_id": "mbpp_8ede6b26343305e0",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function that matches a word at the end of a string, with optional punctuation.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:55.049338+00:00",
+  "request_end": "2026-10-30T06:40:57.122045+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.074552303995006,
+    "cpu_package_energy_j": 35.25,
+    "cpu_core_energy_j": 31.41,
+    "cpu_package_avg_power_w": 16.99161786960897,
+    "cpu_core_avg_power_w": 15.140616093174971,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 160.40932355514147,
+    "gpu_avg_power_w": 77.32238095238095,
+    "gpu_peak_power_w": 82.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.89e-06,
+    "preflight_health_model_residency_s": 0.004907163,
+    "measurement_setup_s": 0.000836394,
+    "switch_unload_s": 0.000985816,
+    "request_wall_s": 2.072717378,
+    "ollama_load_s": 0.000547118,
+    "ollama_total_s": 2.071282581,
+    "ollama_after_load_s": 2.070735463,
+    "http_minus_ollama_s": 0.0014347969999999322,
+    "measurement_finalize_s": 0.115187904,
+    "postflight_residency_s": 0.001199543,
+    "observed_decision_to_response_s": 2.079705679,
+    "minimal_hot_route_path_s": 2.072721268,
+    "minimal_route_path_with_unload_s": 2.073707084
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_at_end_with_punctuation(s):\n    \"\"\"\n    Check if the last character of the string is a punctuation mark or an empty string.\n    \n    Parameters:\n        s (str): The input string to check.\n        \n    Returns:\n        bool: True if the string ends with punctuation, False otherwise.\n    \"\"\"\n    return s and s[-1] in punctuation\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_cases = [\n        \"hello\",\n        \"python\",\n        \"Python!\",\n        \"Hello World!\",\n        \"\",\n        \"a.b.c\"\n    ]\n    \n    for s in test_cases:\n        print(f\"{s} ends with punctuation: {is_at_end_with_punctuation(s)}\")",
+  "latency_s": 2.07265567779541,
+  "ollama_load_duration_s": 0.000547118,
+  "ollama_total_duration_s": 2.071282581,
+  "prompt_tokens": 51,
+  "output_tokens": 168,
+  "attempt": 1,
+  "error": null
+}

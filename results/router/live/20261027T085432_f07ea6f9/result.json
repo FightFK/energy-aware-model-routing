@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085432_f07ea6f9",
+  "query_id": "gsm8k_7045d16ae7f043ec",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThree friends spent $20.25 on 3 tickets to the fair. They also spent $4.50 less on food than on the tickets. They also went on 2 different rides which costs $33 for each ride. If they agreed to split all the costs evenly, how much did each of them pay?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 357,
+      "prompt_word_count": 69,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.03081232492997199,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 52,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:54:32.337656+00:00",
+  "request_end": "2026-10-27T08:55:18.771708+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 46.553732807000415,
+    "cpu_package_energy_j": 3300.83,
+    "cpu_core_energy_j": 3196.0,
+    "cpu_package_avg_power_w": 70.90365908324424,
+    "cpu_core_avg_power_w": 68.65185254316295,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1801.4062430286883,
+    "gpu_avg_power_w": 38.695205183585315,
+    "gpu_peak_power_w": 75.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00020304,
+    "preflight_health_model_residency_s": 0.005118029,
+    "measurement_setup_s": 0.000978757,
+    "switch_unload_s": 0.118687198,
+    "request_wall_s": 46.434052636,
+    "ollama_load_s": 5.542206978,
+    "ollama_total_s": 46.433078355,
+    "ollama_after_load_s": 40.890871376999996,
+    "http_minus_ollama_s": 0.0009742809999977453,
+    "measurement_finalize_s": 0.033235651,
+    "postflight_residency_s": 0.001228844,
+    "observed_decision_to_response_s": 46.559213912,
+    "minimal_hot_route_path_s": 46.434255676,
+    "minimal_route_path_with_unload_s": 46.552942873999996
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how much each friend paid, we need to calculate the total cost of all expenses and then divide by the number of friends.\n\n**Step 1: Calculate the cost of the tickets.**\nThe problem states they spent $\\$20.25$ on 3 tickets.\nTotal ticket cost = $\\$20.25$.\n\n**Step 2: Calculate the cost of food.**\nThey spent $\\$4.50$ less on food than on the tickets.\nFood cost = Ticket cost $- \\$4.50$\nFood cost = $\\$20.25 - \\$4.50 = \\$15.75$.\n\n**Step 3: Calculate the cost of the rides.**\nThey went on 2 different rides, and each ride cost $\\$33$.\nTotal ride cost = $2 \\times \\$33 = \\$66$.\n\n**Step 4: Calculate the total amount spent.**\nTotal Cost = Ticket cost + Food cost + Ride cost\nTotal Cost = $\\$20.25 + \\$15.75 + \\$66$\n\nFirst, add the ticket and food costs:\n$\\$20.25 + \\$15.75 = \\$36.00$\n\nThen, add the ride costs:\n$\\$36.00 + \\$66.00 = \\$102.00$\n\n**Step 5: Calculate the share per person.**\nThere are 3 friends splitting the cost evenly.\nShare per person = Total Cost $/ 3$\nShare per person = $\\$102.00 / 3 = \\$34.00$\n\nFINAL ANSWER: 34",
+  "latency_s": 46.4340136051178,
+  "ollama_load_duration_s": 5.542206978,
+  "ollama_total_duration_s": 46.433078355,
+  "prompt_tokens": 104,
+  "output_tokens": 370,
+  "attempt": 1,
+  "error": null
+}

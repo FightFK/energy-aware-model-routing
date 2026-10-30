@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061810_2707af46",
+  "query_id": "gsm8k_0e6801798cea548d",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA regular box of 100 dishwasher pods costs $12. There's currently a special size box for the same price that has 20% more pods. How many dishwashing cycles with the new box can you run for $1 if you use 1 pod per cycle?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:10.923043+00:00",
+  "request_end": "2026-10-30T06:18:17.206180+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.284473769017495,
+    "cpu_package_energy_j": 89.81,
+    "cpu_core_energy_j": 78.65,
+    "cpu_package_avg_power_w": 14.290774900320852,
+    "cpu_core_avg_power_w": 12.514969890994712,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 495.5586876815584,
+    "gpu_avg_power_w": 78.85444444444444,
+    "gpu_peak_power_w": 81.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.772e-06,
+    "preflight_health_model_residency_s": 0.004081149,
+    "measurement_setup_s": 0.000632798,
+    "switch_unload_s": 0.000677125,
+    "request_wall_s": 6.283153501,
+    "ollama_load_s": 0.000431445,
+    "ollama_total_s": 6.28177754,
+    "ollama_after_load_s": 6.281346095,
+    "http_minus_ollama_s": 0.0013759609999999256,
+    "measurement_finalize_s": 0.065458284,
+    "postflight_residency_s": 0.001254476,
+    "observed_decision_to_response_s": 6.288725,
+    "minimal_hot_route_path_s": 6.2831572730000005,
+    "minimal_route_path_with_unload_s": 6.283834398
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the cost of one pod in the special size box and then calculate how many cycles fit into a $1 budget.\n\n**Step 1: Determine the price of one pod.**\n*   The regular box contains 100 pods.\n*   The total cost for the regular box is $12.\n*   Price per pod in the regular box = $\\frac{\\text{Total Cost}}{\\text{Number of Pods}} = \\frac{12}{100} = \\$0.12$.\n\n**Step 2: Determine the price of one pod in the special size box.**\n*   The special size box has 20% more pods than the regular box.\n*   Number of pods in the special box = $100 + (20\\% \\text{ of } 100)$.\n*   Number of pods in the special box = $100 + 20 = 120$ pods.\n*   The price per pod in the special box is the same as the regular box: $\\$0.12$.\n\n**Step 3: Calculate the number of cycles for a $1 budget.**\n*   Budget = \\$1.\n*   Cost per cycle (in the new box) = Price per pod $\\times$ Number of pods in one cycle.\n*   Cost per cycle = $\\$0.12 \\times 120$.\n*   Calculation: $0.12 \\times 120 = 14.4$.\n\n**Step 4: Determine how many cycles fit into the budget.**\n*   Number of cycles = $\\frac{\\text{Budget}}{\\text{Cost per cycle}}$.\n*   Number of cycles = $\\frac{1}{14.4}$.\n*   To convert to a whole number, we divide by 0.01: $1 \\div 14.4 = \\frac{100}{144}$.\n*   Simplify the fraction: $\\frac{50}{72} = \\frac{25}{36}$.\n*   Convert to decimal: $25 \\div 36 \\approx 0.6944...$\n\nSince you cannot run a partial cycle, you can only run the full number of cycles that fit into the budget. The result is approximately",
+  "latency_s": 6.283080101013184,
+  "ollama_load_duration_s": 0.000431445,
+  "ollama_total_duration_s": 6.28177754,
+  "prompt_tokens": 95,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

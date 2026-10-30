@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063343_5693aa43",
+  "query_id": "gsm8k_f1250af9005fb93c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nEllen decided to play a prank on her friend. She got a case of 12 sodas and shook 3 of them up. Then she took 1 unshaken soda for herself and left. Ellen's brother stopped by and took 1 of the shaken sodas and 2 of the unshaken sodas, then Ellen's friend came along. What is the likelihood, expressed as a percentage, that Ellen's friend gets sprayed with soda from a shaken can?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:43.162979+00:00",
+  "request_end": "2026-10-30T06:33:49.403256+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.2416367750265636,
+    "cpu_package_energy_j": 89.63,
+    "cpu_core_energy_j": 78.66,
+    "cpu_package_avg_power_w": 14.360015366260805,
+    "cpu_core_avg_power_w": 12.60246355807291,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 502.1517591381935,
+    "gpu_avg_power_w": 80.45193548387095,
+    "gpu_peak_power_w": 82.6,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.284e-06,
+    "preflight_health_model_residency_s": 0.004147023,
+    "measurement_setup_s": 0.000634671,
+    "switch_unload_s": 0.000705823,
+    "request_wall_s": 6.240284355,
+    "ollama_load_s": 0.000414803,
+    "ollama_total_s": 6.239199916,
+    "ollama_after_load_s": 6.238785113,
+    "http_minus_ollama_s": 0.0010844390000004367,
+    "measurement_finalize_s": 0.011544585,
+    "postflight_residency_s": 0.003189299,
+    "observed_decision_to_response_s": 6.245954714,
+    "minimal_hot_route_path_s": 6.240288639,
+    "minimal_route_path_with_unload_s": 6.240994462
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the probability that the friend receives a shaken soda.\n\n**Step 1: Analyze the initial distribution of sodas.**\n*   Total number of sodas initially = 12.\n*   Number of unshaken sodas = $12 - 3 = 9$.\n*   Number of shaken sodas = $3$.\n\n**Step 2: Analyze the events involving the brother and the friend.**\nLet's break down the actions taken by Ellen, her brother, and the friend to see how many unshaken and shaken sodas remain.\n\n1.  **Ellen's actions:**\n    *   Takes 1 unshaken soda for herself.\n    *   Leaves $9 - 1 = 8$ unshaken sodas.\n    *   (Note: The problem states she shook 3, so the remaining 8 are definitely unshaken).\n\n2.  **The brother's actions:**\n    *   Takes 1 of the shaken sodas.\n    *   Takes 2 of the unshaken sodas.\n    *   Total taken by the brother = $1 + 2 = 3$ sodas.\n    *   Remaining unshaken sodas: $8 - 2 = 6$.\n    *   Remaining shaken sodas: $3 - 1 = 2$.\n\n3.  **The friend's actions:**\n    *   The problem states the friend comes along. It does not explicitly say the friend takes any soda, nor does it mention the brother taking more than what was taken by the brother. Usually, in these riddles, unless specified otherwise (e.g., \"the brother took all remaining\"), we assume the brother only took what he took.\n    *   However, let's re-read carefully: \"Ellen's brother stopped by and took 1 of the shaken sodas and 2 of the unshaken sodas... Then Ellen's friend came along.\"\n    *   If the brother took all remaining soda (which is impossible given he only took 3 total), the friend would get nothing. But standard interpretation for this type of riddle implies the brother takes exactly what he took, and the friend gets whatever remains.\n    *   Let's check if there's a trick where the brother takes *all* sodas? No, \"took 1... and 2\". That sums to",
+  "latency_s": 6.240236043930054,
+  "ollama_load_duration_s": 0.000414803,
+  "ollama_total_duration_s": 6.239199916,
+  "prompt_tokens": 134,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

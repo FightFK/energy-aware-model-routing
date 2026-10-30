@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062724_5c361d25",
+  "query_id": "gsm8k_5d389f5e2e34c6b0",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTom gets 4 car washes a month.  If each car wash costs $15 how much does he pay in a year?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:24.541390+00:00",
+  "request_end": "2026-10-30T06:27:27.214519+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.6744275399832986,
+    "cpu_package_energy_j": 40.76,
+    "cpu_core_energy_j": 35.91,
+    "cpu_package_avg_power_w": 15.240644732612399,
+    "cpu_core_avg_power_w": 13.427172530620982,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 213.521342148674,
+    "gpu_avg_power_w": 79.83814814814815,
+    "gpu_peak_power_w": 82.93,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.331e-06,
+    "preflight_health_model_residency_s": 0.003989877,
+    "measurement_setup_s": 0.000560277,
+    "switch_unload_s": 0.000725227,
+    "request_wall_s": 2.673133507,
+    "ollama_load_s": 0.000518512,
+    "ollama_total_s": 2.672278145,
+    "ollama_after_load_s": 2.6717596329999997,
+    "http_minus_ollama_s": 0.0008553620000002482,
+    "measurement_finalize_s": 0.118281915,
+    "postflight_residency_s": 0.003483487,
+    "observed_decision_to_response_s": 2.678582367,
+    "minimal_hot_route_path_s": 2.673137838,
+    "minimal_route_path_with_unload_s": 2.6738630650000004
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total cost for Tom's car washes over a full year.\n\n1.  **Identify the number of car washes per month**: The problem states that Tom gets 4 car washes a month.\n2.  **Identify the cost per car wash**: Each car wash costs $15.\n3.  **Calculate the total number of car washes in a year**: Since there are 12 months in a year, we multiply the monthly count by 12.\n    $$4 \\text{ washes/month} \\times 12 \\text{ months/year} = 48 \\text{ car washes/year}$$\n4.  **Calculate the total cost**: Multiply the total number of car washes by the cost per wash.\n    $$48 \\text{ washes} \\times \\$15/\\text{wash} = \\$720$$\n\nTom pays $720 in a year.\n\nFINAL ANSWER: 720",
+  "latency_s": 2.6731016635894775,
+  "ollama_load_duration_s": 0.000518512,
+  "ollama_total_duration_s": 2.672278145,
+  "prompt_tokens": 64,
+  "output_tokens": 219,
+  "attempt": 1,
+  "error": null
+}

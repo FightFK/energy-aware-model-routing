@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062439_cb0865e1",
+  "query_id": "gsm8k_73d3f1ba062585bc",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nSeth is twice as old as Brooke. In 2 years, the sum of their ages will be 28. How old is Seth?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:39.109127+00:00",
+  "request_end": "2026-10-30T06:24:42.417798+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.3106184219941497,
+    "cpu_package_energy_j": 49.03,
+    "cpu_core_energy_j": 43.16,
+    "cpu_package_avg_power_w": 14.809921818312967,
+    "cpu_core_avg_power_w": 13.036839193929993,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 253.68366071807898,
+    "gpu_avg_power_w": 76.62727272727273,
+    "gpu_peak_power_w": 82.68,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.467e-06,
+    "preflight_health_model_residency_s": 0.005762398,
+    "measurement_setup_s": 0.000898151,
+    "switch_unload_s": 0.001036238,
+    "request_wall_s": 3.308672579,
+    "ollama_load_s": 0.000471042,
+    "ollama_total_s": 3.307700187,
+    "ollama_after_load_s": 3.307229145,
+    "http_minus_ollama_s": 0.0009723919999999886,
+    "measurement_finalize_s": 0.03626332,
+    "postflight_residency_s": 0.003560439,
+    "observed_decision_to_response_s": 3.316621151,
+    "minimal_hot_route_path_s": 3.308677046,
+    "minimal_route_path_with_unload_s": 3.309713284
+  },
+  "model_was_loaded_before": true,
+  "response": "Let $x$ be Seth's current age and $y$ be Brooke's current age.\n\nWe are given two pieces of information:\n1. \"Seth is twice as old as Brooke\":\n   $$x = 2y$$\n\n2. \"In 2 years, the sum of their ages will be 28\":\n   The sum in 2 years will be $(x + 2) + (y + 2)$.\n   So:\n   $$(x + 2) + (y + 2) = 28$$\n   $$x + y + 4 = 28$$\n   $$x + y = 24$$\n\nNow we have a system of two equations:\n1. $x = 2y$\n2. $x + y = 24$\n\nSubstitute equation (1) into equation (2):\n$$(2y) + y = 24$$\n$$3y = 24$$\n$$y = 8$$\n\nNow find Seth's age ($x$):\n$$x = 2(8)$$\n$$x = 16$$\n\nSo, Brooke is 8 years old and Seth is 16 years old.\n\nFINAL ANSWER: 16",
+  "latency_s": 3.3086347579956055,
+  "ollama_load_duration_s": 0.000471042,
+  "ollama_total_duration_s": 3.307700187,
+  "prompt_tokens": 66,
+  "output_tokens": 272,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064136_411c4741",
+  "query_id": "mbpp_82c01ce15b431d42",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the next perfect square greater than a given number.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:36.588695+00:00",
+  "request_end": "2026-10-30T06:41:39.235151+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.6481930410081986,
+    "cpu_package_energy_j": 37.47,
+    "cpu_core_energy_j": 32.81,
+    "cpu_package_avg_power_w": 14.149270623313292,
+    "cpu_core_avg_power_w": 12.389580174830776,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 206.51627869566934,
+    "gpu_avg_power_w": 77.98384615384614,
+    "gpu_peak_power_w": 82.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.885e-06,
+    "preflight_health_model_residency_s": 0.00586809,
+    "measurement_setup_s": 0.000802514,
+    "switch_unload_s": 0.000921736,
+    "request_wall_s": 2.646457474,
+    "ollama_load_s": 0.000499553,
+    "ollama_total_s": 2.64539076,
+    "ollama_after_load_s": 2.644891207,
+    "http_minus_ollama_s": 0.001066713999999802,
+    "measurement_finalize_s": 0.016931284,
+    "postflight_residency_s": 0.001217893,
+    "observed_decision_to_response_s": 2.65430669,
+    "minimal_hot_route_path_s": 2.646461359,
+    "minimal_route_path_with_unload_s": 2.647383095
+  },
+  "model_was_loaded_before": true,
+  "response": "def next_perfect_square(n):\n    \"\"\"\n    Find the smallest integer i such that i*i >= n and (i+1)*(i+1) > n.\n    Returns the next perfect square strictly greater than n.\n    \n    Parameters:\n        n (int): The number to find the next perfect square for.\n        \n    Returns:\n        int: The next perfect square greater than n.\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"Input must be non-negative.\")\n    \n    # Calculate integer square root using math.sqrt and rounding\n    import math\n    i = math.isqrt(n)\n    \n    # Check if i*i is a perfect square (it should be, but verify)\n    if i * i == n:\n        return i\n    \n    # If not, check the next candidate\n    next_i = i + 1\n    while next_i * next_i <= n:\n        next_i += 1\n    \n    return next_i * next_i",
+  "latency_s": 2.646418333053589,
+  "ollama_load_duration_s": 0.000499553,
+  "ollama_total_duration_s": 2.64539076,
+  "prompt_tokens": 49,
+  "output_tokens": 213,
+  "attempt": 1,
+  "error": null
+}

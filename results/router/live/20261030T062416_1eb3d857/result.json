@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062416_1eb3d857",
+  "query_id": "squad_v2_a7d4e55d2737203c",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nImperialism has played an important role in the histories of Japan, Korea, the Assyrian Empire, the Chinese Empire, the Roman Empire, Greece, the Byzantine Empire, the Persian Empire, the Ottoman Empire, Ancient Egypt, the British Empire, India, and many other empires. Imperialism was a basic component to the conquests of Genghis Khan during the Mongol Empire, and of other war-lords. Historically recognized Muslim empires number in the dozens. Sub-Saharan Africa has also featured dozens of empires that predate the European colonial era, for example the Ethiopian Empire, Oyo Empire, Asante Union, Luba Empire, Lunda Empire, and Mutapa Empire. The Americas during the pre-Columbian era also had large empires such as the Aztec Empire and the Incan Empire.\n\nQuestion: Who used imperialism during their rule of the Mongol Empire?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:16.201701+00:00",
+  "request_end": "2026-10-30T06:24:16.404192+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20375975698698312,
+    "cpu_package_energy_j": 5.7,
+    "cpu_core_energy_j": 5.27,
+    "cpu_package_avg_power_w": 27.974120524516213,
+    "cpu_core_avg_power_w": 25.86379213407025,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.612630972321496,
+    "gpu_avg_power_w": 71.715,
+    "gpu_peak_power_w": 71.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.959e-06,
+    "preflight_health_model_residency_s": 0.005788123,
+    "measurement_setup_s": 0.000621982,
+    "switch_unload_s": 0.000631389,
+    "request_wall_s": 0.202494276,
+    "ollama_load_s": 0.000483633,
+    "ollama_total_s": 0.201668534,
+    "ollama_after_load_s": 0.201184901,
+    "http_minus_ollama_s": 0.0008257419999999904,
+    "measurement_finalize_s": 0.068110234,
+    "postflight_residency_s": 0.003400788,
+    "observed_decision_to_response_s": 0.209738303,
+    "minimal_hot_route_path_s": 0.202498235,
+    "minimal_route_path_with_unload_s": 0.203129624
+  },
+  "model_was_loaded_before": true,
+  "response": "Genghis Khan",
+  "latency_s": 0.20246362686157227,
+  "ollama_load_duration_s": 0.000483633,
+  "ollama_total_duration_s": 0.201668534,
+  "prompt_tokens": 223,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

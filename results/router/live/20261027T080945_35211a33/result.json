@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080945_35211a33",
+  "query_id": "squad_v2_57e84c5bdfe1538d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nNewborn infants have no prior exposure to microbes and are particularly vulnerable to infection. Several layers of passive protection are provided by the mother. During pregnancy, a particular type of antibody, called IgG, is transported from mother to baby directly across the placenta, so human babies have high levels of antibodies even at birth, with the same range of antigen specificities as their mother. Breast milk or colostrum also contains antibodies that are transferred to the gut of the infant and protect against bacterial infections until the newborn can synthesize its own antibodies. This is passive immunity because the fetus does not actually make any memory cells or antibodies—it only borrows them. This passive immunity is usually short-term, lasting from a few days up to several months. In medicine, protective passive immunity can also be transferred artificially from one individual to another via antibody-rich serum.\n\nQuestion: How many layers of protection are provided by the father?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1125,
+      "prompt_word_count": 175,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T08:09:45.426941+00:00",
+  "request_end": "2026-10-27T08:09:53.955632+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.59236481500011,
+    "cpu_package_energy_j": 367.05,
+    "cpu_core_energy_j": 350.52,
+    "cpu_package_avg_power_w": 42.71815826060166,
+    "cpu_core_avg_power_w": 40.79435726333222,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 361.3170274023452,
+    "gpu_avg_power_w": 42.05094117647059,
+    "gpu_peak_power_w": 58.4,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000168818,
+    "preflight_health_model_residency_s": 0.004427201,
+    "measurement_setup_s": 0.000880668,
+    "switch_unload_s": 0.062777788,
+    "request_wall_s": 8.528693793,
+    "ollama_load_s": 5.607314695,
+    "ollama_total_s": 8.527707001,
+    "ollama_after_load_s": 2.920392305999999,
+    "http_minus_ollama_s": 0.0009867920000008468,
+    "measurement_finalize_s": 0.067451622,
+    "postflight_residency_s": 0.001181073,
+    "observed_decision_to_response_s": 8.597113663,
+    "minimal_hot_route_path_s": 8.528862611000001,
+    "minimal_route_path_with_unload_s": 8.591640399000001
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.528654098510742,
+  "ollama_load_duration_s": 5.607314695,
+  "ollama_total_duration_s": 8.527707001,
+  "prompt_tokens": 223,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062527_5d830aaf",
+  "query_id": "gsm8k_b910260d6ccd1fed",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJill and her friends watch 4 movies every Saturday and half the number of movies on Sunday than on Saturday. If they watch movies every weekend, how many movies can they watch in 4 weeks?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:27.256925+00:00",
+  "request_end": "2026-10-30T06:25:31.753775+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.49822206699173,
+    "cpu_package_energy_j": 66.27,
+    "cpu_core_energy_j": 58.22,
+    "cpu_package_avg_power_w": 14.732487416816062,
+    "cpu_core_avg_power_w": 12.942891465324147,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 357.2148099937548,
+    "gpu_avg_power_w": 79.41244444444445,
+    "gpu_peak_power_w": 82.33,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.976e-06,
+    "preflight_health_model_residency_s": 0.0049067,
+    "measurement_setup_s": 0.000622365,
+    "switch_unload_s": 0.000738881,
+    "request_wall_s": 4.496852178,
+    "ollama_load_s": 0.000466664,
+    "ollama_total_s": 4.496054167,
+    "ollama_after_load_s": 4.495587502999999,
+    "http_minus_ollama_s": 0.0007980110000005425,
+    "measurement_finalize_s": 0.11830771,
+    "postflight_residency_s": 0.003470642,
+    "observed_decision_to_response_s": 4.50330482,
+    "minimal_hot_route_path_s": 4.4968561540000005,
+    "minimal_route_path_with_unload_s": 4.497595035
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to break it down into steps: calculating the number of movies watched each day, determining the total number of days in a week, and then finding the total for four weeks.\n\n**Step 1: Calculate the number of movies watched on Saturday.**\nThe problem states that Jill and her friends watch **4 movies** every Saturday.\n$$ \\text{Movies per Saturday} = 4 $$\n\n**Step 2: Calculate the number of movies watched on Sunday.**\nThe problem states that they watch half the number of movies on Sunday than on Saturday.\n$$ \\text{Movies per Sunday} = \\frac{1}{2} \\times (\\text{Movies per Saturday}) $$\n$$ \\text{Movies per Sunday} = \\frac{1}{2} \\times 4 = 2 $$\n\n**Step 3: Calculate the number of movies watched on Monday through Friday.**\nThere are 5 days in a week (Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday).\n$$ \\text{Movies per day} = 2 \\text{ (Sunday)} + 4 \\text{ (Saturday)} = 6 $$\n\n**Step 4: Calculate the total number of movies watched in one weekend.**\nThere are 7 days in a week.\n$$ \\text{Total movies per weekend} = 6 \\times 7 = 42 $$\n\n**Step 5: Calculate the total number of movies watched in 4 weeks.**\nThere are 4 weeks in the time period.\n$$ \\text{Total movies} = 42 \\times 4 = 168 $$\n\nThe final result is 168.\n\nFINAL ANSWER: 168",
+  "latency_s": 4.496824264526367,
+  "ollama_load_duration_s": 0.000466664,
+  "ollama_total_duration_s": 4.496054167,
+  "prompt_tokens": 77,
+  "output_tokens": 364,
+  "attempt": 1,
+  "error": null
+}

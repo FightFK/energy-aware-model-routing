@@ -1,0 +1,47 @@
+{
+  "batch_start": "2026-10-21T08:33:29.938537+00:00",
+  "batch_end": "2026-10-21T08:36:13.982176+00:00",
+  "pre_monitor_error": "stale CPU shared-memory object requires manual root cleanup: /dev/shm/ECOFLOC_CPU_PID_16194",
+  "components": {
+    "cpu": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_CPU_PID_16194\n*****************************\nAverage Power : 3.29 Watts\nTotal Energy : 77.36 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_001/cpu/ECOFLOC_CPU_PID_16194.csv"
+      ],
+      "sample_count": 584,
+      "energy_j": 185.15,
+      "first_sample": "2026-10-21 15:31:01",
+      "last_sample": "2026-10-21 15:34:40",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    },
+    "ram": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_RAM_PID_16194\n*****************************\nAverage Power : 0.31 Watts\nTotal Energy : 28.19 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_001/ram/ECOFLOC_RAM_PID_16194.csv"
+      ],
+      "sample_count": 1781,
+      "energy_j": 68.16,
+      "first_sample": "2026-10-21 15:31:01",
+      "last_sample": "2026-10-21 15:35:23",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    },
+    "gpu": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_GPU_PID_16194\n*****************************\nAverage Power : 8.55 Watts\nTotal Energy : 643.19 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_001/gpu/ECOFLOC_GPU_PID_16194.csv"
+      ],
+      "sample_count": 1297,
+      "energy_j": 1571.01,
+      "first_sample": "2026-10-21 15:31:01",
+      "last_sample": "2026-10-21 15:36:13",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    }
+  },
+  "warning": "Do not allocate or divide batch energy into per-query values."
+}

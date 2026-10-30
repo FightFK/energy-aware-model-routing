@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062225_6f491665",
+  "query_id": "mbpp_d874e4e4a5df2117",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find element at a given index after number of rotations.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:25.213638+00:00",
+  "request_end": "2026-10-30T06:22:28.269385+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.0569979420106392,
+    "cpu_package_energy_j": 47.18,
+    "cpu_core_energy_j": 41.67,
+    "cpu_package_avg_power_w": 15.43344185863891,
+    "cpu_core_avg_power_w": 13.631019971375231,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 240.19424507398628,
+    "gpu_avg_power_w": 78.57193548387097,
+    "gpu_peak_power_w": 82.74,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.901e-06,
+    "preflight_health_model_residency_s": 0.004495276,
+    "measurement_setup_s": 0.000515259,
+    "switch_unload_s": 0.000724704,
+    "request_wall_s": 3.055749904,
+    "ollama_load_s": 0.000293867,
+    "ollama_total_s": 3.054957221,
+    "ollama_after_load_s": 3.054663354,
+    "http_minus_ollama_s": 0.0007926829999997942,
+    "measurement_finalize_s": 0.118082826,
+    "postflight_residency_s": 0.003419856,
+    "observed_decision_to_response_s": 3.061658272,
+    "minimal_hot_route_path_s": 3.0557538049999997,
+    "minimal_route_path_with_unload_s": 3.0564785089999997
+  },
+  "model_was_loaded_before": true,
+  "response": "def rotate_index(arr, n):\n    \"\"\"\n    Find the element at the index (n) in a rotated sorted array.\n    \n    Parameters:\n        arr (list[int]): The input list.\n        n (int): The target index to find.\n    \n    Returns:\n        int: The value at the specified index after rotation.\n    \n    Raises:\n        ValueError: If n is out of bounds or not an integer.\n    \"\"\"\n    if not isinstance(arr, list) or not all(isinstance(x, int) for x in arr):\n        raise TypeError(\"Input must be a list of integers.\")\n    \n    if not isinstance(n, int) or n < 0:\n        raise ValueError(\"Index must be an integer and non-negative.\")\n    \n    # Handle edge cases\n    if len(arr) == 1:\n        return arr[0]\n    \n    # Find the pivot (first element after rotation)\n    pivot = arr[0]\n    for i in range(1, len(arr)):\n        if arr[i] < pivot:\n            pivot = arr[i]\n    \n    # Return the value at index n\n    return arr[n]",
+  "latency_s": 3.0557210445404053,
+  "ollama_load_duration_s": 0.000293867,
+  "ollama_total_duration_s": 3.054957221,
+  "prompt_tokens": 49,
+  "output_tokens": 251,
+  "attempt": 1,
+  "error": null
+}

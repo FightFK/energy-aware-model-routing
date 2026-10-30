@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T080217_d3c49aa1",
+  "query_id": "gsm8k_bb668ca955632160",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nAnakin and Locsin went to the beach today. Anakin caught 10 starfish, 6 sea horses, and 3 clownfish. While Locsin caught 5 fewer starfish than Anakin, 3 fewer sea horses than Anakin, and 2 more clownfish than Anakin. How many fish were they able to catch?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 360,
+      "prompt_word_count": 63,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 6,
+      "numeric_character_ratio": 0.019444444444444445,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 46,
+      "question_numeric_literal_count": 6
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:02:17.418063+00:00",
+  "request_end": "2026-10-27T08:03:06.305608+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 49.00432112500039,
+    "cpu_package_energy_j": 3398.75,
+    "cpu_core_energy_j": 3288.39,
+    "cpu_package_avg_power_w": 69.3561286428284,
+    "cpu_core_avg_power_w": 67.10408234432967,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1893.1385561970326,
+    "gpu_avg_power_w": 38.632073921971255,
+    "gpu_peak_power_w": 72.14,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000208137,
+    "preflight_health_model_residency_s": 0.0039673,
+    "measurement_setup_s": 0.000871172,
+    "switch_unload_s": 0.115894122,
+    "request_wall_s": 48.887544619,
+    "ollama_load_s": 5.597466907,
+    "ollama_total_s": 48.886726848,
+    "ollama_after_load_s": 43.289259941000005,
+    "http_minus_ollama_s": 0.0008177710000012439,
+    "measurement_finalize_s": 0.008650817,
+    "postflight_residency_s": 0.000927244,
+    "observed_decision_to_response_s": 49.008652472,
+    "minimal_hot_route_path_s": 48.887752756000005,
+    "minimal_route_path_with_unload_s": 49.003646878000005
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the total number of fish caught by both Anakin and Locsin, let's break down the counts for each animal type.\n\n**1. Calculate Anakin's catch:**\n*   Starfish: 10\n*   Sea horses: 6\n*   Clownfish: 3\n*   **Total for Anakin:** $10 + 6 + 3 = 19$ fish.\n\n**2. Calculate Locsin's catch based on the differences given:**\n*   **Starfish:** \"5 fewer than Anakin\"\n    *   Calculation: $10 - 5 = 5$ starfish.\n*   **Sea horses:** \"3 fewer than Anakin\"\n    *   Calculation: $6 - 3 = 3$ sea horses.\n*   **Clownfish:** \"2 more than Anakin\"\n    *   Calculation: $3 + 2 = 5$ clownfish.\n*   **Total for Locsin:** $5 + 3 + 5 = 13$ fish.\n\n**3. Calculate the combined total of fish caught by both:**\n*   Total = (Anakin's Total) + (Locsin's Total)\n*   Total = $19 + 13 = 32$\n\nAlternatively, summing all individual catches:\n*   Starfish: $10 (\\text{Anakin}) + 5 (\\text{Locsin}) = 15$\n*   Sea horses: $6 (\\text{Anakin}) + 3 (\\text{Locsin}) = 9$\n*   Clownfish: $3 (\\text{Anakin}) + 5 (\\text{Locsin}) = 8$\n*   Grand Total: $15 + 9 + 8 = 32$\n\nFINAL ANSWER: 32",
+  "latency_s": 48.88751435279846,
+  "ollama_load_duration_s": 5.597466907,
+  "ollama_total_duration_s": 48.886726848,
+  "prompt_tokens": 108,
+  "output_tokens": 394,
+  "attempt": 1,
+  "error": null
+}

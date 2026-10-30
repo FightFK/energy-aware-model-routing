@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081421_b4eb2243",
+  "query_id": "gsm8k_9556b82499cc0aaf",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTen stalls have 20 cows each. Mr. Sylas buys 40 cows and divides them equally, putting an equal number of the new cows into each of the twenty stalls. How many cows are in 8 of the stalls?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 293,
+      "prompt_word_count": 55,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.017064846416382253,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 38,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:14:21.542188+00:00",
+  "request_end": "2026-10-27T08:15:01.869296+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 40.329095914999925,
+    "cpu_package_energy_j": 3308.98,
+    "cpu_core_energy_j": 3215.05,
+    "cpu_package_avg_power_w": 82.04944655774602,
+    "cpu_core_avg_power_w": 79.72035888868515,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1574.991645068511,
+    "gpu_avg_power_w": 39.05348258706468,
+    "gpu_peak_power_w": 57.74,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000194607,
+    "preflight_health_model_residency_s": 0.005280079,
+    "measurement_setup_s": 0.000974247,
+    "switch_unload_s": 0.00099974,
+    "request_wall_s": 40.327109379,
+    "ollama_load_s": 0.000444274,
+    "ollama_total_s": 40.326030265,
+    "ollama_after_load_s": 40.325585991,
+    "http_minus_ollama_s": 0.0010791139999994925,
+    "measurement_finalize_s": 0.064946588,
+    "postflight_residency_s": 0.000921508,
+    "observed_decision_to_response_s": 40.334729588,
+    "minimal_hot_route_path_s": 40.327303986,
+    "minimal_route_path_with_unload_s": 40.328303726
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Calculate the initial number of cows:**\n    There are 10 stalls with 20 cows each.\n    $10 \\times 20 = 200$ cows initially.\n\n2.  **Add the new cows:**\n    Mr. Sylas buys 40 more cows.\n    Total cows now = $200 + 40 = 240$ cows.\n\n3.  **Determine the number of stalls:**\n    The problem states he puts the new cows into \"each of the twenty stalls\". This implies there are now 20 stalls in total (the original 10 plus another 10, or simply that the distribution is across 20 stalls). Let's re-read carefully: \"divides them equally, putting an equal number of the new cows into each of the twenty stalls.\"\n    So, we have 20 stalls.\n\n4.  **Calculate how many new cows go into each stall:**\n    He divides the 40 new cows equally among the 20 stalls.\n    $40 / 20 = 2$ new cows per stall.\n\n5.  **Calculate the total number of cows in one stall:**\n    Each stall originally had 20 cows.\n    Each stall receives 2 new cows.\n    Total cows per stall = $20 + 2 = 22$ cows.\n\n6.  **Calculate the number of cows in 8 stalls:**\n    We need to find the total for 8 stalls.\n    $22 \\text{ cows/stall} \\times 8 \\text{ stalls} = 176$ cows.\n\nFINAL ANSWER: 176",
+  "latency_s": 40.32706928253174,
+  "ollama_load_duration_s": 0.000444274,
+  "ollama_total_duration_s": 40.326030265,
+  "prompt_tokens": 85,
+  "output_tokens": 382,
+  "attempt": 1,
+  "error": null
+}

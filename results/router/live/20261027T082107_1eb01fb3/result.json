@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T082107_1eb01fb3",
+  "query_id": "squad_v2_851ae60cb14f108c",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\ncan have infinitely many primes only when a and q are coprime, i.e., their greatest common divisor is one. If this necessary condition is satisfied, Dirichlet's theorem on arithmetic progressions asserts that the progression contains infinitely many primes. The picture below illustrates this with q = 9: the numbers are \"wrapped around\" as soon as a multiple of 9 is passed. Primes are highlighted in red. The rows (=progressions) starting with a = 3, 6, or 9 contain at most one prime number. In all other rows (a = 1, 2, 4, 5, 7, and 8) there are infinitely many prime numbers. What is more, the primes are distributed equally among those rows in the long run—the density of all primes congruent a modulo 9 is 1/6.\n\nQuestion: If q=9 and a=1,2,4,5, 7, or 8, how many wraps would be in a progression?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 912,
+      "prompt_word_count": 165,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 18,
+      "numeric_character_ratio": 0.023026315789473683,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:21:07.837086+00:00",
+  "request_end": "2026-10-27T08:21:09.205125+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3695281070004057,
+    "cpu_package_energy_j": 95.89,
+    "cpu_core_energy_j": 92.92,
+    "cpu_package_avg_power_w": 70.01681784393753,
+    "cpu_core_avg_power_w": 67.84818765313042,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 64.65444369712702,
+    "gpu_avg_power_w": 47.20928571428572,
+    "gpu_peak_power_w": 68.22,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000170559,
+    "preflight_health_model_residency_s": 0.00403126,
+    "measurement_setup_s": 0.00086775,
+    "switch_unload_s": 0.000610193,
+    "request_wall_s": 1.368042076,
+    "ollama_load_s": 0.000484434,
+    "ollama_total_s": 1.367350027,
+    "ollama_after_load_s": 1.366865593,
+    "http_minus_ollama_s": 0.0006920489999999724,
+    "measurement_finalize_s": 0.115040609,
+    "postflight_residency_s": 0.001027706,
+    "observed_decision_to_response_s": 1.373882321,
+    "minimal_hot_route_path_s": 1.3682126350000001,
+    "minimal_route_path_with_unload_s": 1.368822828
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 1.3680140972137451,
+  "ollama_load_duration_s": 0.000484434,
+  "ollama_total_duration_s": 1.367350027,
+  "prompt_tokens": 250,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

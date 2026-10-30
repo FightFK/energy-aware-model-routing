@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083808_afbb3ebf",
+  "query_id": "squad_v2_aa7cd531f544e205",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nHowever, attempting to reconcile electromagnetic theory with two observations, the photoelectric effect, and the nonexistence of the ultraviolet catastrophe, proved troublesome. Through the work of leading theoretical physicists, a new theory of electromagnetism was developed using quantum mechanics. This final modification to electromagnetic theory ultimately led to quantum electrodynamics (or QED), which fully describes all electromagnetic phenomena as being mediated by wave–particles known as photons. In QED, photons are the fundamental exchange particle, which described all interactions relating to electromagnetism including the electromagnetic force.[Note 4]\n\nQuestion: What was used to create a new electromagnetic theory to reconcile the troubles with electromagnetic theory as it used to stand?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 921,
+      "prompt_word_count": 125,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.0010857763300760044,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:38:08.696049+00:00",
+  "request_end": "2026-10-27T08:38:09.893395+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.1990355509997244,
+    "cpu_package_energy_j": 79.11,
+    "cpu_core_energy_j": 76.65,
+    "cpu_package_avg_power_w": 65.97802703517853,
+    "cpu_core_avg_power_w": 63.92637810954917,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 53.38006353421523,
+    "gpu_avg_power_w": 44.51916666666667,
+    "gpu_peak_power_w": 61.07,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000172913,
+    "preflight_health_model_residency_s": 0.005306365,
+    "measurement_setup_s": 0.000944144,
+    "switch_unload_s": 0.00073206,
+    "request_wall_s": 1.197349981,
+    "ollama_load_s": 0.000473187,
+    "ollama_total_s": 1.196496163,
+    "ollama_after_load_s": 1.1960229759999998,
+    "http_minus_ollama_s": 0.0008538179999999507,
+    "measurement_finalize_s": 0.064601359,
+    "postflight_residency_s": 0.000959973,
+    "observed_decision_to_response_s": 1.204677511,
+    "minimal_hot_route_path_s": 1.197522894,
+    "minimal_route_path_with_unload_s": 1.1982549539999998
+  },
+  "model_was_loaded_before": true,
+  "response": " quantum mechanics",
+  "latency_s": 1.1973190307617188,
+  "ollama_load_duration_s": 0.000473187,
+  "ollama_total_duration_s": 1.196496163,
+  "prompt_tokens": 178,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

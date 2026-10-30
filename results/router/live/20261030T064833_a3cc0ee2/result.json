@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064833_a3cc0ee2",
+  "query_id": "squad_v2_781f4bf89cd995ca",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAs interesting examples of expositions the most notable are: the world's first Museum of Posters boasting one of the largest collections of art posters in the world, Museum of Hunting and Riding and the Railway Museum. From among Warsaw's 60 museums, the most prestigious ones are National Museum with a collection of works whose origin ranges in time from antiquity till the present epoch as well as one of the best collections of paintings in the country including some paintings from Adolf Hitler's private collection, and Museum of the Polish Army whose set portrays the history of arms.\n\nQuestion: How many museums are in Warsaw?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:33.380256+00:00",
+  "request_end": "2026-10-30T06:48:33.541391+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.16304485200089402,
+    "cpu_package_energy_j": 5.53,
+    "cpu_core_energy_j": 5.09,
+    "cpu_package_avg_power_w": 33.91704756167142,
+    "cpu_core_avg_power_w": 31.218403632713837,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 10.449544564737298,
+    "gpu_avg_power_w": 64.09,
+    "gpu_peak_power_w": 66.5,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.713e-06,
+    "preflight_health_model_residency_s": 0.005171116,
+    "measurement_setup_s": 0.000874695,
+    "switch_unload_s": 0.001019561,
+    "request_wall_s": 0.161139219,
+    "ollama_load_s": 0.000539265,
+    "ollama_total_s": 0.159903189,
+    "ollama_after_load_s": 0.159363924,
+    "http_minus_ollama_s": 0.001236029999999999,
+    "measurement_finalize_s": 0.115271384,
+    "postflight_residency_s": 0.001163493,
+    "observed_decision_to_response_s": 0.168459108,
+    "minimal_hot_route_path_s": 0.161142932,
+    "minimal_route_path_with_unload_s": 0.162162493
+  },
+  "model_was_loaded_before": true,
+  "response": "60",
+  "latency_s": 0.16109490394592285,
+  "ollama_load_duration_s": 0.000539265,
+  "ollama_total_duration_s": 0.159903189,
+  "prompt_tokens": 161,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

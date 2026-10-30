@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064112_33e856a7",
+  "query_id": "squad_v2_bc071b7362be9042",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nWith Istanbul as its capital and control of lands around the Mediterranean basin, the Ottoman Empire was at the center of interactions between the Eastern and Western worlds for six centuries. Following a long period of military setbacks against European powers, the Ottoman Empire gradually declined into the late nineteenth century. The empire allied with Germany in the early 20th century, with the imperial ambition of recovering its lost territories, but it dissolved in the aftermath of World War I, leading to the emergence of the new state of Turkey in the Ottoman Anatolian heartland, as well as the creation of modern Balkan and Middle Eastern states, thus ending Turkish colonial ambitions.\n\nQuestion: What ended Turkish imperial Ambitions?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:12.745743+00:00",
+  "request_end": "2026-10-30T06:41:13.117789+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.3737349510192871,
+    "cpu_package_energy_j": 4.9,
+    "cpu_core_energy_j": 4.15,
+    "cpu_package_avg_power_w": 13.110895800984718,
+    "cpu_core_avg_power_w": 11.104126035527873,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 27.436817091703414,
+    "gpu_avg_power_w": 73.4125,
+    "gpu_peak_power_w": 73.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.172e-06,
+    "preflight_health_model_residency_s": 0.004815655,
+    "measurement_setup_s": 0.000747151,
+    "switch_unload_s": 0.000927626,
+    "request_wall_s": 0.3720487,
+    "ollama_load_s": 0.000404932,
+    "ollama_total_s": 0.371014475,
+    "ollama_after_load_s": 0.370609543,
+    "http_minus_ollama_s": 0.0010342249999999997,
+    "measurement_finalize_s": 0.118603905,
+    "postflight_residency_s": 0.004602946,
+    "observed_decision_to_response_s": 0.378794817,
+    "minimal_hot_route_path_s": 0.37205287200000003,
+    "minimal_route_path_with_unload_s": 0.372980498
+  },
+  "model_was_loaded_before": true,
+  "response": "The dissolution of the Ottoman Empire (specifically following World War I) ended Turkish colonial ambitions.",
+  "latency_s": 0.3720097541809082,
+  "ollama_load_duration_s": 0.000404932,
+  "ollama_total_duration_s": 0.371014475,
+  "prompt_tokens": 177,
+  "output_tokens": 20,
+  "attempt": 1,
+  "error": null
+}

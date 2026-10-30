@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062108_2cda442a",
+  "query_id": "mbpp_41e521adf8ae7a0f",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to group a sequence of key-value pairs into a dictionary of lists.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:08.962594+00:00",
+  "request_end": "2026-10-30T06:21:11.387828+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.426980034011649,
+    "cpu_package_energy_j": 36.33,
+    "cpu_core_energy_j": 32.04,
+    "cpu_package_avg_power_w": 14.969220797399284,
+    "cpu_core_avg_power_w": 13.201591917111838,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 186.89566496915208,
+    "gpu_avg_power_w": 77.00750000000001,
+    "gpu_peak_power_w": 82.22,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.198e-06,
+    "preflight_health_model_residency_s": 0.005419878,
+    "measurement_setup_s": 0.000691648,
+    "switch_unload_s": 0.001042847,
+    "request_wall_s": 2.425232708,
+    "ollama_load_s": 0.000477634,
+    "ollama_total_s": 2.424322153,
+    "ollama_after_load_s": 2.4238445189999998,
+    "http_minus_ollama_s": 0.0009105549999999241,
+    "measurement_finalize_s": 0.035447964,
+    "postflight_residency_s": 0.002408783,
+    "observed_decision_to_response_s": 2.432583033,
+    "minimal_hot_route_path_s": 2.425236906,
+    "minimal_route_path_with_unload_s": 2.4262797529999998
+  },
+  "model_was_loaded_before": true,
+  "response": "def group_pairs(seq):\n    \"\"\"\n    Group a sequence of key-value pairs into a dictionary of lists.\n    \n    Args:\n        seq (list): A list of tuples or similar iterable containing key-value pairs.\n        \n    Returns:\n        dict: A dictionary where keys are the unique values from the input and \n              values are lists of corresponding values for each key.\n    \"\"\"\n    if not seq:\n        return {}\n    \n    # Use a set to track seen keys, then build a list of lists\n    seen = set()\n    result = {}\n    \n    for item in seq:\n        if isinstance(item, tuple):\n            key, value = item\n            \n            # Check if this key is already in the result (to avoid duplicates)\n            if key not in seen:\n                seen.add(key)\n                result[key] = []\n            \n            result[key].append(value)\n    \n    return result",
+  "latency_s": 2.4252002239227295,
+  "ollama_load_duration_s": 0.000477634,
+  "ollama_total_duration_s": 2.424322153,
+  "prompt_tokens": 50,
+  "output_tokens": 197,
+  "attempt": 1,
+  "error": null
+}

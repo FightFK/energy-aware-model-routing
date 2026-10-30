@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063647_5e3a7a53",
+  "query_id": "squad_v2_4cbd8aaf08f51c7f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nCtenophora (/tᵻˈnɒfərə/; singular ctenophore, /ˈtɛnəfɔːr/ or /ˈtiːnəfɔːr/; from the Greek κτείς kteis 'comb' and φέρω pherō 'carry'; commonly known as comb jellies) is a phylum of animals that live in marine waters worldwide. Their most distinctive feature is the ‘combs’ – groups of cilia which they use for swimming – they are the largest animals that swim by means of cilia. Adults of various species range from a few millimeters to 1.5 m (4 ft 11 in) in size. Like cnidarians, their bodies consist of a mass of jelly, with one layer of cells on the outside and another lining the internal cavity. In ctenophores, these layers are two cells deep, while those in cnidarians are only one cell deep. Some authors combined ctenophores and cnidarians in one phylum, Coelenterata, as both groups rely on water flow through the body cavity for both digestion and respiration. Increasing awareness of the differences persuaded more recent authors to classify them as separate phyla.\n\nQuestion: Where do ctenophora live?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:47.801466+00:00",
+  "request_end": "2026-10-30T06:36:48.032367+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.23238480000873096,
+    "cpu_package_energy_j": 9.78,
+    "cpu_core_energy_j": 9.34,
+    "cpu_package_avg_power_w": 42.085368748870636,
+    "cpu_core_avg_power_w": 40.191957475915316,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 18.067918200678832,
+    "gpu_avg_power_w": 77.75,
+    "gpu_peak_power_w": 78.48,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.735e-06,
+    "preflight_health_model_residency_s": 0.004114785,
+    "measurement_setup_s": 0.000658064,
+    "switch_unload_s": 0.000801693,
+    "request_wall_s": 0.230913855,
+    "ollama_load_s": 0.000417086,
+    "ollama_total_s": 0.229689519,
+    "ollama_after_load_s": 0.229272433,
+    "http_minus_ollama_s": 0.0012243359999999925,
+    "measurement_finalize_s": 0.032929984,
+    "postflight_residency_s": 0.001224204,
+    "observed_decision_to_response_s": 0.236669101,
+    "minimal_hot_route_path_s": 0.23091759,
+    "minimal_route_path_with_unload_s": 0.231719283
+  },
+  "model_was_loaded_before": true,
+  "response": "marine waters worldwide",
+  "latency_s": 0.23085594177246094,
+  "ollama_load_duration_s": 0.000417086,
+  "ollama_total_duration_s": 0.229689519,
+  "prompt_tokens": 319,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

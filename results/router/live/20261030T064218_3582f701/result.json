@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064218_3582f701",
+  "query_id": "gsm8k_35c71bd7eaf46070",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA company wanted to buy 500 computers and had $700 for each computer. However, when they went to order, they realized the price of each computer was 10% higher than they had planned for. Calculate the total amount of money they paid to buy the computers at the new prices.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:18.371489+00:00",
+  "request_end": "2026-10-30T06:42:22.562794+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.19265589400311,
+    "cpu_package_energy_j": 196.83,
+    "cpu_core_energy_j": 188.8,
+    "cpu_package_avg_power_w": 46.946375990820584,
+    "cpu_core_avg_power_w": 45.03112222256224,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 351.393478236224,
+    "gpu_avg_power_w": 83.81166666666667,
+    "gpu_peak_power_w": 86.5,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.051e-06,
+    "preflight_health_model_residency_s": 0.004054961,
+    "measurement_setup_s": 0.000658916,
+    "switch_unload_s": 0.000680713,
+    "request_wall_s": 4.191307903,
+    "ollama_load_s": 0.000525502,
+    "ollama_total_s": 4.190531518,
+    "ollama_after_load_s": 4.190006016,
+    "http_minus_ollama_s": 0.0007763849999999906,
+    "measurement_finalize_s": 0.117407003,
+    "postflight_residency_s": 0.002207072,
+    "observed_decision_to_response_s": 4.196881755,
+    "minimal_hot_route_path_s": 4.191311954000001,
+    "minimal_route_path_with_unload_s": 4.191992667
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the original price per computer and then calculate the new price after a 10% increase. Finally, we will multiply the new price by the number of computers ordered to find the total cost.\n\n**Step 1: Calculate the original price per computer.**\nThe company planned to buy 500 computers for $700 each.\n$$ \\text{Original Price} = \\frac{\\text{Total Cost}}{\\text{Number of Computers}} $$\n$$ \\text{Original Price} = \\frac{700}{500} = \\$1.40 $$\n\n**Step 2: Calculate the new price per computer.**\nThe problem states that the price was 10% higher than the planned price.\n$$ \\text{Increase} = 10\\% \\text{ of } \\$1.40 = 0.10 \\times 1.40 = \\$0.14 $$\n$$ \\text{New Price} = \\text{Original Price} + \\text{Increase} $$\n$$ \\text{New Price} = 1.40 + 0.14 = \\$1.54 $$\n\n**Step 3: Calculate the total amount paid.**\nThe company ordered 500 computers at the new price of $1.54 each.\n$$ \\text{Total Cost} = \\text{New Price per Computer} \\times \\text{Number of Computers} $$\n$$ \\text{Total Cost} = 1.54 \\times 500 $$\n$$ \\text{Total Cost} = 770 $$\n\n**Conclusion:**\nThe total amount of money they paid was $770.\n\nFINAL ANSWER: 770",
+  "latency_s": 4.191280841827393,
+  "ollama_load_duration_s": 0.000525502,
+  "ollama_total_duration_s": 4.190531518,
+  "prompt_tokens": 100,
+  "output_tokens": 377,
+  "attempt": 1,
+  "error": null
+}

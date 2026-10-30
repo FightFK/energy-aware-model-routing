@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064443_4954dd93",
+  "query_id": "squad_v2_b1cb9af96036b7bc",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nCydippid ctenophores have bodies that are more or less rounded, sometimes nearly spherical and other times more cylindrical or egg-shaped; the common coastal \"sea gooseberry,\" Pleurobrachia, sometimes has an egg-shaped body with the mouth at the narrow end, although some individuals are more uniformly round. From opposite sides of the body extends a pair of long, slender tentacles, each housed in a sheath into which it can be withdrawn. Some species of cydippids have bodies that are flattened to various extents, so that they are wider in the plane of the tentacles.\n\nQuestion: The long tentacles on the pleurbrachia are protected by what?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:44:43.996686+00:00",
+  "request_end": "2026-10-30T06:44:44.348386+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.35290219500893727,
+    "cpu_package_energy_j": 10.21,
+    "cpu_core_energy_j": 9.42,
+    "cpu_package_avg_power_w": 28.931528747622078,
+    "cpu_core_avg_power_w": 26.69294816871694,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 25.647167022274516,
+    "gpu_avg_power_w": 72.675,
+    "gpu_peak_power_w": 72.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.572e-06,
+    "preflight_health_model_residency_s": 0.003730686,
+    "measurement_setup_s": 0.000554239,
+    "switch_unload_s": 0.000637052,
+    "request_wall_s": 0.351702787,
+    "ollama_load_s": 0.001017198,
+    "ollama_total_s": 0.350992752,
+    "ollama_after_load_s": 0.349975554,
+    "http_minus_ollama_s": 0.0007100349999999978,
+    "measurement_finalize_s": 0.11747924,
+    "postflight_residency_s": 0.003149023,
+    "observed_decision_to_response_s": 0.356804496,
+    "minimal_hot_route_path_s": 0.351706359,
+    "minimal_route_path_with_unload_s": 0.352343411
+  },
+  "model_was_loaded_before": true,
+  "response": "The long tentacles on the pleurbrachia are protected by a sheath.",
+  "latency_s": 0.35167551040649414,
+  "ollama_load_duration_s": 0.001017198,
+  "ollama_total_duration_s": 0.350992752,
+  "prompt_tokens": 181,
+  "output_tokens": 19,
+  "attempt": 1,
+  "error": null
+}

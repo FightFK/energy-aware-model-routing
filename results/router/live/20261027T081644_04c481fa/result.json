@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081644_04c481fa",
+  "query_id": "gsm8k_28995a2c0d04b66d",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nAaron and Vanessa were relay race partners on a running team. Aaron was able to run each mile twice as fast as Vanessa, but Vanessa was able to run twice as far as Aaron did. If Vanessa ran 4 miles and Aaron completed his part of the race in 16 minutes, how long in minutes did Vanessa take to complete her part?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 417,
+      "prompt_word_count": 79,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.007194244604316547,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 62,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:16:44.764614+00:00",
+  "request_end": "2026-10-27T08:17:46.224264+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 61.57074434900005,
+    "cpu_package_energy_j": 4680.07,
+    "cpu_core_energy_j": 4539.96,
+    "cpu_package_avg_power_w": 76.01126232082018,
+    "cpu_core_avg_power_w": 73.73566858744225,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 2340.0970828631444,
+    "gpu_avg_power_w": 38.00663947797716,
+    "gpu_peak_power_w": 74.38,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000185564,
+    "preflight_health_model_residency_s": 0.004706431,
+    "measurement_setup_s": 0.0008685,
+    "switch_unload_s": 0.110213932,
+    "request_wall_s": 61.459649832,
+    "ollama_load_s": 5.563072017,
+    "ollama_total_s": 61.4587834,
+    "ollama_after_load_s": 55.895711383000005,
+    "http_minus_ollama_s": 0.0008664319999951431,
+    "measurement_finalize_s": 0.115109482,
+    "postflight_residency_s": 0.00095721,
+    "observed_decision_to_response_s": 61.575802079,
+    "minimal_hot_route_path_s": 61.459835395999995,
+    "minimal_route_path_with_unload_s": 61.570049327999996
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how long it took Vanessa to complete her part, let's break down the information given:\n\n1.  **Vanessa's Distance**: The problem states that Vanessa ran 4 miles.\n2.  **Aaron's Time**: Aaron completed his part in 16 minutes.\n3.  **Speed Relationship**: Aaron runs each mile twice as fast as Vanessa.\n    *   Let $v_v$ be Vanessa's speed (miles per minute).\n    *   Let $v_a$ be Aaron's speed.\n    *   Therefore, $v_a = 2 \\times v_v$.\n4.  **Distance Relationship**: Vanessa runs twice as far as Aaron does.\n    *   Let $d_v$ be Vanessa's distance ($4$ miles).\n    *   Let $d_a$ be Aaron's distance.\n    *   Therefore, $d_v = 2 \\times d_a$.\n\n**Step 1: Calculate Aaron's distance.**\nSince $d_v = 4$ miles and $d_v = 2 \\times d_a$:\n$$4 = 2 \\times d_a$$\n$$d_a = 2 \\text{ miles}$$\n\n**Step 2: Calculate Vanessa's speed.**\nWe know Aaron's speed ($v_a$) is the distance he ran divided by the time he took.\n$$v_a = \\frac{d_a}{t_a} = \\frac{2 \\text{ miles}}{16 \\text{ minutes}} = \\frac{1}{8} \\text{ miles per minute}.$$\n\nUsing the relationship $v_a = 2 \\times v_v$:\n$$\\frac{1}{8} = 2 \\times v_v$$\n$$v_v = \\frac{1}{16} \\text{ miles per minute}.$$\n\n**Step 3: Calculate Vanessa's time.**\nVanessa's time ($t_v$) is her distance divided by her speed.\n$$t_v = \\frac{d_v}{v_v} = \\frac{4 \\text{ miles}}{\\frac{1}{16} \\text{ miles per minute}}$$\n$$t_v = 4 \\times 16 = 64 \\text{ minutes}.$$\n\nAlternatively, we can look at the ratio of times directly.\nTime is inversely proportional to speed for a fixed distance, but here both distance and speed change.",
+  "latency_s": 61.45962119102478,
+  "ollama_load_duration_s": 5.563072017,
+  "ollama_total_duration_s": 61.4587834,
+  "prompt_tokens": 106,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

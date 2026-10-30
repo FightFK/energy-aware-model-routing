@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064604_19f5404f",
+  "query_id": "gsm8k_0c62cc42d6479a69",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThere are 50 books in a small library. Half of them are written in English, and 10% in German. All others are written in Spanish. How many Spanish books are there?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:04.557075+00:00",
+  "request_end": "2026-10-30T06:46:09.493528+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.937593478010967,
+    "cpu_package_energy_j": 73.16,
+    "cpu_core_energy_j": 64.33,
+    "cpu_package_avg_power_w": 14.816934671882175,
+    "cpu_core_avg_power_w": 13.028614098444235,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 391.8612436766888,
+    "gpu_avg_power_w": 79.3628,
+    "gpu_peak_power_w": 82.98,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.95e-06,
+    "preflight_health_model_residency_s": 0.004262931,
+    "measurement_setup_s": 0.000520047,
+    "switch_unload_s": 0.00060642,
+    "request_wall_s": 4.936458264,
+    "ollama_load_s": 0.000430433,
+    "ollama_total_s": 4.935557067,
+    "ollama_after_load_s": 4.935126634,
+    "http_minus_ollama_s": 0.0009011969999992431,
+    "measurement_finalize_s": 0.118910898,
+    "postflight_residency_s": 0.004578649,
+    "observed_decision_to_response_s": 4.942031113,
+    "minimal_hot_route_path_s": 4.936462214,
+    "minimal_route_path_with_unload_s": 4.937068634
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the number of books written in Spanish based on the given percentages.\n\n**Step 1: Determine the total number of books.**\nThe library has 50 books in total.\n\n**Step 2: Calculate the number of English books.**\nHalf of the books are written in English.\n$$ \\text{English books} = \\frac{1}{2} \\times 50 = 25 $$\n\n**Step 3: Calculate the number of German books.**\n10% of the books are written in German.\n$$ \\text{German books} = 0.10 \\times 50 = 5 $$\n\n**Step 4: Calculate the number of Spanish books.**\nThe problem states that \"All others\" are written in Spanish. The total number of books is the sum of English, German, and Spanish books.\n$$ \\text{Total} = \\text{English} + \\text{German} + \\text{Spanish} $$\n$$ 50 = 25 + 5 + \\text{Spanish} $$\n$$ 50 = 30 + \\text{Spanish} $$\n$$ \\text{Spanish} = 50 - 30 $$\n$$ \\text{Spanish} = 20 $$\n\nAlternatively, we can calculate the percentage of Spanish books directly:\nTotal percentage = $100\\%$\nEnglish percentage = $50\\%$\nGerman percentage = $10\\%$\nSpanish percentage = $100\\% - 50\\% - 10\\% = 40\\%$\n\nNow, calculate the number of Spanish books:\n$$ \\text{Spanish books} = 40\\% \\times 50 = 0.40 \\times 50 = 20 $$\n\nBoth methods yield the same result.\n\nFINAL ANSWER: 20",
+  "latency_s": 4.936421871185303,
+  "ollama_load_duration_s": 0.000430433,
+  "ollama_total_duration_s": 4.935557067,
+  "prompt_tokens": 77,
+  "output_tokens": 411,
+  "attempt": 1,
+  "error": null
+}

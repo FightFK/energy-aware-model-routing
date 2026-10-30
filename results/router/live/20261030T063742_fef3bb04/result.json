@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063742_fef3bb04",
+  "query_id": "mbpp_05ada863a4cf9660",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the longest subsequence such that the difference between adjacents is one for the given array.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:42.135369+00:00",
+  "request_end": "2026-10-30T06:37:44.763321+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.629831013007788,
+    "cpu_package_energy_j": 35.61,
+    "cpu_core_energy_j": 30.91,
+    "cpu_package_avg_power_w": 13.540793999258591,
+    "cpu_core_avg_power_w": 11.753606922692589,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 205.16727795326912,
+    "gpu_avg_power_w": 78.01538461538462,
+    "gpu_peak_power_w": 81.98,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.575e-06,
+    "preflight_health_model_residency_s": 0.005560953,
+    "measurement_setup_s": 0.00088562,
+    "switch_unload_s": 0.0009834,
+    "request_wall_s": 2.627950548,
+    "ollama_load_s": 0.000515997,
+    "ollama_total_s": 2.627055098,
+    "ollama_after_load_s": 2.626539101,
+    "http_minus_ollama_s": 0.0008954499999997978,
+    "measurement_finalize_s": 0.068098041,
+    "postflight_residency_s": 0.003729397,
+    "observed_decision_to_response_s": 2.635626846,
+    "minimal_hot_route_path_s": 2.627955123,
+    "minimal_route_path_with_unload_s": 2.628938523
+  },
+  "model_was_loaded_before": true,
+  "response": "def longest_subsequence_diff_one(arr):\n    \"\"\"\n    Find the length of the longest subsequence where adjacent elements differ by exactly 1.\n    \n    Parameters:\n        arr (list[int]): Input list of integers.\n        \n    Returns:\n        int: Length of the longest such subsequence.\n    \"\"\"\n    if not arr:\n        return 0\n    \n    n = len(arr)\n    # dp[i] = length of longest valid subsequence ending at index i\n    dp = [1] * n\n    \n    for i in range(1, n):\n        prev_val = arr[i - 1]\n        curr_val = arr[i]\n        \n        if abs(curr_val - prev_val) == 1:\n            dp[i] = max(dp[i - 1], dp[i - 2] + 1)\n        else:\n            dp[i] = 1\n    \n    return n - 1 if dp[n - 1] > 0 else 0",
+  "latency_s": 2.6279220581054688,
+  "ollama_load_duration_s": 0.000515997,
+  "ollama_total_duration_s": 2.627055098,
+  "prompt_tokens": 57,
+  "output_tokens": 212,
+  "attempt": 1,
+  "error": null
+}

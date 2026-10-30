@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064925_6d22a0b8",
+  "query_id": "squad_v2_f29d3d909e6e1f53",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAs of 2012, quality private schools in the United States charged substantial tuition, close to $40,000 annually for day schools in New York City, and nearly $50,000 for boarding schools. However, tuition did not cover operating expenses, particularly at boarding schools. The leading schools such as the Groton School had substantial endowments running to hundreds of millions of dollars supplemented by fundraising drives. Boarding schools with a reputation for quality in the United States have a student body drawn from throughout the country, indeed the globe, and a list of applicants which far exceeds their capacity.\n\nQuestion: How much did the Groton School charge per student for tuition in 2012?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:25.103257+00:00",
+  "request_end": "2026-10-30T06:49:25.814374+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.7128904709825292,
+    "cpu_package_energy_j": 10.94,
+    "cpu_core_energy_j": 9.62,
+    "cpu_package_avg_power_w": 15.345975918182956,
+    "cpu_core_avg_power_w": 13.494359079791595,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 51.43810272626513,
+    "gpu_avg_power_w": 72.15428571428572,
+    "gpu_peak_power_w": 74.45,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.205e-06,
+    "preflight_health_model_residency_s": 0.0049249,
+    "measurement_setup_s": 0.000810011,
+    "switch_unload_s": 0.000943023,
+    "request_wall_s": 0.711124583,
+    "ollama_load_s": 0.000801721,
+    "ollama_total_s": 0.70973805,
+    "ollama_after_load_s": 0.708936329,
+    "http_minus_ollama_s": 0.001386533000000023,
+    "measurement_finalize_s": 0.065214271,
+    "postflight_residency_s": 0.001169278,
+    "observed_decision_to_response_s": 0.718056205,
+    "minimal_hot_route_path_s": 0.711128788,
+    "minimal_route_path_with_unload_s": 0.712071811
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that quality private schools charged substantial tuition in 2012, but it does not specify the exact amount or rate per student for the Groton School. Therefore, the answer is UNANSWERABLE.",
+  "latency_s": 0.7110683917999268,
+  "ollama_load_duration_s": 0.000801721,
+  "ollama_total_duration_s": 0.70973805,
+  "prompt_tokens": 188,
+  "output_tokens": 47,
+  "attempt": 1,
+  "error": null
+}

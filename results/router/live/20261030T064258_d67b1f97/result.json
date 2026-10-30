@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064258_d67b1f97",
+  "query_id": "squad_v2_49ae83751367c971",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nInstability troubled the early years of Kublai Khan's reign. Ogedei's grandson Kaidu refused to submit to Kublai and threatened the western frontier of Kublai's domain. The hostile but weakened Song dynasty remained an obstacle in the south. Kublai secured the northeast border in 1259 by installing the hostage prince Wonjong as the ruler of Korea, making it a Mongol tributary state. Kublai was also threatened by domestic unrest. Li Tan, the son-in-law of a powerful official, instigated a revolt against Mongol rule in 1262. After successfully suppressing the revolt, Kublai curbed the influence of the Han Chinese advisers in his court. He feared that his dependence on Chinese officials left him vulnerable to future revolts and defections to the Song.\n\nQuestion:  When did Li Tan reject a revolt?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:58.632002+00:00",
+  "request_end": "2026-10-30T06:42:58.822747+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.191942874022061,
+    "cpu_package_energy_j": 7.46,
+    "cpu_core_energy_j": 7.05,
+    "cpu_package_avg_power_w": 38.86573043155842,
+    "cpu_core_avg_power_w": 36.729678222853465,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 11.373575000177224,
+    "gpu_avg_power_w": 59.254999999999995,
+    "gpu_peak_power_w": 59.78,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.589e-06,
+    "preflight_health_model_residency_s": 0.004108287,
+    "measurement_setup_s": 0.000586532,
+    "switch_unload_s": 0.000597779,
+    "request_wall_s": 0.190750382,
+    "ollama_load_s": 0.000390863,
+    "ollama_total_s": 0.189870006,
+    "ollama_after_load_s": 0.18947914300000002,
+    "http_minus_ollama_s": 0.0008803759999999883,
+    "measurement_finalize_s": 0.068711388,
+    "postflight_residency_s": 0.004001678,
+    "observed_decision_to_response_s": 0.196224227,
+    "minimal_hot_route_path_s": 0.190753971,
+    "minimal_route_path_with_unload_s": 0.19135175
+  },
+  "model_was_loaded_before": true,
+  "response": "1262",
+  "latency_s": 0.19071388244628906,
+  "ollama_load_duration_s": 0.000390863,
+  "ollama_total_duration_s": 0.189870006,
+  "prompt_tokens": 214,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

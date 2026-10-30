@@ -1,0 +1,128 @@
+{
+  "run_id": "20261027T143342_9c3b95c1",
+  "query_id": "mbpp_5d8f6cce532a7aeb",
+  "model": "qwen3.5:2b-bf16",
+  "scope": "warm model, one fixed prompt and model, alternating routed/direct requests; monitoring setup excluded from user_path_s",
+  "caveat": "Small paired pilot; GPU samples and background package activity add uncertainty. Decision energy is below this meter's reliable resolution. Model switching is measured separately.",
+  "decision_microbenchmark": {
+    "iterations": 2000,
+    "median_s": 1.0779e-05,
+    "p95_s": 1.122e-05
+  },
+  "summary": {
+    "complete_pairs": 3,
+    "response_equal_pairs": 3,
+    "routed_minus_direct_decision_s": {
+      "n": 3,
+      "mean": 7.604766666666667e-05,
+      "median": 4.76e-05
+    },
+    "routed_minus_direct_http_latency_s": {
+      "n": 3,
+      "mean": 0.07010768066666688,
+      "median": 0.0550340889999994
+    },
+    "routed_minus_direct_user_path_s": {
+      "n": 3,
+      "mean": 0.0701837283333339,
+      "median": 0.05516745399999934
+    },
+    "routed_minus_direct_cpu_package_plus_gpu_device_energy_j": {
+      "n": 3,
+      "mean": -8.637046931040459,
+      "median": -8.992899307982611
+    }
+  },
+  "observations": [
+    {
+      "pair": 1,
+      "path": "routed",
+      "model": "qwen3.5:2b-bf16",
+      "decision_s": 4.7178e-05,
+      "http_latency_s": 8.805515439,
+      "user_path_s": 8.805562617000001,
+      "ollama_total_s": 8.803206664,
+      "ollama_load_s": 0.000472318,
+      "cpu_package_energy_j": 73.92,
+      "gpu_device_energy_j": 690.7475014726589,
+      "cpu_package_plus_gpu_device_energy_j": 764.6675014726588,
+      "response": "```python\ndef count_substrings_with_same_first_last(s: str) -> int:\n    \"\"\"\n    Count the number of substrings in string s that have the same first and last character.\n    \n    A substring is defined as a contiguous sequence of characters within the string.\n    For example, in \"abba\", the substrings are: 'a', 'b', 'b', 'a', 'ab', 'bb', 'ba', 'abb', 'bba', 'abba'.\n    Substrings with same first and last character include: 'a' (first='a', last='a'), \n    'b' (first='b', last='b'), 'bb' (first='b', last='b'), 'ba' (first='b', last='a' - no), etc.\n    \n    Args:\n        s (str): Input string containing uppercase and/or lowercase letters.\n        \n    Returns:\n        int: Number of substrings where the first character equals the last character.\n    \"\"\"\n    if not s:\n        return 0\n    \n    count = 0\n    n = len(s)\n    \n    # For each starting position, check all ending positions\n    for i in range(n):\n        first_char = s[i]\n        \n        # Check all possible end positions from i+1 to n-1\n        for j in range(i + 1, n):\n            last_char = s[j]\n            \n            if first_char == last_char:\n                count += 1\n                \n    return count\n```",
+      "measurement_status": "valid_system_window"
+    },
+    {
+      "pair": 1,
+      "path": "direct",
+      "model": "qwen3.5:2b-bf16",
+      "decision_s": 0.0,
+      "http_latency_s": 8.584135091,
+      "user_path_s": 8.584135091,
+      "ollama_total_s": 8.583021214,
+      "ollama_load_s": 0.000625485,
+      "cpu_package_energy_j": 67.14,
+      "gpu_device_energy_j": 717.8212101579644,
+      "cpu_package_plus_gpu_device_energy_j": 784.9612101579644,
+      "response": "```python\ndef count_substrings_with_same_first_last(s: str) -> int:\n    \"\"\"\n    Count the number of substrings in string s that have the same first and last character.\n    \n    A substring is defined as a contiguous sequence of characters within the string.\n    For example, in \"abba\", the substrings are: 'a', 'b', 'b', 'a', 'ab', 'bb', 'ba', 'abb', 'bba', 'abba'.\n    Substrings with same first and last character include: 'a' (first='a', last='a'), \n    'b' (first='b', last='b'), 'bb' (first='b', last='b'), 'ba' (first='b', last='a' - no), etc.\n    \n    Args:\n        s (str): Input string containing uppercase and/or lowercase letters.\n        \n    Returns:\n        int: Number of substrings where the first character equals the last character.\n    \"\"\"\n    if not s:\n        return 0\n    \n    count = 0\n    n = len(s)\n    \n    # For each starting position, check all ending positions\n    for i in range(n):\n        first_char = s[i]\n        \n        # Check all possible end positions from i+1 to n-1\n        for j in range(i + 1, n):\n            last_char = s[j]\n            \n            if first_char == last_char:\n                count += 1\n                \n    return count\n```",
+      "measurement_status": "valid_system_window"
+    },
+    {
+      "pair": 2,
+      "path": "direct",
+      "model": "qwen3.5:2b-bf16",
+      "decision_s": 0.0,
+      "http_latency_s": 8.609549534,
+      "user_path_s": 8.609549534,
+      "ollama_total_s": 8.60576612,
+      "ollama_load_s": 0.001979449,
+      "cpu_package_energy_j": 74.52,
+      "gpu_device_energy_j": 720.2422647034746,
+      "cpu_package_plus_gpu_device_energy_j": 794.7622647034746,
+      "response": "```python\ndef count_substrings_with_same_first_last(s: str) -> int:\n    \"\"\"\n    Count the number of substrings in string s that have the same first and last character.\n    \n    A substring is defined as a contiguous sequence of characters within the string.\n    For example, in \"abba\", the substrings are: 'a', 'b', 'b', 'a', 'ab', 'bb', 'ba', 'abb', 'bba', 'abba'.\n    Substrings with same first and last character include: 'a' (first='a', last='a'), \n    'b' (first='b', last='b'), 'bb' (first='b', last='b'), 'ba' (first='b', last='a' - no), etc.\n    \n    Args:\n        s (str): Input string containing uppercase and/or lowercase letters.\n        \n    Returns:\n        int: Number of substrings where the first character equals the last character.\n    \"\"\"\n    if not s:\n        return 0\n    \n    count = 0\n    n = len(s)\n    \n    # For each starting position, check all ending positions\n    for i in range(n):\n        first_char = s[i]\n        \n        # Check all possible end positions from i+1 to n-1\n        for j in range(i + 1, n):\n            last_char = s[j]\n            \n            if first_char == last_char:\n                count += 1\n                \n    return count\n```",
+      "measurement_status": "valid_system_window"
+    },
+    {
+      "pair": 2,
+      "path": "routed",
+      "model": "qwen3.5:2b-bf16",
+      "decision_s": 4.76e-05,
+      "http_latency_s": 8.543458139,
+      "user_path_s": 8.543505739,
+      "ollama_total_s": 8.542027564,
+      "ollama_load_s": 0.000407748,
+      "cpu_package_energy_j": 68.79,
+      "gpu_device_energy_j": 716.979365395492,
+      "cpu_package_plus_gpu_device_energy_j": 785.769365395492,
+      "response": "```python\ndef count_substrings_with_same_first_last(s: str) -> int:\n    \"\"\"\n    Count the number of substrings in string s that have the same first and last character.\n    \n    A substring is defined as a contiguous sequence of characters within the string.\n    For example, in \"abba\", the substrings are: 'a', 'b', 'b', 'a', 'ab', 'bb', 'ba', 'abb', 'bba', 'abba'.\n    Substrings with same first and last character include: 'a' (first='a', last='a'), \n    'b' (first='b', last='b'), 'bb' (first='b', last='b'), 'ba' (first='b', last='a' - no), etc.\n    \n    Args:\n        s (str): Input string containing uppercase and/or lowercase letters.\n        \n    Returns:\n        int: Number of substrings where the first character equals the last character.\n    \"\"\"\n    if not s:\n        return 0\n    \n    count = 0\n    n = len(s)\n    \n    # For each starting position, check all ending positions\n    for i in range(n):\n        first_char = s[i]\n        \n        # Check all possible end positions from i+1 to n-1\n        for j in range(i + 1, n):\n            last_char = s[j]\n            \n            if first_char == last_char:\n                count += 1\n                \n    return count\n```",
+      "measurement_status": "valid_system_window"
+    },
+    {
+      "pair": 3,
+      "path": "routed",
+      "model": "qwen3.5:2b-bf16",
+      "decision_s": 0.000133365,
+      "http_latency_s": 8.657292194,
+      "user_path_s": 8.657425559,
+      "ollama_total_s": 8.653563944,
+      "ollama_load_s": 0.001528673,
+      "cpu_package_energy_j": 65.24,
+      "gpu_device_energy_j": 725.8190750285457,
+      "cpu_package_plus_gpu_device_energy_j": 791.0590750285457,
+      "response": "```python\ndef count_substrings_with_same_first_last(s: str) -> int:\n    \"\"\"\n    Count the number of substrings in string s that have the same first and last character.\n    \n    A substring is defined as a contiguous sequence of characters within the string.\n    For example, in \"abba\", the substrings are: 'a', 'b', 'b', 'a', 'ab', 'bb', 'ba', 'abb', 'bba', 'abba'.\n    Substrings with same first and last character include: 'a' (first='a', last='a'), \n    'b' (first='b', last='b'), 'bb' (first='b', last='b'), 'ba' (first='b', last='a' - no), etc.\n    \n    Args:\n        s (str): Input string containing uppercase and/or lowercase letters.\n        \n    Returns:\n        int: Number of substrings where the first character equals the last character.\n    \"\"\"\n    if not s:\n        return 0\n    \n    count = 0\n    n = len(s)\n    \n    # For each starting position, check all ending positions\n    for i in range(n):\n        first_char = s[i]\n        \n        # Check all possible end positions from i+1 to n-1\n        for j in range(i + 1, n):\n            last_char = s[j]\n            \n            if first_char == last_char:\n                count += 1\n                \n    return count\n```",
+      "measurement_status": "valid_system_window"
+    },
+    {
+      "pair": 3,
+      "path": "direct",
+      "model": "qwen3.5:2b-bf16",
+      "decision_s": 0.0,
+      "http_latency_s": 8.602258105,
+      "user_path_s": 8.602258105,
+      "ollama_total_s": 8.600958165,
+      "ollama_load_s": 0.000606714,
+      "cpu_package_energy_j": 65.4,
+      "gpu_device_energy_j": 722.283607828379,
+      "cpu_package_plus_gpu_device_energy_j": 787.683607828379,
+      "response": "```python\ndef count_substrings_with_same_first_last(s: str) -> int:\n    \"\"\"\n    Count the number of substrings in string s that have the same first and last character.\n    \n    A substring is defined as a contiguous sequence of characters within the string.\n    For example, in \"abba\", the substrings are: 'a', 'b', 'b', 'a', 'ab', 'bb', 'ba', 'abb', 'bba', 'abba'.\n    Substrings with same first and last character include: 'a' (first='a', last='a'), \n    'b' (first='b', last='b'), 'bb' (first='b', last='b'), 'ba' (first='b', last='a' - no), etc.\n    \n    Args:\n        s (str): Input string containing uppercase and/or lowercase letters.\n        \n    Returns:\n        int: Number of substrings where the first character equals the last character.\n    \"\"\"\n    if not s:\n        return 0\n    \n    count = 0\n    n = len(s)\n    \n    # For each starting position, check all ending positions\n    for i in range(n):\n        first_char = s[i]\n        \n        # Check all possible end positions from i+1 to n-1\n        for j in range(i + 1, n):\n            last_char = s[j]\n            \n            if first_char == last_char:\n                count += 1\n                \n    return count\n```",
+      "measurement_status": "valid_system_window"
+    }
+  ]
+}

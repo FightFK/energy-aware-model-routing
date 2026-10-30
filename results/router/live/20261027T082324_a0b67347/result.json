@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T082324_a0b67347",
+  "query_id": "squad_v2_d73b1c202f5415ac",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe graph isomorphism problem is the computational problem of determining whether two finite graphs are isomorphic. An important unsolved problem in complexity theory is whether the graph isomorphism problem is in P, NP-complete, or NP-intermediate. The answer is not known, but it is believed that the problem is at least not NP-complete. If graph isomorphism is NP-complete, the polynomial time hierarchy collapses to its second level. Since it is widely believed that the polynomial hierarchy does not collapse to any finite level, it is believed that graph isomorphism is not NP-complete. The best algorithm for this problem, due to Laszlo Babai and Eugene Luks has run time 2O(√(n log(n))) for graphs with n vertices.\n\nQuestion: What is the problem attributed to defining if two finite graphs are isomorphic?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 924,
+      "prompt_word_count": 151,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0010822510822510823,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:23:24.848919+00:00",
+  "request_end": "2026-10-27T08:23:26.407641+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.5602961399999913,
+    "cpu_package_energy_j": 115.15,
+    "cpu_core_energy_j": 111.72,
+    "cpu_package_avg_power_w": 73.80009284647763,
+    "cpu_core_avg_power_w": 71.60179220849743,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 80.11340530829955,
+    "gpu_avg_power_w": 51.345,
+    "gpu_peak_power_w": 70.28,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00017535,
+    "preflight_health_model_residency_s": 0.00488311,
+    "measurement_setup_s": 0.00090558,
+    "switch_unload_s": 0.000655105,
+    "request_wall_s": 1.558727333,
+    "ollama_load_s": 0.000463239,
+    "ollama_total_s": 1.557715026,
+    "ollama_after_load_s": 1.557251787,
+    "http_minus_ollama_s": 0.001012307000000101,
+    "measurement_finalize_s": 0.115428317,
+    "postflight_residency_s": 0.001151492,
+    "observed_decision_to_response_s": 1.565517441,
+    "minimal_hot_route_path_s": 1.558902683,
+    "minimal_route_path_with_unload_s": 1.559557788
+  },
+  "model_was_loaded_before": true,
+  "response": "The graph isomorphism problem",
+  "latency_s": 1.5586879253387451,
+  "ollama_load_duration_s": 0.000463239,
+  "ollama_total_duration_s": 1.557715026,
+  "prompt_tokens": 211,
+  "output_tokens": 7,
+  "attempt": 1,
+  "error": null
+}

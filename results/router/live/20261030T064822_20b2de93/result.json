@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064822_20b2de93",
+  "query_id": "gsm8k_a8443b1426652157",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nZoey and Sydney are having a watermelon seed spitting contest. Whoever spits their seeds the most total distance wins. They each get one watermelon. Zoey's has 40 seeds and she spits each one 10 feet. Sydney's has 35 she spits each one 12 feet. What is the average total distance spat?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:22.557640+00:00",
+  "request_end": "2026-10-30T06:48:26.560456+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.00470076102647,
+    "cpu_package_energy_j": 57.32,
+    "cpu_core_energy_j": 50.19,
+    "cpu_package_avg_power_w": 14.313179291155814,
+    "cpu_core_avg_power_w": 12.532771608916788,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 309.91478131912623,
+    "gpu_avg_power_w": 77.38775000000001,
+    "gpu_peak_power_w": 82.08,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.659e-06,
+    "preflight_health_model_residency_s": 0.004988915,
+    "measurement_setup_s": 0.000812934,
+    "switch_unload_s": 0.001053947,
+    "request_wall_s": 4.002820966,
+    "ollama_load_s": 0.000909811,
+    "ollama_total_s": 4.001646414,
+    "ollama_after_load_s": 4.000736603,
+    "http_minus_ollama_s": 0.001174552000000162,
+    "measurement_finalize_s": 0.065237338,
+    "postflight_residency_s": 0.001168247,
+    "observed_decision_to_response_s": 4.0099663,
+    "minimal_hot_route_path_s": 4.002825625,
+    "minimal_route_path_with_unload_s": 4.003879572
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the average total distance spat, we need to calculate the total distance for both participants and then divide by the number of people (Zoey and Sydney).\n\n**Step 1: Calculate Zoey's total distance.**\n*   Number of seeds: 40\n*   Distance per seed: 10 feet\n*   Total distance = $40 \\times 10 = 400$ feet.\n\n**Step 2: Calculate Sydney's total distance.**\n*   Number of seeds: 35\n*   Distance per seed: 12 feet\n*   Total distance = $35 \\times 12$\n    *   $35 \\times 10 = 350$\n    *   $35 \\times 2 = 70$\n    *   $350 + 70 = 420$ feet.\n\n**Step 3: Calculate the total distance spat by both.**\n*   Total Distance = Zoey's Distance + Sydney's Distance\n*   Total Distance = $400 + 420 = 820$ feet.\n\n**Step 4: Calculate the average total distance per person.**\n*   Number of people: 2 (Zoey and Sydney)\n*   Average Distance = $\\frac{\\text{Total Distance}}{\\text{Number of People}}$\n*   Average Distance = $\\frac{820}{2} = 410$ feet.\n\nFINAL ANSWER: 410",
+  "latency_s": 4.002774238586426,
+  "ollama_load_duration_s": 0.000909811,
+  "ollama_total_duration_s": 4.001646414,
+  "prompt_tokens": 111,
+  "output_tokens": 325,
+  "attempt": 1,
+  "error": null
+}

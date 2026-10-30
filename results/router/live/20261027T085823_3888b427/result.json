@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085823_3888b427",
+  "query_id": "squad_v2_920c6a023b0a1fe0",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn recent years the characteristic that has strongly correlated with health in developed countries is income inequality. Creating an index of \"Health and Social Problems\" from nine factors, authors Richard Wilkinson and Kate Pickett found health and social problems \"more common in countries with bigger income inequalities\", and more common among states in the US with larger income inequalities. Other studies have confirmed this relationship. The UNICEF index of \"child well-being in rich countries\", studying 40 indicators in 22 countries, correlates with greater equality but not per capita income.\n\nQuestion: Where are health and social problems least common?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 776,
+      "prompt_word_count": 115,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.005154639175257732,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:58:23.893356+00:00",
+  "request_end": "2026-10-27T08:58:28.641280+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.8603453720006655,
+    "cpu_package_energy_j": 173.79,
+    "cpu_core_energy_j": 164.83,
+    "cpu_package_avg_power_w": 35.75671823676653,
+    "cpu_core_avg_power_w": 33.913227843755266,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 198.8063520099722,
+    "gpu_avg_power_w": 40.903749999999995,
+    "gpu_peak_power_w": 74.86,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000157816,
+    "preflight_health_model_residency_s": 0.005662691,
+    "measurement_setup_s": 0.00112552,
+    "switch_unload_s": 0.111283345,
+    "request_wall_s": 4.747923687,
+    "ollama_load_s": 3.022611871,
+    "ollama_total_s": 4.747056931,
+    "ollama_after_load_s": 1.7244450600000003,
+    "http_minus_ollama_s": 0.0008667559999997465,
+    "measurement_finalize_s": 0.118582038,
+    "postflight_residency_s": 0.003656767,
+    "observed_decision_to_response_s": 4.8663849,
+    "minimal_hot_route_path_s": 4.748081503,
+    "minimal_route_path_with_unload_s": 4.859364848
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 4.747895956039429,
+  "ollama_load_duration_s": 3.022611871,
+  "ollama_total_duration_s": 4.747056931,
+  "prompt_tokens": 161,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

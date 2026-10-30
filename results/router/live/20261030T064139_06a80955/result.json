@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064139_06a80955",
+  "query_id": "squad_v2_8f6710c579456280",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOther important complexity classes include BPP, ZPP and RP, which are defined using probabilistic Turing machines; AC and NC, which are defined using Boolean circuits; and BQP and QMA, which are defined using quantum Turing machines. #P is an important complexity class of counting problems (not decision problems). Classes like IP and AM are defined using Interactive proof systems. ALL is the class of all decision problems.\n\nQuestion: What is the expression used to represent a complexity class of counting problems?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:39.378156+00:00",
+  "request_end": "2026-10-30T06:41:39.537330+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.16075367102166638,
+    "cpu_package_energy_j": 4.73,
+    "cpu_core_energy_j": 4.3,
+    "cpu_package_avg_power_w": 29.4239003684245,
+    "cpu_core_avg_power_w": 26.74900033493136,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.365172374986578,
+    "gpu_avg_power_w": 76.92,
+    "gpu_peak_power_w": 76.94,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.476e-06,
+    "preflight_health_model_residency_s": 0.004806782,
+    "measurement_setup_s": 0.00067179,
+    "switch_unload_s": 0.000885296,
+    "request_wall_s": 0.159184913,
+    "ollama_load_s": 0.000402672,
+    "ollama_total_s": 0.157761985,
+    "ollama_after_load_s": 0.157359313,
+    "http_minus_ollama_s": 0.0014229280000000177,
+    "measurement_finalize_s": 0.115153997,
+    "postflight_residency_s": 0.001223328,
+    "observed_decision_to_response_s": 0.165742556,
+    "minimal_hot_route_path_s": 0.15918938900000001,
+    "minimal_route_path_with_unload_s": 0.16007468500000002
+  },
+  "model_was_loaded_before": true,
+  "response": "#P",
+  "latency_s": 0.15912604331970215,
+  "ollama_load_duration_s": 0.000402672,
+  "ollama_total_duration_s": 0.157761985,
+  "prompt_tokens": 140,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

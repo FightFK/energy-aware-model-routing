@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061946_055e0f30",
+  "query_id": "gsm8k_1e5ee5e58c8f490a",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nFireman Frank has 200 shoes. If he gets 5 pairs of shoes on Monday and gains 15 new pairs on Wednesday and 30 pairs on Friday, how many shoes will he have on Sunday if he gets rid of 180 shoes on Saturday?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:46.926657+00:00",
+  "request_end": "2026-10-30T06:19:53.061626+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.13680087501416,
+    "cpu_package_energy_j": 90.36,
+    "cpu_core_energy_j": 79.54,
+    "cpu_package_avg_power_w": 14.724284173517608,
+    "cpu_core_avg_power_w": 12.96115054406364,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 493.9591506933324,
+    "gpu_avg_power_w": 80.49131147540984,
+    "gpu_peak_power_w": 83.46,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.013e-06,
+    "preflight_health_model_residency_s": 0.005974804,
+    "measurement_setup_s": 0.000782611,
+    "switch_unload_s": 0.001035831,
+    "request_wall_s": 6.134970699,
+    "ollama_load_s": 0.000482969,
+    "ollama_total_s": 6.133888494,
+    "ollama_after_load_s": 6.133405525,
+    "http_minus_ollama_s": 0.0010822050000003358,
+    "measurement_finalize_s": 0.019809389,
+    "postflight_residency_s": 0.00403294,
+    "observed_decision_to_response_s": 6.143024514,
+    "minimal_hot_route_path_s": 6.134974712,
+    "minimal_route_path_with_unload_s": 6.136010543
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n**1. Calculate the total number of shoes Frank has before any changes:**\n*   Initial amount: 200 shoes.\n\n**2. Determine the change in shoes for each day:**\n*   **Monday:** He gains 5 pairs. Since there are 2 shoes per pair, this is $5 \\times 2 = 10$ shoes gained.\n    *   Change: +10\n*   **Wednesday:** He gains 15 new pairs. This is $15 \\times 2 = 30$ shoes gained.\n    *   Change: +30\n*   **Friday:** He gains 30 pairs. This is $30 \\times 2 = 60$ shoes gained.\n    *   Change: +60\n\n**3. Calculate the total number of shoes after Monday, Wednesday, and Friday:**\n$$10 + 30 + 60 = 100 \\text{ shoes}$$\n\n**4. Account for the change on Saturday:**\n*   He gets rid of 180 shoes on Saturday. This means he loses 180 shoes.\n    *   Change: -180\n\n**5. Calculate the final number of shoes:**\n$$100 \\text{ (from previous days)} - 180 \\text{ (lost on Saturday)} = -80$$\n\nThe result is negative, which implies he would have no shoes left if we strictly follow the math without considering physical reality. However, in these types of word problems, a negative number often indicates that the total amount gained exceeds the total amount lost, resulting in an empty set (or zero remaining shoes).\n\nLet's re-verify the calculation:\n*   Start: 200\n*   +10 (Mon)\n*   +30 (Wed)\n*   +60 (Fri)\n*   -180 (Sat)\n*   Total = $200 + 10 + 30 + 60 - 180$\n*   Total = $200 + 100 - 180$\n*   Total = $300 - 180$\n*   Total = **120**\n\nWait, let me re-read the gain amounts.\n\"gets",
+  "latency_s": 6.134927749633789,
+  "ollama_load_duration_s": 0.000482969,
+  "ollama_total_duration_s": 6.133888494,
+  "prompt_tokens": 94,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

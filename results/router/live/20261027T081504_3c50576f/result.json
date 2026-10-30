@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081504_3c50576f",
+  "query_id": "squad_v2_dd48061153810de5",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe variant forms of the name of the Rhine in modern languages are all derived from the Gaulish name Rēnos, which was adapted in Roman-era geography (1st century BC) as Greek Ῥῆνος (Rhēnos), Latin Rhenus.[note 3] The spelling with Rh- in English Rhine as well as in German Rhein and French Rhin is due to the influence of Greek orthography, while the vocalisation -i- is due to the Proto-Germanic adoption of the Gaulish name as *Rīnaz, via Old Frankish giving Old English Rín, Old High German Rīn, Dutch Rijn (formerly also spelled Rhijn)). The diphthong in modern German Rhein (also adopted in Romansh Rein, Rain) is a Central German development of the early modern period, the Alemannic name Rī(n) retaining the older vocalism,[note 4] as does Ripuarian Rhing, while Palatine has diphthongized Rhei, Rhoi. Spanish is with French in adopting the Germanic vocalism Rin-, while Italian, Occitan and Portuguese retain the Latin Ren-.\n\nQuestion: How was the Dutch name for the Rhine originally spelled? \nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1112,
+      "prompt_word_count": 185,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.002697841726618705,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:15:04.205108+00:00",
+  "request_end": "2026-10-27T08:15:05.526923+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3233734120003646,
+    "cpu_package_energy_j": 77.78,
+    "cpu_core_energy_j": 75.19,
+    "cpu_package_avg_power_w": 58.7740386006626,
+    "cpu_core_avg_power_w": 56.81691903296247,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 102.00867653563118,
+    "gpu_avg_power_w": 77.0823076923077,
+    "gpu_peak_power_w": 92.16,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000187588,
+    "preflight_health_model_residency_s": 0.005049263,
+    "measurement_setup_s": 0.000980562,
+    "switch_unload_s": 0.000566925,
+    "request_wall_s": 1.32181744,
+    "ollama_load_s": 0.000516558,
+    "ollama_total_s": 1.321030412,
+    "ollama_after_load_s": 1.320513854,
+    "http_minus_ollama_s": 0.0007870279999999674,
+    "measurement_finalize_s": 0.06493948,
+    "postflight_residency_s": 0.001030238,
+    "observed_decision_to_response_s": 1.32877012,
+    "minimal_hot_route_path_s": 1.322005028,
+    "minimal_route_path_with_unload_s": 1.322571953
+  },
+  "model_was_loaded_before": true,
+  "response": "Rhijn",
+  "latency_s": 1.3217902183532715,
+  "ollama_load_duration_s": 0.000516558,
+  "ollama_total_duration_s": 1.321030412,
+  "prompt_tokens": 296,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

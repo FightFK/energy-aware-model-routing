@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061853_52cf5030",
+  "query_id": "mbpp_73d3f1ba062585bc",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find smallest power of 2 greater than or equal to n.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:53.919948+00:00",
+  "request_end": "2026-10-30T06:18:56.537941+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.6197736710018944,
+    "cpu_package_energy_j": 36.46,
+    "cpu_core_energy_j": 31.81,
+    "cpu_package_avg_power_w": 13.91723277608802,
+    "cpu_core_avg_power_w": 12.142270285445965,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 202.2848164011532,
+    "gpu_avg_power_w": 77.21461538461539,
+    "gpu_peak_power_w": 80.6,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.161e-06,
+    "preflight_health_model_residency_s": 0.005054464,
+    "measurement_setup_s": 0.000779792,
+    "switch_unload_s": 0.000990362,
+    "request_wall_s": 2.61799335,
+    "ollama_load_s": 0.000443287,
+    "ollama_total_s": 2.617091307,
+    "ollama_after_load_s": 2.61664802,
+    "http_minus_ollama_s": 0.0009020429999999635,
+    "measurement_finalize_s": 0.032694546,
+    "postflight_residency_s": 0.000915295,
+    "observed_decision_to_response_s": 2.625064115,
+    "minimal_hot_route_path_s": 2.617997511,
+    "minimal_route_path_with_unload_s": 2.618987873
+  },
+  "model_was_loaded_before": true,
+  "response": "def find_smallest_power_of_2(n):\n    \"\"\"\n    Find the smallest power of 2 that is greater than or equal to n.\n    \n    Parameters:\n        n (int): The number to find the power of 2 for.\n        \n    Returns:\n        int: The smallest power of 2 >= n.\n        \n    Raises:\n        ValueError: If n is not an integer.\n    \"\"\"\n    if not isinstance(n, int) or n < 0:\n        raise ValueError(\"Input must be a non-negative integer.\")\n    \n    # Handle edge case where n is already a power of 2\n    if n % 2 == 0 and (n - 1) % 2 == 0:\n        return n\n    \n    # If n is odd, we need to find the next power of 2\n    while (n + 1) % 2 != 0:\n        n += 1\n    \n    return n",
+  "latency_s": 2.617964744567871,
+  "ollama_load_duration_s": 0.000443287,
+  "ollama_total_duration_s": 2.617091307,
+  "prompt_tokens": 51,
+  "output_tokens": 207,
+  "attempt": 1,
+  "error": null
+}

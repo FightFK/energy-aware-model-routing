@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063940_361bbf75",
+  "query_id": "mbpp_76a50887d8f1c2e9",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the nth digit in the proper fraction of two given numbers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:40.339055+00:00",
+  "request_end": "2026-10-30T06:39:44.574765+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.236869009007933,
+    "cpu_package_energy_j": 62.58,
+    "cpu_core_energy_j": 55.1,
+    "cpu_package_avg_power_w": 14.770340991649674,
+    "cpu_core_avg_power_w": 13.004886363692826,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 330.4092033324772,
+    "gpu_avg_power_w": 77.98428571428572,
+    "gpu_peak_power_w": 82.43,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.181e-06,
+    "preflight_health_model_residency_s": 0.004852206,
+    "measurement_setup_s": 0.000519142,
+    "switch_unload_s": 0.000621765,
+    "request_wall_s": 4.235719097,
+    "ollama_load_s": 0.000425047,
+    "ollama_total_s": 4.234699571,
+    "ollama_after_load_s": 4.234274524,
+    "http_minus_ollama_s": 0.0010195259999994377,
+    "measurement_finalize_s": 0.019156567,
+    "postflight_residency_s": 0.001436633,
+    "observed_decision_to_response_s": 4.241888649,
+    "minimal_hot_route_path_s": 4.235723278,
+    "minimal_route_path_with_unload_s": 4.236345043
+  },
+  "model_was_loaded_before": true,
+  "response": "def nth_digit(n, num1, num2):\n    \"\"\"\n    Find the nth digit in the decimal expansion of the fraction 1/num1 + 1/num2.\n    \n    Parameters:\n        n (int): The position of the digit to find (1-indexed).\n        num1 (int): First numerator.\n        num2 (int): Second numerator.\n    \n    Returns:\n        int: The nth digit in the decimal expansion of 1/num1 + 1/num2.\n    \n    Raises:\n        ValueError: If n is out of range or if the fraction results in a non-terminating decimal.\n    \"\"\"\n    # Ensure inputs are positive integers\n    num1 = max(0, num1)\n    num2 = max(0, num2)\n\n    # Handle edge cases\n    if num1 == 0:\n        raise ValueError(\"num1 cannot be zero\")\n    if num2 == 0:\n        raise ValueError(\"num2 cannot be zero\")\n\n    # Calculate the fraction as a float\n    fraction = 1.0 / num1 + 1.0 / num2\n\n    # Check for non-terminating decimal (e.g., 1/3)\n    if fraction == int(fraction):\n        raise ValueError(\"The fraction is an integer, so no digits exist.\")\n\n    # Convert to string and find the nth digit\n    s = str(int(fraction))\n    if len(s) < n:\n        raise ValueError(f\"The position {n} exceeds the length of the decimal representation.\")\n\n    return int(s[n - 1])",
+  "latency_s": 4.2356743812561035,
+  "ollama_load_duration_s": 0.000425047,
+  "ollama_total_duration_s": 4.234699571,
+  "prompt_tokens": 51,
+  "output_tokens": 350,
+  "attempt": 1,
+  "error": null
+}

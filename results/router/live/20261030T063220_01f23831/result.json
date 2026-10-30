@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063220_01f23831",
+  "query_id": "mbpp_314f04b30f62e005",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to extract maximum and minimum k elements in the given tuple.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:20.952616+00:00",
+  "request_end": "2026-10-30T06:32:23.562089+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.6112399339908734,
+    "cpu_package_energy_j": 40.75,
+    "cpu_core_energy_j": 36.04,
+    "cpu_package_avg_power_w": 15.605613053611652,
+    "cpu_core_avg_power_w": 13.80187225649482,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 206.76601255780963,
+    "gpu_avg_power_w": 79.18307692307692,
+    "gpu_peak_power_w": 82.88,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.898e-06,
+    "preflight_health_model_residency_s": 0.005755119,
+    "measurement_setup_s": 0.000825856,
+    "switch_unload_s": 0.000921104,
+    "request_wall_s": 2.609480678,
+    "ollama_load_s": 0.000467797,
+    "ollama_total_s": 2.608121318,
+    "ollama_after_load_s": 2.6076535209999996,
+    "http_minus_ollama_s": 0.0013593600000003647,
+    "measurement_finalize_s": 0.065348422,
+    "postflight_residency_s": 0.001184065,
+    "observed_decision_to_response_s": 2.617238342,
+    "minimal_hot_route_path_s": 2.6094845760000003,
+    "minimal_route_path_with_unload_s": 2.61040568
+  },
+  "model_was_loaded_before": true,
+  "response": "def max_min_k(tup, k):\n    \"\"\"\n    Extract the maximum and minimum k elements from a tuple.\n    \n    Parameters:\n        tup (tuple): The input tuple containing at least k elements.\n        k (int): Number of elements to extract (must be >= 1).\n    \n    Returns:\n        tuple: A tuple containing (max_element, min_element) if k > 0, otherwise None.\n    \"\"\"\n    if k <= 0:\n        return None\n    \n    # Sort the tuple in descending order for easy access to max and min\n    sorted_tup = sorted(tup, reverse=True)\n    \n    # Extract the first k elements (which are the largest)\n    max_element = sorted_tup[0] if len(sorted_tup) >= k else None\n    \n    # Extract the last k elements (which are the smallest)\n    min_element = sorted_tup[-1] if len(sorted_tup) >= k else None\n    \n    return (max_element, min_element)",
+  "latency_s": 2.609422206878662,
+  "ollama_load_duration_s": 0.000467797,
+  "ollama_total_duration_s": 2.608121318,
+  "prompt_tokens": 48,
+  "output_tokens": 217,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064111_4d0b9ca2",
+  "query_id": "mbpp_88b54564b232405a",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to check if all values are same in a dictionary.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:11.173770+00:00",
+  "request_end": "2026-10-30T06:41:12.511880+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.339996901981067,
+    "cpu_package_energy_j": 23.92,
+    "cpu_core_energy_j": 21.4,
+    "cpu_package_avg_power_w": 17.850787538864004,
+    "cpu_core_avg_power_w": 15.970186176073982,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 101.85986450409081,
+    "gpu_avg_power_w": 76.015,
+    "gpu_peak_power_w": 82.48,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.838e-06,
+    "preflight_health_model_residency_s": 0.00458323,
+    "measurement_setup_s": 0.000821345,
+    "switch_unload_s": 0.001045616,
+    "request_wall_s": 1.338117234,
+    "ollama_load_s": 0.000403535,
+    "ollama_total_s": 1.336831575,
+    "ollama_after_load_s": 1.33642804,
+    "http_minus_ollama_s": 0.0012856590000001056,
+    "measurement_finalize_s": 0.115324413,
+    "postflight_residency_s": 0.001190826,
+    "observed_decision_to_response_s": 1.344815625,
+    "minimal_hot_route_path_s": 1.338121072,
+    "minimal_route_path_with_unload_s": 1.339166688
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_all_values_same(d):\n    \"\"\"\n    Check if all values in a dictionary are the same.\n    \n    Parameters:\n        d (dict): Dictionary containing at least one key-value pair.\n        \n    Returns:\n        bool: True if all values are equal, False otherwise.\n    \"\"\"\n    # Get all unique values from the dictionary\n    unique_values = set(d.values())\n    \n    # Check if there's only one value in the dictionary\n    return len(unique_values) == 1",
+  "latency_s": 1.338061809539795,
+  "ollama_load_duration_s": 0.000403535,
+  "ollama_total_duration_s": 1.336831575,
+  "prompt_tokens": 47,
+  "output_tokens": 109,
+  "attempt": 1,
+  "error": null
+}

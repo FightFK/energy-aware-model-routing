@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064722_4526135a",
+  "query_id": "mbpp_62a0eae98b9fc0bd",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find modulo division of two lists using map and lambda function.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:47:22.135222+00:00",
+  "request_end": "2026-10-30T06:47:25.111237+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.9772080080001615,
+    "cpu_package_energy_j": 50.67,
+    "cpu_core_energy_j": 45.27,
+    "cpu_package_avg_power_w": 17.019301259382228,
+    "cpu_core_avg_power_w": 15.205521373835277,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 232.16962728253796,
+    "gpu_avg_power_w": 77.98233333333334,
+    "gpu_peak_power_w": 82.28,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.699e-06,
+    "preflight_health_model_residency_s": 0.003931488,
+    "measurement_setup_s": 0.000490621,
+    "switch_unload_s": 0.00068713,
+    "request_wall_s": 2.976022113,
+    "ollama_load_s": 0.0004716,
+    "ollama_total_s": 2.975076195,
+    "ollama_after_load_s": 2.974604595,
+    "http_minus_ollama_s": 0.000945917999999768,
+    "measurement_finalize_s": 0.115312625,
+    "postflight_residency_s": 0.001222317,
+    "observed_decision_to_response_s": 2.981318158,
+    "minimal_hot_route_path_s": 2.976025812,
+    "minimal_route_path_with_unload_s": 2.976712942
+  },
+  "model_was_loaded_before": true,
+  "response": "def mod_div(a, b):\n    \"\"\"\n    Find the modulo (remainder) of list 'a' divided by list 'b'.\n    \n    Parameters:\n        a (list): The first list to be divided.\n        b (list): The second list to divide by.\n    \n    Returns:\n        list: A list containing the remainders for each element in 'a' when divided by 'b'.\n    \n    Raises:\n        ValueError: If either list is empty or contains non-integer elements.\n    \"\"\"\n    if not a or not b:\n        raise ValueError(\"Both lists must be non-empty.\")\n    \n    # Convert to integers for safe division\n    a_int = [int(x) for x in a]\n    b_int = [int(x) for x in b]\n    \n    # Check for empty lists\n    if len(a_int) == 0 or len(b_int) == 0:\n        raise ValueError(\"Both lists must have at least one element.\")\n    \n    # Use map and lambda to compute remainders\n    return [x % y for x, y in zip(a_int, b_int)]",
+  "latency_s": 2.975980520248413,
+  "ollama_load_duration_s": 0.0004716,
+  "ollama_total_duration_s": 2.975076195,
+  "prompt_tokens": 49,
+  "output_tokens": 244,
+  "attempt": 1,
+  "error": null
+}

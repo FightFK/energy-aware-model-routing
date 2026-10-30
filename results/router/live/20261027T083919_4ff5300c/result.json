@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083919_4ff5300c",
+  "query_id": "mbpp_2c4cf65733783512",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to remove all occurrences of a character in a given string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 189,
+      "prompt_word_count": 31,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:39:20.003687+00:00",
+  "request_end": "2026-10-27T08:39:25.706889+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.868911909999952,
+    "cpu_package_energy_j": 197.79,
+    "cpu_core_energy_j": 186.74,
+    "cpu_package_avg_power_w": 33.701306653280746,
+    "cpu_core_avg_power_w": 31.818504496858523,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 236.21560932658772,
+    "gpu_avg_power_w": 40.248620689655176,
+    "gpu_peak_power_w": 70.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00011293,
+    "preflight_health_model_residency_s": 0.005639498,
+    "measurement_setup_s": 0.000824323,
+    "switch_unload_s": 0.164844875,
+    "request_wall_s": 5.703226947,
+    "ollama_load_s": 3.545927453,
+    "ollama_total_s": 5.701217146,
+    "ollama_after_load_s": 2.1552896930000003,
+    "http_minus_ollama_s": 0.002009800999999811,
+    "measurement_finalize_s": 0.115277545,
+    "postflight_residency_s": 0.001225113,
+    "observed_decision_to_response_s": 5.874813527,
+    "minimal_hot_route_path_s": 5.703339877,
+    "minimal_route_path_with_unload_s": 5.868184752
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef remove_char(s, char):\n    return ''.join(c for c in s if c != char)\n```",
+  "latency_s": 5.7031190395355225,
+  "ollama_load_duration_s": 3.545927453,
+  "ollama_total_duration_s": 5.701217146,
+  "prompt_tokens": 49,
+  "output_tokens": 28,
+  "attempt": 1,
+  "error": null
+}

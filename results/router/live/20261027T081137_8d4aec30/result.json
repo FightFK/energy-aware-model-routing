@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081137_8d4aec30",
+  "query_id": "squad_v2_377ad6cc297e0618",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThere are three major types of rock: igneous, sedimentary, and metamorphic. The rock cycle is an important concept in geology which illustrates the relationships between these three types of rock, and magma. When a rock crystallizes from melt (magma and/or lava), it is an igneous rock. This rock can be weathered and eroded, and then redeposited and lithified into a sedimentary rock, or be turned into a metamorphic rock due to heat and pressure that change the mineral content of the rock which gives it a characteristic fabric. The sedimentary rock can then be subsequently turned into a metamorphic rock due to heat and pressure and is then weathered, eroded, deposited, and lithified, ultimately becoming a sedimentary rock. Sedimentary rock may also be re-eroded and redeposited, and metamorphic rock may also undergo additional metamorphism. All three types of rocks may be re-melted; when this happens, a new magma is formed, from which an igneous rock may once again crystallize.\n\nQuestion: What are three types of crystallization?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1152,
+      "prompt_word_count": 185,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:11:37.583205+00:00",
+  "request_end": "2026-10-27T08:11:46.465462+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.995107446000475,
+    "cpu_package_energy_j": 366.18,
+    "cpu_core_energy_j": 349.11,
+    "cpu_package_avg_power_w": 40.708796665104416,
+    "cpu_core_avg_power_w": 38.811098377176805,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 407.89274865807545,
+    "gpu_avg_power_w": 45.34606741573034,
+    "gpu_peak_power_w": 82.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000177547,
+    "preflight_health_model_residency_s": 0.005488535,
+    "measurement_setup_s": 0.00098058,
+    "switch_unload_s": 0.111858071,
+    "request_wall_s": 8.882255554,
+    "ollama_load_s": 5.6104586,
+    "ollama_total_s": 8.881387661,
+    "ollama_after_load_s": 3.2709290609999995,
+    "http_minus_ollama_s": 0.0008678930000005636,
+    "measurement_finalize_s": 0.016765883,
+    "postflight_residency_s": 0.001159626,
+    "observed_decision_to_response_s": 9.000958969,
+    "minimal_hot_route_path_s": 8.882433101,
+    "minimal_route_path_with_unload_s": 8.994291172
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.882224798202515,
+  "ollama_load_duration_s": 5.6104586,
+  "ollama_total_duration_s": 8.881387661,
+  "prompt_tokens": 266,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

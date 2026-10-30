@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064015_7e6a4cd6",
+  "query_id": "squad_v2_09fc6203643711a2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nNon-revolutionary civil disobedience is a simple disobedience of laws on the grounds that they are judged \"wrong\" by an individual conscience, or as part of an effort to render certain laws ineffective, to cause their repeal, or to exert pressure to get one's political wishes on some other issue. Revolutionary civil disobedience is more of an active attempt to overthrow a government (or to change cultural traditions, social customs, religious beliefs, etc...revolution doesn't have to be political, i.e. \"cultural revolution\", it simply implies sweeping and widespread change to a section of the social fabric). Gandhi's acts have been described as revolutionary civil disobedience. It has been claimed that the Hungarians under Ferenc Deák directed revolutionary civil disobedience against the Austrian government. Thoreau also wrote of civil disobedience accomplishing \"peaceable revolution.\" Howard Zinn, Harvey Wheeler, and others have identified the right espoused in The Declaration of Independence to \"alter or abolish\" an unjust government to be a principle of civil disobedience. \n\nQuestion: What is the goal of individual civil disobedience?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:15.603428+00:00",
+  "request_end": "2026-10-30T06:40:16.185695+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.5837340620055329,
+    "cpu_package_energy_j": 8.81,
+    "cpu_core_energy_j": 7.75,
+    "cpu_package_avg_power_w": 15.092489154618658,
+    "cpu_core_avg_power_w": 13.276593751225265,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 40.10544873009014,
+    "gpu_avg_power_w": 68.705,
+    "gpu_peak_power_w": 72.84,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.042e-06,
+    "preflight_health_model_residency_s": 0.005149547,
+    "measurement_setup_s": 0.000565097,
+    "switch_unload_s": 0.000878766,
+    "request_wall_s": 0.582276119,
+    "ollama_load_s": 0.000496034,
+    "ollama_total_s": 0.580789073,
+    "ollama_after_load_s": 0.5802930390000001,
+    "http_minus_ollama_s": 0.0014870459999999364,
+    "measurement_finalize_s": 0.064782967,
+    "postflight_residency_s": 0.000927973,
+    "observed_decision_to_response_s": 0.589062679,
+    "minimal_hot_route_path_s": 0.582280161,
+    "minimal_route_path_with_unload_s": 0.5831589269999999
+  },
+  "model_was_loaded_before": true,
+  "response": "The goal of individual civil disobedience is to render certain laws ineffective, cause their repeal, or exert pressure to get one's political wishes on some other issue.",
+  "latency_s": 0.5822162628173828,
+  "ollama_load_duration_s": 0.000496034,
+  "ollama_total_duration_s": 0.580789073,
+  "prompt_tokens": 262,
+  "output_tokens": 33,
+  "attempt": 1,
+  "error": null
+}

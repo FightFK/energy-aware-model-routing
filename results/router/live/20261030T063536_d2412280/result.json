@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063536_d2412280",
+  "query_id": "mbpp_4be84111a613654b",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to merge two dictionaries.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:36.396974+00:00",
+  "request_end": "2026-10-30T06:35:38.440500+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.0452718489977997,
+    "cpu_package_energy_j": 32.17,
+    "cpu_core_energy_j": 28.43,
+    "cpu_package_avg_power_w": 15.728960439055362,
+    "cpu_core_avg_power_w": 13.900352666532294,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 155.1679576106331,
+    "gpu_avg_power_w": 75.86666666666667,
+    "gpu_peak_power_w": 82.8,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.998e-06,
+    "preflight_health_model_residency_s": 0.005148266,
+    "measurement_setup_s": 0.00077732,
+    "switch_unload_s": 0.00095519,
+    "request_wall_s": 2.043527736,
+    "ollama_load_s": 0.000536129,
+    "ollama_total_s": 2.0425008,
+    "ollama_after_load_s": 2.041964671,
+    "http_minus_ollama_s": 0.0010269360000001448,
+    "measurement_finalize_s": 0.119271369,
+    "postflight_residency_s": 0.004240936,
+    "observed_decision_to_response_s": 2.050654013,
+    "minimal_hot_route_path_s": 2.043531734,
+    "minimal_route_path_with_unload_s": 2.044486924
+  },
+  "model_was_loaded_before": true,
+  "response": "def merge_dicts(dict1, dict2):\n    \"\"\"\n    Merge two dictionaries.\n    \n    Parameters:\n    dict1 (dict): First dictionary to merge\n    dict2 (dict): Second dictionary to merge\n    \n    Returns:\n    dict: Merged dictionary with keys from both sources\n    \n    Raises:\n    TypeError: If either input is not a dictionary\n    \"\"\"\n    if not isinstance(dict1, dict) or not isinstance(dict2, dict):\n        raise TypeError(\"Both inputs must be dictionaries\")\n    \n    result = dict1.copy()\n    for key in dict2:\n        if key in result and not isinstance(result[key], dict):\n            result[key] = dict2[key]\n        else:\n            result[key] = dict2[key]\n    \n    return result",
+  "latency_s": 2.043487787246704,
+  "ollama_load_duration_s": 0.000536129,
+  "ollama_total_duration_s": 2.0425008,
+  "prompt_tokens": 41,
+  "output_tokens": 169,
+  "attempt": 1,
+  "error": null
+}

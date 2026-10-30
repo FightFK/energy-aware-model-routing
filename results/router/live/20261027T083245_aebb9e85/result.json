@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T083245_aebb9e85",
+  "query_id": "gsm8k_793733573a1dfd14",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMarilyn wants to buy a pair of boots online. On Amazon.com, the boots cost $16 and shipping costs $4. On eBay, those same pair of shoes are only $13, but shipping costs twice as much as it does on Amazon. How much more expensive do the boots work out to be on eBay?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 370,
+      "prompt_word_count": 71,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.013513513513513514,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 54,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:32:45.498397+00:00",
+  "request_end": "2026-10-27T08:33:10.931720+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 25.435449196000263,
+    "cpu_package_energy_j": 1991.13,
+    "cpu_core_energy_j": 1932.16,
+    "cpu_package_avg_power_w": 78.28169200617484,
+    "cpu_core_avg_power_w": 75.96327413411016,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 992.6772180667153,
+    "gpu_avg_power_w": 39.02731225296443,
+    "gpu_peak_power_w": 59.93,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000189464,
+    "preflight_health_model_residency_s": 0.004684559,
+    "measurement_setup_s": 0.001112107,
+    "switch_unload_s": 0.001002739,
+    "request_wall_s": 25.433322144,
+    "ollama_load_s": 0.000510712,
+    "ollama_total_s": 25.432316053,
+    "ollama_after_load_s": 25.431805341,
+    "http_minus_ollama_s": 0.0010060910000007084,
+    "measurement_finalize_s": 0.004628385,
+    "postflight_residency_s": 0.000926285,
+    "observed_decision_to_response_s": 25.440560351,
+    "minimal_hot_route_path_s": 25.433511608000003,
+    "minimal_route_path_with_unload_s": 25.434514347
+  },
+  "model_was_loaded_before": true,
+  "response": "To find out how much more expensive the boots are on eBay compared to Amazon, let's break down the costs for each platform:\n\n1.  **Calculate the total cost on Amazon:**\n    *   Cost of boots: $16\n    *   Shipping cost: $4\n    *   Total Amazon cost = $16 + $4 = $20\n\n2.  **Calculate the shipping cost on eBay:**\n    *   The problem states shipping costs twice as much as on Amazon.\n    *   Amazon shipping = $4\n    *   eBay shipping = $4 \\times 2 = $8\n\n3.  **Calculate the total cost on eBay:**\n    *   Cost of boots: $13\n    *   Shipping cost: $8\n    *   Total eBay cost = $13 + $8 = $21\n\n4.  **Calculate the difference:**\n    *   Difference = Total eBay cost - Total Amazon cost\n    *   Difference = $21 - $20 = $1\n\nThe boots work out to be $1 more expensive on eBay.\n\nFINAL ANSWER: 1",
+  "latency_s": 25.43329095840454,
+  "ollama_load_duration_s": 0.000510712,
+  "ollama_total_duration_s": 25.432316053,
+  "prompt_tokens": 104,
+  "output_tokens": 239,
+  "attempt": 1,
+  "error": null
+}

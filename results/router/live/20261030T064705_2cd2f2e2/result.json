@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064705_2cd2f2e2",
+  "query_id": "squad_v2_fd1d5e16fc13605e",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe bulk of Huguenot émigrés relocated to Protestant European nations such as England, Wales, Scotland, Denmark, Sweden, Switzerland, the Dutch Republic, the Electorate of Brandenburg and Electorate of the Palatinate in the Holy Roman Empire, the Duchy of Prussia, the Channel Islands, and Ireland. They also spread beyond Europe to the Dutch Cape Colony in South Africa, the Dutch East Indies, the Caribbean, and several of the English colonies of North America, and Quebec, where they were accepted and allowed to worship freely.\n\nQuestion: What general religious belief did the nations that received Huguenot refugees have in common?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:47:05.475357+00:00",
+  "request_end": "2026-10-30T06:47:06.580084+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.1063089709787164,
+    "cpu_package_energy_j": 14.35,
+    "cpu_core_energy_j": 12.37,
+    "cpu_package_avg_power_w": 12.971059962846555,
+    "cpu_core_avg_power_w": 11.181324859959016,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 81.1970440572688,
+    "gpu_avg_power_w": 73.39454545454545,
+    "gpu_peak_power_w": 75.9,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.981e-06,
+    "preflight_health_model_residency_s": 0.005010801,
+    "measurement_setup_s": 0.000602113,
+    "switch_unload_s": 0.000968573,
+    "request_wall_s": 1.104729823,
+    "ollama_load_s": 0.000619998,
+    "ollama_total_s": 1.104028028,
+    "ollama_after_load_s": 1.1034080300000002,
+    "http_minus_ollama_s": 0.000701794999999894,
+    "measurement_finalize_s": 0.068096199,
+    "postflight_residency_s": 0.003728068,
+    "observed_decision_to_response_s": 1.111489481,
+    "minimal_hot_route_path_s": 1.104733804,
+    "minimal_route_path_with_unload_s": 1.105702377
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that Huguenot émigrés relocated to Protestant European nations (such as England, Wales, Scotland, Denmark, Sweden, Switzerland, etc.) and spread beyond Europe to various colonies. The key term used for the religious belief of these nations is \"Protestant.\" Therefore, the general religious belief common to these nations was that they were **Protestants**.",
+  "latency_s": 1.1047039031982422,
+  "ollama_load_duration_s": 0.000619998,
+  "ollama_total_duration_s": 1.104028028,
+  "prompt_tokens": 169,
+  "output_tokens": 78,
+  "attempt": 1,
+  "error": null
+}

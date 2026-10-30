@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063127_2d2870a3",
+  "query_id": "mbpp_e6f47e008cc58b38",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find k number of pairs which consist of one element from the first array and one element from the second array.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:27.489463+00:00",
+  "request_end": "2026-10-30T06:31:31.863916+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.375746015983168,
+    "cpu_package_energy_j": 65.13,
+    "cpu_core_energy_j": 57.27,
+    "cpu_package_avg_power_w": 14.88431909944074,
+    "cpu_core_avg_power_w": 13.088053966297732,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 349.6847594041022,
+    "gpu_avg_power_w": 79.91431818181819,
+    "gpu_peak_power_w": 82.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.939e-06,
+    "preflight_health_model_residency_s": 0.0045436,
+    "measurement_setup_s": 0.000631776,
+    "switch_unload_s": 0.000650039,
+    "request_wall_s": 4.374455974,
+    "ollama_load_s": 0.000392996,
+    "ollama_total_s": 4.373757717,
+    "ollama_after_load_s": 4.373364721,
+    "http_minus_ollama_s": 0.0006982569999998134,
+    "measurement_finalize_s": 0.118524739,
+    "postflight_residency_s": 0.00343518,
+    "observed_decision_to_response_s": 4.380465051,
+    "minimal_hot_route_path_s": 4.374459913,
+    "minimal_route_path_with_unload_s": 4.375109952
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef count_pairs(arr1, arr2, k):\n    \"\"\"\n    Find the number of pairs (a, b) such that a in arr1 and b in arr2.\n    \n    Parameters:\n        arr1 (list): First array of integers\n        arr2 (list): Second array of integers\n        k (int): Number of pairs to count\n    \n    Returns:\n        int: Count of valid pairs\n    \"\"\"\n    if not arr1 or not arr2:\n        return 0\n\n    # Sort both arrays for O(n log n) approach\n    arr1.sort()\n    arr2.sort()\n\n    count = 0\n    i, j = 0, 0\n\n    # Two-pointer approach to find pairs\n    while i < len(arr1) and j < len(arr2):\n        if arr1[i] == arr2[j]:\n            # Found a match; increment both pointers\n            count += 1\n            i += 1\n            j += 1\n        elif arr1[i] < arr2[j]:\n            # arr1[i] is smaller, move right pointer\n            j += 1\n        else:\n            # arr1[i] is larger, move left pointer\n            i += 1\n\n    return count\n\n\n# Example usage:\nif __name__ == \"__main__\":\n    arr1 = [1, 2, 3, 4, 5]\n    arr2 = [2, 3, 4, 5, 6]\n    k = 3\n\n    result = count_pairs(arr1, arr2, k)\n    print(f\"Number of pairs: {result}\")\n```",
+  "latency_s": 4.374429225921631,
+  "ollama_load_duration_s": 0.000392996,
+  "ollama_total_duration_s": 4.373757717,
+  "prompt_tokens": 59,
+  "output_tokens": 365,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081216_21c6eab5",
+  "query_id": "squad_v2_0d39a690e28ca136",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSinglet oxygen is a name given to several higher-energy species of molecular O\n2 in which all the electron spins are paired. It is much more reactive towards common organic molecules than is molecular oxygen per se. In nature, singlet oxygen is commonly formed from water during photosynthesis, using the energy of sunlight. It is also produced in the troposphere by the photolysis of ozone by light of short wavelength, and by the immune system as a source of active oxygen. Carotenoids in photosynthetic organisms (and possibly also in animals) play a major role in absorbing energy from singlet oxygen and converting it to the unexcited ground state before it can cause harm to tissues.\n\nQuestion: By what process is singlet oxygen made in the tropophere?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 869,
+      "prompt_word_count": 143,
+      "prompt_line_count": 8,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.0011507479861910242,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:12:16.367147+00:00",
+  "request_end": "2026-10-27T08:12:18.348135+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9828591200002847,
+    "cpu_package_energy_j": 140.18,
+    "cpu_core_energy_j": 135.87,
+    "cpu_package_avg_power_w": 70.69589492569693,
+    "cpu_core_avg_power_w": 68.52226596914282,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 104.31326115541498,
+    "gpu_avg_power_w": 52.6075,
+    "gpu_peak_power_w": 69.36,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000161571,
+    "preflight_health_model_residency_s": 0.005095545,
+    "measurement_setup_s": 0.000987341,
+    "switch_unload_s": 0.000868743,
+    "request_wall_s": 1.980991281,
+    "ollama_load_s": 0.000451862,
+    "ollama_total_s": 1.979898286,
+    "ollama_after_load_s": 1.979446424,
+    "http_minus_ollama_s": 0.001092995000000041,
+    "measurement_finalize_s": 0.065191742,
+    "postflight_residency_s": 0.001209722,
+    "observed_decision_to_response_s": 1.988273793,
+    "minimal_hot_route_path_s": 1.9811528520000001,
+    "minimal_route_path_with_unload_s": 1.9820215950000002
+  },
+  "model_was_loaded_before": true,
+  "response": " photolysis of ozone by light of short wavelength",
+  "latency_s": 1.9809513092041016,
+  "ollama_load_duration_s": 0.000451862,
+  "ollama_total_duration_s": 1.979898286,
+  "prompt_tokens": 196,
+  "output_tokens": 11,
+  "attempt": 1,
+  "error": null
+}

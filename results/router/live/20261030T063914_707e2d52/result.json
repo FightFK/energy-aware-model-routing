@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063914_707e2d52",
+  "query_id": "squad_v2_3ba75d496d09c76c",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSouthern California is also home to a large home grown surf and skateboard culture. Companies such as Volcom, Quiksilver, No Fear, RVCA, and Body Glove are all headquartered here. Professional skateboarder Tony Hawk, professional surfers Rob Machado, Tim Curran, Bobby Martinez, Pat O'Connell, Dane Reynolds, and Chris Ward, and professional snowboarder Shaun White live in southern California. Some of the world's legendary surf spots are in southern California as well, including Trestles, Rincon, The Wedge, Huntington Beach, and Malibu, and it is second only to the island of Oahu in terms of famous surf breaks. Some of the world's biggest extreme sports events, including the X Games, Boost Mobile Pro, and the U.S. Open of Surfing are all in southern California. Southern California is also important to the world of yachting. The annual Transpacific Yacht Race, or Transpac, from Los Angeles to Hawaii, is one of yachting's premier events. The San Diego Yacht Club held the America's Cup, the most prestigious prize in yachting, from 1988 to 1995 and hosted three America's Cup races during that time.\n\nQuestion: Where are No Fear and RCVA headquartered?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:14.592396+00:00",
+  "request_end": "2026-10-30T06:39:14.926029+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.3349326839961577,
+    "cpu_package_energy_j": 4.18,
+    "cpu_core_energy_j": 3.65,
+    "cpu_package_avg_power_w": 12.480119736681033,
+    "cpu_core_avg_power_w": 10.897712210259755,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 24.44785304715954,
+    "gpu_avg_power_w": 72.99333333333334,
+    "gpu_peak_power_w": 73.87,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.841e-06,
+    "preflight_health_model_residency_s": 0.004415226,
+    "measurement_setup_s": 0.00061924,
+    "switch_unload_s": 0.000668921,
+    "request_wall_s": 0.333635227,
+    "ollama_load_s": 0.000836047,
+    "ollama_total_s": 0.332919544,
+    "ollama_after_load_s": 0.332083497,
+    "http_minus_ollama_s": 0.000715682999999967,
+    "measurement_finalize_s": 0.03574472,
+    "postflight_residency_s": 0.003197209,
+    "observed_decision_to_response_s": 0.339525686,
+    "minimal_hot_route_path_s": 0.333639068,
+    "minimal_route_path_with_unload_s": 0.33430798899999997
+  },
+  "model_was_loaded_before": true,
+  "response": "No Fear and RCVA are headquartered in Southern California.",
+  "latency_s": 0.33360791206359863,
+  "ollama_load_duration_s": 0.000836047,
+  "ollama_total_duration_s": 0.332919544,
+  "prompt_tokens": 306,
+  "output_tokens": 12,
+  "attempt": 1,
+  "error": null
+}

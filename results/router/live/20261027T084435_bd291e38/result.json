@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084435_bd291e38",
+  "query_id": "gsm8k_73c2e083e4e933fc",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nRita hand-picks Junebugs off of her plants every summer.  On Monday, she removed 39 Junebugs.  On both Tuesday and Wednesday, she removed twice as many Junebugs as she did on Monday.  Thursday she removed 48 and on Friday she removed 57.  What is the average number of Junebugs that she removes per day?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 408,
+      "prompt_word_count": 71,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.014705882352941176,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 54,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:44:35.678357+00:00",
+  "request_end": "2026-10-27T08:45:12.633621+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 36.95735927399983,
+    "cpu_package_energy_j": 3056.99,
+    "cpu_core_energy_j": 2971.05,
+    "cpu_package_avg_power_w": 82.71667835722904,
+    "cpu_core_avg_power_w": 80.39129576257868,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1422.7297847123882,
+    "gpu_avg_power_w": 38.496521739130436,
+    "gpu_peak_power_w": 60.81,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000200997,
+    "preflight_health_model_residency_s": 0.006002868,
+    "measurement_setup_s": 0.001144643,
+    "switch_unload_s": 0.000937141,
+    "request_wall_s": 36.955268367,
+    "ollama_load_s": 0.000373845,
+    "ollama_total_s": 36.954308009,
+    "ollama_after_load_s": 36.953934164,
+    "http_minus_ollama_s": 0.0009603580000003831,
+    "measurement_finalize_s": 0.033251589,
+    "postflight_residency_s": 0.001222607,
+    "observed_decision_to_response_s": 36.963791341,
+    "minimal_hot_route_path_s": 36.955469364,
+    "minimal_route_path_with_unload_s": 36.956406505000004
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the average number of Junebugs Rita removes per day, we need to calculate the total number of Junebugs removed over the five days and then divide by the number of days.\n\n**Step 1: Calculate the number of Junebugs removed on each day.**\n*   **Monday:** The problem states she removed **39**.\n*   **Tuesday:** She removed twice as many as Monday.\n    $39 \\times 2 = 78$\n*   **Wednesday:** She removed twice as many as Monday (same as Tuesday).\n    $39 \\times 2 = 78$\n*   **Thursday:** The problem states she removed **48**.\n*   **Friday:** The problem states she removed **57**.\n\n**Step 2: Calculate the total number of Junebugs.**\nTotal = Monday + Tuesday + Wednesday + Thursday + Friday\nTotal = $39 + 78 + 78 + 48 + 57$\n\nLet's sum them up:\n$39 + 78 = 117$\n$117 + 78 = 195$\n$195 + 48 = 243$\n$243 + 57 = 300$\n\nThe total number of Junebugs removed is **300**.\n\n**Step 3: Calculate the average.**\nThere are 5 days in the week mentioned (Monday through Friday).\nAverage = Total / Number of Days\nAverage = $300 / 5$\nAverage = $60$\n\nFINAL ANSWER: 60",
+  "latency_s": 36.955230712890625,
+  "ollama_load_duration_s": 0.000373845,
+  "ollama_total_duration_s": 36.954308009,
+  "prompt_tokens": 113,
+  "output_tokens": 348,
+  "attempt": 1,
+  "error": null
+}

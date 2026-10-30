@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085625_dc5ca8f8",
+  "query_id": "squad_v2_eaa1876aed795bb6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn 2007, BSkyB and Virgin Media became involved in a dispute over the carriage of Sky channels on cable TV. The failure to renew the existing carriage agreements negotiated with NTL and Telewest resulted in Virgin Media removing the basic channels from the network on 1 March 2007. Virgin Media claimed that BSkyB had substantially increased the asking price for the channels, a claim which BSkyB denied, on the basis that their new deal offered \"substantially more value\" by including HD channels and Video On Demand content which was not previously carried by cable.\n\nQuestion: What channels were always available on the network?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 742,
+      "prompt_word_count": 119,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.012129380053908356,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:56:25.719333+00:00",
+  "request_end": "2026-10-27T08:56:30.413850+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.809470819000126,
+    "cpu_package_energy_j": 169.65,
+    "cpu_core_energy_j": 160.88,
+    "cpu_package_avg_power_w": 35.27415102089542,
+    "cpu_core_avg_power_w": 33.450665583505184,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 203.91849285061446,
+    "gpu_avg_power_w": 42.399361702127656,
+    "gpu_peak_power_w": 76.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000153876,
+    "preflight_health_model_residency_s": 0.005753689,
+    "measurement_setup_s": 0.001102519,
+    "switch_unload_s": 0.113839698,
+    "request_wall_s": 4.694515741,
+    "ollama_load_s": 3.004067916,
+    "ollama_total_s": 4.693677408,
+    "ollama_after_load_s": 1.6896094920000002,
+    "http_minus_ollama_s": 0.0008383329999999134,
+    "measurement_finalize_s": 0.035563459,
+    "postflight_residency_s": 0.00347122,
+    "observed_decision_to_response_s": 4.815606759,
+    "minimal_hot_route_path_s": 4.694669617,
+    "minimal_route_path_with_unload_s": 4.808509315
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 4.6944849491119385,
+  "ollama_load_duration_s": 3.004067916,
+  "ollama_total_duration_s": 4.693677408,
+  "prompt_tokens": 172,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

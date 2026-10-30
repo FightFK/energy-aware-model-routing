@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T090536_4634c486",
+  "query_id": "mbpp_69f59c273b6e669a",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the length of the longest word.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 169,
+      "prompt_word_count": 28,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T09:05:36.528172+00:00",
+  "request_end": "2026-10-27T09:05:42.406509+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.949044734999916,
+    "cpu_package_energy_j": 194.73,
+    "cpu_core_energy_j": 183.57,
+    "cpu_package_avg_power_w": 32.732986332132995,
+    "cpu_core_avg_power_w": 30.857054901605576,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 223.73046441867652,
+    "gpu_avg_power_w": 37.607796610169494,
+    "gpu_peak_power_w": 60.92,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000116373,
+    "preflight_health_model_residency_s": 0.00406589,
+    "measurement_setup_s": 0.000925018,
+    "switch_unload_s": 0.069769409,
+    "request_wall_s": 5.878338888,
+    "ollama_load_s": 3.48595637,
+    "ollama_total_s": 5.877390688,
+    "ollama_after_load_s": 2.3914343180000004,
+    "http_minus_ollama_s": 0.0009481999999998436,
+    "measurement_finalize_s": 0.118214574,
+    "postflight_residency_s": 0.003794981,
+    "observed_decision_to_response_s": 5.953380032,
+    "minimal_hot_route_path_s": 5.878455261,
+    "minimal_route_path_with_unload_s": 5.94822467
+  },
+  "model_was_loaded_before": false,
+  "response": "def longest_word_length(s):\n    if not s:\n        return 0\n    words = s.split()\n    return max(len(word) for word in words)",
+  "latency_s": 5.878304719924927,
+  "ollama_load_duration_s": 3.48595637,
+  "ollama_total_duration_s": 5.877390688,
+  "prompt_tokens": 46,
+  "output_tokens": 37,
+  "attempt": 1,
+  "error": null
+}

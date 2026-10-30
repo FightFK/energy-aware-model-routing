@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084016_407eeba7",
+  "query_id": "squad_v2_4b32cb3988d7f6ac",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nLobates have eight comb-rows, originating at the aboral pole and usually not extending beyond the body to the lobes; in species with (four) auricles, the cilia edging the auricles are extensions of cilia in four of the comb rows. Most lobates are quite passive when moving through the water, using the cilia on their comb rows for propulsion, although Leucothea has long and active auricles whose movements also contribute to propulsion. Members of the lobate genera Bathocyroe and Ocyropsis can escape from danger by clapping their lobes, so that the jet of expelled water drives them backwards very quickly. Unlike cydippids, the movements of lobates' combs are coordinated by nerves rather than by water disturbances created by the cilia, yet combs on the same row beat in the same Mexican wave style as the mechanically coordinated comb rows of cydippids and beroids. This may have enabled lobates to grow larger than cydippids and to have shapes that are less egg-like.\n\nQuestion: What happens when bathocyroe and ocyropsis clap their lobes together?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1166,
+      "prompt_word_count": 189,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:40:16.045292+00:00",
+  "request_end": "2026-10-27T08:40:18.297029+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.2539288610005315,
+    "cpu_package_energy_j": 143.97,
+    "cpu_core_energy_j": 139.33,
+    "cpu_package_avg_power_w": 63.87513044049266,
+    "cpu_core_avg_power_w": 61.816502912230625,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 152.61249866522735,
+    "gpu_avg_power_w": 67.70954545454545,
+    "gpu_peak_power_w": 89.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000175605,
+    "preflight_health_model_residency_s": 0.005544387,
+    "measurement_setup_s": 0.001244862,
+    "switch_unload_s": 0.000925805,
+    "request_wall_s": 2.251745854,
+    "ollama_load_s": 0.000308281,
+    "ollama_total_s": 2.250595513,
+    "ollama_after_load_s": 2.250287232,
+    "http_minus_ollama_s": 0.0011503410000002212,
+    "measurement_finalize_s": 0.008514638,
+    "postflight_residency_s": 0.000817468,
+    "observed_decision_to_response_s": 2.259869639,
+    "minimal_hot_route_path_s": 2.251921459,
+    "minimal_route_path_with_unload_s": 2.252847264
+  },
+  "model_was_loaded_before": true,
+  "response": "The jet of expelled water drives them backwards very quickly.",
+  "latency_s": 2.2516982555389404,
+  "ollama_load_duration_s": 0.000308281,
+  "ollama_total_duration_s": 2.250595513,
+  "prompt_tokens": 276,
+  "output_tokens": 12,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062436_47c245be",
+  "query_id": "squad_v2_13d537ace780cf30",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe state is most commonly divided and promoted by its regional tourism groups as consisting of northern, central, and southern California regions. The two AAA Auto Clubs of the state, the California State Automobile Association and the Automobile Club of Southern California, choose to simplify matters by dividing the state along the lines where their jurisdictions for membership apply, as either northern or southern California, in contrast to the three-region point of view. Another influence is the geographical phrase South of the Tehachapis, which would split the southern region off at the crest of that transverse range, but in that definition, the desert portions of north Los Angeles County and eastern Kern and San Bernardino Counties would be included in the southern California region due to their remoteness from the central valley and interior desert landscape.\n\nQuestion: Other than the Automobile Club of Southern California, what other AAA Auto Club chose to simplify the divide?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:36.787531+00:00",
+  "request_end": "2026-10-30T06:24:37.014923+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.22923088099923916,
+    "cpu_package_energy_j": 4.06,
+    "cpu_core_energy_j": 3.66,
+    "cpu_package_avg_power_w": 17.711400760238213,
+    "cpu_core_avg_power_w": 15.966435168096519,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 17.277131500912656,
+    "gpu_avg_power_w": 75.37,
+    "gpu_peak_power_w": 75.4,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.249e-06,
+    "preflight_health_model_residency_s": 0.004595132,
+    "measurement_setup_s": 0.000799467,
+    "switch_unload_s": 0.001020247,
+    "request_wall_s": 0.227398063,
+    "ollama_load_s": 0.000579855,
+    "ollama_total_s": 0.226266368,
+    "ollama_after_load_s": 0.225686513,
+    "http_minus_ollama_s": 0.0011316950000000159,
+    "measurement_finalize_s": 0.035452096,
+    "postflight_residency_s": 0.002382173,
+    "observed_decision_to_response_s": 0.234072431,
+    "minimal_hot_route_path_s": 0.22740231200000002,
+    "minimal_route_path_with_unload_s": 0.22842255900000002
+  },
+  "model_was_loaded_before": true,
+  "response": "The California State Automobile Association.",
+  "latency_s": 0.22735142707824707,
+  "ollama_load_duration_s": 0.000579855,
+  "ollama_total_duration_s": 0.226266368,
+  "prompt_tokens": 215,
+  "output_tokens": 7,
+  "attempt": 1,
+  "error": null
+}

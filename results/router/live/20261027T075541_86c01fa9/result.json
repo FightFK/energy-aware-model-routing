@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T075541_86c01fa9",
+  "query_id": "gsm8k_a037a7dfaf26abe1",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJosh runs a car shop and services 3 cars a day.  He is open every day of the week except Sunday and Wednesday.  He gets paid $4 per car.  How much does he make in 2 weeks?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 276,
+      "prompt_word_count": 54,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.010869565217391304,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 37,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T07:55:41.260497+00:00",
+  "request_end": "2026-10-27T07:56:18.320938+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 37.17395363200012,
+    "cpu_package_energy_j": 2512.24,
+    "cpu_core_energy_j": 2429.26,
+    "cpu_package_avg_power_w": 67.58065135792849,
+    "cpu_core_avg_power_w": 65.34844326886022,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1449.5041277154924,
+    "gpu_avg_power_w": 38.99246612466124,
+    "gpu_peak_power_w": 71.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000179227,
+    "preflight_health_model_residency_s": 0.004055613,
+    "measurement_setup_s": 0.000859876,
+    "switch_unload_s": 0.1126416,
+    "request_wall_s": 37.060440919,
+    "ollama_load_s": 5.637346439,
+    "ollama_total_s": 37.059631897,
+    "ollama_after_load_s": 31.422285458000005,
+    "http_minus_ollama_s": 0.0008090219999985493,
+    "measurement_finalize_s": 0.06484545,
+    "postflight_residency_s": 0.001000994,
+    "observed_decision_to_response_s": 37.17833599,
+    "minimal_hot_route_path_s": 37.060620146,
+    "minimal_route_path_with_unload_s": 37.173261746
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how much Josh makes in 2 weeks, let's break down the problem step by step:\n\n1.  **Determine the number of working days in one week:**\n    *   A standard week has 7 days.\n    *   Josh is open every day except Sunday and Wednesday.\n    *   Days off: 2 (Sunday, Wednesday).\n    *   Working days per week: $7 - 2 = 5$ days.\n\n2.  **Calculate the number of working days in 2 weeks:**\n    *   Working days in 1 week = 5.\n    *   Number of weeks = 2.\n    *   Total working days: $5 \\times 2 = 10$ days.\n\n3.  **Calculate the total number of cars serviced:**\n    *   Cars serviced per day = 3.\n    *   Total days worked = 10.\n    *   Total cars: $3 \\times 10 = 30$ cars.\n\n4.  **Calculate the total earnings:**\n    *   Pay per car = $4.\n    *   Total cars = 30.\n    *   Total earnings: $30 \\times 4 = \\$120$.\n\nFINAL ANSWER: 120",
+  "latency_s": 37.06041216850281,
+  "ollama_load_duration_s": 5.637346439,
+  "ollama_total_duration_s": 37.059631897,
+  "prompt_tokens": 83,
+  "output_tokens": 280,
+  "attempt": 1,
+  "error": null
+}

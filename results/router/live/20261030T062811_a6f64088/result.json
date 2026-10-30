@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062811_a6f64088",
+  "query_id": "gsm8k_811786ad1ae74adf",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMeredith is a freelance blogger who writes about health topics and submits to clients each day as her permanent job. A blog article takes an average of 4 hours to research and write about. Last week, she wrote 5 articles on Monday and  2/5 times more articles on Tuesday than on Monday. On Wednesday, she wrote twice the number of articles she wrote on Tuesday. Calculate the total number of hours she spent writing articles in the three days.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:11.263388+00:00",
+  "request_end": "2026-10-30T06:28:16.511454+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.24935154398554,
+    "cpu_package_energy_j": 76.38,
+    "cpu_core_energy_j": 67.08,
+    "cpu_package_avg_power_w": 14.550368623627923,
+    "cpu_core_avg_power_w": 12.778721226406928,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 422.54857151447914,
+    "gpu_avg_power_w": 80.49538461538462,
+    "gpu_peak_power_w": 83.74,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.675e-06,
+    "preflight_health_model_residency_s": 0.005659352,
+    "measurement_setup_s": 0.000600156,
+    "switch_unload_s": 0.000673932,
+    "request_wall_s": 5.24806936,
+    "ollama_load_s": 0.000547854,
+    "ollama_total_s": 5.247307485,
+    "ollama_after_load_s": 5.246759631000001,
+    "http_minus_ollama_s": 0.0007618749999993568,
+    "measurement_finalize_s": 0.03585778,
+    "postflight_residency_s": 0.003368628,
+    "observed_decision_to_response_s": 5.255182445,
+    "minimal_hot_route_path_s": 5.248073035,
+    "minimal_route_path_with_unload_s": 5.248746967
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the number of articles written each day and then sum up the total hours spent writing them.\n\n**Step 1: Determine the number of articles on Monday.**\nThe problem states that an article takes an average of **4 hours** to write.\n*   Number of articles on Monday = $5$\n*   Total hours for Monday = $5 \\times 4 = 20$ hours.\n\n**Step 2: Determine the number of articles on Tuesday.**\nThe problem states that she wrote $\\frac{2}{5}$ times more articles on Tuesday than on Monday.\n*   Number of articles on Monday = $5$\n*   Number of articles on Tuesday = $5 + \\left(\\frac{2}{5} \\times 5\\right)$\n    *   Alternatively, using the phrase \"twice the number... plus half the number\" (since $\\frac{2}{5}$ times more is equivalent to adding $\\frac{2}{5}$ of the base amount):\n    *   Number of articles on Tuesday = $5 + \\left(\\frac{2}{5} \\times 5\\right) = 5 + 2 = 7$ articles.\n\n**Step 3: Determine the number of articles on Wednesday.**\nThe problem states that she wrote twice the number of articles she wrote on Tuesday.\n*   Number of articles on Tuesday = $7$\n*   Number of articles on Wednesday = $2 \\times 7 = 14$ articles.\n\n**Step 4: Calculate the total hours spent writing.**\nNow, we sum the hours for each day:\n*   Monday: $20$ hours\n*   Tuesday: $7 \\times 4 = 28$ hours\n*   Wednesday: $14 \\times 4 = 56$ hours\n\nTotal Hours = $20 + 28 + 56$\nTotal Hours = $48 + 56$\nTotal Hours = $104$ hours.\n\nFinal Answer: 104",
+  "latency_s": 5.248042821884155,
+  "ollama_load_duration_s": 0.000547854,
+  "ollama_total_duration_s": 5.247307485,
+  "prompt_tokens": 130,
+  "output_tokens": 439,
+  "attempt": 1,
+  "error": null
+}

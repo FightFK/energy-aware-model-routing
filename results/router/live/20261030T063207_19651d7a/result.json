@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063207_19651d7a",
+  "query_id": "mbpp_96061e92f58e4bdc",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to split the given string with multiple delimiters by using regex.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:07.610311+00:00",
+  "request_end": "2026-10-30T06:32:09.550747+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9419429099943954,
+    "cpu_package_energy_j": 31.97,
+    "cpu_core_energy_j": 28.38,
+    "cpu_package_avg_power_w": 16.462893855150597,
+    "cpu_core_avg_power_w": 14.61422982825067,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 148.9188630243752,
+    "gpu_avg_power_w": 76.6855,
+    "gpu_peak_power_w": 82.51,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.243e-06,
+    "preflight_health_model_residency_s": 0.005282261,
+    "measurement_setup_s": 0.000629668,
+    "switch_unload_s": 0.000860635,
+    "request_wall_s": 1.940440193,
+    "ollama_load_s": 0.000462096,
+    "ollama_total_s": 1.939185769,
+    "ollama_after_load_s": 1.9387236730000001,
+    "http_minus_ollama_s": 0.0012544239999998652,
+    "measurement_finalize_s": 0.114991365,
+    "postflight_residency_s": 0.000977437,
+    "observed_decision_to_response_s": 1.947394353,
+    "minimal_hot_route_path_s": 1.940444436,
+    "minimal_route_path_with_unload_s": 1.941305071
+  },
+  "model_was_loaded_before": true,
+  "response": "import re\n\ndef split_string_with_regex(text, *delimiters):\n    \"\"\"\n    Splits a string using multiple regex delimiters.\n    \n    Parameters:\n        text (str): The input string to split.\n        *delimiters (str): Regex delimiters to use for splitting.\n    \n    Returns:\n        list: A list of substrings obtained by splitting the text with the given delimiters.\n    \n    Raises:\n        re.error: If any delimiter is not a valid regex pattern.\n    \"\"\"\n    # Define the regex patterns for each delimiter\n    patterns = [re.compile(d) for d in delimiters]\n    \n    # Split the string using all defined regex patterns\n    return list(re.split(patterns, text))",
+  "latency_s": 1.9403924942016602,
+  "ollama_load_duration_s": 0.000462096,
+  "ollama_total_duration_s": 1.939185769,
+  "prompt_tokens": 49,
+  "output_tokens": 159,
+  "attempt": 1,
+  "error": null
+}

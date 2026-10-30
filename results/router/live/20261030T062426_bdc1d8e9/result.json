@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062426_bdc1d8e9",
+  "query_id": "mbpp_8acc23987b8960d8",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the sum of squares of first n odd natural numbers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:26.804908+00:00",
+  "request_end": "2026-10-30T06:24:29.072592+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.269093176990282,
+    "cpu_package_energy_j": 34.78,
+    "cpu_core_energy_j": 30.67,
+    "cpu_package_avg_power_w": 15.327709039314149,
+    "cpu_core_avg_power_w": 13.516412772736198,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 171.9360959563097,
+    "gpu_avg_power_w": 75.77304347826087,
+    "gpu_peak_power_w": 83.33,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.062e-06,
+    "preflight_health_model_residency_s": 0.004197543,
+    "measurement_setup_s": 0.000606629,
+    "switch_unload_s": 0.000786885,
+    "request_wall_s": 2.267687584,
+    "ollama_load_s": 0.000427479,
+    "ollama_total_s": 2.266574574,
+    "ollama_after_load_s": 2.266147095,
+    "http_minus_ollama_s": 0.0011130100000000809,
+    "measurement_finalize_s": 0.119052613,
+    "postflight_residency_s": 0.004354351,
+    "observed_decision_to_response_s": 2.273459704,
+    "minimal_hot_route_path_s": 2.267691646,
+    "minimal_route_path_with_unload_s": 2.268478531
+  },
+  "model_was_loaded_before": true,
+  "response": "def sum_of_squares_of_odd_numbers(n):\n    \"\"\"\n    Calculate the sum of the squares of the first n odd natural numbers.\n    \n    Parameters:\n        n (int): The number of odd natural numbers to include in the sum.\n    \n    Returns:\n        int: The sum of the squares of the first n odd natural numbers.\n    \n    Raises:\n        ValueError: If n is not a positive integer.\n    \"\"\"\n    if not isinstance(n, int) or n <= 0:\n        raise ValueError(\"n must be a positive integer.\")\n    \n    total = 0\n    count = 1\n    \n    while count <= n:\n        # The k-th odd number is 2*k - 1\n        current_odd = 2 * count - 1\n        total += current_odd ** 2\n        count += 1\n    \n    return total",
+  "latency_s": 2.267642021179199,
+  "ollama_load_duration_s": 0.000427479,
+  "ollama_total_duration_s": 2.266574574,
+  "prompt_tokens": 50,
+  "output_tokens": 188,
+  "attempt": 1,
+  "error": null
+}

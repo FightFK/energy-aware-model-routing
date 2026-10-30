@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064926_b8047004",
+  "query_id": "mbpp_4c15f47afe7f817f",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to flatten a given nested list structure.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:26.005528+00:00",
+  "request_end": "2026-10-30T06:49:27.785048+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.781327536009485,
+    "cpu_package_energy_j": 26.0,
+    "cpu_core_energy_j": 22.73,
+    "cpu_package_avg_power_w": 14.595855885237693,
+    "cpu_core_avg_power_w": 12.760146318132799,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 135.96873082360398,
+    "gpu_avg_power_w": 76.33,
+    "gpu_peak_power_w": 82.63,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.221e-06,
+    "preflight_health_model_residency_s": 0.004835861,
+    "measurement_setup_s": 0.000886954,
+    "switch_unload_s": 0.000910932,
+    "request_wall_s": 1.779518382,
+    "ollama_load_s": 0.00040384,
+    "ollama_total_s": 1.778666125,
+    "ollama_after_load_s": 1.778262285,
+    "http_minus_ollama_s": 0.0008522570000000229,
+    "measurement_finalize_s": 0.11835487,
+    "postflight_residency_s": 0.003697813,
+    "observed_decision_to_response_s": 1.786393956,
+    "minimal_hot_route_path_s": 1.779522603,
+    "minimal_route_path_with_unload_s": 1.780433535
+  },
+  "model_was_loaded_before": true,
+  "response": "def flatten_list(lst):\n    \"\"\"\n    Recursively flattens a nested list structure into a flat list.\n    \n    Parameters:\n        lst (list): A list that may contain nested lists, tuples, or other iterable types.\n        \n    Returns:\n        list: A flattened list containing all elements from the input in order.\n    \"\"\"\n    result = []\n    for item in lst:\n        if isinstance(item, list) and len(item) > 0:\n            # Recursively flatten nested lists\n            result.extend(flatten_list(item))\n        else:\n            # Add non-list items directly to the result\n            result.append(item)\n    return result",
+  "latency_s": 1.7794842720031738,
+  "ollama_load_duration_s": 0.00040384,
+  "ollama_total_duration_s": 1.778666125,
+  "prompt_tokens": 44,
+  "output_tokens": 144,
+  "attempt": 1,
+  "error": null
+}

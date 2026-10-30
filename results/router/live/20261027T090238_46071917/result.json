@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T090238_46071917",
+  "query_id": "gsm8k_556d7dc3a1153563",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nRobert wants to buy a bookshelf and a sofa and has received two offers. Furniture United's offer includes a $1,350 advance payment and 6 monthly installments of $350 each. Cozy Homes' offer includes a $1,100 advance payment and 9 monthly installments of $250 each. What is the cost difference between the two offers?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 421,
+      "prompt_word_count": 73,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 6,
+      "numeric_character_ratio": 0.03800475059382423,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 56,
+      "question_numeric_literal_count": 6
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T09:02:38.309549+00:00",
+  "request_end": "2026-10-27T09:03:11.967339+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 33.65922398300063,
+    "cpu_package_energy_j": 2749.36,
+    "cpu_core_energy_j": 2670.95,
+    "cpu_package_avg_power_w": 81.68221588794044,
+    "cpu_core_avg_power_w": 79.35269099932148,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1314.391694773556,
+    "gpu_avg_power_w": 39.04997023809524,
+    "gpu_peak_power_w": 61.5,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000208358,
+    "preflight_health_model_residency_s": 0.005378528,
+    "measurement_setup_s": 0.000826648,
+    "switch_unload_s": 0.000596186,
+    "request_wall_s": 33.657792941,
+    "ollama_load_s": 0.000433474,
+    "ollama_total_s": 33.657029016,
+    "ollama_after_load_s": 33.656595542000005,
+    "http_minus_ollama_s": 0.0007639249999940034,
+    "measurement_finalize_s": 0.114815429,
+    "postflight_residency_s": 0.000970236,
+    "observed_decision_to_response_s": 33.664975594,
+    "minimal_hot_route_path_s": 33.658001299,
+    "minimal_route_path_with_unload_s": 33.658597484999994
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the cost difference between the two offers, we need to calculate the total cost for each option by summing the advance payment and the total amount of all monthly installments.\n\n**Step 1: Calculate the total cost for Furniture United.**\n*   Advance payment: $1,350\n*   Monthly installments: 6 payments of $350 each.\n    *   Total installments = $6 \\times 350 = 2,100$\n*   Total Cost (Furniture United) = $1,350 + 2,100 = 3,450$\n\n**Step 2: Calculate the total cost for Cozy Homes.**\n*   Advance payment: $1,100\n*   Monthly installments: 9 payments of $250 each.\n    *   Total installments = $9 \\times 250 = 2,250$\n*   Total Cost (Cozy Homes) = $1,100 + 2,250 = 3,350$\n\n**Step 3: Calculate the difference between the two costs.**\n*   Difference = Total Cost (Furniture United) - Total Cost (Cozy Homes)\n*   Difference = $3,450 - 3,350 = 100$\n\nThe cost difference between the two offers is $100.\n\nFINAL ANSWER: 100",
+  "latency_s": 33.65776205062866,
+  "ollama_load_duration_s": 0.000433474,
+  "ollama_total_duration_s": 33.657029016,
+  "prompt_tokens": 117,
+  "output_tokens": 317,
+  "attempt": 1,
+  "error": null
+}

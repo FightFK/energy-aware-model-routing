@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061800_46d0b746",
+  "query_id": "mbpp_35135aaa6cc23891",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the element occurring odd number of times.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:00.105599+00:00",
+  "request_end": "2026-10-30T06:18:02.354266+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.2505496430094354,
+    "cpu_package_energy_j": 34.22,
+    "cpu_core_energy_j": 30.24,
+    "cpu_package_avg_power_w": 15.205174480950799,
+    "cpu_core_avg_power_w": 13.436717600933727,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 172.96906174482154,
+    "gpu_avg_power_w": 76.85636363636364,
+    "gpu_peak_power_w": 81.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.303e-06,
+    "preflight_health_model_residency_s": 0.004429892,
+    "measurement_setup_s": 0.000820318,
+    "switch_unload_s": 0.001042358,
+    "request_wall_s": 2.248677695,
+    "ollama_load_s": 0.000471096,
+    "ollama_total_s": 2.247530253,
+    "ollama_after_load_s": 2.247059157,
+    "http_minus_ollama_s": 0.001147442000000165,
+    "measurement_finalize_s": 0.019518198,
+    "postflight_residency_s": 0.003481715,
+    "observed_decision_to_response_s": 2.255213869,
+    "minimal_hot_route_path_s": 2.248681998,
+    "minimal_route_path_with_unload_s": 2.249724356
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_odd_occurrences(arr):\n    \"\"\"\n    Find the element that occurs an odd number of times in the list.\n    \n    Parameters:\n        arr (list): A list of integers.\n        \n    Returns:\n        int: The integer that appears an odd number of times.\n        \n    Raises:\n        ValueError: If no element appears an odd number of times.\n    \"\"\"\n    from collections import Counter\n    \n    # Count the frequency of each element\n    counter = Counter(arr)\n    \n    # Filter elements that appear an odd number of times\n    candidates = [val for val, count in counter.items() if count % 2 == 1]\n    \n    # If no such element exists, raise ValueError\n    if not candidates:\n        raise ValueError(\"No element occurs an odd number of times.\")\n    \n    return candidates[0]",
+  "latency_s": 2.248624324798584,
+  "ollama_load_duration_s": 0.000471096,
+  "ollama_total_duration_s": 2.247530253,
+  "prompt_tokens": 47,
+  "output_tokens": 182,
+  "attempt": 1,
+  "error": null
+}

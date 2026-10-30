@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083537_ff50df97",
+  "query_id": "mbpp_9b15fed64ef16980",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the smallest missing element in a sorted array.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 178,
+      "prompt_word_count": 29,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:35:37.857150+00:00",
+  "request_end": "2026-10-27T08:35:44.450215+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.594643337999514,
+    "cpu_package_energy_j": 214.33,
+    "cpu_core_energy_j": 202.62,
+    "cpu_package_avg_power_w": 32.500620430068174,
+    "cpu_core_avg_power_w": 30.724936833576326,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 593.6208168235645,
+    "gpu_avg_power_w": 90.01560606060606,
+    "gpu_peak_power_w": 93.09,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000121772,
+    "preflight_health_model_residency_s": 0.004211251,
+    "measurement_setup_s": 0.000966753,
+    "switch_unload_s": 0.000601255,
+    "request_wall_s": 6.593067617,
+    "ollama_load_s": 0.000472371,
+    "ollama_total_s": 6.592327288,
+    "ollama_after_load_s": 6.591854917,
+    "http_minus_ollama_s": 0.000740329000000095,
+    "measurement_finalize_s": 0.064778272,
+    "postflight_residency_s": 0.000834655,
+    "observed_decision_to_response_s": 6.599138492,
+    "minimal_hot_route_path_s": 6.593189389,
+    "minimal_route_path_with_unload_s": 6.593790644
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef smallest_missing_element(sorted_array):\n    \"\"\"\n    Find the smallest missing positive integer in a sorted array of integers.\n    \n    Assumes the input is already sorted and contains only non-negative integers.\n    If all elements are present, returns n + 1 where n is the length of the array.\n    \n    Args:\n        sorted_array (list): A list of integers that is guaranteed to be sorted.\n        \n    Returns:\n        int: The smallest missing positive integer.\n        \n    Raises:\n        ValueError: If the input is not a list or contains non-integer elements.\n    \"\"\"\n    if not isinstance(sorted_array, list):\n        raise ValueError(\"Input must be a list.\")\n    \n    for item in sorted_array:\n        if not isinstance(item, int):\n            raise ValueError(\"All elements must be integers.\")\n    \n    n = len(sorted_array)\n    if n == 0:\n        return 1\n    \n    # Use binary search to find the first missing element\n    left, right = 1, n\n    \n    while left < right:\n        mid = (left + right) // 2\n        \n        if sorted_array[mid] > mid:\n            # The missing number is in the left half\n            right = mid\n        else:\n            # The missing number is to the right of mid\n            left = mid + 1\n    \n    return left\n```",
+  "latency_s": 6.593042612075806,
+  "ollama_load_duration_s": 0.000472371,
+  "ollama_total_duration_s": 6.592327288,
+  "prompt_tokens": 47,
+  "output_tokens": 300,
+  "attempt": 1,
+  "error": null
+}

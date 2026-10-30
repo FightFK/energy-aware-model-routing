@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062611_12d57569",
+  "query_id": "squad_v2_da103582fd129df4",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe primary law of the EU consists mainly of the founding treaties, the \"core\" treaties being the Treaty on European Union (TEU) and the Treaty on the Functioning of the European Union (TFEU). The Treaties contain formal and substantive provisions, which frame policies of the European Union institutions and determine the division of competences between the European Union and its member states. The TEU establishes that European Union law applies to the metropolitan territories of the member states, as well as certain islands and overseas territories, including Madeira, the Canary Islands and the French overseas departments. European Union law also applies in territories where a member state is responsible for external relations, for example Gibraltar and the Åland islands. The TEU allows the European Council to make specific provisions for regions, as for example done for customs matters in Gibraltar and Saint-Pierre-et-Miquelon. The TEU specifically excludes certain regions, for example the Faroe Islands, from the jurisdiction of European Union law. Treaties apply as soon as they enter into force, unless stated otherwise, and are generally concluded for an unlimited period. The TEU provides that commitments entered into by the member states between themselves before the treaty was signed no longer apply.[vague] All EU member states are regarded as subject to the general obligation of the principle of cooperation, as stated in the TEU, whereby member states are obliged not to take measure which could jeopardise the attainment of the TEU objectives. The Court of Justice of the European Union can interpret the Treaties, but it cannot rule on their validity, which is subject to international law. Individuals may rely on primary law in the Court of Justice of the European Union if the Treaty provisions have a direct effect and they are sufficiently clear, precise and unconditional.\n\nQuestion: When do the stated Treaties apply?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:11.496442+00:00",
+  "request_end": "2026-10-30T06:26:11.941985+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.44740729199838825,
+    "cpu_package_energy_j": 5.44,
+    "cpu_core_energy_j": 4.73,
+    "cpu_package_avg_power_w": 12.158943533758045,
+    "cpu_core_avg_power_w": 10.572022594609477,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 30.299540332360845,
+    "gpu_avg_power_w": 67.7225,
+    "gpu_peak_power_w": 71.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.066e-06,
+    "preflight_health_model_residency_s": 0.006208269,
+    "measurement_setup_s": 0.000819082,
+    "switch_unload_s": 0.001022146,
+    "request_wall_s": 0.44555269,
+    "ollama_load_s": 0.000580028,
+    "ollama_total_s": 0.444247902,
+    "ollama_after_load_s": 0.44366787399999996,
+    "http_minus_ollama_s": 0.0013047880000000012,
+    "measurement_finalize_s": 0.011651561,
+    "postflight_residency_s": 0.002465349,
+    "observed_decision_to_response_s": 0.453861622,
+    "minimal_hot_route_path_s": 0.445556756,
+    "minimal_route_path_with_unload_s": 0.446578902
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that \"Treaties apply as soon as they enter into force\".",
+  "latency_s": 0.4454925060272217,
+  "ollama_load_duration_s": 0.000580028,
+  "ollama_total_duration_s": 0.444247902,
+  "prompt_tokens": 404,
+  "output_tokens": 19,
+  "attempt": 1,
+  "error": null
+}

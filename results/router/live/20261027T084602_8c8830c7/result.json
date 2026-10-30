@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084602_8c8830c7",
+  "query_id": "squad_v2_5db6ded5b13608a1",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe concept of legal certainty is recognised one of the general principles of European Union law by the European Court of Justice since the 1960s. It is an important general principle of international law and public law, which predates European Union law. As a general principle in European Union law it means that the law must be certain, in that it is clear and precise, and its legal implications foreseeable, specially when applied to financial obligations. The adoption of laws which will have legal effect in the European Union must have a proper legal basis. Legislation in member states which implements European Union law must be worded so that it is clearly understandable by those who are subject to the law. In European Union law the general principle of legal certainty prohibits Ex post facto laws, i.e. laws should not take effect before they are published. The doctrine of legitimate expectation, which has its roots in the principles of legal certainty and good faith, is also a central element of the general principle of legal certainty in European Union law. The legitimate expectation doctrine holds that and that \"those who act in good faith on the basis of law as it is or seems to be should not be frustrated in their expectations\".\n\nQuestion: What must the adoption of laws which will have legal effect in the EU have?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1454,
+      "prompt_word_count": 246,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.002751031636863824,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:46:02.058803+00:00",
+  "request_end": "2026-10-27T08:46:04.045135+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9880685079988325,
+    "cpu_package_energy_j": 124.25,
+    "cpu_core_energy_j": 120.25,
+    "cpu_package_avg_power_w": 62.49784627646894,
+    "cpu_core_avg_power_w": 60.485843177025274,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 102.21952444152197,
+    "gpu_avg_power_w": 51.4165,
+    "gpu_peak_power_w": 82.74,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000193636,
+    "preflight_health_model_residency_s": 0.00515874,
+    "measurement_setup_s": 0.000967275,
+    "switch_unload_s": 0.000758365,
+    "request_wall_s": 1.986333251,
+    "ollama_load_s": 0.000393342,
+    "ollama_total_s": 1.98553218,
+    "ollama_after_load_s": 1.9851388380000001,
+    "http_minus_ollama_s": 0.000801070999999931,
+    "measurement_finalize_s": 0.115071184,
+    "postflight_residency_s": 0.000852194,
+    "observed_decision_to_response_s": 1.993587588,
+    "minimal_hot_route_path_s": 1.9865268870000001,
+    "minimal_route_path_with_unload_s": 1.987285252
+  },
+  "model_was_loaded_before": true,
+  "response": "a proper legal basis",
+  "latency_s": 1.9863059520721436,
+  "ollama_load_duration_s": 0.000393342,
+  "ollama_total_duration_s": 1.98553218,
+  "prompt_tokens": 296,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

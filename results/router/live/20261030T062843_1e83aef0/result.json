@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062843_1e83aef0",
+  "query_id": "mbpp_5658b88806a236b6",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the average of cubes of first n natural numbers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:43.702164+00:00",
+  "request_end": "2026-10-30T06:28:45.326554+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.6261841359955724,
+    "cpu_package_energy_j": 25.77,
+    "cpu_core_energy_j": 22.87,
+    "cpu_package_avg_power_w": 15.846913906968629,
+    "cpu_core_avg_power_w": 14.063598022986906,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 123.71399087603317,
+    "gpu_avg_power_w": 76.07625,
+    "gpu_peak_power_w": 81.72,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.482e-06,
+    "preflight_health_model_residency_s": 0.00496653,
+    "measurement_setup_s": 0.000854143,
+    "switch_unload_s": 0.000917483,
+    "request_wall_s": 1.624399909,
+    "ollama_load_s": 0.000406732,
+    "ollama_total_s": 1.623073931,
+    "ollama_after_load_s": 1.622667199,
+    "http_minus_ollama_s": 0.0013259780000001165,
+    "measurement_finalize_s": 0.035737375,
+    "postflight_residency_s": 0.00262089,
+    "observed_decision_to_response_s": 1.631386875,
+    "minimal_hot_route_path_s": 1.6244043910000001,
+    "minimal_route_path_with_unload_s": 1.6253218740000002
+  },
+  "model_was_loaded_before": true,
+  "response": "def average_of_cubes(n):\n    \"\"\"\n    Calculate the average of the cubes of the first n natural numbers.\n    \n    Parameters:\n        n (int): The number of terms to include in the sum.\n    \n    Returns:\n        float: The average of the cubes.\n    \"\"\"\n    if n < 1:\n        raise ValueError(\"n must be a positive integer.\")\n    \n    total = 0\n    for i in range(1, n + 1):\n        cube = i ** 3\n        total += cube\n    \n    return total / (n + 1)",
+  "latency_s": 1.6243395805358887,
+  "ollama_load_duration_s": 0.000406732,
+  "ollama_total_duration_s": 1.623073931,
+  "prompt_tokens": 49,
+  "output_tokens": 130,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061900_0df18db5",
+  "query_id": "squad_v2_43d5a4e49f57dec2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThis vibrant and culturally diverse area of retail businesses and residences experienced a renewal after a significant decline in the late 1960s and 1970s.[citation needed] After decades of neglect and suburban flight, the neighborhood revival followed the re-opening of the Tower Theatre in the late 1970s, which at that time showed second and third run movies, along with classic films. Roger Rocka's Dinner Theater & Good Company Players also opened nearby in 1978,[citation needed] at Olive and Wishon Avenues. Fresno native Audra McDonald performed in the leading roles of Evita and The Wiz at the theater while she was a high school student. McDonald subsequently became a leading performer on Broadway in New York City and a Tony award winning actress. Also in the Tower District is Good Company Players' 2nd Space Theatre.\n\nQuestion: What did Roger Rocka's Dinner Theater & Good Company Players show?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:00.081025+00:00",
+  "request_end": "2026-10-30T06:19:00.486511+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.4072384390165098,
+    "cpu_package_energy_j": 10.4,
+    "cpu_core_energy_j": 9.61,
+    "cpu_package_avg_power_w": 25.537864316335757,
+    "cpu_core_avg_power_w": 23.597968853844865,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 30.42478377892345,
+    "gpu_avg_power_w": 74.71000000000001,
+    "gpu_peak_power_w": 74.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.611e-06,
+    "preflight_health_model_residency_s": 0.004469927,
+    "measurement_setup_s": 0.000842469,
+    "switch_unload_s": 0.000899344,
+    "request_wall_s": 0.405485722,
+    "ollama_load_s": 0.000423133,
+    "ollama_total_s": 0.404640561,
+    "ollama_after_load_s": 0.404217428,
+    "http_minus_ollama_s": 0.0008451609999999832,
+    "measurement_finalize_s": 0.068109002,
+    "postflight_residency_s": 0.003116313,
+    "observed_decision_to_response_s": 0.411929749,
+    "minimal_hot_route_path_s": 0.405489333,
+    "minimal_route_path_with_unload_s": 0.406388677
+  },
+  "model_was_loaded_before": true,
+  "response": "Roger Rocka's Dinner Theater & Good Company Players showed second and third run movies, along with classic films.",
+  "latency_s": 0.40545201301574707,
+  "ollama_load_duration_s": 0.000423133,
+  "ollama_total_duration_s": 0.404640561,
+  "prompt_tokens": 232,
+  "output_tokens": 23,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062802_50b1d7d4",
+  "query_id": "gsm8k_98964da49d0a9840",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nRobert is building a 15 foot long, 10 foot wide, rectangular wooden fence around his garden.  He needs 2 wood slats for every foot of fencing he builds.  How many wooden slats will he need?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:02.609519+00:00",
+  "request_end": "2026-10-30T06:28:05.803882+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.196300464012893,
+    "cpu_package_energy_j": 43.99,
+    "cpu_core_energy_j": 38.28,
+    "cpu_package_avg_power_w": 13.76278622591426,
+    "cpu_core_avg_power_w": 11.976345913343893,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 246.21302243070315,
+    "gpu_avg_power_w": 77.030625,
+    "gpu_peak_power_w": 81.43,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.515e-06,
+    "preflight_health_model_residency_s": 0.004788024,
+    "measurement_setup_s": 0.000905576,
+    "switch_unload_s": 0.001022468,
+    "request_wall_s": 3.194361598,
+    "ollama_load_s": 0.000397415,
+    "ollama_total_s": 3.193614115,
+    "ollama_after_load_s": 3.1932167,
+    "http_minus_ollama_s": 0.0007474830000000487,
+    "measurement_finalize_s": 0.118694055,
+    "postflight_residency_s": 0.004465567,
+    "observed_decision_to_response_s": 3.201335649,
+    "minimal_hot_route_path_s": 3.194366113,
+    "minimal_route_path_with_unload_s": 3.195388581
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total length of fencing required and then multiply that by the number of wood slats needed per foot of fence.\n\n**Step 1: Calculate the perimeter of the rectangular garden.**\nThe dimensions of the garden are $15$ feet (length) and $10$ feet (width).\nThe formula for the perimeter ($P$) of a rectangle is:\n$$P = 2 \\times (\\text{length} + \\text{width})$$\n\nSubstitute the given values into the formula:\n$$P = 2 \\times (15 + 10)$$\n$$P = 2 \\times 25$$\n$$P = 50 \\text{ feet}$$\n\n**Step 2: Calculate the total number of wood slats.**\nThe problem states that Robert needs $2$ wood slats for every foot of fencing.\nTotal slats = (Total length of fencing) $\\times$ (Slats per foot)\nTotal slats = $50 \\text{ feet} \\times 2 \\text{ slats/foot}$\nTotal slats = $100$\n\n**Final Answer:**\n100",
+  "latency_s": 3.1943347454071045,
+  "ollama_load_duration_s": 0.000397415,
+  "ollama_total_duration_s": 3.193614115,
+  "prompt_tokens": 85,
+  "output_tokens": 256,
+  "attempt": 1,
+  "error": null
+}

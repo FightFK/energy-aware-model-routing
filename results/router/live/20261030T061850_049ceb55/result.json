@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061850_049ceb55",
+  "query_id": "squad_v2_10c266e8f6b77ac2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Beroida, also known as Nuda, have no feeding appendages, but their large pharynx, just inside the large mouth and filling most of the saclike body, bears \"macrocilia\" at the oral end. These fused bundles of several thousand large cilia are able to \"bite\" off pieces of prey that are too large to swallow whole – almost always other ctenophores. In front of the field of macrocilia, on the mouth \"lips\" in some species of Beroe, is a pair of narrow strips of adhesive epithelial cells on the stomach wall that \"zip\" the mouth shut when the animal is not feeding, by forming intercellular connections with the opposite adhesive strip. This tight closure streamlines the front of the animal when it is pursuing prey.\n\nQuestion: What is one thing cilia don't have?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:50.145690+00:00",
+  "request_end": "2026-10-30T06:18:50.349203+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20544936900842004,
+    "cpu_package_energy_j": 3.92,
+    "cpu_core_energy_j": 3.52,
+    "cpu_package_avg_power_w": 19.08012674324322,
+    "cpu_core_avg_power_w": 17.133175034749016,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.125182546399884,
+    "gpu_avg_power_w": 73.62,
+    "gpu_peak_power_w": 74.69,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.429e-06,
+    "preflight_health_model_residency_s": 0.004774673,
+    "measurement_setup_s": 0.000903942,
+    "switch_unload_s": 0.00101219,
+    "request_wall_s": 0.203521045,
+    "ollama_load_s": 0.000530123,
+    "ollama_total_s": 0.202288776,
+    "ollama_after_load_s": 0.201758653,
+    "http_minus_ollama_s": 0.001232269000000008,
+    "measurement_finalize_s": 0.0653765,
+    "postflight_residency_s": 0.001195833,
+    "observed_decision_to_response_s": 0.210458427,
+    "minimal_hot_route_path_s": 0.203525474,
+    "minimal_route_path_with_unload_s": 0.204537664
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.20346713066101074,
+  "ollama_load_duration_s": 0.000530123,
+  "ollama_total_duration_s": 0.202288776,
+  "prompt_tokens": 218,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

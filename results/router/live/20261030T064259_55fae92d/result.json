@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064259_55fae92d",
+  "query_id": "squad_v2_0b5a5fca74e8f45e",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nVictoria (abbreviated as Vic) is a state in the south-east of Australia. Victoria is Australia's most densely populated state and its second-most populous state overall. Most of its population is concentrated in the area surrounding Port Phillip Bay, which includes the metropolitan area of its capital and largest city, Melbourne, which is Australia's second-largest city. Geographically the smallest state on the Australian mainland, Victoria is bordered by Bass Strait and Tasmania to the south,[note 1] New South Wales to the north, the Tasman Sea to the east, and South Australia to the west.\n\nQuestion: Where in Australia is Victoria located?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:59.016654+00:00",
+  "request_end": "2026-10-30T06:42:59.265829+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.25059341298765503,
+    "cpu_package_energy_j": 8.73,
+    "cpu_core_energy_j": 8.18,
+    "cpu_package_avg_power_w": 34.837308355068636,
+    "cpu_core_avg_power_w": 32.64251802342056,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.774020036196259,
+    "gpu_avg_power_w": 62.946666666666665,
+    "gpu_peak_power_w": 65.09,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.31e-06,
+    "preflight_health_model_residency_s": 0.004979993,
+    "measurement_setup_s": 0.000689645,
+    "switch_unload_s": 0.000718258,
+    "request_wall_s": 0.249176552,
+    "ollama_load_s": 0.000498275,
+    "ollama_total_s": 0.248450409,
+    "ollama_after_load_s": 0.24795213400000002,
+    "http_minus_ollama_s": 0.0007261429999999847,
+    "measurement_finalize_s": 0.118078608,
+    "postflight_residency_s": 0.00343568,
+    "observed_decision_to_response_s": 0.255741776,
+    "minimal_hot_route_path_s": 0.249180862,
+    "minimal_route_path_with_unload_s": 0.24989912
+  },
+  "model_was_loaded_before": true,
+  "response": "Victoria is located in the south-east of Australia.",
+  "latency_s": 0.24915146827697754,
+  "ollama_load_duration_s": 0.000498275,
+  "ollama_total_duration_s": 0.248450409,
+  "prompt_tokens": 166,
+  "output_tokens": 11,
+  "attempt": 1,
+  "error": null
+}

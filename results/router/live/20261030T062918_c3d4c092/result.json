@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062918_c3d4c092",
+  "query_id": "gsm8k_998bae6a40b82ac1",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTyrion changes his face mask two times every time he goes out. If he goes out three times a day, how many face masks does he use every 2 days?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:18.691226+00:00",
+  "request_end": "2026-10-30T06:29:21.362500+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.6726077609928325,
+    "cpu_package_energy_j": 45.83,
+    "cpu_core_energy_j": 40.93,
+    "cpu_package_avg_power_w": 17.148045691139824,
+    "cpu_core_avg_power_w": 15.314630376136877,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 210.87667118014485,
+    "gpu_avg_power_w": 78.90296296296297,
+    "gpu_peak_power_w": 82.98,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.148e-06,
+    "preflight_health_model_residency_s": 0.004405555,
+    "measurement_setup_s": 0.00060596,
+    "switch_unload_s": 0.000705465,
+    "request_wall_s": 2.671285962,
+    "ollama_load_s": 0.000397108,
+    "ollama_total_s": 2.67003623,
+    "ollama_after_load_s": 2.669639122,
+    "http_minus_ollama_s": 0.0012497319999997814,
+    "measurement_finalize_s": 0.115503478,
+    "postflight_residency_s": 0.001168869,
+    "observed_decision_to_response_s": 2.677177113,
+    "minimal_hot_route_path_s": 2.6712901099999997,
+    "minimal_route_path_with_unload_s": 2.671995575
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Determine the frequency of wearing the mask:**\n    The problem states that Tyrion changes his face mask \"two times every time he goes out.\"\n    Therefore, the number of times he wears a mask per day is $2 \\times 3 = 6$ times.\n\n2.  **Calculate the total number of days in the given period:**\n    The problem asks for the number of face masks used every **2 days**.\n    Total days = $2$.\n\n3.  **Calculate the total number of mask changes:**\n    Since he wears a mask 6 times per day, and there are 2 days in the interval:\n    Total changes = (Times per day) $\\times$ (Number of days)\n    Total changes = $6 \\times 2 = 12$.\n\n4.  **Final Answer:**\n    The total number of face masks used is 12.\n\nFINAL ANSWER: 12",
+  "latency_s": 2.671226978302002,
+  "ollama_load_duration_s": 0.000397108,
+  "ollama_total_duration_s": 2.67003623,
+  "prompt_tokens": 72,
+  "output_tokens": 218,
+  "attempt": 1,
+  "error": null
+}

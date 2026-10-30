@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063111_49c6b124",
+  "query_id": "squad_v2_fb879c3fd7774f04",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nColonel Monckton, in the sole British success that year, captured Fort Beauséjour in June 1755, cutting the French fortress at Louisbourg off from land-based reinforcements. To cut vital supplies to Louisbourg, Nova Scotia's Governor Charles Lawrence ordered the deportation of the French-speaking Acadian population from the area. Monckton's forces, including companies of Rogers' Rangers, forcibly removed thousands of Acadians, chasing down many who resisted, and sometimes committing atrocities. More than any other factor, the cutting off of supplies to Louisbourg led to its demise. The Acadian resistance, in concert with native allies, including the Mi'kmaq, was sometimes quite stiff, with ongoing frontier raids (against Dartmouth and Lunenburg among others). Other than the campaigns to expel the Acadians (ranging around the Bay of Fundy, on the Petitcodiac and St. John rivers, and Île Saint-Jean), the only clashes of any size were at Petitcodiac in 1755 and at Bloody Creek near Annapolis Royal in 1757.\n\nQuestion: Who captured Fort Beausejour?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:11.068075+00:00",
+  "request_end": "2026-10-30T06:31:11.330128+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.26320116900024004,
+    "cpu_package_energy_j": 9.79,
+    "cpu_core_energy_j": 9.21,
+    "cpu_package_avg_power_w": 37.19588342706438,
+    "cpu_core_avg_power_w": 34.99224579808611,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 19.787463885438044,
+    "gpu_avg_power_w": 75.17999999999999,
+    "gpu_peak_power_w": 75.69,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.101e-06,
+    "preflight_health_model_residency_s": 0.003786042,
+    "measurement_setup_s": 0.000534585,
+    "switch_unload_s": 0.000603185,
+    "request_wall_s": 0.262055343,
+    "ollama_load_s": 0.000466765,
+    "ollama_total_s": 0.261357233,
+    "ollama_after_load_s": 0.26089046800000004,
+    "http_minus_ollama_s": 0.000698109999999974,
+    "measurement_finalize_s": 0.118135959,
+    "postflight_residency_s": 0.003589381,
+    "observed_decision_to_response_s": 0.26715692,
+    "minimal_hot_route_path_s": 0.262059444,
+    "minimal_route_path_with_unload_s": 0.262662629
+  },
+  "model_was_loaded_before": true,
+  "response": "Colonel Monckton.",
+  "latency_s": 0.26202964782714844,
+  "ollama_load_duration_s": 0.000466765,
+  "ollama_total_duration_s": 0.261357233,
+  "prompt_tokens": 276,
+  "output_tokens": 7,
+  "attempt": 1,
+  "error": null
+}

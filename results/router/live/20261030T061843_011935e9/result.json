@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061843_011935e9",
+  "query_id": "gsm8k_d8ed8ca27d83a63d",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThere are five phones on a phone plan. The main phone costs twice as much as each additional phone. If the main phone plan costs $20, how much does the whole phone plan cost?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:43.746605+00:00",
+  "request_end": "2026-10-30T06:18:49.953638+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.208436479006195,
+    "cpu_package_energy_j": 94.18,
+    "cpu_core_energy_j": 83.14,
+    "cpu_package_avg_power_w": 15.169680855795066,
+    "cpu_core_avg_power_w": 13.391455365797427,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 495.88284198906115,
+    "gpu_avg_power_w": 79.87241935483871,
+    "gpu_peak_power_w": 82.12,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.027e-06,
+    "preflight_health_model_residency_s": 0.005218852,
+    "measurement_setup_s": 0.000613998,
+    "switch_unload_s": 0.000767357,
+    "request_wall_s": 6.207045617,
+    "ollama_load_s": 0.000493185,
+    "ollama_total_s": 6.205807992,
+    "ollama_after_load_s": 6.205314807000001,
+    "http_minus_ollama_s": 0.001237624999999909,
+    "measurement_finalize_s": 0.065437187,
+    "postflight_residency_s": 0.001224658,
+    "observed_decision_to_response_s": 6.213823758,
+    "minimal_hot_route_path_s": 6.2070496440000005,
+    "minimal_route_path_with_unload_s": 6.2078170010000004
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the number of phones**: There are five phones in total.\n2.  **Determine the cost of one additional phone**: The problem states that the main phone costs twice as much as each *additional* phone.\n    *   Let $x$ be the cost of one additional phone.\n    *   Then, the cost of the main phone is $2x$.\n3.  **Calculate the total cost of one phone plan**: The problem states that the main phone plan costs $\\$20$.\n    *   Total Cost = (Cost of Main Phone) + (Cost of Additional Phones)\n    *   Total Cost = $20 + (5 \\times x)$\n4.  **Set up an equation**: We know the total cost is $\\$20$, so:\n    $$20 + 5x = 20$$\n5.  **Solve for $x$**:\n    *   Subtract 20 from both sides:\n        $$5x = 0$$\n    *   Divide by 5:\n        $$x = 0$$\n6.  **Calculate the total cost**: Now substitute $x = 0$ back into the equation for the total cost:\n    *   Total Cost = $20 + (5 \\times 0)$\n    *   Total Cost = $20 + 0$\n    *   Total Cost = $20$\n\nAlternatively, since the main phone is twice as expensive as every other phone, and there are five phones, the cost of all five phones must be exactly equal to the cost of the main phone. If the main phone costs $\\$20$, then each of the four additional phones costs $\\$5$.\nTotal Cost = Main Phone + 4 Additional Phones = $\\$20 + \\$20 = \\$40$.\n\nWait, let me re-read carefully: \"The main phone costs twice as much as each additional phone.\"\nIf there are 5 phones:\nPhone A (Main) = $2 \\times$ (Phone B to Phone F).\nTotal Cost = $2 \\times$ (Cost of one additional phone) + (Cost of the main phone).\nLet $C_{additional} = x$.\nThen Main Cost = $2x$.\nTotal Cost = $2x + 20$.",
+  "latency_s": 6.2069854736328125,
+  "ollama_load_duration_s": 0.000493185,
+  "ollama_total_duration_s": 6.205807992,
+  "prompt_tokens": 76,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

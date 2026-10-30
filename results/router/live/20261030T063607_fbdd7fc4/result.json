@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063607_fbdd7fc4",
+  "query_id": "gsm8k_dcb5d6e69e4ded78",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nPaul is driving a car twice a day: in the morning, and in the afternoon. He did that for 14 days. Each morning ride cost him about $6, and each afternoon ride, about $2. How much money did he spend on driving his car during these two weeks?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:07.030169+00:00",
+  "request_end": "2026-10-30T06:36:10.484961+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.4564040359982755,
+    "cpu_package_energy_j": 49.05,
+    "cpu_core_energy_j": 42.99,
+    "cpu_package_avg_power_w": 14.19104927813609,
+    "cpu_core_avg_power_w": 12.43778202787096,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 274.96812354730866,
+    "gpu_avg_power_w": 79.55323529411764,
+    "gpu_peak_power_w": 82.34,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.926e-06,
+    "preflight_health_model_residency_s": 0.004913408,
+    "measurement_setup_s": 0.0006793,
+    "switch_unload_s": 0.000918073,
+    "request_wall_s": 3.454794824,
+    "ollama_load_s": 0.000474847,
+    "ollama_total_s": 3.453756443,
+    "ollama_after_load_s": 3.453281596,
+    "http_minus_ollama_s": 0.001038380999999866,
+    "measurement_finalize_s": 0.009319096,
+    "postflight_residency_s": 0.001916004,
+    "observed_decision_to_response_s": 3.461491682,
+    "minimal_hot_route_path_s": 3.45479875,
+    "minimal_route_path_with_unload_s": 3.455716823
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount of money Paul spent on driving his car, we need to calculate the daily costs for both days of the week and multiply by the number of days in the week (7).\n\n**Step 1: Calculate the cost per day.**\n*   **Morning ride:** $6.00\n*   **Afternoon ride:** $2.00\n*   **Daily total:** $6.00 + $2.00 = $8.00\n\n**Step 2: Determine the number of days in the week.**\nThere are 7 days in a week (Monday through Sunday).\n\n**Step 3: Calculate the total spending for the two weeks.**\n*   **Total daily cost:** $8.00/day $\\times$ 7 days = $56.00\n*   **Total for two weeks:** $56.00 $\\times$ 2 weeks = $112.00\n\nAlternatively, you can multiply the daily total by the number of days in the week:\n$8.00 \\times 7 = 56$ (per day)\n$56 \\times 2 = 112$ (for two weeks)\n\nThe final result is $112.00.\n\nFINAL ANSWER: 112",
+  "latency_s": 3.4547548294067383,
+  "ollama_load_duration_s": 0.000474847,
+  "ollama_total_duration_s": 3.453756443,
+  "prompt_tokens": 96,
+  "output_tokens": 280,
+  "attempt": 1,
+  "error": null
+}

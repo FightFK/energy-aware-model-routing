@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061717_bbfcef11",
+  "query_id": "gsm8k_96da2f8885ba92c9",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTanya makes a salt scrub from salt, oil, fragrance, citrus zest, and sugar. She makes enough to fill a 10-ounce jar each time. She uses the same amount of citrus zest as fragrance and the same amount of salt as sugar. She uses twice as much oil as salt and twice as much salt as zest. How many ounces of oil does she use?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-30T06:17:18.142487+00:00",
+  "request_end": "2026-10-30T06:17:28.925561+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 11.028421238996089,
+    "cpu_package_energy_j": 251.12,
+    "cpu_core_energy_j": 231.38,
+    "cpu_package_avg_power_w": 22.770258277045947,
+    "cpu_core_avg_power_w": 20.980337528444135,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 610.0275089083007,
+    "gpu_avg_power_w": 55.31412844036697,
+    "gpu_peak_power_w": 80.78,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.517e-06,
+    "preflight_health_model_residency_s": 0.003809725,
+    "measurement_setup_s": 0.000640237,
+    "switch_unload_s": 0.244688727,
+    "request_wall_s": 10.783079569,
+    "ollama_load_s": 3.041576887,
+    "ollama_total_s": 10.781996059,
+    "ollama_after_load_s": 7.740419172000001,
+    "http_minus_ollama_s": 0.001083509999999066,
+    "measurement_finalize_s": 0.064970799,
+    "postflight_residency_s": 0.001042379,
+    "observed_decision_to_response_s": 11.032407595,
+    "minimal_hot_route_path_s": 10.783083086,
+    "minimal_route_path_with_unload_s": 11.027771813
+  },
+  "model_was_loaded_before": false,
+  "response": "To solve this problem, let's define the variables for the amounts of each ingredient used in one jar:\n- Let $x$ be the amount of **citrus zest**.\n- Let $y$ be the amount of **fragrance**.\n- Let $z$ be the amount of **salt**.\n- Let $w$ be the amount of **oil**.\n- Let $v$ be the amount of **sugar**.\n\nBased on the problem description, we can set up the following equations:\n\n1.  **Total volume**: The jar holds 10 ounces.\n    $$x + y + z + w + v = 10$$\n\n2.  **Citrus zest equals fragrance**:\n    $$x = y$$\n\n3.  **Salt equals sugar**:\n    $$z = v$$\n\n4.  **Oil is twice as much as salt**:\n    $$w = 2z$$\n\n5.  **Salt is twice as much as zest**:\n    $$z = 2x$$\n\nNow, let's solve the system of equations step-by-step:\n\nFrom equation (3), we know $v = z$.\nSubstitute this into equation (4):\n$$w = 2z$$\n\nFrom equation (5), we have a relationship between $z$ and $x$:\n$$z = 2x \\implies x = \\frac{z}{2}$$\n\nNow, substitute $x$ and $z$ in terms of $x$ into the volume equation (1):\n- Substitute $y = x$\n- Substitute $v = z$\n- Substitute $w = 2z$\n\nThe equation becomes:\n$$x + x + z + 2z = 10$$\nCombine like terms:\n$$2x + 3z = 10$$\n\nNow, substitute the expression for $z$ in terms of $x$ ($z = 2x$) into this new equation:\n$$2x + 3(2x) = 10$$\n$$2x + 6x = 10$$\n$$8x = 10$$\n$$x = \\frac{10}{8}$$\n$$x = 1.25$$\n\nNow we can find the value of $z$ (which represents salt):\n$$z = 2x = 2(1.25) = 2",
+  "latency_s": 10.783031463623047,
+  "ollama_load_duration_s": 3.041576887,
+  "ollama_total_duration_s": 10.781996059,
+  "prompt_tokens": 114,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

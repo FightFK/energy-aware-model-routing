@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064017_7e3ae0b5",
+  "query_id": "squad_v2_b6f55a779f855e6e",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe first European to travel the length of the Amazon River was Francisco de Orellana in 1542. The BBC's Unnatural Histories presents evidence that Orellana, rather than exaggerating his claims as previously thought, was correct in his observations that a complex civilization was flourishing along the Amazon in the 1540s. It is believed that the civilization was later devastated by the spread of diseases from Europe, such as smallpox. Since the 1970s, numerous geoglyphs have been discovered on deforested land dating between AD 0–1250, furthering claims about Pre-Columbian civilizations. Ondemar Dias is accredited with first discovering the geoglyphs in 1977 and Alceu Ranzi with furthering their discovery after flying over Acre. The BBC's Unnatural Histories presented evidence that the Amazon rainforest, rather than being a pristine wilderness, has been shaped by man for at least 11,000 years through practices such as forest gardening and terra preta.\n\nQuestion: In the 1540s what region lacked a complex civilization?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:17.337241+00:00",
+  "request_end": "2026-10-30T06:40:18.169960+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.8345809669990558,
+    "cpu_package_energy_j": 17.16,
+    "cpu_core_energy_j": 15.65,
+    "cpu_package_avg_power_w": 20.561216560812625,
+    "cpu_core_avg_power_w": 18.751925359948576,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 61.23007587009449,
+    "gpu_avg_power_w": 73.36625000000001,
+    "gpu_peak_power_w": 75.19,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.134e-06,
+    "preflight_health_model_residency_s": 0.004499901,
+    "measurement_setup_s": 0.000873939,
+    "switch_unload_s": 0.000958181,
+    "request_wall_s": 0.832735108,
+    "ollama_load_s": 0.000491399,
+    "ollama_total_s": 0.831137419,
+    "ollama_after_load_s": 0.8306460200000001,
+    "http_minus_ollama_s": 0.0015976889999999022,
+    "measurement_finalize_s": 0.035477769,
+    "postflight_residency_s": 0.00157225,
+    "observed_decision_to_response_s": 0.839316207,
+    "minimal_hot_route_path_s": 0.8327392419999999,
+    "minimal_route_path_with_unload_s": 0.8336974229999999
+  },
+  "model_was_loaded_before": true,
+  "response": "The text states that the civilization was \"later devastated\" by diseases from Europe, implying it did not survive or flourish in that region during the 1540s. Therefore, the region lacking a complex civilization is the Amazon River itself (or the area along it).",
+  "latency_s": 0.8326597213745117,
+  "ollama_load_duration_s": 0.000491399,
+  "ollama_total_duration_s": 0.831137419,
+  "prompt_tokens": 278,
+  "output_tokens": 56,
+  "attempt": 1,
+  "error": null
+}

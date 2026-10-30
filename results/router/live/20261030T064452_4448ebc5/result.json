@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064452_4448ebc5",
+  "query_id": "gsm8k_f6e0a1e2ac41945a",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJulia’s boat sprang a leak while she was out on the lake. The boat was taking on two liters of water for every ten feet she rowed back towards shore. It took her sixteen seconds to row twenty feet. The shore was 64 seconds away. How much water had the boat taken on by the time Julia reached shore?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:44:52.019105+00:00",
+  "request_end": "2026-10-30T06:44:58.127783+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.109994618018391,
+    "cpu_package_energy_j": 99.62,
+    "cpu_core_energy_j": 88.85,
+    "cpu_package_avg_power_w": 16.304433346998433,
+    "cpu_core_avg_power_w": 14.541747669953931,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 489.8222423111429,
+    "gpu_avg_power_w": 80.16737704918033,
+    "gpu_peak_power_w": 83.51,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.804e-06,
+    "preflight_health_model_residency_s": 0.004967046,
+    "measurement_setup_s": 0.000609217,
+    "switch_unload_s": 0.000685116,
+    "request_wall_s": 6.108690039,
+    "ollama_load_s": 0.000376259,
+    "ollama_total_s": 6.107474656,
+    "ollama_after_load_s": 6.107098397,
+    "http_minus_ollama_s": 0.0012153829999999033,
+    "measurement_finalize_s": 0.06511529,
+    "postflight_residency_s": 0.001219296,
+    "observed_decision_to_response_s": 6.115129521,
+    "minimal_hot_route_path_s": 6.108693843,
+    "minimal_route_path_with_unload_s": 6.109378959
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total amount of water added to the boat based on the rate and the distance traveled.\n\n**1. Identify the given information:**\n*   **Rate of water addition:** 2 liters per 10 feet rowed.\n*   **Time taken to row:** 16 seconds.\n*   **Distance traveled:** 20 feet.\n*   **Total time available:** 64 seconds (the distance from the shore).\n\n**2. Determine the rate of water addition in terms of time:**\nFirst, convert the rate from liters per foot to liters per second.\n$$ \\text{Rate} = \\frac{2 \\text{ liters}}{10 \\text{ feet}} = 0.2 \\text{ liters/foot} $$\n\nNext, calculate how many feet are covered in 16 seconds:\n$$ \\text{Distance} = \\text{Rate} \\times \\text{Time} $$\n$$ \\text{Distance} = 0.2 \\text{ liters/foot} \\times 16 \\text{ seconds} = 3.2 \\text{ feet} $$\n\nSo, in the time it takes to row 20 feet, Julia adds $3.2$ liters of water.\n\n**3. Calculate the total water added:**\nThe boat travels a distance of 20 feet. We know that for every 10 feet, she adds 2 liters.\n$$ \\text{Total Liters} = \\frac{\\text{Distance}}{\\text{Distance per 10 feet}} \\times \\text{Liters per 10 feet} $$\n$$ \\text{Total Liters} = \\frac{20}{10} \\times 2 = 2 \\times 2 = 4 \\text{ liters} $$\n\nAlternatively, using the time calculated in step 2:\n$$ \\text{Time for 20 feet} = 3.2 \\text{ seconds} $$\n$$ \\text{Total Time} = 64 \\text{ seconds} $$\n$$ \\text{Total Water} = \\frac{\\text{Time for 20 feet}}{\\text{Time per 10 feet}} \\times 2 $$\n$$ \\text{Total Water} = \\frac{3.2}{10} \\times 2 = 0.32 \\times 2 =",
+  "latency_s": 6.10863471031189,
+  "ollama_load_duration_s": 0.000376259,
+  "ollama_total_duration_s": 6.107474656,
+  "prompt_tokens": 106,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

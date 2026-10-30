@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063331_6b8dd98f",
+  "query_id": "gsm8k_f0cbba2470c7c870",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA local town is expanding and wants to build several new homes across the next three years. In the first year, they will build 12 homes. In the next year, they will build three times this many homes. In the third year, they will count how many homes they have built and double the amount. How many homes will the town have built over the next three years?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:31.837200+00:00",
+  "request_end": "2026-10-30T06:33:34.959196+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.1232251089822967,
+    "cpu_package_energy_j": 52.0,
+    "cpu_core_energy_j": 46.39,
+    "cpu_package_avg_power_w": 16.649456310545673,
+    "cpu_core_avg_power_w": 14.853236120119497,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 250.45142148929037,
+    "gpu_avg_power_w": 80.19,
+    "gpu_peak_power_w": 83.13,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.913e-06,
+    "preflight_health_model_residency_s": 0.004598466,
+    "measurement_setup_s": 0.000617075,
+    "switch_unload_s": 0.000601632,
+    "request_wall_s": 3.121998801,
+    "ollama_load_s": 0.000478837,
+    "ollama_total_s": 3.121265661,
+    "ollama_after_load_s": 3.1207868239999996,
+    "http_minus_ollama_s": 0.0007331400000003541,
+    "measurement_finalize_s": 0.065166182,
+    "postflight_residency_s": 0.001072652,
+    "observed_decision_to_response_s": 3.12799537,
+    "minimal_hot_route_path_s": 3.122002714,
+    "minimal_route_path_with_unload_s": 3.122604346
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the number of homes built each year step by step:\n\n1.  **First Year**: The town builds $12$ homes.\n    *   Count = $12$\n\n2.  **Second Year**: The town builds three times the amount from the first year.\n    *   Calculation: $12 \\times 3 = 36$ homes.\n    *   Count = $36$\n\n3.  **Third Year**: The town counts how many homes they have built and doubles the amount.\n    *   Total homes built so far (before doubling): $12 + 36 = 48$.\n    *   Calculation: $48 \\times 2 = 96$ homes.\n    *   Count = $96$\n\n**Total Homes**: Add the counts from all three years together.\n*   Total = $12 + 36 + 96$\n*   Total = $148 + 96$\n*   Total = $244$\n\nThe town has built a total of 244 homes over the next three years.\n\nFINAL ANSWER: 244",
+  "latency_s": 3.1219732761383057,
+  "ollama_load_duration_s": 0.000478837,
+  "ollama_total_duration_s": 3.121265661,
+  "prompt_tokens": 114,
+  "output_tokens": 258,
+  "attempt": 1,
+  "error": null
+}

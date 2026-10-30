@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064155_1d361a28",
+  "query_id": "mbpp_cba28b89eb859497",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the perimeter of a triangle.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:55.590932+00:00",
+  "request_end": "2026-10-30T06:41:59.703599+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.113955541019095,
+    "cpu_package_energy_j": 55.55,
+    "cpu_core_energy_j": 48.23,
+    "cpu_package_avg_power_w": 13.502819718425869,
+    "cpu_core_avg_power_w": 11.72351026138037,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 325.8955171140468,
+    "gpu_avg_power_w": 79.21707317073171,
+    "gpu_peak_power_w": 81.67,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.926e-06,
+    "preflight_health_model_residency_s": 0.003781816,
+    "measurement_setup_s": 0.000624071,
+    "switch_unload_s": 0.00065083,
+    "request_wall_s": 4.112671842,
+    "ollama_load_s": 0.000492438,
+    "ollama_total_s": 4.111786448,
+    "ollama_after_load_s": 4.11129401,
+    "http_minus_ollama_s": 0.0008853939999999838,
+    "measurement_finalize_s": 0.068192547,
+    "postflight_residency_s": 0.003445062,
+    "observed_decision_to_response_s": 4.117898752,
+    "minimal_hot_route_path_s": 4.112675768,
+    "minimal_route_path_with_unload_s": 4.1133265980000004
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef perimeter_of_triangle(a, b, c):\n    \"\"\"\n    Calculate the perimeter of a triangle with side lengths a, b, and c.\n    \n    Parameters:\n        a (float): First side length\n        b (float): Second side length\n        c (float): Third side length\n    \n    Returns:\n        float: Perimeter of the triangle\n        \n    Raises:\n        ValueError: If any two sides are equal or if the sum of two sides is less than or \n                     equals to the third side (triangle inequality).\n    \"\"\"\n    # Check for valid input types and non-negative values\n    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)) or not isinstance(c, (int, float)):\n        raise TypeError(\"All sides must be numeric.\")\n    \n    if a < 0 or b < 0 or c < 0:\n        raise ValueError(\"Side lengths must be non-negative.\")\n    \n    # Check for equality of two sides\n    if a == b:\n        raise ValueError(\"Cannot form a triangle with equal sides.\")\n    if b == c:\n        raise ValueError(\"Cannot form a triangle with equal sides.\")\n    if a == c:\n        raise ValueError(\"Cannot form a triangle with equal sides.\")\n    \n    # Check for triangle inequality (sum of two sides > third side)\n    if a + b <= c or a + c <= b or b + c <= a:\n        raise ValueError(\"Triangle inequality violated.\")\n    \n    return a + b + c\n```",
+  "latency_s": 4.112637996673584,
+  "ollama_load_duration_s": 0.000492438,
+  "ollama_total_duration_s": 4.111786448,
+  "prompt_tokens": 44,
+  "output_tokens": 333,
+  "attempt": 1,
+  "error": null
+}

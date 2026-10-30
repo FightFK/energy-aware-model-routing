@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063641_496604f2",
+  "query_id": "gsm8k_1a1cf797fabe7f95",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nPierson scored 278 points in one game of bowling. Nikita scored 11 more than half as many as Pierson. How many points did Pierson and Nikita have in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:41.339313+00:00",
+  "request_end": "2026-10-30T06:36:44.845496+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.507555788004538,
+    "cpu_package_energy_j": 50.6,
+    "cpu_core_energy_j": 44.38,
+    "cpu_package_avg_power_w": 14.426000057660248,
+    "cpu_core_avg_power_w": 12.652685426066439,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 273.79379185885483,
+    "gpu_avg_power_w": 78.05828571428572,
+    "gpu_peak_power_w": 82.14,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.8e-06,
+    "preflight_health_model_residency_s": 0.005508285,
+    "measurement_setup_s": 0.00064618,
+    "switch_unload_s": 0.000716077,
+    "request_wall_s": 3.506184925,
+    "ollama_load_s": 0.000376649,
+    "ollama_total_s": 3.505454361,
+    "ollama_after_load_s": 3.505077712,
+    "http_minus_ollama_s": 0.0007305639999999336,
+    "measurement_finalize_s": 0.06814118,
+    "postflight_residency_s": 0.003215109,
+    "observed_decision_to_response_s": 3.513233206,
+    "minimal_hot_route_path_s": 3.506188725,
+    "minimal_route_path_with_unload_s": 3.5069048019999998
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of points, we need to calculate the score for each player based on the information provided.\n\n**Step 1: Calculate Nikita's score.**\nThe problem states that Nikita scored \"11 more than half as many as Pierson.\"\nLet $P$ be Pierson's score and $N$ be Nikita's score.\n$$N = \\frac{1}{2}P + 11$$\n\n**Step 2: Calculate Pierson's score.**\nThe problem states that Pierson scored **278** points.\nSo, $P = 278$.\n\n**Step 3: Calculate Nikita's score.**\nSubstitute the value of $P$ into the equation from Step 1:\n$$N = \\frac{1}{2}(278) + 11$$\n$$N = 139 + 11$$\n$$N = 150$$\n\n**Step 4: Calculate the total score.**\nThe total is the sum of Pierson's and Nikita's scores.\n$$\\text{Total} = P + N$$\n$$\\text{Total} = 278 + 150$$\n$$\\text{Total} = 428$$\n\nFINAL ANSWER: 428",
+  "latency_s": 3.5061585903167725,
+  "ollama_load_duration_s": 0.000376649,
+  "ollama_total_duration_s": 3.505454361,
+  "prompt_tokens": 78,
+  "output_tokens": 281,
+  "attempt": 1,
+  "error": null
+}

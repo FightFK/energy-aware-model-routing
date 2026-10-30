@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062401_2daf930c",
+  "query_id": "gsm8k_12f26af0dcdfae8f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nChristina records her mood every day on a calendar. Over the past thirty days of moods, she had twelve good days and eight bad days and the rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. If the next three days were good, neutral, and good, how many good days were left in the month?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:01.138179+00:00",
+  "request_end": "2026-10-30T06:24:07.331512+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.194702378008515,
+    "cpu_package_energy_j": 98.08,
+    "cpu_core_energy_j": 86.98,
+    "cpu_package_avg_power_w": 15.832883327565279,
+    "cpu_core_avg_power_w": 14.04102968833226,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 500.9226180511204,
+    "gpu_avg_power_w": 80.86306451612903,
+    "gpu_peak_power_w": 83.14,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.749e-06,
+    "preflight_health_model_residency_s": 0.004048147,
+    "measurement_setup_s": 0.000679332,
+    "switch_unload_s": 0.00067059,
+    "request_wall_s": 6.193343017,
+    "ollama_load_s": 0.000380228,
+    "ollama_total_s": 6.192289025,
+    "ollama_after_load_s": 6.191908797,
+    "http_minus_ollama_s": 0.0010539920000001146,
+    "measurement_finalize_s": 0.115273095,
+    "postflight_residency_s": 0.001227697,
+    "observed_decision_to_response_s": 6.198936018,
+    "minimal_hot_route_path_s": 6.193346766,
+    "minimal_route_path_with_unload_s": 6.194017356
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the information given about Christina's mood records over the past thirty days.\n\n**1. Analyze the total number of days:**\nThe problem states she recorded moods for \"the past thirty days.\"\nTotal days = $30$.\n\n**2. Analyze the composition of the past 30 days:**\n*   **Good days:** 12\n*   **Bad days:** 8\n*   **Neutral days:** The rest.\n    *   Calculation: $30 - 12 - 8 = 10$ neutral days.\n\n**3. Analyze the specific segments of the past 30 days:**\nThe problem describes three distinct blocks of data:\n*   **Block A (First 8 days):** All Good.\n    *   Count = 8.\n*   **Block B (Second 8 days):** All Bad.\n    *   Count = 8.\n*   **Block C (Third 8 days):** All Neutral.\n    *   Count = 8.\n\n**4. Analyze the remaining days:**\nThe problem states: \"If the next three days were good, neutral, and good...\"\n*   This means there are 3 days in total that fall into these categories.\n*   Let's check if this fits within the existing counts.\n    *   We have 10 Neutral days already accounted for (from Block C).\n    *   The next three days contribute to the \"Neutral\" category.\n    *   Total Neutral days so far = $8 \\text{ (Block C)} + 3 \\text{ (next days)} = 11$.\n    *   Since there are only 10 neutral days in the entire month, this scenario is impossible if we assume the \"next three\" are all distinct from the existing 10. However, usually in these problems, the \"next three\" refer to a specific subset of days within the total count, or it implies that the existing counts (8 Good, 8 Bad) plus the new ones must sum up to 30.\n    *   Let's re-read carefully: \"Over the past thirty days... she had twelve good days and eight bad days and the rest were neutral.\" This defines the full month structure.\n    *   Then it says: \"Her first eight days were good, her second eight days were bad, and her third",
+  "latency_s": 6.193293571472168,
+  "ollama_load_duration_s": 0.000380228,
+  "ollama_total_duration_s": 6.192289025,
+  "prompt_tokens": 116,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

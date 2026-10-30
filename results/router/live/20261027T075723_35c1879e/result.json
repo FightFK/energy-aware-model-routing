@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T075723_35c1879e",
+  "query_id": "squad_v2_b0a4be02b4f6bb9e",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe success of any pathogen depends on its ability to elude host immune responses. Therefore, pathogens evolved several methods that allow them to successfully infect a host, while evading detection or destruction by the immune system. Bacteria often overcome physical barriers by secreting enzymes that digest the barrier, for example, by using a type II secretion system. Alternatively, using a type III secretion system, they may insert a hollow tube into the host cell, providing a direct route for proteins to move from the pathogen to the host. These proteins are often used to shut down host defenses.\n\nQuestion: What are bacteria unable to secrete?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 767,
+      "prompt_word_count": 121,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T07:57:23.791367+00:00",
+  "request_end": "2026-10-27T07:57:32.340587+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.66152400899955,
+    "cpu_package_energy_j": 350.72,
+    "cpu_core_energy_j": 334.22,
+    "cpu_package_avg_power_w": 40.49171942900497,
+    "cpu_core_avg_power_w": 38.58674289336804,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 361.2201972713172,
+    "gpu_avg_power_w": 41.704,
+    "gpu_peak_power_w": 73.43,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000144185,
+    "preflight_health_model_residency_s": 0.00399855,
+    "measurement_setup_s": 0.000874628,
+    "switch_unload_s": 0.111411317,
+    "request_wall_s": 8.549222893,
+    "ollama_load_s": 5.575244239,
+    "ollama_total_s": 8.54835954,
+    "ollama_after_load_s": 2.973115301,
+    "http_minus_ollama_s": 0.0008633529999997336,
+    "measurement_finalize_s": 0.00851987,
+    "postflight_residency_s": 0.000913051,
+    "observed_decision_to_response_s": 8.665811806,
+    "minimal_hot_route_path_s": 8.549367078,
+    "minimal_route_path_with_unload_s": 8.660778395
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.549187421798706,
+  "ollama_load_duration_s": 5.575244239,
+  "ollama_total_duration_s": 8.54835954,
+  "prompt_tokens": 166,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

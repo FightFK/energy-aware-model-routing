@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062531_15d552de",
+  "query_id": "squad_v2_441805ed7746c2da",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nInflammation is one of the first responses of the immune system to infection. The symptoms of inflammation are redness, swelling, heat, and pain, which are caused by increased blood flow into tissue. Inflammation is produced by eicosanoids and cytokines, which are released by injured or infected cells. Eicosanoids include prostaglandins that produce fever and the dilation of blood vessels associated with inflammation, and leukotrienes that attract certain white blood cells (leukocytes). Common cytokines include interleukins that are responsible for communication between white blood cells; chemokines that promote chemotaxis; and interferons that have anti-viral effects, such as shutting down protein synthesis in the host cell. Growth factors and cytotoxic factors may also be released. These cytokines and other chemicals recruit immune cells to the site of infection and promote healing of any damaged tissue following the removal of pathogens.\n\nQuestion: What is one of the last responses of the immune system to infection?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:31.985510+00:00",
+  "request_end": "2026-10-30T06:25:32.189725+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20584568800404668,
+    "cpu_package_energy_j": 7.76,
+    "cpu_core_energy_j": 7.33,
+    "cpu_package_avg_power_w": 37.69814211433687,
+    "cpu_core_avg_power_w": 35.60919867243418,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.969098431654274,
+    "gpu_avg_power_w": 72.72,
+    "gpu_peak_power_w": 72.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.776e-06,
+    "preflight_health_model_residency_s": 0.005359396,
+    "measurement_setup_s": 0.00077445,
+    "switch_unload_s": 0.000844853,
+    "request_wall_s": 0.204218504,
+    "ollama_load_s": 0.000397213,
+    "ollama_total_s": 0.20347551,
+    "ollama_after_load_s": 0.203078297,
+    "http_minus_ollama_s": 0.0007429939999999968,
+    "measurement_finalize_s": 0.068068619,
+    "postflight_residency_s": 0.003670463,
+    "observed_decision_to_response_s": 0.211451231,
+    "minimal_hot_route_path_s": 0.20422228,
+    "minimal_route_path_with_unload_s": 0.20506713299999998
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.2041912078857422,
+  "ollama_load_duration_s": 0.000397213,
+  "ollama_total_duration_s": 0.20347551,
+  "prompt_tokens": 243,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

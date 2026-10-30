@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063830_46803471",
+  "query_id": "squad_v2_8ad7990ff93a8303",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIt is likely that a multicomponent, adaptive immune system arose with the first vertebrates, as invertebrates do not generate lymphocytes or an antibody-based humoral response. Many species, however, utilize mechanisms that appear to be precursors of these aspects of vertebrate immunity. Immune systems appear even in the structurally most simple forms of life, with bacteria using a unique defense mechanism, called the restriction modification system to protect themselves from viral pathogens, called bacteriophages. Prokaryotes also possess acquired immunity, through a system that uses CRISPR sequences to retain fragments of the genomes of phage that they have come into contact with in the past, which allows them to block virus replication through a form of RNA interference. Offensive elements of the immune systems are also present in unicellular eukaryotes, but studies of their roles in defense are few.\n\nQuestion: Invertebrates do not generate what type of cells that are a part of the vertebrate adaptive immune system?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:30.474134+00:00",
+  "request_end": "2026-10-30T06:38:30.677280+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20452671698876657,
+    "cpu_package_energy_j": 3.0,
+    "cpu_core_energy_j": 2.65,
+    "cpu_package_avg_power_w": 14.668010341968047,
+    "cpu_core_avg_power_w": 12.956742468738442,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.0316910650894,
+    "gpu_avg_power_w": 73.495,
+    "gpu_peak_power_w": 74.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.43e-06,
+    "preflight_health_model_residency_s": 0.005040145,
+    "measurement_setup_s": 0.000608345,
+    "switch_unload_s": 0.000753592,
+    "request_wall_s": 0.203155197,
+    "ollama_load_s": 0.000488246,
+    "ollama_total_s": 0.202101215,
+    "ollama_after_load_s": 0.201612969,
+    "http_minus_ollama_s": 0.0010539820000000089,
+    "measurement_finalize_s": 0.03566845,
+    "postflight_residency_s": 0.00211053,
+    "observed_decision_to_response_s": 0.209740796,
+    "minimal_hot_route_path_s": 0.203159627,
+    "minimal_route_path_with_unload_s": 0.203913219
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.20310664176940918,
+  "ollama_load_duration_s": 0.000488246,
+  "ollama_total_duration_s": 0.202101215,
+  "prompt_tokens": 241,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

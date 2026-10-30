@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080940_35a2ba9e",
+  "query_id": "squad_v2_57d9e0ee0dabe618",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAppleTalk was a proprietary suite of networking protocols developed by Apple Inc. in 1985 for Apple Macintosh computers. It was the primary protocol used by Apple devices through the 1980s and 90s. AppleTalk included features that allowed local area networks to be established ad hoc without the requirement for a centralized router or server. The AppleTalk system automatically assigned addresses, updated the distributed namespace, and configured any required inter-network routing. It was a plug-n-play system.\n\nQuestion: What was Apple Talk \nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 656,
+      "prompt_word_count": 99,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.01524390243902439,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:09:40.411642+00:00",
+  "request_end": "2026-10-27T08:09:45.137942+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.8400305890008894,
+    "cpu_package_energy_j": 171.25,
+    "cpu_core_energy_j": 162.29,
+    "cpu_package_avg_power_w": 35.382007789200884,
+    "cpu_core_avg_power_w": 33.530779819616995,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 212.17212460162858,
+    "gpu_avg_power_w": 43.836938775510205,
+    "gpu_peak_power_w": 79.46,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000150822,
+    "preflight_health_model_residency_s": 0.005443896,
+    "measurement_setup_s": 0.00099414,
+    "switch_unload_s": 0.112724513,
+    "request_wall_s": 4.726297415,
+    "ollama_load_s": 2.740260244,
+    "ollama_total_s": 4.725480076,
+    "ollama_after_load_s": 1.9852198320000003,
+    "http_minus_ollama_s": 0.000817339000000139,
+    "measurement_finalize_s": 0.118227169,
+    "postflight_residency_s": 0.003493619,
+    "observed_decision_to_response_s": 4.845780511,
+    "minimal_hot_route_path_s": 4.7264482370000005,
+    "minimal_route_path_with_unload_s": 4.83917275
+  },
+  "model_was_loaded_before": false,
+  "response": "AppleTalk was a proprietary suite of networking protocols developed by Apple Inc. in 1985 for Apple Macintosh computers.",
+  "latency_s": 4.726267576217651,
+  "ollama_load_duration_s": 2.740260244,
+  "ollama_total_duration_s": 4.725480076,
+  "prompt_tokens": 148,
+  "output_tokens": 27,
+  "attempt": 1,
+  "error": null
+}

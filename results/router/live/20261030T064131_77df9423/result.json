@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064131_77df9423",
+  "query_id": "squad_v2_6b8eca7de2e26613",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Rhine-Meuse Delta, the most important natural region of the Netherlands begins near Millingen aan de Rijn, close to the Dutch-German border with the division of the Rhine into Waal and Nederrijn. Since the Rhine contributes most of the water, the shorter term Rhine Delta is commonly used. However, this name is also used for the river delta where the Rhine flows into Lake Constance, so it is clearer to call the larger one Rhine-Meuse delta, or even Rhine–Meuse–Scheldt delta, as the Scheldt ends in the same delta.\n\nQuestion: What is another name for Lake Constance?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:31.563738+00:00",
+  "request_end": "2026-10-30T06:41:31.749545+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18706385701079853,
+    "cpu_package_energy_j": 7.13,
+    "cpu_core_energy_j": 6.65,
+    "cpu_package_avg_power_w": 38.115326573152025,
+    "cpu_core_avg_power_w": 35.549357883795366,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.206564620685093,
+    "gpu_avg_power_w": 75.945,
+    "gpu_peak_power_w": 76.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.642e-06,
+    "preflight_health_model_residency_s": 0.004448357,
+    "measurement_setup_s": 0.000585464,
+    "switch_unload_s": 0.000661362,
+    "request_wall_s": 0.185809283,
+    "ollama_load_s": 0.000506609,
+    "ollama_total_s": 0.185056141,
+    "ollama_after_load_s": 0.18454953200000002,
+    "http_minus_ollama_s": 0.0007531419999999844,
+    "measurement_finalize_s": 0.118296618,
+    "postflight_residency_s": 0.003556384,
+    "observed_decision_to_response_s": 0.191682608,
+    "minimal_hot_route_path_s": 0.185812925,
+    "minimal_route_path_with_unload_s": 0.186474287
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.18578219413757324,
+  "ollama_load_duration_s": 0.000506609,
+  "ollama_total_duration_s": 0.185056141,
+  "prompt_tokens": 177,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

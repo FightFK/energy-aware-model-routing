@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064209_15ec6fe8",
+  "query_id": "gsm8k_47fec9f491173c57",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nGissela, Gordy, and Gary are truck drivers.  Gissela has a truck large enough to haul 4,000 pounds of gravel. Gordy's truck can haul 800 pounds more than Gissela's truck.  And when Gary brings his truck and joins Gissela and Gordy, the three trucks combined can haul a total of 11,600 pounds of gravel. How many pounds of gravel can Gary's truck carry?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:09.627224+00:00",
+  "request_end": "2026-10-30T06:42:15.737698+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.111799123988021,
+    "cpu_package_energy_j": 134.06,
+    "cpu_core_energy_j": 123.18,
+    "cpu_package_avg_power_w": 21.93462142331083,
+    "cpu_core_avg_power_w": 20.15445820471004,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 494.96655689187645,
+    "gpu_avg_power_w": 80.98540983606557,
+    "gpu_peak_power_w": 85.09,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.742e-06,
+    "preflight_health_model_residency_s": 0.003866252,
+    "measurement_setup_s": 0.000681173,
+    "switch_unload_s": 0.00062485,
+    "request_wall_s": 6.11048391,
+    "ollama_load_s": 0.000367423,
+    "ollama_total_s": 6.109386636,
+    "ollama_after_load_s": 6.109019213,
+    "http_minus_ollama_s": 0.001097274000000148,
+    "measurement_finalize_s": 0.065221091,
+    "postflight_residency_s": 0.00118542,
+    "observed_decision_to_response_s": 6.115828476,
+    "minimal_hot_route_path_s": 6.110487652,
+    "minimal_route_path_with_unload_s": 6.111112502
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step using algebra.\n\n**1. Define Variables:**\nLet $x$ be the number of pounds of gravel that Gissela's truck carries.\n\n**2. Express Other Truck Capacities:**\n*   **Gissela's Truck:** $x$ pounds.\n*   **Gordy's Truck:** The problem states Gordy's truck can haul 800 pounds *more* than Gissela's. So, Gordy's capacity is $x + 800$.\n*   **Gary's Truck:** Gary joins the group and brings his truck. The total combined capacity of all three trucks is given as 11,600 pounds.\n\n**3. Formulate the Equation:**\nThe sum of the capacities of Gissela, Gordy, and Gary's truck equals the total weight they can haul.\n$$x + (x + 800) + \\text{Gary's Capacity} = 11,600$$\n\n**4. Solve for Gary's Capacity:**\nFirst, combine the terms with $x$:\n$$2x + 800 + \\text{Gary's Capacity} = 11,600$$\n\nNext, subtract 800 from both sides to isolate the term with $x$:\n$$2x + \\text{Gary's Capacity} = 10,800$$\n\nFinally, subtract 200 (which is half of 400) from both sides to solve for $2x$:\n$$2x = 10,600$$\n$$x = 5,300$$\n\nSo, Gissela's truck carries 5,300 pounds. Now substitute this back into the equation:\n$$5,300 + \\text{Gary's Capacity} = 10,800$$\n$$\\text{Gary's Capacity} = 10,800 - 5,300$$\n$$\\text{Gary's Capacity} = 5,500$$\n\n**Verification:**\n*   Gissela: 5,300 lbs\n*   Gordy: $5,300 + 800 = 6,100$ lbs\n*   Total: $5,300 + 6,100 + \\text{",
+  "latency_s": 6.110431909561157,
+  "ollama_load_duration_s": 0.000367423,
+  "ollama_total_duration_s": 6.109386636,
+  "prompt_tokens": 136,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

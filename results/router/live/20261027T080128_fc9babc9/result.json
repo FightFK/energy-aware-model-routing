@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080128_fc9babc9",
+  "query_id": "mbpp_eb624dbe56eb6620",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to check whether it follows the sequence given in the patterns array.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 192,
+      "prompt_word_count": 31,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:01:28.632589+00:00",
+  "request_end": "2026-10-27T08:01:35.679007+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 7.217088939999485,
+    "cpu_package_energy_j": 192.63,
+    "cpu_core_energy_j": 179.66,
+    "cpu_package_avg_power_w": 26.690816976410122,
+    "cpu_core_avg_power_w": 24.893693495207614,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 339.8386849560813,
+    "gpu_avg_power_w": 47.088055555555556,
+    "gpu_peak_power_w": 84.78,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000124438,
+    "preflight_health_model_residency_s": 0.005149789,
+    "measurement_setup_s": 0.000926182,
+    "switch_unload_s": 0.169729702,
+    "request_wall_s": 7.046419824,
+    "ollama_load_s": 3.50521461,
+    "ollama_total_s": 7.045551238,
+    "ollama_after_load_s": 3.540336628,
+    "http_minus_ollama_s": 0.0008685860000001711,
+    "measurement_finalize_s": 0.118651327,
+    "postflight_residency_s": 0.003692956,
+    "observed_decision_to_response_s": 7.222514773,
+    "minimal_hot_route_path_s": 7.046544262,
+    "minimal_route_path_with_unload_s": 7.216273964
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef check_sequence(patterns):\n    \"\"\"\n    Check if the current index matches any pattern in the patterns array.\n    \n    Args:\n        patterns (list of str): List of strings representing possible next values.\n        \n    Returns:\n        bool: True if the current index is present in patterns, False otherwise.\n    \"\"\"\n    return current_index in patterns\n```",
+  "latency_s": 7.046386957168579,
+  "ollama_load_duration_s": 3.50521461,
+  "ollama_total_duration_s": 7.045551238,
+  "prompt_tokens": 49,
+  "output_tokens": 83,
+  "attempt": 1,
+  "error": null
+}

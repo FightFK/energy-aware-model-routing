@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061839_6cca7158",
+  "query_id": "gsm8k_a15faf6f6c7e4c11",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMelissa works as a pet groomer. This week, she has 8 dogs that need to be bathed, 5 cats that need their nails clipped, 3 birds that need their wings trimmed, and 12 horses that need to be brushed. If she splits the grooming jobs evenly over the days, how many animals will she groom each day of the week?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:39.949616+00:00",
+  "request_end": "2026-10-30T06:18:43.557271+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.6095920509833377,
+    "cpu_package_energy_j": 51.97,
+    "cpu_core_energy_j": 45.58,
+    "cpu_package_avg_power_w": 14.39774890512687,
+    "cpu_core_avg_power_w": 12.627465751311963,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 277.4452770120826,
+    "gpu_avg_power_w": 76.86333333333333,
+    "gpu_peak_power_w": 82.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.861e-06,
+    "preflight_health_model_residency_s": 0.005329048,
+    "measurement_setup_s": 0.00085536,
+    "switch_unload_s": 0.001069676,
+    "request_wall_s": 3.607655697,
+    "ollama_load_s": 0.000504397,
+    "ollama_total_s": 3.606539467,
+    "ollama_after_load_s": 3.6060350700000003,
+    "http_minus_ollama_s": 0.0011162300000000513,
+    "measurement_finalize_s": 0.067899583,
+    "postflight_residency_s": 0.003411441,
+    "observed_decision_to_response_s": 3.615154737,
+    "minimal_hot_route_path_s": 3.6076595580000004,
+    "minimal_route_path_with_unload_s": 3.608729234
+  },
+  "model_was_loaded_before": true,
+  "response": "To find out how many animals Melissa will groom each day, we first need to determine the total number of animals and then divide it by the number of days in the week.\n\n**Step 1: Calculate the total number of animals.**\nWe sum the number of dogs, cats, birds, and horses:\n*   Dogs: 8\n*   Cats: 5\n*   Birds: 3\n*   Horses: 12\n\nTotal = $8 + 5 + 3 + 12$\nTotal = $16 + 3 + 12$\nTotal = $19 + 12$\nTotal = $31$\n\n**Step 2: Determine the number of days in the week.**\nThere are 7 days in a week.\n\n**Step 3: Calculate the animals groomed per day.**\nDivide the total number of animals by the number of days:\n$31 \\div 7 = 4$ with a remainder of $3$.\n\nThis means she will groom 4 animals every day, and there will be 3 extra animals on one specific day.\n\nThe question asks \"how many animals will she groom each day,\" which implies the standard daily count.\n$31 / 7 \\approx 4.428...$\nRounding to the nearest whole number gives 4.\n\nFINAL ANSWER: 4",
+  "latency_s": 3.6076245307922363,
+  "ollama_load_duration_s": 0.000504397,
+  "ollama_total_duration_s": 3.606539467,
+  "prompt_tokens": 112,
+  "output_tokens": 296,
+  "attempt": 1,
+  "error": null
+}

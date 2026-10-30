@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T075957_2dc91d9e",
+  "query_id": "gsm8k_3fdba35f04dc8c46",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMelanie is a door-to-door saleswoman. She sold a third of her vacuum cleaners at the green house, 2 more to the red house, and half of what was left at the orange house. If Melanie has 5 vacuum cleaners left, how many did she start with?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 342,
+      "prompt_word_count": 65,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.005847953216374269,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 48,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T07:59:57.587005+00:00",
+  "request_end": "2026-10-27T08:00:58.825491+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 61.34817813900008,
+    "cpu_package_energy_j": 4445.47,
+    "cpu_core_energy_j": 4306.11,
+    "cpu_package_avg_power_w": 72.46295056925153,
+    "cpu_core_avg_power_w": 70.19132646846333,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 2338.4461971618157,
+    "gpu_avg_power_w": 38.11761437908497,
+    "gpu_peak_power_w": 79.41,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00018252,
+    "preflight_health_model_residency_s": 0.004290317,
+    "measurement_setup_s": 0.000857114,
+    "switch_unload_s": 0.108819337,
+    "request_wall_s": 61.238487972,
+    "ollama_load_s": 5.566197538,
+    "ollama_total_s": 61.237481218,
+    "ollama_after_load_s": 55.67128368,
+    "http_minus_ollama_s": 0.0010067540000022746,
+    "measurement_finalize_s": 0.11553349,
+    "postflight_residency_s": 0.001037582,
+    "observed_decision_to_response_s": 61.352834185,
+    "minimal_hot_route_path_s": 61.238670492000004,
+    "minimal_route_path_with_unload_s": 61.347489829000004
+  },
+  "model_was_loaded_before": false,
+  "response": "Let $x$ be the total number of vacuum cleaners Melanie started with.\n\n1.  **Green House**: She sold $\\frac{1}{3}$ of her stock.\n    Remaining: $x - \\frac{1}{3}x = \\frac{2}{3}x$.\n\n2.  **Red House**: She sold 2 more than the amount sold at the green house? No, the problem says \"2 more to the red house\". This usually implies 2 additional units compared to the previous transaction or just an absolute number of 2. Let's re-read carefully: \"She sold a third... at the green house, 2 more to the red house\".\n    Interpretation A: She sold 2 *units* (absolute number) to the red house.\n    Interpretation B: She sold 2 *more than she sold at the green house*.\n    Let's test Interpretation A first as it's the standard phrasing for \"sold X, then Y\". If it meant \"2 more than X\", it would usually say \"2 more than that\" or \"2 more than she sold at the green house\". However, \"2 more to the red house\" is slightly ambiguous. Let's look at the numbers.\n    \n    Case A (Absolute number 2):\n    Sold at Green: $\\frac{1}{3}x$\n    Sold at Red: $2$\n    Remaining before Orange: $\\frac{2}{3}x - 2$.\n    \n    Sold at Orange: Half of what was left.\n    Sold = $\\frac{1}{2}(\\frac{2}{3}x - 2) = \\frac{1}{3}x - 1$.\n    Remaining after Orange: $(\\frac{2}{3}x - 2) - (\\frac{1}{3}x - 1) = \\frac{1}{3}x - 1$.\n    \n    We are told she has 5 left.\n    $\\frac{1}{3}x - 1 = 5$\n    $\\frac{1}{3}x = 6$\n    $x = 18$.\n    \n    Let's check if this works with integer constraints.\n    Start: 18.\n    Green: $1/3$ of 18 = 6. Remaining: 12.\n    Red: 2. Remaining:",
+  "latency_s": 61.23845028877258,
+  "ollama_load_duration_s": 5.566197538,
+  "ollama_total_duration_s": 61.237481218,
+  "prompt_tokens": 94,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

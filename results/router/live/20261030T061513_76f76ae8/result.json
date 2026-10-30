@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061513_76f76ae8",
+  "query_id": "squad_v2_ec366a848019647d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFor a long time, it was thought that the Amazon rainforest was only ever sparsely populated, as it was impossible to sustain a large population through agriculture given the poor soil. Archeologist Betty Meggers was a prominent proponent of this idea, as described in her book Amazonia: Man and Culture in a Counterfeit Paradise. She claimed that a population density of 0.2 inhabitants per square kilometre (0.52/sq mi) is the maximum that can be sustained in the rainforest through hunting, with agriculture needed to host a larger population. However, recent anthropological findings have suggested that the region was actually densely populated. Some 5 million people may have lived in the Amazon region in AD 1500, divided between dense coastal settlements, such as that at Marajó, and inland dwellers. By 1900 the population had fallen to 1 million and by the early 1980s it was less than 200,000.\n\nQuestion: What was the theorized maximum population density per square kilometre for the Amazon rainforest?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-30T06:15:13.472387+00:00",
+  "request_end": "2026-10-30T06:15:22.818564+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 9.463318694004556,
+    "cpu_package_energy_j": 383.21,
+    "cpu_core_energy_j": 364.83,
+    "cpu_package_avg_power_w": 40.49425073708878,
+    "cpu_core_avg_power_w": 38.55201455184389,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 431.24139776348784,
+    "gpu_avg_power_w": 45.56978494623656,
+    "gpu_peak_power_w": 83.14,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.183e-06,
+    "preflight_health_model_residency_s": 0.005613138,
+    "measurement_setup_s": 0.001316351,
+    "switch_unload_s": 0.115813601,
+    "request_wall_s": 9.346175376,
+    "ollama_load_s": 5.768052351,
+    "ollama_total_s": 9.345317819,
+    "ollama_after_load_s": 3.5772654680000002,
+    "http_minus_ollama_s": 0.0008575569999997867,
+    "measurement_finalize_s": 0.064936545,
+    "postflight_residency_s": 0.000934506,
+    "observed_decision_to_response_s": 9.469168066,
+    "minimal_hot_route_path_s": 9.346179559,
+    "minimal_route_path_with_unload_s": 9.46199316
+  },
+  "model_was_loaded_before": false,
+  "response": "0.2",
+  "latency_s": 9.346145629882812,
+  "ollama_load_duration_s": 5.768052351,
+  "ollama_total_duration_s": 9.345317819,
+  "prompt_tokens": 268,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

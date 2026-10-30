@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063335_bd8802d7",
+  "query_id": "gsm8k_e66f404f78b6875b",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA basic manicure starts at $35 while a pedicure starts at $40. A certain salon offers 20% off if you get both. Suppose Karen chooses to do both and would also like to add nail art on each of her fingers, which costs $3 per nail. How much would she pay in all?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:35.141938+00:00",
+  "request_end": "2026-10-30T06:33:40.259484+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.119369308988098,
+    "cpu_package_energy_j": 74.03,
+    "cpu_core_energy_j": 65.0,
+    "cpu_package_avg_power_w": 14.46076567869898,
+    "cpu_core_avg_power_w": 12.696876524590486,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 410.29536656151413,
+    "gpu_avg_power_w": 80.1456862745098,
+    "gpu_peak_power_w": 82.79,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.956e-06,
+    "preflight_health_model_residency_s": 0.005152486,
+    "measurement_setup_s": 0.000843004,
+    "switch_unload_s": 0.000967051,
+    "request_wall_s": 5.117547655,
+    "ollama_load_s": 0.000383248,
+    "ollama_total_s": 5.116559602,
+    "ollama_after_load_s": 5.116176353999999,
+    "http_minus_ollama_s": 0.0009880530000003773,
+    "measurement_finalize_s": 0.036585676,
+    "postflight_residency_s": 0.004320263,
+    "observed_decision_to_response_s": 5.124762555,
+    "minimal_hot_route_path_s": 5.117551611,
+    "minimal_route_path_with_unload_s": 5.1185186620000005
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total cost for Karen's manicure and pedicure separately, then apply the discount to the total amount before adding the additional nail art.\n\n**Step 1: Calculate the cost of the manicure.**\nThe base price for a manicure is $\\$35$.\nSince she gets both services together, we subtract the 20% off from the total price.\n$$ \\text{Manicure Cost} = \\$35 - (0.20 \\times \\$35) $$\n$$ \\text{Manicure Cost} = \\$35 - \\$7 $$\n$$ \\text{Manicure Cost} = \\$28 $$\n\n**Step 2: Calculate the cost of the pedicure.**\nThe base price for a pedicure is $\\$40$.\nAgain, we subtract the 20% off from the total price.\n$$ \\text{Pedicure Cost} = \\$40 - (0.20 \\times \\$40) $$\n$$ \\text{Pedicure Cost} = \\$40 - \\$8 $$\n$$ \\text{Pedicure Cost} = \\$32 $$\n\n**Step 3: Calculate the cost of nail art.**\nThe problem states that nail art costs $\\$3$ per nail. Karen has \"each of her fingers,\" which implies $2$ nails (one for each finger).\n$$ \\text{Nail Art Cost} = 2 \\times \\$3 $$\n$$ \\text{Nail Art Cost} = \\$6 $$\n\n**Step 4: Calculate the total cost.**\nNow, we sum the costs of the manicure, pedicure, and nail art.\n$$ \\text{Total Cost} = \\$28 + \\$32 + \\$6 $$\n$$ \\text{Total Cost} = \\$60 + \\$6 $$\n$$ \\text{Total Cost} = \\$66 $$\n\nFINAL ANSWER: 66",
+  "latency_s": 5.1175079345703125,
+  "ollama_load_duration_s": 0.000383248,
+  "ollama_total_duration_s": 5.116559602,
+  "prompt_tokens": 105,
+  "output_tokens": 422,
+  "attempt": 1,
+  "error": null
+}

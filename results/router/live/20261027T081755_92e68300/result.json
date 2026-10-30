@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081755_92e68300",
+  "query_id": "squad_v2_b6855b9876d07d58",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nErsatzschulen are ordinary primary or secondary schools, which are run by private individuals, private organizations or religious groups. These schools offer the same types of diplomas as public schools. Ersatzschulen lack the freedom to operate completely outside of government regulation. Teachers at Ersatzschulen must have at least the same education and at least the same wages as teachers at public schools, an Ersatzschule must have at least the same academic standards as a public school and Article 7, Paragraph 4 of the Grundgesetz, also forbids segregation of pupils according to the means of their parents (the so-called Sonderungsverbot). Therefore, most Ersatzschulen have very low tuition fees and/or offer scholarships, compared to most other Western European countries. However, it is not possible to finance these schools with such low tuition fees, which is why all German Ersatzschulen are additionally financed with public funds. The percentages of public money could reach 100% of the personnel expenditures. Nevertheless, Private Schools became insolvent in the past in Germany.\n\nQuestion: What kind of diploma is given when graduating from a Sonderungsverbot?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1294,
+      "prompt_word_count": 194,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.0038639876352395673,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:17:55.414149+00:00",
+  "request_end": "2026-10-27T08:18:04.164919+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.863209811999695,
+    "cpu_package_energy_j": 383.9,
+    "cpu_core_energy_j": 366.91,
+    "cpu_package_avg_power_w": 43.313879299150365,
+    "cpu_core_avg_power_w": 41.39696653725257,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 403.1189259084098,
+    "gpu_avg_power_w": 45.48227272727273,
+    "gpu_peak_power_w": 78.9,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000182167,
+    "preflight_health_model_residency_s": 0.005053685,
+    "measurement_setup_s": 0.000979102,
+    "switch_unload_s": 0.111445935,
+    "request_wall_s": 8.750771268,
+    "ollama_load_s": 5.530430112,
+    "ollama_total_s": 8.749798994,
+    "ollama_after_load_s": 3.2193688820000004,
+    "http_minus_ollama_s": 0.0009722739999986629,
+    "measurement_finalize_s": 0.065170247,
+    "postflight_residency_s": 0.00114671,
+    "observed_decision_to_response_s": 8.868604478,
+    "minimal_hot_route_path_s": 8.750953435,
+    "minimal_route_path_with_unload_s": 8.862399369999999
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.750731468200684,
+  "ollama_load_duration_s": 5.530430112,
+  "ollama_total_duration_s": 8.749798994,
+  "prompt_tokens": 261,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

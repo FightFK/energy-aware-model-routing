@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062821_8dfef429",
+  "query_id": "squad_v2_5b087ebc1114d6b8",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nNewton's Second Law asserts the direct proportionality of acceleration to force and the inverse proportionality of acceleration to mass. Accelerations can be defined through kinematic measurements. However, while kinematics are well-described through reference frame analysis in advanced physics, there are still deep questions that remain as to what is the proper definition of mass. General relativity offers an equivalence between space-time and mass, but lacking a coherent theory of quantum gravity, it is unclear as to how or whether this connection is relevant on microscales. With some justification, Newton's second law can be taken as a quantitative definition of mass by writing the law as an equality; the relative units of force and mass then are fixed.\n\nQuestion: Newton's Third Law asserts the direct proportionality of acceleration to what?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:21.900705+00:00",
+  "request_end": "2026-10-30T06:28:22.658925+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.759519604005618,
+    "cpu_package_energy_j": 18.97,
+    "cpu_core_energy_j": 17.45,
+    "cpu_package_avg_power_w": 24.976313843585373,
+    "cpu_core_avg_power_w": 22.975048843993928,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 58.87036450647545,
+    "gpu_avg_power_w": 77.50999999999999,
+    "gpu_peak_power_w": 78.38,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.572e-06,
+    "preflight_health_model_residency_s": 0.00425011,
+    "measurement_setup_s": 0.000680843,
+    "switch_unload_s": 0.000597541,
+    "request_wall_s": 0.758232152,
+    "ollama_load_s": 0.000422942,
+    "ollama_total_s": 0.757364557,
+    "ollama_after_load_s": 0.756941615,
+    "http_minus_ollama_s": 0.0008675949999999988,
+    "measurement_finalize_s": 0.115559085,
+    "postflight_residency_s": 0.001205187,
+    "observed_decision_to_response_s": 0.763938885,
+    "minimal_hot_route_path_s": 0.758235724,
+    "minimal_route_path_with_unload_s": 0.758833265
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text does not contain information regarding Newton's Third Law or its relationship to acceleration. It only discusses Newton's Second Law, kinematics, general relativity, and the definition of mass. Therefore, the answer is UNANSWERABLE.",
+  "latency_s": 0.7581765651702881,
+  "ollama_load_duration_s": 0.000422942,
+  "ollama_total_duration_s": 0.757364557,
+  "prompt_tokens": 195,
+  "output_tokens": 50,
+  "attempt": 1,
+  "error": null
+}

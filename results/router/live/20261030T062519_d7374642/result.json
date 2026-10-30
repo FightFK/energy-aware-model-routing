@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062519_d7374642",
+  "query_id": "mbpp_eeca91fd439b6d5e",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to reverse only the vowels of a given string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:19.069424+00:00",
+  "request_end": "2026-10-30T06:25:21.040332+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9727654679736588,
+    "cpu_package_energy_j": 28.93,
+    "cpu_core_energy_j": 25.33,
+    "cpu_package_avg_power_w": 14.664693025935653,
+    "cpu_core_avg_power_w": 12.839843565397514,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 147.7325148346754,
+    "gpu_avg_power_w": 74.886,
+    "gpu_peak_power_w": 82.3,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.074e-06,
+    "preflight_health_model_residency_s": 0.004925139,
+    "measurement_setup_s": 0.000911447,
+    "switch_unload_s": 0.000932822,
+    "request_wall_s": 1.970909678,
+    "ollama_load_s": 0.000465541,
+    "ollama_total_s": 1.969892212,
+    "ollama_after_load_s": 1.969426671,
+    "http_minus_ollama_s": 0.001017465999999967,
+    "measurement_finalize_s": 0.118987726,
+    "postflight_residency_s": 0.00430637,
+    "observed_decision_to_response_s": 1.977918031,
+    "minimal_hot_route_path_s": 1.970913752,
+    "minimal_route_path_with_unload_s": 1.971846574
+  },
+  "model_was_loaded_before": true,
+  "response": "def reverse_vowels(s):\n    \"\"\"Reverse only the vowels in a string.\"\"\"\n    vowels = set(\"aeiouAEIOU\")\n    result = []\n    for char in s:\n        if char in vowels:\n            result.append(char)\n        else:\n            result.append(char.lower())\n    return \"\".join(result)\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_strings = [\"Hello\", \"Python\", \"AaBbCc\", \"1234567890\"]\n    for s in test_strings:\n        print(f\"Original: {s}\")\n        print(f\"Reversed vowels: {reverse_vowels(s)}\")\n        print()",
+  "latency_s": 1.9708704948425293,
+  "ollama_load_duration_s": 0.000465541,
+  "ollama_total_duration_s": 1.969892212,
+  "prompt_tokens": 47,
+  "output_tokens": 158,
+  "attempt": 1,
+  "error": null
+}

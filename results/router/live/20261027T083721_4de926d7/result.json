@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T083721_4de926d7",
+  "query_id": "gsm8k_1ff7b91c979ea344",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTony is painting a room with four walls. The north and south walls are 10 x 8 feet. The east and west walls are 5 x 8 feet. A gallon of paint can cover 20 square feet and cost $12. How much will it cost to paint the room?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 326,
+      "prompt_word_count": 66,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 6,
+      "numeric_character_ratio": 0.027607361963190184,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 49,
+      "question_numeric_literal_count": 6
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:37:21.348674+00:00",
+  "request_end": "2026-10-27T08:38:08.574909+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 47.22845312800018,
+    "cpu_package_energy_j": 3978.22,
+    "cpu_core_energy_j": 3867.63,
+    "cpu_package_avg_power_w": 84.23354432587684,
+    "cpu_core_avg_power_w": 81.89194741394168,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1806.8149118750837,
+    "gpu_avg_power_w": 38.25691489361702,
+    "gpu_peak_power_w": 60.05,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000200572,
+    "preflight_health_model_residency_s": 0.006573963,
+    "measurement_setup_s": 0.001158278,
+    "switch_unload_s": 0.001047273,
+    "request_wall_s": 47.226236202,
+    "ollama_load_s": 0.000497551,
+    "ollama_total_s": 47.225259677,
+    "ollama_after_load_s": 47.224762125999995,
+    "http_minus_ollama_s": 0.000976525000005779,
+    "measurement_finalize_s": 0.008579881,
+    "postflight_residency_s": 0.000964253,
+    "observed_decision_to_response_s": 47.235468546,
+    "minimal_hot_route_path_s": 47.226436774,
+    "minimal_route_path_with_unload_s": 47.227484047000004
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total cost to paint the room, we need to calculate the total surface area of the walls that needs to be painted, determine how many gallons of paint are required, and then multiply by the cost per gallon.\n\n**Step 1: Calculate the area of the north and south walls.**\nThere are 2 such walls (North and South).\nDimensions: $10 \\text{ feet} \\times 8 \\text{ feet}$.\nArea of one wall = $10 \\times 8 = 80 \\text{ sq ft}$.\nTotal area for North and South = $2 \\times 80 = 160 \\text{ sq ft}$.\n\n**Step 2: Calculate the area of the east and west walls.**\nThere are 2 such walls (East and West).\nDimensions: $5 \\text{ feet} \\times 8 \\text{ feet}$.\nArea of one wall = $5 \\times 8 = 40 \\text{ sq ft}$.\nTotal area for East and West = $2 \\times 40 = 80 \\text{ sq ft}$.\n\n**Step 3: Calculate the total wall area.**\nTotal Area = (Area of North/South) + (Area of East/West)\nTotal Area = $160 + 80 = 240 \\text{ sq ft}$.\n\n**Step 4: Determine the number of gallons of paint needed.**\nOne gallon covers 20 square feet.\nGallons needed = $\\frac{\\text{Total Area}}{\\text{Coverage per gallon}}$\nGallons needed = $\\frac{240}{20} = 12 \\text{ gallons}$.\n\n**Step 5: Calculate the total cost.**\nCost per gallon = $12.\nTotal Cost = $\\text{Gallons needed} \\times \\text{Cost per gallon}$\nTotal Cost = $12 \\times 12 = 144$.\n\nFINAL ANSWER: 144",
+  "latency_s": 47.22620105743408,
+  "ollama_load_duration_s": 0.000497551,
+  "ollama_total_duration_s": 47.225259677,
+  "prompt_tokens": 99,
+  "output_tokens": 439,
+  "attempt": 1,
+  "error": null
+}

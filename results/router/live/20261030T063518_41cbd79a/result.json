@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063518_41cbd79a",
+  "query_id": "gsm8k_af6b495dd2d7c117",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJohn cuts down an 80-foot tree.  He can make logs out of 80% of it. He cuts it into 4-foot logs.  From each of those logs, he cuts 5 planks.  He then sells each plank for $1.2.  How much does he make?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:18.825050+00:00",
+  "request_end": "2026-10-30T06:35:22.980311+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.157107400009409,
+    "cpu_package_energy_j": 61.56,
+    "cpu_core_energy_j": 54.25,
+    "cpu_package_avg_power_w": 14.80837372637057,
+    "cpu_core_avg_power_w": 13.04993948433404,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 335.63876790495476,
+    "gpu_avg_power_w": 80.73853658536585,
+    "gpu_peak_power_w": 83.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.102e-06,
+    "preflight_health_model_residency_s": 0.005236044,
+    "measurement_setup_s": 0.000894678,
+    "switch_unload_s": 0.000939749,
+    "request_wall_s": 4.155262141,
+    "ollama_load_s": 0.000968444,
+    "ollama_total_s": 4.154338843,
+    "ollama_after_load_s": 4.153370399,
+    "http_minus_ollama_s": 0.0009232980000000168,
+    "measurement_finalize_s": 0.008661395,
+    "postflight_residency_s": 0.001147672,
+    "observed_decision_to_response_s": 4.162580658,
+    "minimal_hot_route_path_s": 4.155266243,
+    "minimal_route_path_with_unload_s": 4.156205991999999
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we will break it down step by step:\n\n**Step 1: Calculate the total length of the tree.**\nThe tree is 80 feet long.\n\n**Step 2: Calculate the amount of wood cut out.**\nJohn cuts out $80\\%$ of the tree.\n$$ \\text{Wood} = 80 \\times 0.80 = 64 \\text{ feet} $$\n\n**Step 3: Determine the number of logs and their lengths.**\nHe cuts the wood into 4-foot logs.\n$$ \\text{Number of logs} = \\frac{\\text{Total Wood}}{\\text{Length per log}} = \\frac{64}{4} = 16 \\text{ logs} $$\n\n**Step 4: Calculate the total length of all planks.**\nFrom each of those 16 logs, he cuts 5 planks.\n$$ \\text{Total Plank Length} = 16 \\text{ logs} \\times 5 \\text{ planks/leg} = 80 \\text{ feet} $$\n\n**Step 5: Calculate the total revenue.**\nHe sells each plank for $1.2.\n$$ \\text{Revenue} = 80 \\text{ feet} \\times \\$1.2/\\text{foot} = \\$96 $$\n\nThe calculation is straightforward because the number of planks (80) matches the length of the wood cut (64), which results in a total plank length of exactly 80 feet.\n\n$$ \\$96 $$\n\nFINAL ANSWER: 96",
+  "latency_s": 4.155232667922974,
+  "ollama_load_duration_s": 0.000968444,
+  "ollama_total_duration_s": 4.154338843,
+  "prompt_tokens": 102,
+  "output_tokens": 346,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062417_26c0630c",
+  "query_id": "mbpp_5426d2ca50f244fb",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find all three, four, five characters long words in the given string by using regex.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:17.596558+00:00",
+  "request_end": "2026-10-30T06:24:19.942933+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.347511072992347,
+    "cpu_package_energy_j": 39.27,
+    "cpu_core_energy_j": 34.95,
+    "cpu_package_avg_power_w": 16.72835559831586,
+    "cpu_core_avg_power_w": 14.888108687576759,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 181.14764820668196,
+    "gpu_avg_power_w": 77.16583333333334,
+    "gpu_peak_power_w": 81.88,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.968e-06,
+    "preflight_health_model_residency_s": 0.004991226,
+    "measurement_setup_s": 0.000521765,
+    "switch_unload_s": 0.000593899,
+    "request_wall_s": 2.346384712,
+    "ollama_load_s": 0.00033643,
+    "ollama_total_s": 2.345251435,
+    "ollama_after_load_s": 2.3449150050000003,
+    "http_minus_ollama_s": 0.001133276999999655,
+    "measurement_finalize_s": 0.115307384,
+    "postflight_residency_s": 0.001226045,
+    "observed_decision_to_response_s": 2.352668505,
+    "minimal_hot_route_path_s": 2.34638868,
+    "minimal_route_path_with_unload_s": 2.346982579
+  },
+  "model_was_loaded_before": true,
+  "response": "import re\n\ndef find_long_words(text):\n    \"\"\"\n    Find all three, four, and five character long words in the given text.\n    \n    Parameters:\n        text (str): The input string to search within.\n        \n    Returns:\n        list: A list of strings containing all found long words.\n    \"\"\"\n    # Define patterns for each word length\n    patterns = [\n        re.compile(r'\\b[a-z]+\\b', re.IGNORECASE),  # Three or more lowercase letters\n        re.compile(r'\\b[a-z]+\\b', re.IGNORECASE),  # Four or more lowercase letters\n        re.compile(r'\\b[a-z]+\\b', re.IGNORECASE),  # Five or more lowercase letters\n    ]\n\n    words = []\n    \n    for pattern in patterns:\n        matches = list(pattern.findall(text))\n        words.extend(matches)\n    \n    return words",
+  "latency_s": 2.346329689025879,
+  "ollama_load_duration_s": 0.00033643,
+  "ollama_total_duration_s": 2.345251435,
+  "prompt_tokens": 55,
+  "output_tokens": 190,
+  "attempt": 1,
+  "error": null
+}

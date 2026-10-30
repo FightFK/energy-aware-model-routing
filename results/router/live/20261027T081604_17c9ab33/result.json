@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081604_17c9ab33",
+  "query_id": "gsm8k_af5422f824076084",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nHunter counted 50 cars packed in their school parking lot when entering class one morning. During the first break, he counted 20 more cars in the parking lot. When he got out of class for the lunch break, he realized that 1/2 the number of cars in the parking lot had gone. What's the total number of cars he counted during lunch break?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 441,
+      "prompt_word_count": 82,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.013605442176870748,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 65,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:16:04.705985+00:00",
+  "request_end": "2026-10-27T08:16:29.938258+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 25.234501048999846,
+    "cpu_package_energy_j": 2110.3,
+    "cpu_core_energy_j": 2051.63,
+    "cpu_package_avg_power_w": 83.62756988546205,
+    "cpu_core_avg_power_w": 81.30257840312302,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1003.2775152122874,
+    "gpu_avg_power_w": 39.75816733067729,
+    "gpu_peak_power_w": 59.21,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000206905,
+    "preflight_health_model_residency_s": 0.005257523,
+    "measurement_setup_s": 0.001129634,
+    "switch_unload_s": 0.001084896,
+    "request_wall_s": 25.232274154,
+    "ollama_load_s": 0.000491482,
+    "ollama_total_s": 25.231187298,
+    "ollama_after_load_s": 25.230695815999997,
+    "http_minus_ollama_s": 0.00108685600000058,
+    "measurement_finalize_s": 0.008934168,
+    "postflight_residency_s": 0.00119532,
+    "observed_decision_to_response_s": 25.240194401,
+    "minimal_hot_route_path_s": 25.232481058999998,
+    "minimal_route_path_with_unload_s": 25.233565955
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of cars Hunter counted during lunch break, let's break down the events step by step:\n\n1.  **Initial Count**: Hunter starts with 50 cars.\n    $$ \\text{Cars} = 50 $$\n\n2.  **First Break Addition**: During the first break, he counts 20 more cars.\n    $$ 50 + 20 = 70 \\text{ cars} $$\n\n3.  **Lunch Break Change**: When he gets out for lunch, $1/2$ of the number of cars in the parking lot had gone. This means half of the current total (70) left.\n    $$ \\text{Cars remaining} = 70 - \\left(\\frac{1}{2} \\times 70\\right) $$\n    $$ \\text{Cars remaining} = 70 - 35 = 35 $$\n\nThe question asks for the total number of cars he counted *during* lunch break, which corresponds to the number of cars present in the lot at that time.\n\nFINAL ANSWER: 35",
+  "latency_s": 25.232234001159668,
+  "ollama_load_duration_s": 0.000491482,
+  "ollama_total_duration_s": 25.231187298,
+  "prompt_tokens": 113,
+  "output_tokens": 237,
+  "attempt": 1,
+  "error": null
+}

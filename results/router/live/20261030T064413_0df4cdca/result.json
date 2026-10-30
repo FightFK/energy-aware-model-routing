@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064413_0df4cdca",
+  "query_id": "gsm8k_4099ed5ba70aebc5",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nLorraine and Colleen are trading stickers for buttons. Each large sticker is worth a large button or three small buttons. A small sticker is worth one small button. A large button is worth three small stickers. Lorraine starts with 30 small stickers and 40 large stickers. She trades 90% of her small stickers for large buttons. She trades 50% of her large stickers for large buttons and trades the rest of them for small buttons. How many buttons does she have by the end?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:44:13.772964+00:00",
+  "request_end": "2026-10-30T06:44:20.099961+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.328160885022953,
+    "cpu_package_energy_j": 93.11,
+    "cpu_core_energy_j": 81.89,
+    "cpu_package_avg_power_w": 14.713595575669736,
+    "cpu_core_avg_power_w": 12.940568592971696,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 501.45552216899983,
+    "gpu_avg_power_w": 79.24190476190476,
+    "gpu_peak_power_w": 82.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.641e-06,
+    "preflight_health_model_residency_s": 0.004798668,
+    "measurement_setup_s": 0.00054815,
+    "switch_unload_s": 0.000601972,
+    "request_wall_s": 6.327001964,
+    "ollama_load_s": 0.000524523,
+    "ollama_total_s": 6.326142744,
+    "ollama_after_load_s": 6.325618221,
+    "http_minus_ollama_s": 0.0008592199999997163,
+    "measurement_finalize_s": 0.035228651,
+    "postflight_residency_s": 0.00177721,
+    "observed_decision_to_response_s": 6.333129175,
+    "minimal_hot_route_path_s": 6.327005605,
+    "minimal_route_path_with_unload_s": 6.327607577
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down Lorraine's initial inventory and track her movements step by step.\n\n**Initial Inventory:**\n*   Small Stickers (S): 30\n*   Large Stickers (L): 40\n\n**Trading Rules:**\n1.  **Large Sticker**: Worth a large button or three small stickers.\n2.  **Small Sticker**: Worth one small button.\n3.  **Large Button**: Worth three small stickers.\n\n**Step-by-Step Analysis:**\n\n1.  **Lorraine's Small Stickers:**\n    *   Total: 30\n    *   Amount to trade: $90\\%$ of 30 = $27$.\n    *   Remaining (to be traded later): $30 - 27 = 3$.\n\n2.  **Lorraine's Large Stickers:**\n    *   Total: 40\n    *   Amount to trade: $50\\%$ of 40 = $20$.\n    *   Remaining (to be traded later): $40 - 20 = 20$.\n\n3.  **Lorraine's Buttons:**\n    *   Start with 0 buttons.\n\n**Step-by-Step Trading Process:**\n\n*   **Phase 1: Small Stickers are traded for Large Buttons.**\n    *   Lorraine has 27 small stickers. She trades them all for large buttons.\n    *   Cost to buy a large button = 3 small stickers.\n    *   Number of large buttons bought = $27 / 3 = 9$.\n    *   Remaining small stickers: $27 - 27 = 0$.\n\n*   **Phase 2: Large Stickers are traded for Large Buttons.**\n    *   Lorraine has 20 large stickers. She trades them all for large buttons.\n    *   Cost to buy a large button = 3 small stickers.\n    *   Number of large buttons bought = $20 / 3$.\n    *   Since she cannot buy a fraction of a sticker, she buys **6** large buttons (since $6 \\times 3 = 18$).\n    *   Remaining large stickers: $20 - 18 = 2$.\n\n*   **Phase 3: The remaining Large Stickers are traded for Small Buttons.**\n    *",
+  "latency_s": 6.326967716217041,
+  "ollama_load_duration_s": 0.000524523,
+  "ollama_total_duration_s": 6.326142744,
+  "prompt_tokens": 141,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061758_630ba8a9",
+  "query_id": "squad_v2_ae3fba4ca172a07b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Free Movement of Workers Regulation articles 1 to 7 set out the main provisions on equal treatment of workers. First, articles 1 to 4 generally require that workers can take up employment, conclude contracts, and not suffer discrimination compared to nationals of the member state. In a famous case, the Belgian Football Association v Bosman, a Belgian footballer named Jean-Marc Bosman claimed that he should be able to transfer from R.F.C. de Liège to USL Dunkerque when his contract finished, regardless of whether Dunkerque could afford to pay Liège the habitual transfer fees. The Court of Justice held \"the transfer rules constitute[d] an obstacle to free movement\" and were unlawful unless they could be justified in the public interest, but this was unlikely. In Groener v Minister for Education the Court of Justice accepted that a requirement to speak Gaelic to teach in a Dublin design college could be justified as part of the public policy of promoting the Irish language, but only if the measure was not disproportionate. By contrast in Angonese v Cassa di Risparmio di Bolzano SpA a bank in Bolzano, Italy, was not allowed to require Mr Angonese to have a bilingual certificate that could only be obtained in Bolzano. The Court of Justice, giving \"horizontal\" direct effect to TFEU article 45, reasoned that people from other countries would have little chance of acquiring the certificate, and because it was \"impossible to submit proof of the required linguistic knowledge by any other means\", the measure was disproportionate. Second, article 7(2) requires equal treatment in respect of tax. In Finanzamt Köln Altstadt v Schumacker the Court of Justice held that it contravened TFEU art 45 to deny tax benefits (e.g. for married couples, and social insurance expense deductions) to a man who worked in Germany, but was resident in Belgium when other German residents got the benefits. By contrast in Weigel v Finanzlandesdirektion für Vorarlberg the Court of Justice rejected Mr Weigel's claim that a re-registration charge upon bringing his car to Austria violated his right to free movement. Although the tax was \"likely to have a negative bearing on the decision of migrant workers to exercise their right to freedom of movement\", because the charge applied equally to Austrians, in absence of EU legislation on the matter it had to be regarded as justified. Third, people must receive equal treatment regarding \"social advantages\", although the Court has approved residential qualifying periods. In Hendrix v Employee Insurance Institute the Court of Justice held that a Dutch national was not entitled to continue receiving incapacity benefits when he moved to Belgium, because the benefit was \"closely linked to the socio-economic situation\" of the Netherlands. Conversely, in Geven v Land Nordrhein-Westfalen the Court of Justice held that a Dutch woman living in the Netherlands, but working between 3 and 14 hours a week in Germany, did not have a right to receive German child benefits, even though the wife of a man who worked full-time in Germany but was resident in Austria could. The general justifications for limiting free movement in TFEU article 45(3) are \"public policy, public security or public health\", and there is also a general exception in article 45(4) for \"employment in the public service\".\n\nQuestion: What did articles 1 to 4 not generally require of workers?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:17:58.938116+00:00",
+  "request_end": "2026-10-30T06:17:59.875184+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.9383003099937923,
+    "cpu_package_energy_j": 17.86,
+    "cpu_core_energy_j": 16.13,
+    "cpu_package_avg_power_w": 19.034417669667143,
+    "cpu_core_avg_power_w": 17.190658287330965,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 72.06615530907321,
+    "gpu_avg_power_w": 76.80499999999999,
+    "gpu_peak_power_w": 78.92,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.715e-06,
+    "preflight_health_model_residency_s": 0.004276858,
+    "measurement_setup_s": 0.000634212,
+    "switch_unload_s": 0.000586789,
+    "request_wall_s": 0.937070584,
+    "ollama_load_s": 0.000508402,
+    "ollama_total_s": 0.936411178,
+    "ollama_after_load_s": 0.9359027759999999,
+    "http_minus_ollama_s": 0.000659406000000029,
+    "measurement_finalize_s": 0.118500527,
+    "postflight_residency_s": 0.003116394,
+    "observed_decision_to_response_s": 0.942750194,
+    "minimal_hot_route_path_s": 0.9370742989999999,
+    "minimal_route_path_with_unload_s": 0.937661088
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that articles 1 to 4 generally require that workers can take up employment, conclude contracts, and **not suffer discrimination compared to nationals of the member state**. Therefore, they do not require them to be treated differently from other nationals.",
+  "latency_s": 0.9370441436767578,
+  "ollama_load_duration_s": 0.000508402,
+  "ollama_total_duration_s": 0.936411178,
+  "prompt_tokens": 738,
+  "output_tokens": 52,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063025_ec8b3cb1",
+  "query_id": "gsm8k_37c20f19f3272b5c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJeans makeup artist charges her $250 an hour.  She requires very expensive makeup for a movie she is in and it takes 6 hours to do each day and she needs it done 4 times a week.  The movie takes 5 weeks to finish.  After the movie is done the makeup artist gives Jean a 10% discount because of the amount of work done.  How much did Jean pay?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:25.174459+00:00",
+  "request_end": "2026-10-30T06:30:29.243101+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.070152225001948,
+    "cpu_package_energy_j": 63.83,
+    "cpu_core_energy_j": 56.45,
+    "cpu_package_avg_power_w": 15.682460132057948,
+    "cpu_core_avg_power_w": 13.869260135589396,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 327.7723368395715,
+    "gpu_avg_power_w": 80.53073170731707,
+    "gpu_peak_power_w": 83.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.284e-06,
+    "preflight_health_model_residency_s": 0.005215039,
+    "measurement_setup_s": 0.00072678,
+    "switch_unload_s": 0.000773691,
+    "request_wall_s": 4.068643593,
+    "ollama_load_s": 0.000476444,
+    "ollama_total_s": 4.067862336,
+    "ollama_after_load_s": 4.067385892,
+    "http_minus_ollama_s": 0.0007812569999998686,
+    "measurement_finalize_s": 0.115421762,
+    "postflight_residency_s": 0.001209905,
+    "observed_decision_to_response_s": 4.075543062,
+    "minimal_hot_route_path_s": 4.068647877,
+    "minimal_route_path_with_unload_s": 4.069421568
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount Jean paid, we need to calculate the cost for each day and then sum them up over the number of days in the movie.\n\n**Step 1: Calculate the daily makeup cost.**\n*   Hourly rate: $250\n*   Hours per day: 6\n*   Cost per day = $250 \\times 6 = \\$1,500$\n\n**Step 2: Determine the number of days in the movie.**\n*   The movie takes 5 weeks.\n*   Days in a week = 7\n*   Total days = $5 \\times 7 = 35$ days\n\n**Step 3: Calculate the total cost for all days.**\n*   Total cost per day = $\\$1,500$\n*   Total cost for 35 days = $35 \\times \\$1,500 = \\$52,500$\n\n**Step 4: Apply the discount.**\n*   The artist gives a 10% discount on the total amount paid.\n*   Discount amount = $10\\% \\text{ of } \\$52,500 = 0.10 \\times 52,500 = \\$5,250$\n*   Final price (after discount) = $\\$52,500 - \\$5,250 = \\$47,250$\n\n**Step 5: Calculate the final answer.**\n*   Jean paid $47,250.\n\nFINAL ANSWER: 47250",
+  "latency_s": 4.068617820739746,
+  "ollama_load_duration_s": 0.000476444,
+  "ollama_total_duration_s": 4.067862336,
+  "prompt_tokens": 124,
+  "output_tokens": 344,
+  "attempt": 1,
+  "error": null
+}

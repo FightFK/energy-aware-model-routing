@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085923_4d9f770b",
+  "query_id": "squad_v2_9d9b4e19057aa41a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nWhere CHP is not used, steam turbines in power stations use surface condensers as a cold sink. The condensers are cooled by water flow from oceans, rivers, lakes, and often by cooling towers which evaporate water to provide cooling energy removal. The resulting condensed hot water output from the condenser is then put back into the boiler via a pump. A dry type cooling tower is similar to an automobile radiator and is used in locations where water is costly. Evaporative (wet) cooling towers use the rejected heat to evaporate water; this water is kept separate from the condensate, which circulates in a closed system and returns to the boiler. Such towers often have visible plumes due to the evaporated water condensing into droplets carried up by the warm air. Evaporative cooling towers need less water flow than \"once-through\" cooling by river or lake water; a 700 megawatt coal-fired power plant may use about 3600 cubic metres of make-up water every hour for evaporative cooling, but would need about twenty times as much if cooled by river water.[citation needed]\n\nQuestion: What device is energy removal similar to?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1240,
+      "prompt_word_count": 207,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.00564516129032258,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:59:23.057474+00:00",
+  "request_end": "2026-10-27T08:59:24.817346+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.761498081999889,
+    "cpu_package_energy_j": 98.94,
+    "cpu_core_energy_j": 95.51,
+    "cpu_package_avg_power_w": 56.16809976180617,
+    "cpu_core_avg_power_w": 54.22089355417533,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 88.09741213104223,
+    "gpu_avg_power_w": 50.01277777777778,
+    "gpu_peak_power_w": 82.85,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000184405,
+    "preflight_health_model_residency_s": 0.00485731,
+    "measurement_setup_s": 0.000957269,
+    "switch_unload_s": 0.000658467,
+    "request_wall_s": 1.759874594,
+    "ollama_load_s": 0.000461342,
+    "ollama_total_s": 1.759090588,
+    "ollama_after_load_s": 1.7586292460000001,
+    "http_minus_ollama_s": 0.0007840059999999482,
+    "measurement_finalize_s": 0.11479339,
+    "postflight_residency_s": 0.00083635,
+    "observed_decision_to_response_s": 1.766722068,
+    "minimal_hot_route_path_s": 1.760058999,
+    "minimal_route_path_with_unload_s": 1.760717466
+  },
+  "model_was_loaded_before": true,
+  "response": " automobile radiator",
+  "latency_s": 1.7598471641540527,
+  "ollama_load_duration_s": 0.000461342,
+  "ollama_total_duration_s": 1.759090588,
+  "prompt_tokens": 278,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

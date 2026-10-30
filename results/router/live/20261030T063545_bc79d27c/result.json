@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063545_bc79d27c",
+  "query_id": "mbpp_5344c4110f483793",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find remainder of two numbers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:45.085388+00:00",
+  "request_end": "2026-10-30T06:35:46.408115+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3244420119735878,
+    "cpu_package_energy_j": 19.24,
+    "cpu_core_energy_j": 16.9,
+    "cpu_package_avg_power_w": 14.526872317595801,
+    "cpu_core_avg_power_w": 12.760090549239555,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 94.0985485460804,
+    "gpu_avg_power_w": 71.0476923076923,
+    "gpu_peak_power_w": 82.17,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.261e-06,
+    "preflight_health_model_residency_s": 0.005080725,
+    "measurement_setup_s": 0.000709193,
+    "switch_unload_s": 0.000970623,
+    "request_wall_s": 1.322747367,
+    "ollama_load_s": 0.000464202,
+    "ollama_total_s": 1.320891799,
+    "ollama_after_load_s": 1.320427597,
+    "http_minus_ollama_s": 0.0018555680000000851,
+    "measurement_finalize_s": 0.019756311,
+    "postflight_residency_s": 0.00345741,
+    "observed_decision_to_response_s": 1.329768299,
+    "minimal_hot_route_path_s": 1.322751628,
+    "minimal_route_path_with_unload_s": 1.323722251
+  },
+  "model_was_loaded_before": true,
+  "response": "def find_remainder(a, b):\n    \"\"\"\n    Find the remainder when a is divided by b.\n    \n    Parameters:\n        a (int): The dividend.\n        b (int): The divisor.\n    \n    Returns:\n        int: The remainder of a / b.\n    \n    Raises:\n        ValueError: If b is 0.\n    \"\"\"\n    if b == 0:\n        raise ValueError(\"Division by zero is not allowed.\")\n    return a % b",
+  "latency_s": 1.3226509094238281,
+  "ollama_load_duration_s": 0.000464202,
+  "ollama_total_duration_s": 1.320891799,
+  "prompt_tokens": 44,
+  "output_tokens": 107,
+  "attempt": 1,
+  "error": null
+}

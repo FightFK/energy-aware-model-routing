@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T082456_f91570ec",
+  "query_id": "squad_v2_06aab072774f23aa",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nCompact trucks were introduced, such as the Toyota Hilux and the Datsun Truck, followed by the Mazda Truck (sold as the Ford Courier), and the Isuzu-built Chevrolet LUV. Mitsubishi rebranded its Forte as the Dodge D-50 a few years after the oil crisis. Mazda, Mitsubishi and Isuzu had joint partnerships with Ford, Chrysler, and GM, respectively. Later the American makers introduced their domestic replacements (Ford Ranger, Dodge Dakota and the Chevrolet S10/GMC S-15), ending their captive import policy.\n\nQuestion: What companies did Toyota, Chevrolet and Dodge have joint partnerships with?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 706,
+      "prompt_word_count": 110,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.0084985835694051,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:24:56.284898+00:00",
+  "request_end": "2026-10-27T08:25:01.826388+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.711282360000041,
+    "cpu_package_energy_j": 205.65,
+    "cpu_core_energy_j": 195.17,
+    "cpu_package_avg_power_w": 36.0076751659672,
+    "cpu_core_avg_power_w": 34.172710732515526,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 219.8603233553279,
+    "gpu_avg_power_w": 38.49578947368421,
+    "gpu_peak_power_w": 71.68,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00014631,
+    "preflight_health_model_residency_s": 0.005292199,
+    "measurement_setup_s": 0.000791047,
+    "switch_unload_s": 0.168986609,
+    "request_wall_s": 5.541492461,
+    "ollama_load_s": 3.042643174,
+    "ollama_total_s": 5.540539618,
+    "ollama_after_load_s": 2.497896444,
+    "http_minus_ollama_s": 0.0009528429999994259,
+    "measurement_finalize_s": 0.118343933,
+    "postflight_residency_s": 0.003467545,
+    "observed_decision_to_response_s": 5.716889142,
+    "minimal_hot_route_path_s": 5.541638771,
+    "minimal_route_path_with_unload_s": 5.71062538
+  },
+  "model_was_loaded_before": false,
+  "response": "The provided text states that Mazda, Mitsubishi, and Isuzu had joint partnerships with Ford, Chrysler, and GM respectively. It does not mention any specific joint partnerships between Toyota, Chevrolet, or Dodge. Therefore, the answer is UNANSWERABLE.",
+  "latency_s": 5.541459321975708,
+  "ollama_load_duration_s": 3.042643174,
+  "ollama_total_duration_s": 5.540539618,
+  "prompt_tokens": 167,
+  "output_tokens": 51,
+  "attempt": 1,
+  "error": null
+}

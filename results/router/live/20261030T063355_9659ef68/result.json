@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063355_9659ef68",
+  "query_id": "squad_v2_6bc4feef68d774e6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe property of being prime (or not) is called primality. A simple but slow method of verifying the primality of a given number n is known as trial division. It consists of testing whether n is a multiple of any integer between 2 and . Algorithms much more efficient than trial division have been devised to test the primality of large numbers. These include the Miller–Rabin primality test, which is fast but has a small probability of error, and the AKS primality test, which always produces the correct answer in polynomial time but is too slow to be practical. Particularly fast methods are available for numbers of special forms, such as Mersenne numbers. As of January 2016[update], the largest known prime number has 22,338,618 decimal digits.\n\nQuestion: What is the name of the process which confirms the primality of a number n?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:55.057055+00:00",
+  "request_end": "2026-10-30T06:33:55.227311+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.17209162400104105,
+    "cpu_package_energy_j": 6.02,
+    "cpu_core_energy_j": 5.65,
+    "cpu_package_avg_power_w": 34.98136550773431,
+    "cpu_core_avg_power_w": 32.83134802636194,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 11.30039649002836,
+    "gpu_avg_power_w": 65.66499999999999,
+    "gpu_peak_power_w": 66.46,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.201e-06,
+    "preflight_health_model_residency_s": 0.005553935,
+    "measurement_setup_s": 0.000881681,
+    "switch_unload_s": 0.00093837,
+    "request_wall_s": 0.17025989,
+    "ollama_load_s": 0.000507898,
+    "ollama_total_s": 0.169228092,
+    "ollama_after_load_s": 0.168720194,
+    "http_minus_ollama_s": 0.0010317980000000004,
+    "measurement_finalize_s": 0.065380728,
+    "postflight_residency_s": 0.001199696,
+    "observed_decision_to_response_s": 0.177888062,
+    "minimal_hot_route_path_s": 0.170264091,
+    "minimal_route_path_with_unload_s": 0.171202461
+  },
+  "model_was_loaded_before": true,
+  "response": "Trial division",
+  "latency_s": 0.17021727561950684,
+  "ollama_load_duration_s": 0.000507898,
+  "ollama_total_duration_s": 0.169228092,
+  "prompt_tokens": 226,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

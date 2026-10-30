@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T090423_9b3af767",
+  "query_id": "squad_v2_92f0a7ac6923e95b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn 1900, the Los Angeles Times defined southern California as including \"the seven counties of Los Angeles, San Bernardino, Orange, Riverside, San Diego, Ventura and Santa Barbara.\" In 1999, the Times added a newer county—Imperial—to that list.\n\nQuestion: How many counties initially made up the definition of southern California?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 441,
+      "prompt_word_count": 67,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.018140589569160998,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T09:04:23.378641+00:00",
+  "request_end": "2026-10-27T09:04:28.208668+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.944853317998422,
+    "cpu_package_energy_j": 183.76,
+    "cpu_core_energy_j": 174.81,
+    "cpu_package_avg_power_w": 37.16187077403185,
+    "cpu_core_avg_power_w": 35.35190808668104,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 203.31279505837807,
+    "gpu_avg_power_w": 41.11604166666667,
+    "gpu_peak_power_w": 77.52,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000135382,
+    "preflight_health_model_residency_s": 0.005202198,
+    "measurement_setup_s": 0.00103017,
+    "switch_unload_s": 0.113783604,
+    "request_wall_s": 4.830027919,
+    "ollama_load_s": 3.033298413,
+    "ollama_total_s": 4.829222769,
+    "ollama_after_load_s": 1.7959243560000004,
+    "http_minus_ollama_s": 0.0008051499999996992,
+    "measurement_finalize_s": 0.065072837,
+    "postflight_residency_s": 0.001249444,
+    "observed_decision_to_response_s": 4.950412497,
+    "minimal_hot_route_path_s": 4.830163301,
+    "minimal_route_path_with_unload_s": 4.943946905
+  },
+  "model_was_loaded_before": false,
+  "response": "7",
+  "latency_s": 4.829997777938843,
+  "ollama_load_duration_s": 3.033298413,
+  "ollama_total_duration_s": 4.829222769,
+  "prompt_tokens": 113,
+  "output_tokens": 2,
+  "attempt": 1,
+  "error": null
+}

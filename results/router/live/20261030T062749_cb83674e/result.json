@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062749_cb83674e",
+  "query_id": "mbpp_3346f2bbf6c34bd2",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count hexadecimal numbers for a given range.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:49.487010+00:00",
+  "request_end": "2026-10-30T06:27:52.385919+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.9002525890246034,
+    "cpu_package_energy_j": 41.68,
+    "cpu_core_energy_j": 36.5,
+    "cpu_package_avg_power_w": 14.371162069720825,
+    "cpu_core_avg_power_w": 12.585110737639399,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 221.23626792629506,
+    "gpu_avg_power_w": 76.28172413793104,
+    "gpu_peak_power_w": 81.68,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.078e-06,
+    "preflight_health_model_residency_s": 0.004593105,
+    "measurement_setup_s": 0.000588248,
+    "switch_unload_s": 0.000744615,
+    "request_wall_s": 2.898911239,
+    "ollama_load_s": 0.000502223,
+    "ollama_total_s": 2.89817264,
+    "ollama_after_load_s": 2.897670417,
+    "http_minus_ollama_s": 0.0007385989999999509,
+    "measurement_finalize_s": 0.067920766,
+    "postflight_residency_s": 0.003491226,
+    "observed_decision_to_response_s": 2.905013406,
+    "minimal_hot_route_path_s": 2.8989153169999997,
+    "minimal_route_path_with_unload_s": 2.8996599319999996
+  },
+  "model_was_loaded_before": true,
+  "response": "def hex_count_range(start, end):\n    \"\"\"\n    Count how many integers in the range [start, end] are valid hexadecimal representations.\n    \n    A number is considered a valid hexadecimal representation if:\n    1. It has at least one digit (0-9 or A-F)\n    2. Each digit represents a value between 0 and 15\n    \n    Parameters:\n        start (int): The starting integer of the range\n        end (int): The ending integer of the range\n    \n    Returns:\n        int: Count of valid hexadecimal numbers in the range\n    \n    Raises:\n        ValueError: If either start or end is not an integer\n    \"\"\"\n    if not isinstance(start, int) or not isinstance(end, int):\n        raise ValueError(\"Both start and end must be integers\")\n    \n    count = 0\n    for num in range(start, end + 1):\n        # Check if the number is a valid hexadecimal representation\n        if all(0 <= d < 16 for d in str(num)):\n            count += 1\n    \n    return count",
+  "latency_s": 2.8988847732543945,
+  "ollama_load_duration_s": 0.000502223,
+  "ollama_total_duration_s": 2.89817264,
+  "prompt_tokens": 46,
+  "output_tokens": 233,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062707_dc1d3d81",
+  "query_id": "gsm8k_fc091d39524c9d4b",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nSamwell owns an appliances store. For this week, one-fourth of their sales are smart TVs, one-eighth are analog TVs, and the rest are OLED TVs. If they were able to sell a total of 40 TVs, how many OLED TVs were they able to sell?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:07.931420+00:00",
+  "request_end": "2026-10-30T06:27:14.167528+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.237458974996116,
+    "cpu_package_energy_j": 87.02,
+    "cpu_core_energy_j": 76.03,
+    "cpu_package_avg_power_w": 13.951193963572992,
+    "cpu_core_avg_power_w": 12.189258527355259,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 497.11541988948886,
+    "gpu_avg_power_w": 79.6983870967742,
+    "gpu_peak_power_w": 82.66,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.864e-06,
+    "preflight_health_model_residency_s": 0.005382804,
+    "measurement_setup_s": 0.000618227,
+    "switch_unload_s": 0.000710973,
+    "request_wall_s": 6.236120004,
+    "ollama_load_s": 0.000526528,
+    "ollama_total_s": 6.234823177,
+    "ollama_after_load_s": 6.234296649,
+    "http_minus_ollama_s": 0.0012968270000000004,
+    "measurement_finalize_s": 0.019949738,
+    "postflight_residency_s": 0.004128695,
+    "observed_decision_to_response_s": 6.243019411,
+    "minimal_hot_route_path_s": 6.236123868,
+    "minimal_route_path_with_unload_s": 6.236834841
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the number of TVs sold that are not smart TVs or analog TVs, which corresponds to the number of OLED TVs.\n\n**Step 1: Define the total sales.**\nThe problem states that Samwell sold a total of **40** TVs.\n\n**Step 2: Calculate the fraction of TVs that are not Smart TVs or Analog TVs.**\nWe are given two fractions for the remaining TVs:\n*   One-fourth ($\\frac{1}{4}$) are smart TVs.\n*   One-eighth ($\\frac{1}{8}$) are analog TVs.\n\nTo find the fraction of TVs that are neither smart TVs nor analog TVs, we subtract these two fractions from 1 (or $\\frac{4}{4}$):\n$$ \\text{Fraction} = 1 - \\left(\\frac{1}{4} + \\frac{1}{8}\\right) $$\n\nFirst, find a common denominator for the fractions: $4$ and $8$ are multiples of $4$, so the least common denominator is $8$.\n$$ \\frac{1}{4} = \\frac{2}{8} $$\n$$ \\frac{1}{8} = \\frac{1}{8} $$\n\nNow add them together:\n$$ \\frac{2}{8} + \\frac{1}{8} = \\frac{3}{8} $$\n\nSubtract this from 1:\n$$ 1 - \\frac{3}{8} = \\frac{5}{8} $$\n\nSo, $\\frac{5}{8}$ of the sales are OLED TVs.\n\n**Step 3: Calculate the number of OLED TVs.**\nMultiply the total number of TVs by the fraction representing OLED TVs:\n$$ \\text{Number of OLED TVs} = 40 \\times \\frac{5}{8} $$\n\nFirst, simplify the multiplication:\n$$ 40 \\div 8 = 5 $$\n$$ 5 \\times 5 = 25 $$\n\nAlternatively, calculate $1 - \\frac{3}{8}$ first ($\\frac{5}{8}$), then multiply by 40:\n$$ 40 \\times \\frac{5}{8} = \\frac{200}{8} = 25 $$\n\n**Conclusion:**\nSamwell was able to sell 25 OLED TVs.\n\nFINAL ANSWER: 25",
+  "latency_s": 6.236059188842773,
+  "ollama_load_duration_s": 0.000526528,
+  "ollama_total_duration_s": 6.234823177,
+  "prompt_tokens": 95,
+  "output_tokens": 511,
+  "attempt": 1,
+  "error": null
+}

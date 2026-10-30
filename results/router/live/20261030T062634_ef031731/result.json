@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062634_ef031731",
+  "query_id": "gsm8k_af180e4359fc6179",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA car in the fast lane is traveling at 60 miles/hour. A car in the slow lane is traveling at half that speed. If the car in the fast lane traveled for a total of 480 miles, calculate the time the car in the slow lane took to cover the same distance?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:34.999730+00:00",
+  "request_end": "2026-10-30T06:26:38.625529+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.6276792059943546,
+    "cpu_package_energy_j": 56.52,
+    "cpu_core_energy_j": 50.07,
+    "cpu_package_avg_power_w": 15.580208940913714,
+    "cpu_core_avg_power_w": 13.802212697656575,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 287.3565314161595,
+    "gpu_avg_power_w": 79.21222222222222,
+    "gpu_peak_power_w": 83.05,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.952e-06,
+    "preflight_health_model_residency_s": 0.005286279,
+    "measurement_setup_s": 0.000840603,
+    "switch_unload_s": 0.001026264,
+    "request_wall_s": 3.625799773,
+    "ollama_load_s": 0.000491111,
+    "ollama_total_s": 3.624782114,
+    "ollama_after_load_s": 3.6242910029999997,
+    "http_minus_ollama_s": 0.0010176589999999486,
+    "measurement_finalize_s": 0.068418905,
+    "postflight_residency_s": 0.003641749,
+    "observed_decision_to_response_s": 3.633211054,
+    "minimal_hot_route_path_s": 3.625803725,
+    "minimal_route_path_with_unload_s": 3.626829989
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we will follow these steps:\n\n1.  **Calculate the speed of the car in the slow lane.**\n    The speed of the fast lane car is given as $60$ miles/hour. The speed of the slow lane car is half that speed.\n    $$ \\text{Slow Lane Speed} = \\frac{60}{2} = 30 \\text{ miles/hour} $$\n\n2.  **Calculate the time taken by the fast lane car.**\n    We know the distance traveled by the fast lane car is $480$ miles and its speed is $60$ miles/hour.\n    $$ \\text{Time}_{\\text{fast}} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{480}{60} = 8 \\text{ hours} $$\n\n3.  **Calculate the time taken by the slow lane car.**\n    The distance covered by the slow lane car is also $480$ miles, and its speed is $30$ miles/hour.\n    $$ \\text{Time}_{\\text{slow}} = \\frac{\\text{Distance}}{\\text{Speed}} = \\frac{480}{30} = 16 \\text{ hours} $$\n\nThe car in the slow lane took 16 hours to cover the same distance.\n\nFINAL ANSWER: 16",
+  "latency_s": 3.625760793685913,
+  "ollama_load_duration_s": 0.000491111,
+  "ollama_total_duration_s": 3.624782114,
+  "prompt_tokens": 99,
+  "output_tokens": 302,
+  "attempt": 1,
+  "error": null
+}

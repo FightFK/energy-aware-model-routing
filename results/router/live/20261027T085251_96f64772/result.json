@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085251_96f64772",
+  "query_id": "mbpp_31489056e0916d59",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the last digit when factorial of a divides factorial of b.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 196,
+      "prompt_word_count": 33,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T08:52:51.537598+00:00",
+  "request_end": "2026-10-27T08:53:08.983511+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 17.508959785000116,
+    "cpu_package_energy_j": 292.17,
+    "cpu_core_energy_j": 260.57,
+    "cpu_package_avg_power_w": 16.686885091272032,
+    "cpu_core_avg_power_w": 14.882094835995323,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1224.9459455376837,
+    "gpu_avg_power_w": 69.96109195402299,
+    "gpu_peak_power_w": 87.71,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000114443,
+    "preflight_health_model_residency_s": 0.004232816,
+    "measurement_setup_s": 0.00087594,
+    "switch_unload_s": 0.06214542,
+    "request_wall_s": 17.445924145,
+    "ollama_load_s": 3.560325305,
+    "ollama_total_s": 17.444526789,
+    "ollama_after_load_s": 13.884201484000002,
+    "http_minus_ollama_s": 0.00139735599999824,
+    "measurement_finalize_s": 0.115621369,
+    "postflight_residency_s": 0.001225363,
+    "observed_decision_to_response_s": 17.513451248,
+    "minimal_hot_route_path_s": 17.446038588,
+    "minimal_route_path_with_unload_s": 17.508184008
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef last_digit_factorial_div(b):\n    \"\"\"\n    Find the last non-zero digit of n! / m! where n = b and m = a.\n    \n    This function computes the last digit of (b! / a!) after removing all factors of 10.\n    It uses modular arithmetic properties to compute this efficiently.\n    \n    Parameters:\n        b (int): The upper bound for factorial calculation\n        a (int): The lower bound for factorial calculation\n    \n    Returns:\n        int: The last non-zero digit of b! / a!\n    \"\"\"\n    if a > b:\n        return 0  # No division possible or result is 0\n\n    def last_nonzero_digit(n):\n        \"\"\"Compute the last non-zero digit of n!\"\"\"\n        if n <= 1:\n            return 1\n        \n        # Precompute powers of 5 and their contributions to remove factors of 2\n        # We'll use a simplified approach based on properties of factorial modulo 10\n        \n        result = 1\n        for i in range(2, n + 1):\n            # Multiply by i, then divide out all factors of 2 and 5\n            while i % 2 == 0:\n                result = (result * (i // 2)) % 10\n                i //= 2\n            while i % 5 == 0:\n                result = (result * (i // 5)) % 10\n                i //= 5\n            # Multiply by the remaining part of i\n            result = (result * (i % 10)) % 10\n        \n        return result\n\n    def last_nonzero_digit_factorial(n):\n        \"\"\"Compute the last non-zero digit of n! using dynamic programming\"\"\"\n        if n <= 1:\n            return 1\n        \n        # Precompute factorials modulo 10, keeping track of factors of 2 and 5 separately\n        fact = [1] * (n + 1)\n        f2 = [0] * (n + 1)  # Count of factors of 2\n        f5 = [0] * (n + 1)  # Count of factors of 5\n        \n        for i in range(2, n + 1):\n            fact[i] = (fact[i-1] * i) % 10",
+  "latency_s": 17.445858478546143,
+  "ollama_load_duration_s": 3.560325305,
+  "ollama_total_duration_s": 17.444526789,
+  "prompt_tokens": 51,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

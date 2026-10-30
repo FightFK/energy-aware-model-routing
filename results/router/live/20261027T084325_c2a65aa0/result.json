@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084325_c2a65aa0",
+  "query_id": "gsm8k_a0d177b4967a6d99",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIf Ann is 9 years old and her brother is twice her age, how old will her brother be in 3 years?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 200,
+      "prompt_word_count": 39,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.01,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 22,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:43:25.439214+00:00",
+  "request_end": "2026-10-27T08:43:33.804462+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.546261530000265,
+    "cpu_package_energy_j": 212.6,
+    "cpu_core_energy_j": 196.88,
+    "cpu_package_avg_power_w": 24.87637421973364,
+    "cpu_core_avg_power_w": 23.036973454285793,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 440.94538105245056,
+    "gpu_avg_power_w": 51.59511904761904,
+    "gpu_peak_power_w": 85.81,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000185471,
+    "preflight_health_model_residency_s": 0.005106808,
+    "measurement_setup_s": 0.000846329,
+    "switch_unload_s": 0.180152394,
+    "request_wall_s": 8.365248851,
+    "ollama_load_s": 3.52525946,
+    "ollama_total_s": 8.36440285,
+    "ollama_after_load_s": 4.839143389999999,
+    "http_minus_ollama_s": 0.0008460010000010953,
+    "measurement_finalize_s": 0.118087724,
+    "postflight_residency_s": 0.003537989,
+    "observed_decision_to_response_s": 8.551711046,
+    "minimal_hot_route_path_s": 8.365434322,
+    "minimal_route_path_with_unload_s": 8.545586716
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how old Ann's brother will be in 3 years, we first need to determine his current age.\n\n1.  **Find Ann's current age:** The problem states Ann is 9 years old.\n2.  **Calculate the brother's current age:** His age is twice Ann's age.\n    $$9 \\times 2 = 18$$\n    So, the brother is currently 18 years old.\n3.  **Calculate the brother's age in 3 years:** Add 3 to his current age.\n    $$18 + 3 = 21$$\n\nFINAL ANSWER: 21",
+  "latency_s": 8.365214347839355,
+  "ollama_load_duration_s": 3.52525946,
+  "ollama_total_duration_s": 8.36440285,
+  "prompt_tokens": 62,
+  "output_tokens": 137,
+  "attempt": 1,
+  "error": null
+}

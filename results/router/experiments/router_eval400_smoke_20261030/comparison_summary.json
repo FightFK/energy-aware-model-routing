@@ -1,0 +1,1156 @@
+{
+  "run_id": "router_eval400_smoke_20261030",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "scenario_order": [
+    "small",
+    "medium",
+    "large",
+    "router"
+  ],
+  "questions_per_scenario": 1,
+  "scope": "fresh questions disjoint from profiling; each scenario uses the same randomized query order",
+  "energy_scope": "CPU system package RAPL plus whole NVIDIA GPU; partial hardware total, RAM unavailable; not process energy",
+  "caveat": "One sequential phase per scenario; phase order is fixed and hardware/time drift can affect comparisons. Model-load energy is included in request windows; quality evaluation is outside those windows.",
+  "scenarios": {
+    "small": {
+      "requests": 1,
+      "unique_queries": 1,
+      "quality": {
+        "squad_v2": {
+          "exact_match": 0.0,
+          "f1": 0.2631578947368421,
+          "no_answer_correct": 1.0
+        },
+        "mbpp": {
+          "pass_at_1": null,
+          "statuses": {}
+        },
+        "gsm8k": {
+          "numeric_correct": null,
+          "extraction_success": null
+        }
+      },
+      "by_dataset": {
+        "all": {
+          "requests": 1,
+          "latency_s": {
+            "n": 1,
+            "mean": 5.625106573104858,
+            "median": 5.625106573104858,
+            "p95": 5.625106573104858,
+            "sum": 5.625106573104858
+          },
+          "cpu_package_energy_j": {
+            "n": 1,
+            "mean": 190.07,
+            "median": 190.07,
+            "p95": 190.07,
+            "sum": 190.07
+          },
+          "gpu_device_energy_j": {
+            "n": 1,
+            "mean": 217.27001694626935,
+            "median": 217.27001694626935,
+            "p95": 217.27001694626935,
+            "sum": 217.27001694626935
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 1,
+            "mean": 407.3400169462693,
+            "median": 407.3400169462693,
+            "p95": 407.3400169462693,
+            "sum": 407.3400169462693
+          },
+          "model_counts": {
+            "qwen3.5:0.8b-bf16": 1
+          },
+          "switches": 1,
+          "model_loads_over_0_1s": 1,
+          "decision_s": {
+            "n": 1,
+            "mean": 5.608e-06,
+            "median": 5.608e-06,
+            "p95": 5.608e-06,
+            "sum": 5.608e-06
+          },
+          "unload_s": {
+            "n": 1,
+            "mean": 0.244456792,
+            "median": 0.244456792,
+            "p95": 0.244456792,
+            "sum": 0.244456792
+          },
+          "load_s": {
+            "n": 1,
+            "mean": 3.021776025,
+            "median": 3.021776025,
+            "p95": 3.021776025,
+            "sum": 3.021776025
+          },
+          "route_path_with_unload_s": {
+            "n": 1,
+            "mean": 5.869597154,
+            "median": 5.869597154,
+            "p95": 5.869597154,
+            "sum": 5.869597154
+          },
+          "single_resident_valid": 1,
+          "measurement_statuses": {
+            "valid_system_window": 1
+          }
+        },
+        "squad_v2": {
+          "requests": 1,
+          "latency_s": {
+            "n": 1,
+            "mean": 5.625106573104858,
+            "median": 5.625106573104858,
+            "p95": 5.625106573104858,
+            "sum": 5.625106573104858
+          },
+          "cpu_package_energy_j": {
+            "n": 1,
+            "mean": 190.07,
+            "median": 190.07,
+            "p95": 190.07,
+            "sum": 190.07
+          },
+          "gpu_device_energy_j": {
+            "n": 1,
+            "mean": 217.27001694626935,
+            "median": 217.27001694626935,
+            "p95": 217.27001694626935,
+            "sum": 217.27001694626935
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 1,
+            "mean": 407.3400169462693,
+            "median": 407.3400169462693,
+            "p95": 407.3400169462693,
+            "sum": 407.3400169462693
+          },
+          "model_counts": {
+            "qwen3.5:0.8b-bf16": 1
+          },
+          "switches": 1,
+          "model_loads_over_0_1s": 1,
+          "decision_s": {
+            "n": 1,
+            "mean": 5.608e-06,
+            "median": 5.608e-06,
+            "p95": 5.608e-06,
+            "sum": 5.608e-06
+          },
+          "unload_s": {
+            "n": 1,
+            "mean": 0.244456792,
+            "median": 0.244456792,
+            "p95": 0.244456792,
+            "sum": 0.244456792
+          },
+          "load_s": {
+            "n": 1,
+            "mean": 3.021776025,
+            "median": 3.021776025,
+            "p95": 3.021776025,
+            "sum": 3.021776025
+          },
+          "route_path_with_unload_s": {
+            "n": 1,
+            "mean": 5.869597154,
+            "median": 5.869597154,
+            "p95": 5.869597154,
+            "sum": 5.869597154
+          },
+          "single_resident_valid": 1,
+          "measurement_statuses": {
+            "valid_system_window": 1
+          }
+        },
+        "mbpp": {
+          "requests": 0,
+          "latency_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "gpu_device_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "model_counts": {},
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "load_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "route_path_with_unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "single_resident_valid": 0,
+          "measurement_statuses": {}
+        },
+        "gsm8k": {
+          "requests": 0,
+          "latency_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "gpu_device_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "model_counts": {},
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "load_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "route_path_with_unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "single_resident_valid": 0,
+          "measurement_statuses": {}
+        }
+      }
+    },
+    "medium": {
+      "requests": 1,
+      "unique_queries": 1,
+      "quality": {
+        "squad_v2": {
+          "exact_match": 0.0,
+          "f1": 0.8333333333333334,
+          "no_answer_correct": 1.0
+        },
+        "mbpp": {
+          "pass_at_1": null,
+          "statuses": {}
+        },
+        "gsm8k": {
+          "numeric_correct": null,
+          "extraction_success": null
+        }
+      },
+      "by_dataset": {
+        "all": {
+          "requests": 1,
+          "latency_s": {
+            "n": 1,
+            "mean": 6.084885120391846,
+            "median": 6.084885120391846,
+            "p95": 6.084885120391846,
+            "sum": 6.084885120391846
+          },
+          "cpu_package_energy_j": {
+            "n": 1,
+            "mean": 185.32,
+            "median": 185.32,
+            "p95": 185.32,
+            "sum": 185.32
+          },
+          "gpu_device_energy_j": {
+            "n": 1,
+            "mean": 274.70609076299286,
+            "median": 274.70609076299286,
+            "p95": 274.70609076299286,
+            "sum": 274.70609076299286
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 1,
+            "mean": 460.02609076299285,
+            "median": 460.02609076299285,
+            "p95": 460.02609076299285,
+            "sum": 460.02609076299285
+          },
+          "model_counts": {
+            "qwen3.5:2b-bf16": 1
+          },
+          "switches": 1,
+          "model_loads_over_0_1s": 1,
+          "decision_s": {
+            "n": 1,
+            "mean": 3.862e-06,
+            "median": 3.862e-06,
+            "p95": 3.862e-06,
+            "sum": 3.862e-06
+          },
+          "unload_s": {
+            "n": 1,
+            "mean": 0.065947949,
+            "median": 0.065947949,
+            "p95": 0.065947949,
+            "sum": 0.065947949
+          },
+          "load_s": {
+            "n": 1,
+            "mean": 3.541157661,
+            "median": 3.541157661,
+            "p95": 3.541157661,
+            "sum": 3.541157661
+          },
+          "route_path_with_unload_s": {
+            "n": 1,
+            "mean": 6.15093668,
+            "median": 6.15093668,
+            "p95": 6.15093668,
+            "sum": 6.15093668
+          },
+          "single_resident_valid": 1,
+          "measurement_statuses": {
+            "valid_system_window": 1
+          }
+        },
+        "squad_v2": {
+          "requests": 1,
+          "latency_s": {
+            "n": 1,
+            "mean": 6.084885120391846,
+            "median": 6.084885120391846,
+            "p95": 6.084885120391846,
+            "sum": 6.084885120391846
+          },
+          "cpu_package_energy_j": {
+            "n": 1,
+            "mean": 185.32,
+            "median": 185.32,
+            "p95": 185.32,
+            "sum": 185.32
+          },
+          "gpu_device_energy_j": {
+            "n": 1,
+            "mean": 274.70609076299286,
+            "median": 274.70609076299286,
+            "p95": 274.70609076299286,
+            "sum": 274.70609076299286
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 1,
+            "mean": 460.02609076299285,
+            "median": 460.02609076299285,
+            "p95": 460.02609076299285,
+            "sum": 460.02609076299285
+          },
+          "model_counts": {
+            "qwen3.5:2b-bf16": 1
+          },
+          "switches": 1,
+          "model_loads_over_0_1s": 1,
+          "decision_s": {
+            "n": 1,
+            "mean": 3.862e-06,
+            "median": 3.862e-06,
+            "p95": 3.862e-06,
+            "sum": 3.862e-06
+          },
+          "unload_s": {
+            "n": 1,
+            "mean": 0.065947949,
+            "median": 0.065947949,
+            "p95": 0.065947949,
+            "sum": 0.065947949
+          },
+          "load_s": {
+            "n": 1,
+            "mean": 3.541157661,
+            "median": 3.541157661,
+            "p95": 3.541157661,
+            "sum": 3.541157661
+          },
+          "route_path_with_unload_s": {
+            "n": 1,
+            "mean": 6.15093668,
+            "median": 6.15093668,
+            "p95": 6.15093668,
+            "sum": 6.15093668
+          },
+          "single_resident_valid": 1,
+          "measurement_statuses": {
+            "valid_system_window": 1
+          }
+        },
+        "mbpp": {
+          "requests": 0,
+          "latency_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "gpu_device_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "model_counts": {},
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "load_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "route_path_with_unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "single_resident_valid": 0,
+          "measurement_statuses": {}
+        },
+        "gsm8k": {
+          "requests": 0,
+          "latency_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "gpu_device_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "model_counts": {},
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "load_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "route_path_with_unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "single_resident_valid": 0,
+          "measurement_statuses": {}
+        }
+      }
+    },
+    "large": {
+      "requests": 1,
+      "unique_queries": 1,
+      "quality": {
+        "squad_v2": {
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666,
+          "no_answer_correct": 1.0
+        },
+        "mbpp": {
+          "pass_at_1": null,
+          "statuses": {}
+        },
+        "gsm8k": {
+          "numeric_correct": null,
+          "extraction_success": null
+        }
+      },
+      "by_dataset": {
+        "all": {
+          "requests": 1,
+          "latency_s": {
+            "n": 1,
+            "mean": 9.346145629882812,
+            "median": 9.346145629882812,
+            "p95": 9.346145629882812,
+            "sum": 9.346145629882812
+          },
+          "cpu_package_energy_j": {
+            "n": 1,
+            "mean": 383.21,
+            "median": 383.21,
+            "p95": 383.21,
+            "sum": 383.21
+          },
+          "gpu_device_energy_j": {
+            "n": 1,
+            "mean": 431.24139776348784,
+            "median": 431.24139776348784,
+            "p95": 431.24139776348784,
+            "sum": 431.24139776348784
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 1,
+            "mean": 814.4513977634879,
+            "median": 814.4513977634879,
+            "p95": 814.4513977634879,
+            "sum": 814.4513977634879
+          },
+          "model_counts": {
+            "qwen3.5:4b-bf16": 1
+          },
+          "switches": 1,
+          "model_loads_over_0_1s": 1,
+          "decision_s": {
+            "n": 1,
+            "mean": 4.183e-06,
+            "median": 4.183e-06,
+            "p95": 4.183e-06,
+            "sum": 4.183e-06
+          },
+          "unload_s": {
+            "n": 1,
+            "mean": 0.115813601,
+            "median": 0.115813601,
+            "p95": 0.115813601,
+            "sum": 0.115813601
+          },
+          "load_s": {
+            "n": 1,
+            "mean": 5.768052351,
+            "median": 5.768052351,
+            "p95": 5.768052351,
+            "sum": 5.768052351
+          },
+          "route_path_with_unload_s": {
+            "n": 1,
+            "mean": 9.46199316,
+            "median": 9.46199316,
+            "p95": 9.46199316,
+            "sum": 9.46199316
+          },
+          "single_resident_valid": 1,
+          "measurement_statuses": {
+            "valid_system_window": 1
+          }
+        },
+        "squad_v2": {
+          "requests": 1,
+          "latency_s": {
+            "n": 1,
+            "mean": 9.346145629882812,
+            "median": 9.346145629882812,
+            "p95": 9.346145629882812,
+            "sum": 9.346145629882812
+          },
+          "cpu_package_energy_j": {
+            "n": 1,
+            "mean": 383.21,
+            "median": 383.21,
+            "p95": 383.21,
+            "sum": 383.21
+          },
+          "gpu_device_energy_j": {
+            "n": 1,
+            "mean": 431.24139776348784,
+            "median": 431.24139776348784,
+            "p95": 431.24139776348784,
+            "sum": 431.24139776348784
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 1,
+            "mean": 814.4513977634879,
+            "median": 814.4513977634879,
+            "p95": 814.4513977634879,
+            "sum": 814.4513977634879
+          },
+          "model_counts": {
+            "qwen3.5:4b-bf16": 1
+          },
+          "switches": 1,
+          "model_loads_over_0_1s": 1,
+          "decision_s": {
+            "n": 1,
+            "mean": 4.183e-06,
+            "median": 4.183e-06,
+            "p95": 4.183e-06,
+            "sum": 4.183e-06
+          },
+          "unload_s": {
+            "n": 1,
+            "mean": 0.115813601,
+            "median": 0.115813601,
+            "p95": 0.115813601,
+            "sum": 0.115813601
+          },
+          "load_s": {
+            "n": 1,
+            "mean": 5.768052351,
+            "median": 5.768052351,
+            "p95": 5.768052351,
+            "sum": 5.768052351
+          },
+          "route_path_with_unload_s": {
+            "n": 1,
+            "mean": 9.46199316,
+            "median": 9.46199316,
+            "p95": 9.46199316,
+            "sum": 9.46199316
+          },
+          "single_resident_valid": 1,
+          "measurement_statuses": {
+            "valid_system_window": 1
+          }
+        },
+        "mbpp": {
+          "requests": 0,
+          "latency_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "gpu_device_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "model_counts": {},
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "load_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "route_path_with_unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "single_resident_valid": 0,
+          "measurement_statuses": {}
+        },
+        "gsm8k": {
+          "requests": 0,
+          "latency_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "gpu_device_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "model_counts": {},
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "load_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "route_path_with_unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "single_resident_valid": 0,
+          "measurement_statuses": {}
+        }
+      }
+    },
+    "router": {
+      "requests": 1,
+      "unique_queries": 1,
+      "quality": {
+        "squad_v2": {
+          "exact_match": 0.0,
+          "f1": 0.6666666666666666,
+          "no_answer_correct": 1.0
+        },
+        "mbpp": {
+          "pass_at_1": null,
+          "statuses": {}
+        },
+        "gsm8k": {
+          "numeric_correct": null,
+          "extraction_success": null
+        }
+      },
+      "by_dataset": {
+        "all": {
+          "requests": 1,
+          "latency_s": {
+            "n": 1,
+            "mean": 0.5207943916320801,
+            "median": 0.5207943916320801,
+            "p95": 0.5207943916320801,
+            "sum": 0.5207943916320801
+          },
+          "cpu_package_energy_j": {
+            "n": 1,
+            "mean": 40.25,
+            "median": 40.25,
+            "p95": 40.25,
+            "sum": 40.25
+          },
+          "gpu_device_energy_j": {
+            "n": 1,
+            "mean": 24.15570656251814,
+            "median": 24.15570656251814,
+            "p95": 24.15570656251814,
+            "sum": 24.15570656251814
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 1,
+            "mean": 64.40570656251813,
+            "median": 64.40570656251813,
+            "p95": 64.40570656251813,
+            "sum": 64.40570656251813
+          },
+          "model_counts": {
+            "qwen3.5:4b-bf16": 1
+          },
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 1,
+            "mean": 0.000214587,
+            "median": 0.000214587,
+            "p95": 0.000214587,
+            "sum": 0.000214587
+          },
+          "unload_s": {
+            "n": 1,
+            "mean": 0.001039993,
+            "median": 0.001039993,
+            "p95": 0.001039993,
+            "sum": 0.001039993
+          },
+          "load_s": {
+            "n": 1,
+            "mean": 0.000467169,
+            "median": 0.000467169,
+            "p95": 0.000467169,
+            "sum": 0.000467169
+          },
+          "route_path_with_unload_s": {
+            "n": 1,
+            "mean": 0.522079572,
+            "median": 0.522079572,
+            "p95": 0.522079572,
+            "sum": 0.522079572
+          },
+          "single_resident_valid": 1,
+          "measurement_statuses": {
+            "valid_system_window": 1
+          }
+        },
+        "squad_v2": {
+          "requests": 1,
+          "latency_s": {
+            "n": 1,
+            "mean": 0.5207943916320801,
+            "median": 0.5207943916320801,
+            "p95": 0.5207943916320801,
+            "sum": 0.5207943916320801
+          },
+          "cpu_package_energy_j": {
+            "n": 1,
+            "mean": 40.25,
+            "median": 40.25,
+            "p95": 40.25,
+            "sum": 40.25
+          },
+          "gpu_device_energy_j": {
+            "n": 1,
+            "mean": 24.15570656251814,
+            "median": 24.15570656251814,
+            "p95": 24.15570656251814,
+            "sum": 24.15570656251814
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 1,
+            "mean": 64.40570656251813,
+            "median": 64.40570656251813,
+            "p95": 64.40570656251813,
+            "sum": 64.40570656251813
+          },
+          "model_counts": {
+            "qwen3.5:4b-bf16": 1
+          },
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 1,
+            "mean": 0.000214587,
+            "median": 0.000214587,
+            "p95": 0.000214587,
+            "sum": 0.000214587
+          },
+          "unload_s": {
+            "n": 1,
+            "mean": 0.001039993,
+            "median": 0.001039993,
+            "p95": 0.001039993,
+            "sum": 0.001039993
+          },
+          "load_s": {
+            "n": 1,
+            "mean": 0.000467169,
+            "median": 0.000467169,
+            "p95": 0.000467169,
+            "sum": 0.000467169
+          },
+          "route_path_with_unload_s": {
+            "n": 1,
+            "mean": 0.522079572,
+            "median": 0.522079572,
+            "p95": 0.522079572,
+            "sum": 0.522079572
+          },
+          "single_resident_valid": 1,
+          "measurement_statuses": {
+            "valid_system_window": 1
+          }
+        },
+        "mbpp": {
+          "requests": 0,
+          "latency_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "gpu_device_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "model_counts": {},
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "load_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "route_path_with_unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "single_resident_valid": 0,
+          "measurement_statuses": {}
+        },
+        "gsm8k": {
+          "requests": 0,
+          "latency_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "gpu_device_energy_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "cpu_package_plus_gpu_device_j": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "model_counts": {},
+          "switches": 0,
+          "model_loads_over_0_1s": 0,
+          "decision_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "load_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "route_path_with_unload_s": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p95": null,
+            "sum": null
+          },
+          "single_resident_valid": 0,
+          "measurement_statuses": {}
+        }
+      }
+    }
+  }
+}

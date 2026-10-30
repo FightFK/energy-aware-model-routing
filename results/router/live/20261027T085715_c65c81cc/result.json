@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085715_c65c81cc",
+  "query_id": "squad_v2_d3f6a00e66f8f0d2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nBSkyB utilises the VideoGuard pay-TV scrambling system owned by NDS, a Cisco Systems company. There are tight controls over use of VideoGuard decoders; they are not available as stand-alone DVB CAMs (conditional-access modules). BSkyB has design authority over all digital satellite receivers capable of receiving their service. The receivers, though designed and built by different manufacturers, must conform to the same user interface look-and-feel as all the others. This extends to the Personal video recorder (PVR) offering (branded Sky+).\n\nQuestion: What is the name brand of the video recorder that BSkyB never sold?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 735,
+      "prompt_word_count": 114,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:57:15.284408+00:00",
+  "request_end": "2026-10-27T08:57:20.087575+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.988098646999788,
+    "cpu_package_energy_j": 186.96,
+    "cpu_core_energy_j": 177.93,
+    "cpu_package_avg_power_w": 37.481215435154155,
+    "cpu_core_avg_power_w": 35.670906409804125,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 180.39713251703662,
+    "gpu_avg_power_w": 36.165510204081635,
+    "gpu_peak_power_w": 39.63,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000154828,
+    "preflight_health_model_residency_s": 0.005715955,
+    "measurement_setup_s": 0.001231879,
+    "switch_unload_s": 0.183688837,
+    "request_wall_s": 4.803165021,
+    "ollama_load_s": 2.981670019,
+    "ollama_total_s": 4.802304805,
+    "ollama_after_load_s": 1.8206347860000003,
+    "http_minus_ollama_s": 0.0008602159999995251,
+    "measurement_finalize_s": 0.019497705,
+    "postflight_residency_s": 0.002114021,
+    "observed_decision_to_response_s": 4.994189231,
+    "minimal_hot_route_path_s": 4.803319849,
+    "minimal_route_path_with_unload_s": 4.987008686
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 4.8031370639801025,
+  "ollama_load_duration_s": 2.981670019,
+  "ollama_total_duration_s": 4.802304805,
+  "prompt_tokens": 170,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

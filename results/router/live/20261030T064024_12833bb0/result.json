@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064024_12833bb0",
+  "query_id": "gsm8k_2f1d593cd98cb5bf",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA bird decides to leave her summer home in the north and travel to her winter home in the south.  To make the journey, the bird leaves her home flying in a southerly direction for 10 hours at a speed of 30 miles per hour.  Then, the bird turns direction and flies towards the north for 2 hours are a speed of 18 miles per hour.  Finally, the bird changes direction and flies toward the south for 5 hours at a speed of 22 miles per hour before landing at her southern home.  What is the distance, in miles, between the bird's northern and the southern homes?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:24.180889+00:00",
+  "request_end": "2026-10-30T06:40:29.724356+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.5453162159828935,
+    "cpu_package_energy_j": 76.2,
+    "cpu_core_energy_j": 66.47,
+    "cpu_package_avg_power_w": 13.741326379255677,
+    "cpu_core_avg_power_w": 11.986692446576441,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 441.9677518497087,
+    "gpu_avg_power_w": 79.70109090909092,
+    "gpu_peak_power_w": 82.13,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.055e-06,
+    "preflight_health_model_residency_s": 0.005591098,
+    "measurement_setup_s": 0.000908698,
+    "switch_unload_s": 0.000931201,
+    "request_wall_s": 5.543467542,
+    "ollama_load_s": 0.000460383,
+    "ollama_total_s": 5.542701312,
+    "ollama_after_load_s": 5.542240929,
+    "http_minus_ollama_s": 0.0007662299999999789,
+    "measurement_finalize_s": 0.035960199,
+    "postflight_residency_s": 0.003785042,
+    "observed_decision_to_response_s": 5.55114663,
+    "minimal_hot_route_path_s": 5.543471597,
+    "minimal_route_path_with_unload_s": 5.544402798
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total distance traveled by the bird, we need to calculate the distance covered for each leg of the journey separately and then sum them up. The direction changes do not affect the total distance; only the speed and time matter.\n\n**Step 1: Calculate the distance for the first leg.**\n*   **Time ($t_1$):** 10 hours\n*   **Speed ($v_1$):** 30 miles per hour\n*   **Distance ($d_1$):** $d_1 = v_1 \\times t_1 = 30 \\text{ mph} \\times 10 \\text{ h} = 300 \\text{ miles}$\n\n**Step 2: Calculate the distance for the second leg.**\n*   **Time ($t_2$):** 2 hours\n*   **Speed ($v_2$):** 18 miles per hour\n*   **Distance ($d_2$):** $d_2 = v_2 \\times t_2 = 18 \\text{ mph} \\times 2 \\text{ h} = 36 \\text{ miles}$\n\n**Step 3: Calculate the distance for the third leg.**\n*   **Time ($t_3$):** 5 hours\n*   **Speed ($v_3$):** 22 miles per hour\n*   **Distance ($d_3$):** $d_3 = v_3 \\times t_3 = 22 \\text{ mph} \\times 5 \\text{ h} = 110 \\text{ miles}$\n\n**Step 4: Calculate the total distance.**\nThe bird travels in three separate segments. We sum these distances to find the total distance between the northern and southern homes.\n$$ \\text{Total Distance} = d_1 + d_2 + d_3 $$\n$$ \\text{Total Distance} = 300 + 36 + 110 $$\n$$ \\text{Total Distance} = 446 \\text{ miles} $$\n\nFINAL ANSWER: 446",
+  "latency_s": 5.543442010879517,
+  "ollama_load_duration_s": 0.000460383,
+  "ollama_total_duration_s": 5.542701312,
+  "prompt_tokens": 170,
+  "output_tokens": 448,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063037_008773e7",
+  "query_id": "gsm8k_953815689985e39a",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJulia and Nadine were given the same amount of allowance by their mother. The two girls decided to combine their allowance to surprise their father on his birthday. They bought a cake which costs $11. They also bought 1 dozen balloons which were sold for $0.5 for 2 balloons. The remaining money was used to buy 2 tubs of ice cream for $7 each. How much did Julia and Nadine's mother give each one of them?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:37.460509+00:00",
+  "request_end": "2026-10-30T06:30:42.438906+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.979734199005179,
+    "cpu_package_energy_j": 73.04,
+    "cpu_core_energy_j": 64.19,
+    "cpu_package_avg_power_w": 14.667449522625423,
+    "cpu_core_avg_power_w": 12.890246232986389,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 396.367919250856,
+    "gpu_avg_power_w": 79.5962,
+    "gpu_peak_power_w": 83.48,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.416e-06,
+    "preflight_health_model_residency_s": 0.004161259,
+    "measurement_setup_s": 0.000615987,
+    "switch_unload_s": 0.000697409,
+    "request_wall_s": 4.978411065,
+    "ollama_load_s": 0.000461806,
+    "ollama_total_s": 4.977088436,
+    "ollama_after_load_s": 4.97662663,
+    "http_minus_ollama_s": 0.0013226290000005747,
+    "measurement_finalize_s": 0.065550655,
+    "postflight_residency_s": 0.001242827,
+    "observed_decision_to_response_s": 4.984072546,
+    "minimal_hot_route_path_s": 4.978415481000001,
+    "minimal_route_path_with_unload_s": 4.979112890000001
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the amount given by the mother, we need to calculate the total cost of all items bought and subtract that from the combined allowance.\n\n**Step 1: Calculate the cost of balloons.**\n*   **Quantity:** 1 dozen balloons = $12$ balloons.\n*   **Price per balloon:** $\\$0.5$.\n*   **Total Cost:** $12 \\times \\$0.5 = \\$6$.\n\n**Step 2: Calculate the cost of ice cream.**\n*   **Quantity:** 2 tubs.\n*   **Price per tub:** $\\$7$.\n*   **Total Cost:** $2 \\times \\$7 = \\$14$.\n\n**Step 3: Calculate the total cost of all items.**\n*   Cake: $\\$11$\n*   Balloons: $\\$6$\n*   Ice cream: $\\$14$\n*   **Total Cost:** $\\$11 + \\$6 + \\$14 = \\$31$.\n\n**Step 4: Calculate the combined allowance.**\n*   The problem states they bought a cake and balloons, but it does not explicitly state how much money was given to each girl separately. However, in word problems of this type where \"Julia and Nadine were given the same amount\" is mentioned, the total allowance provided to them must equal the total cost of the items purchased by both girls combined.\n*   **Combined Allowance:** $\\$31$.\n\n**Step 5: Calculate the amount given per person.**\n*   Since they gave the same amount to each girl:\n    $$ \\text{Amount per person} = \\frac{\\text{Total Allowance}}{2} $$\n    $$ \\text{Amount per person} = \\frac{31}{2} = 15.5 $$\n\nThe mother gave each of them **$15.50**.\n\nFINAL ANSWER: 15.5",
+  "latency_s": 4.978344917297363,
+  "ollama_load_duration_s": 0.000461806,
+  "ollama_total_duration_s": 4.977088436,
+  "prompt_tokens": 132,
+  "output_tokens": 413,
+  "attempt": 1,
+  "error": null
+}

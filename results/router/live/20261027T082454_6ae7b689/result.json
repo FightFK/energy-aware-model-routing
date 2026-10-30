@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T082454_6ae7b689",
+  "query_id": "squad_v2_e0361e3b2a90f0c8",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe 1973 oil crisis began in October 1973 when the members of the Organization of Arab Petroleum Exporting Countries (OAPEC, consisting of the Arab members of OPEC plus Egypt and Syria) proclaimed an oil embargo. By the end of the embargo in March 1974, the price of oil had risen from US$3 per barrel to nearly $12 globally; US prices were significantly higher. The embargo caused an oil crisis, or \"shock\", with many short- and long-term effects on global politics and the global economy. It was later called the \"first oil shock\", followed by the 1979 oil crisis, termed the \"second oil shock.\"\n\nQuestion: What did the price of oil rise to in 1979 globally?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 771,
+      "prompt_word_count": 133,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 7,
+      "numeric_character_ratio": 0.029831387808041506,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:24:54.607671+00:00",
+  "request_end": "2026-10-27T08:24:55.877439+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.2713736850000714,
+    "cpu_package_energy_j": 89.47,
+    "cpu_core_energy_j": 86.67,
+    "cpu_package_avg_power_w": 70.37270084758359,
+    "cpu_core_avg_power_w": 68.17035858343657,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 89.72768680875889,
+    "gpu_avg_power_w": 70.57538461538462,
+    "gpu_peak_power_w": 78.69,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000149496,
+    "preflight_health_model_residency_s": 0.005153886,
+    "measurement_setup_s": 0.000961202,
+    "switch_unload_s": 0.000630964,
+    "request_wall_s": 1.269773624,
+    "ollama_load_s": 0.000483504,
+    "ollama_total_s": 1.268902383,
+    "ollama_after_load_s": 1.268418879,
+    "http_minus_ollama_s": 0.0008712410000000226,
+    "measurement_finalize_s": 0.115454488,
+    "postflight_residency_s": 0.001267809,
+    "observed_decision_to_response_s": 1.276835098,
+    "minimal_hot_route_path_s": 1.2699231199999998,
+    "minimal_route_path_with_unload_s": 1.270554084
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 1.2697367668151855,
+  "ollama_load_duration_s": 0.000483504,
+  "ollama_total_duration_s": 1.268902383,
+  "prompt_tokens": 203,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

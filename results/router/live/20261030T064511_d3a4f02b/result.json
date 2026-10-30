@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064511_d3a4f02b",
+  "query_id": "gsm8k_bc57590a33fe355e",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTwenty students are working together to raise money for a charity. Each earns the same amount. The charity raises a total of $175,000. $50,000 comes from organizations and the rest from the students. How much did each student raise?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:11.329748+00:00",
+  "request_end": "2026-10-30T06:45:13.832184+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.504225560987834,
+    "cpu_package_energy_j": 35.55,
+    "cpu_core_energy_j": 31.14,
+    "cpu_package_avg_power_w": 14.196005565080448,
+    "cpu_core_avg_power_w": 12.434982089918572,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 190.4784080003054,
+    "gpu_avg_power_w": 76.0628,
+    "gpu_peak_power_w": 81.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.033e-06,
+    "preflight_health_model_residency_s": 0.004783821,
+    "measurement_setup_s": 0.00083963,
+    "switch_unload_s": 0.000933341,
+    "request_wall_s": 2.502440066,
+    "ollama_load_s": 0.000571043,
+    "ollama_total_s": 2.501259638,
+    "ollama_after_load_s": 2.500688595,
+    "http_minus_ollama_s": 0.0011804280000000666,
+    "measurement_finalize_s": 0.035580501,
+    "postflight_residency_s": 0.002187794,
+    "observed_decision_to_response_s": 2.509239797,
+    "minimal_hot_route_path_s": 2.5024440990000003,
+    "minimal_route_path_with_unload_s": 2.50337744
+  },
+  "model_was_loaded_before": true,
+  "response": "To find out how much each student raised, we can follow these steps:\n\n1.  **Calculate the total amount raised by the students**:\n    The charity raises a total of $175,000.\n    $50,000 comes from organizations.\n    Therefore, the amount raised by the students is:\n    $$175,000 - 50,000 = 125,000$$\n\n2.  **Determine the number of students**:\n    The problem states that there are 20 students working together.\n\n3.  **Calculate the amount each student raised**:\n    Divide the total amount raised by the students by the number of students:\n    $$\\frac{125,000}{20} = 6,250$$\n\nEach student raised $6,250.\n\nFINAL ANSWER: 6250",
+  "latency_s": 2.5023930072784424,
+  "ollama_load_duration_s": 0.000571043,
+  "ollama_total_duration_s": 2.501259638,
+  "prompt_tokens": 93,
+  "output_tokens": 201,
+  "attempt": 1,
+  "error": null
+}

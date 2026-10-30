@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062122_e582dff0",
+  "query_id": "gsm8k_d4b9aead1dd10a59",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTara bought 8 packs of 5 canvas bags for $4 each. She painted them and sold them at a craft fair for $8 each. How much profit did she earn on her bags?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:22.032803+00:00",
+  "request_end": "2026-10-30T06:21:25.208762+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.177443384018261,
+    "cpu_package_energy_j": 50.52,
+    "cpu_core_energy_j": 44.74,
+    "cpu_package_avg_power_w": 15.89957519120651,
+    "cpu_core_avg_power_w": 14.080502653495234,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 250.51758000445975,
+    "gpu_avg_power_w": 78.8425,
+    "gpu_peak_power_w": 82.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.908e-06,
+    "preflight_health_model_residency_s": 0.004377634,
+    "measurement_setup_s": 0.00060031,
+    "switch_unload_s": 0.000861898,
+    "request_wall_s": 3.17596754,
+    "ollama_load_s": 0.000475888,
+    "ollama_total_s": 3.174617811,
+    "ollama_after_load_s": 3.174141923,
+    "http_minus_ollama_s": 0.0013497289999997442,
+    "measurement_finalize_s": 0.115637813,
+    "postflight_residency_s": 0.001144247,
+    "observed_decision_to_response_s": 3.181994419,
+    "minimal_hot_route_path_s": 3.175971448,
+    "minimal_route_path_with_unload_s": 3.176833346
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the profit, we need to calculate the total revenue earned from selling the bags and subtract the total cost of purchasing them.\n\n**Step 1: Calculate the total number of bags.**\nTara bought 8 packs, and each pack contains 5 bags.\n$$ \\text{Total Bags} = 8 \\times 5 = 40 \\text{ bags} $$\n\n**Step 2: Calculate the total revenue.**\nShe sold all 40 bags at $8 each.\n$$ \\text{Total Revenue} = 40 \\times 8 = 320 \\text{ dollars} $$\n\n**Step 3: Calculate the total cost.**\nShe bought 8 packs of 5 canvas bags for $4 each.\n$$ \\text{Cost per bag} = \\$4 $$\n$$ \\text{Total Cost} = 40 \\times 4 = 160 \\text{ dollars} $$\n\n**Step 4: Calculate the profit.**\nProfit is calculated as Total Revenue minus Total Cost.\n$$ \\text{Profit} = 320 - 160 = 160 \\text{ dollars} $$\n\nFINAL ANSWER: 160",
+  "latency_s": 3.175909996032715,
+  "ollama_load_duration_s": 0.000475888,
+  "ollama_total_duration_s": 3.174617811,
+  "prompt_tokens": 77,
+  "output_tokens": 257,
+  "attempt": 1,
+  "error": null
+}

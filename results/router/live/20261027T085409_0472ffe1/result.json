@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085409_0472ffe1",
+  "query_id": "mbpp_e078af3026edb42c",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to convert decimal number to octal number.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 172,
+      "prompt_word_count": 27,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T08:54:09.851893+00:00",
+  "request_end": "2026-10-27T08:54:16.439638+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.6529438639990985,
+    "cpu_package_energy_j": 200.29,
+    "cpu_core_energy_j": 187.95,
+    "cpu_package_avg_power_w": 30.10546971301292,
+    "cpu_core_avg_power_w": 28.25065171781306,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 291.1922967746575,
+    "gpu_avg_power_w": 43.76893939393939,
+    "gpu_peak_power_w": 85.84,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00011522,
+    "preflight_health_model_residency_s": 0.004086833,
+    "measurement_setup_s": 0.000912184,
+    "switch_unload_s": 0.064246081,
+    "request_wall_s": 6.58777053,
+    "ollama_load_s": 3.515914749,
+    "ollama_total_s": 6.585691837,
+    "ollama_after_load_s": 3.069777088,
+    "http_minus_ollama_s": 0.00207869300000052,
+    "measurement_finalize_s": 0.065363513,
+    "postflight_residency_s": 0.001073867,
+    "observed_decision_to_response_s": 6.657291514,
+    "minimal_hot_route_path_s": 6.58788575,
+    "minimal_route_path_with_unload_s": 6.652131831
+  },
+  "model_was_loaded_before": false,
+  "response": "def decimal_to_octal(n):\n    if n == 0:\n        return \"0\"\n    octal_digits = []\n    while n > 0:\n        octal_digits.append(str(n % 8))\n        n //= 8\n    return ''.join(reversed(octal_digits))",
+  "latency_s": 6.587663173675537,
+  "ollama_load_duration_s": 3.515914749,
+  "ollama_total_duration_s": 6.585691837,
+  "prompt_tokens": 46,
+  "output_tokens": 66,
+  "attempt": 1,
+  "error": null
+}

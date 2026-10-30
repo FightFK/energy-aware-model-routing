@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064318_d968cdfb",
+  "query_id": "mbpp_fed88b40aba63cac",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the directrix of a parabola.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:18.135447+00:00",
+  "request_end": "2026-10-30T06:43:24.305932+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.1718518669949844,
+    "cpu_package_energy_j": 87.55,
+    "cpu_core_energy_j": 76.52,
+    "cpu_package_avg_power_w": 14.185369624340522,
+    "cpu_core_avg_power_w": 12.398223685374493,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 497.3228461425631,
+    "gpu_avg_power_w": 80.5791935483871,
+    "gpu_peak_power_w": 83.17,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.018e-06,
+    "preflight_health_model_residency_s": 0.005122295,
+    "measurement_setup_s": 0.000609242,
+    "switch_unload_s": 0.00074631,
+    "request_wall_s": 6.170484772,
+    "ollama_load_s": 0.000485585,
+    "ollama_total_s": 6.169715529,
+    "ollama_after_load_s": 6.1692299440000005,
+    "http_minus_ollama_s": 0.0007692429999996975,
+    "measurement_finalize_s": 0.118194628,
+    "postflight_residency_s": 0.003639375,
+    "observed_decision_to_response_s": 6.177159078,
+    "minimal_hot_route_path_s": 6.17048879,
+    "minimal_route_path_with_unload_s": 6.1712351
+  },
+  "model_was_loaded_before": true,
+  "response": "def find_directrix(p, q):\n    \"\"\"\n    Given two points (p, q) on a parabola, return the equation of its directrix.\n    \n    For a standard parabola y = x^2 + bx + c with vertex at (h, k), the directrix is:\n        y = -k\n    \n    We compute h and k from p and q using the geometric definition:\n        distance(p, vertex) = distance(q, vertex)\n    \n    The function returns a string representation of the directrix equation.\n    \"\"\"\n    # Compute vertex coordinates (h, k)\n    x1, y1 = p\n    x2, y2 = q\n    \n    # Use the standard parabola definition: distance from point to focus equals distance to directrix\n    # For a parabola opening upward (y >= 0), focus is at (h, k + 1/4a) and directrix is y = -k\n    # We solve for h and k such that dist(p, vertex) == dist(q, vertex)\n    \n    # Let the vertex be (h, k). Then:\n    # sqrt((x2-h)^2 + (y2-k)^2) = sqrt((x1-h)^2 + (y1-k)^2)\n    # Squaring both sides:\n    # (x2-h)^2 + (y2-k)^2 = (x1-h)^2 + (y1-k)^2\n    \n    # Rearranging to isolate h and k:\n    # 2h(x2 - x1) + 2k(y2 - y1) = x2^2 - x1^2 + y2^2 - y1^2\n    \n    # Solve the system for h and k. Since we need real solutions, ensure discriminant is non-negative.\n    a = (x2**2 - x1**2 + y2**2 - y1**2) / 2\n    b = 2 * (y2 - y1)\n    c = 2 * (x2 - x1)\n    \n    # Discriminant for h: D_h = b^2 - 4*a*c\n    D_h = b**2 - 4*a*c\n    \n    if D_h < 0:\n        raise ValueError(\"No real vertex exists for the given points.\")\n    \n    h = (-b + math.sqrt",
+  "latency_s": 6.170456886291504,
+  "ollama_load_duration_s": 0.000485585,
+  "ollama_total_duration_s": 6.169715529,
+  "prompt_tokens": 46,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

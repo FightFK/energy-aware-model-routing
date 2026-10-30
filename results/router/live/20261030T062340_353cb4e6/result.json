@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062340_353cb4e6",
+  "query_id": "mbpp_f138665c5aa66008",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find gcd of two positive integers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:40.734533+00:00",
+  "request_end": "2026-10-30T06:23:42.366422+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.6333317019743845,
+    "cpu_package_energy_j": 25.78,
+    "cpu_core_energy_j": 22.88,
+    "cpu_package_avg_power_w": 15.783689233997558,
+    "cpu_core_avg_power_w": 14.008177256550198,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 117.28648702183935,
+    "gpu_avg_power_w": 71.808125,
+    "gpu_peak_power_w": 81.96,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.853e-06,
+    "preflight_health_model_residency_s": 0.003992481,
+    "measurement_setup_s": 0.000710661,
+    "switch_unload_s": 0.000712341,
+    "request_wall_s": 1.631898955,
+    "ollama_load_s": 0.000432946,
+    "ollama_total_s": 1.630830079,
+    "ollama_after_load_s": 1.630397133,
+    "http_minus_ollama_s": 0.0010688759999999409,
+    "measurement_finalize_s": 0.019214472,
+    "postflight_residency_s": 0.003181004,
+    "observed_decision_to_response_s": 1.637506241,
+    "minimal_hot_route_path_s": 1.631902808,
+    "minimal_route_path_with_unload_s": 1.632615149
+  },
+  "model_was_loaded_before": true,
+  "response": "def gcd(a, b):\n    \"\"\"\n    Find the greatest common divisor of two positive integers a and b.\n    \n    Parameters:\n        a (int): First positive integer\n        b (int): Second positive integer\n    \n    Returns:\n        int: The greatest common divisor of a and b\n    \n    Raises:\n        ValueError: If either input is not a positive integer\n    \"\"\"\n    if a <= 0 or b <= 0:\n        raise ValueError(\"Both inputs must be positive integers.\")\n    \n    while b != 0:\n        a, b = b, a % b\n    \n    return a",
+  "latency_s": 1.6318492889404297,
+  "ollama_load_duration_s": 0.000432946,
+  "ollama_total_duration_s": 1.630830079,
+  "prompt_tokens": 45,
+  "output_tokens": 132,
+  "attempt": 1,
+  "error": null
+}

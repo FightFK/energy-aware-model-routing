@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062731_745e33d6",
+  "query_id": "squad_v2_1d6a80d5d031a496",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe fourth Yuan emperor, Buyantu Khan (Ayurbarwada), was a competent emperor. He was the first Yuan emperor to actively support and adopt mainstream Chinese culture after the reign of Kublai, to the discontent of some Mongol elite. He had been mentored by Li Meng, a Confucian academic. He made many reforms, including the liquidation of the Department of State Affairs (Chinese: 尚書省), which resulted in the execution of five of the highest-ranking officials. Starting in 1313 the traditional imperial examinations were reintroduced for prospective officials, testing their knowledge on significant historical works. Also, he codified much of the law, as well as publishing or translating a number of Chinese books and works.\n\nQuestion:  What government department did Buyantu approve?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:31.205065+00:00",
+  "request_end": "2026-10-30T06:27:31.513386+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.31018590499297716,
+    "cpu_package_energy_j": 4.19,
+    "cpu_core_energy_j": 3.61,
+    "cpu_package_avg_power_w": 13.508028355108094,
+    "cpu_core_avg_power_w": 11.63818194795709,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 22.264110307379255,
+    "gpu_avg_power_w": 71.77666666666666,
+    "gpu_peak_power_w": 72.36,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.381e-06,
+    "preflight_health_model_residency_s": 0.005693528,
+    "measurement_setup_s": 0.000800376,
+    "switch_unload_s": 0.001050353,
+    "request_wall_s": 0.308323129,
+    "ollama_load_s": 0.000450717,
+    "ollama_total_s": 0.30724668,
+    "ollama_after_load_s": 0.306795963,
+    "http_minus_ollama_s": 0.0010764489999999793,
+    "measurement_finalize_s": 0.068676281,
+    "postflight_residency_s": 0.004509139,
+    "observed_decision_to_response_s": 0.316121117,
+    "minimal_hot_route_path_s": 0.30832750999999997,
+    "minimal_route_path_with_unload_s": 0.309377863
+  },
+  "model_was_loaded_before": true,
+  "response": "The Department of State Affairs (Chinese: 尚書省).",
+  "latency_s": 0.30828332901000977,
+  "ollama_load_duration_s": 0.000450717,
+  "ollama_total_duration_s": 0.30724668,
+  "prompt_tokens": 202,
+  "output_tokens": 14,
+  "attempt": 1,
+  "error": null
+}

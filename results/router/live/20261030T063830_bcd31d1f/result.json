@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063830_bcd31d1f",
+  "query_id": "squad_v2_91ef6ddf6b807254",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOxygen is a chemical element with symbol O and atomic number 8. It is a member of the chalcogen group on the periodic table and is a highly reactive nonmetal and oxidizing agent that readily forms compounds (notably oxides) with most elements. By mass, oxygen is the third-most abundant element in the universe, after hydrogen and helium. At standard temperature and pressure, two atoms of the element bind to form dioxygen, a colorless and odorless diatomic gas with the formula O\n2. Diatomic oxygen gas constitutes 20.8% of the Earth's atmosphere. However, monitoring of atmospheric oxygen levels show a global downward trend, because of fossil-fuel burning. Oxygen is the most abundant element by mass in the Earth's crust as part of oxide compounds such as silicon dioxide, making up almost half of the crust's mass.\n\nQuestion: What constitutes 28.0% of the Earth's atmosphere?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:30.838368+00:00",
+  "request_end": "2026-10-30T06:38:32.199405+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3624907539924607,
+    "cpu_package_energy_j": 21.13,
+    "cpu_core_energy_j": 18.6,
+    "cpu_package_avg_power_w": 15.508362121418786,
+    "cpu_core_avg_power_w": 13.651468786483173,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 99.94064322070983,
+    "gpu_avg_power_w": 73.35142857142857,
+    "gpu_peak_power_w": 80.68,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.89e-06,
+    "preflight_health_model_residency_s": 0.004849877,
+    "measurement_setup_s": 0.000627573,
+    "switch_unload_s": 0.000790609,
+    "request_wall_s": 1.361057132,
+    "ollama_load_s": 0.000463929,
+    "ollama_total_s": 1.359238078,
+    "ollama_after_load_s": 1.358774149,
+    "http_minus_ollama_s": 0.0018190540000000421,
+    "measurement_finalize_s": 0.115255005,
+    "postflight_residency_s": 0.000900471,
+    "observed_decision_to_response_s": 1.367544929,
+    "minimal_hot_route_path_s": 1.361062022,
+    "minimal_route_path_with_unload_s": 1.361852631
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that \"two atoms of the element bind to form dioxygen\" and gives the formula O₂, but it does not explicitly state what constitutes 28.0% of the Earth's atmosphere. It mentions that diatomic oxygen gas constitutes 20.8% of the atmosphere, but it does not mention any other constituent or percentage for 28.0%. Therefore, based strictly on the provided context, the answer is absent.\n\nUNANSWERABLE",
+  "latency_s": 1.3609695434570312,
+  "ollama_load_duration_s": 0.000463929,
+  "ollama_total_duration_s": 1.359238078,
+  "prompt_tokens": 232,
+  "output_tokens": 99,
+  "attempt": 1,
+  "error": null
+}

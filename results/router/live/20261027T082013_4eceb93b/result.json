@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T082013_4eceb93b",
+  "query_id": "gsm8k_e13b778ae833ca8c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nFrederick is making popsicles to sell and to save money he is making his own popsicle sticks. He can get 200 sticks from a 2 x 4 piece of wood and 400 sticks from a 2 x 8 piece of wood. He has $24 to buy wood for sticks. A 2 x 4 costs $4. A 2 x 8 costs $6. What is the most popsicle sticks he can make if he buys the cheapest lumber?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 438,
+      "prompt_word_count": 93,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 13,
+      "numeric_character_ratio": 0.0410958904109589,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 76,
+      "question_numeric_literal_count": 13
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:20:13.482111+00:00",
+  "request_end": "2026-10-27T08:21:07.609846+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 54.12920192199999,
+    "cpu_package_energy_j": 4402.65,
+    "cpu_core_energy_j": 4276.64,
+    "cpu_package_avg_power_w": 81.33594887181607,
+    "cpu_core_avg_power_w": 79.00800026873895,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 2103.4427436216124,
+    "gpu_avg_power_w": 38.85966666666667,
+    "gpu_peak_power_w": 68.91,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000198074,
+    "preflight_health_model_residency_s": 0.005176529,
+    "measurement_setup_s": 0.000803549,
+    "switch_unload_s": 0.00064937,
+    "request_wall_s": 54.127740315,
+    "ollama_load_s": 0.000456713,
+    "ollama_total_s": 54.126883035,
+    "ollama_after_load_s": 54.126426322,
+    "http_minus_ollama_s": 0.0008572799999981839,
+    "measurement_finalize_s": 0.115310287,
+    "postflight_residency_s": 0.001236369,
+    "observed_decision_to_response_s": 54.13473223,
+    "minimal_hot_route_path_s": 54.12793838899999,
+    "minimal_route_path_with_unload_s": 54.128587759
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the maximum number of popsicle sticks Frederick can make while buying the cheapest lumber, we follow these steps:\n\n1.  **Identify the cost and yield of each type of wood:**\n    *   **2 x 4 piece:** Costs $4, yields 200 sticks.\n    *   **2 x 8 piece:** Costs $6, yields 400 sticks.\n\n2.  **Determine which lumber is cheaper per stick (or simply compare total cost vs. yield):**\n    *   Cost per stick for 2 x 4: $\\$4 / 200 = \\$0.02$ per stick.\n    *   Cost per stick for 2 x 8: $\\$6 / 400 = \\$0.015$ per stick.\n    The 2 x 8 lumber is cheaper per stick ($0.015 < $0.02). Therefore, to maximize the number of sticks within a budget, Frederick should prioritize buying the 2 x 8 pieces.\n\n3.  **Calculate how many 2 x 8 pieces he can buy with his budget:**\n    *   Total Budget: $24\n    *   Cost per 2 x 8 piece: $6\n    *   Number of 2 x 8 pieces = $\\$24 / \\$6 = 4$ pieces.\n\n4.  **Calculate the total number of sticks from these pieces:**\n    *   Each 2 x 8 piece yields 400 sticks.\n    *   Total sticks = $4 \\text{ pieces} \\times 400 \\text{ sticks/piece} = 1600$ sticks.\n\n5.  **Check if buying any 2 x 4 pieces would increase the total:**\n    *   If he buys fewer 2 x 8 pieces to buy 2 x 4 pieces, he spends less money per stick but gets fewer sticks for the same amount of money spent on that specific unit. Since the goal is strictly maximizing quantity with a fixed budget and the 2 x 8 option offers the best value (most sticks per dollar), switching to the more expensive 2 x 4 would reduce the total count.\n    *   For example, if he bought three 2 x 8s ($18) and one 2 x 4 ($4), he spends $22. Sticks",
+  "latency_s": 54.12770485877991,
+  "ollama_load_duration_s": 0.000456713,
+  "ollama_total_duration_s": 54.126883035,
+  "prompt_tokens": 141,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

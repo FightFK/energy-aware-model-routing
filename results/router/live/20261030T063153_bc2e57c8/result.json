@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063153_bc2e57c8",
+  "query_id": "squad_v2_479051b3e637247b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nJacksonville is the most populous city in Florida, and the twelfth most populous city in the United States. As of 2010[update], there were 821,784 people and 366,273 households in the city. Jacksonville has the country's tenth-largest Arab population, with a total population of 5,751 according to the 2000 United States Census. Jacksonville has Florida's largest Filipino American community, with 25,033 in the metropolitan area as of the 2010 Census. Much of Jacksonville's Filipino community served in or has ties to the United States Navy.\n\nQuestion: In what year were there 5751 Filipinos in Jacksonville\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:53.741054+00:00",
+  "request_end": "2026-10-30T06:31:53.925315+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1854489450051915,
+    "cpu_package_energy_j": 7.44,
+    "cpu_core_energy_j": 6.99,
+    "cpu_package_avg_power_w": 40.11885858823151,
+    "cpu_core_avg_power_w": 37.692314722007836,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.678714183582922,
+    "gpu_avg_power_w": 73.75999999999999,
+    "gpu_peak_power_w": 74.31,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.883e-06,
+    "preflight_health_model_residency_s": 0.004823599,
+    "measurement_setup_s": 0.000571482,
+    "switch_unload_s": 0.000604565,
+    "request_wall_s": 0.184263189,
+    "ollama_load_s": 0.000327459,
+    "ollama_total_s": 0.183605549,
+    "ollama_after_load_s": 0.18327809,
+    "http_minus_ollama_s": 0.0006576399999999871,
+    "measurement_finalize_s": 0.11816557,
+    "postflight_residency_s": 0.003327169,
+    "observed_decision_to_response_s": 0.190436773,
+    "minimal_hot_route_path_s": 0.184267072,
+    "minimal_route_path_with_unload_s": 0.184871637
+  },
+  "model_was_loaded_before": true,
+  "response": "2000",
+  "latency_s": 0.18423700332641602,
+  "ollama_load_duration_s": 0.000327459,
+  "ollama_total_duration_s": 0.183605549,
+  "prompt_tokens": 194,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

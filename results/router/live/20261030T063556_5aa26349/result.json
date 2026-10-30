@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063556_5aa26349",
+  "query_id": "squad_v2_0af98b14bc05d7bd",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nCommissioners have various privileges, such as being exempt from member state taxes (but not EU taxes), and having immunity from prosecution for doing official acts. Commissioners have sometimes been found to have abused their offices, particularly since the Santer Commission was censured by Parliament in 1999, and it eventually resigned due to corruption allegations. This resulted in one main case, Commission v Edith Cresson where the European Court of Justice held that a Commissioner giving her dentist a job, for which he was clearly unqualified, did in fact not break any law. By contrast to the ECJ's relaxed approach, a Committee of Independent Experts found that a culture had developed where few Commissioners had ‘even the slightest sense of responsibility’. This led to the creation of the European Anti-fraud Office. In 2012 it investigated the Maltese Commissioner for Health, John Dalli, who quickly resigned after allegations that he received a €60m bribe in connection with a Tobacco Products Directive. Beyond the Commission, the European Central Bank has relative executive autonomy in its conduct of monetary policy for the purpose of managing the euro. It has a six-person board appointed by the European Council, on the Council's recommendation. The President of the Council and a Commissioner can sit in on ECB meetings, but do not have voting rights.\n\nQuestion: Who was not exempt from member state taxes?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:56.109815+00:00",
+  "request_end": "2026-10-30T06:35:56.353881+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2460864100139588,
+    "cpu_package_energy_j": 3.38,
+    "cpu_core_energy_j": 3.0,
+    "cpu_package_avg_power_w": 13.735012834752945,
+    "cpu_core_avg_power_w": 12.19083979415942,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 17.942160154117737,
+    "gpu_avg_power_w": 72.91,
+    "gpu_peak_power_w": 73.5,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.218e-06,
+    "preflight_health_model_residency_s": 0.004967432,
+    "measurement_setup_s": 0.00092744,
+    "switch_unload_s": 0.001074408,
+    "request_wall_s": 0.244072521,
+    "ollama_load_s": 0.000691909,
+    "ollama_total_s": 0.242816324,
+    "ollama_after_load_s": 0.242124415,
+    "http_minus_ollama_s": 0.0012561969999999867,
+    "measurement_finalize_s": 0.019645481,
+    "postflight_residency_s": 0.003376094,
+    "observed_decision_to_response_s": 0.251295233,
+    "minimal_hot_route_path_s": 0.244076739,
+    "minimal_route_path_with_unload_s": 0.24515114699999999
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.24402189254760742,
+  "ollama_load_duration_s": 0.000691909,
+  "ollama_total_duration_s": 0.242816324,
+  "prompt_tokens": 319,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063812_85d90373",
+  "query_id": "squad_v2_8ab7425e69a08bed",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAfter the founding of the colony of New South Wales in 1788, Australia was divided into an eastern half named New South Wales and a western half named New Holland, under the administration of the colonial government in Sydney. The first European settlement in the area later known as Victoria was established in October 1803 under Lieutenant-Governor David Collins at Sullivan Bay on Port Phillip. It consisted of 402 people (5 Government officials, 9 officers of marines, 2 drummers, and 39 privates, 5 soldiers' wives, and a child, 307 convicts, 17 convicts' wives, and 7 children). They had been sent from England in HMS Calcutta under the command of Captain Daniel Woodriff, principally out of fear that the French, who had been exploring the area, might establish their own settlement and thereby challenge British rights to the continent.\n\nQuestion: When was the colony of New South Wales founded?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:12.481781+00:00",
+  "request_end": "2026-10-30T06:38:12.677611+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19706301001133397,
+    "cpu_package_energy_j": 7.73,
+    "cpu_core_energy_j": 7.32,
+    "cpu_package_avg_power_w": 39.226032321110964,
+    "cpu_core_avg_power_w": 37.14547950718399,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.295936061272224,
+    "gpu_avg_power_w": 72.545,
+    "gpu_peak_power_w": 73.45,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.814e-06,
+    "preflight_health_model_residency_s": 0.003842936,
+    "measurement_setup_s": 0.000503744,
+    "switch_unload_s": 0.000718699,
+    "request_wall_s": 0.195832773,
+    "ollama_load_s": 0.00051479,
+    "ollama_total_s": 0.195066403,
+    "ollama_after_load_s": 0.194551613,
+    "http_minus_ollama_s": 0.0007663699999999884,
+    "measurement_finalize_s": 0.068023764,
+    "postflight_residency_s": 0.003439339,
+    "observed_decision_to_response_s": 0.201080684,
+    "minimal_hot_route_path_s": 0.19583658699999998,
+    "minimal_route_path_with_unload_s": 0.196555286
+  },
+  "model_was_loaded_before": true,
+  "response": "1788",
+  "latency_s": 0.19580411911010742,
+  "ollama_load_duration_s": 0.00051479,
+  "ollama_total_duration_s": 0.195066403,
+  "prompt_tokens": 243,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

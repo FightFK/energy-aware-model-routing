@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064122_a77693e3",
+  "query_id": "gsm8k_90b5bc7f03c840b2",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nFor four hours, Patrick sold 15 cups of lemonade per hour at a price of $0.50 per cup.  In the next two hours, he sold 10 cups of lemonade per hour at a price of $0.60 per cup.  How much money did Patrick earn, in dollars, from selling lemonade for 6 hours?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:22.804242+00:00",
+  "request_end": "2026-10-30T06:41:26.219663+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.416836907999823,
+    "cpu_package_energy_j": 50.74,
+    "cpu_core_energy_j": 44.71,
+    "cpu_package_avg_power_w": 14.849991780761528,
+    "cpu_core_avg_power_w": 13.085201665704531,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 267.5363199923226,
+    "gpu_avg_power_w": 78.29941176470588,
+    "gpu_peak_power_w": 82.78,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.563e-06,
+    "preflight_health_model_residency_s": 0.005149609,
+    "measurement_setup_s": 0.000601118,
+    "switch_unload_s": 0.000794074,
+    "request_wall_s": 3.415429739,
+    "ollama_load_s": 0.000395921,
+    "ollama_total_s": 3.41431031,
+    "ollama_after_load_s": 3.413914389,
+    "http_minus_ollama_s": 0.0011194290000000606,
+    "measurement_finalize_s": 0.035674698,
+    "postflight_residency_s": 0.002230421,
+    "observed_decision_to_response_s": 3.422194294,
+    "minimal_hot_route_path_s": 3.415434302,
+    "minimal_route_path_with_unload_s": 3.416228376
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount of money Patrick earned, we need to calculate the revenue for each time period separately and then sum them up.\n\n**Step 1: Calculate the revenue for the first hour.**\n*   **Time:** 4 hours\n*   **Rate:** $0.50 per cup\n*   **Cups sold:** 15 cups\n*   **Revenue calculation:** $15 \\text{ cups} \\times \\$0.50/\\text{cup} = \\$7.50$\n\n**Step 2: Calculate the revenue for the next two hours.**\n*   **Time:** 2 hours\n*   **Rate:** $0.60 per cup\n*   **Cups sold:** 10 cups\n*   **Revenue calculation:** $10 \\text{ cups} \\times \\$0.60/\\text{cup} = \\$6.00$\n\n**Step 3: Calculate the total earnings.**\n*   Total Revenue = (Revenue from first hour) + (Revenue from next two hours)\n*   Total Revenue = $\\$7.50 + \\$6.00 = \\$13.50$\n\nThe question asks for the amount earned in dollars, which is a single number.\n\nFINAL ANSWER: 13.5",
+  "latency_s": 3.415374994277954,
+  "ollama_load_duration_s": 0.000395921,
+  "ollama_total_duration_s": 3.41431031,
+  "prompt_tokens": 113,
+  "output_tokens": 277,
+  "attempt": 1,
+  "error": null
+}

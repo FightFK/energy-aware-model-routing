@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062758_43586cda",
+  "query_id": "mbpp_4c8d5b6c695d265f",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the sublist having maximum length.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:58.981783+00:00",
+  "request_end": "2026-10-30T06:28:01.539247+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.5588374530198053,
+    "cpu_package_energy_j": 36.29,
+    "cpu_core_energy_j": 31.81,
+    "cpu_package_avg_power_w": 14.182221679291294,
+    "cpu_core_avg_power_w": 12.431426608384019,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 200.03455905237024,
+    "gpu_avg_power_w": 78.17399999999999,
+    "gpu_peak_power_w": 82.78,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.017e-06,
+    "preflight_health_model_residency_s": 0.005039646,
+    "measurement_setup_s": 0.000584938,
+    "switch_unload_s": 0.000765763,
+    "request_wall_s": 2.557473282,
+    "ollama_load_s": 0.000462638,
+    "ollama_total_s": 2.556064849,
+    "ollama_after_load_s": 2.555602211,
+    "http_minus_ollama_s": 0.0014084329999999312,
+    "measurement_finalize_s": 0.011646557,
+    "postflight_residency_s": 0.003402786,
+    "observed_decision_to_response_s": 2.564060588,
+    "minimal_hot_route_path_s": 2.5574772990000003,
+    "minimal_route_path_with_unload_s": 2.5582430620000003
+  },
+  "model_was_loaded_before": true,
+  "response": "def max_sublist_length(arr):\n    \"\"\"\n    Find the sublist with the maximum length in a list.\n    \n    Parameters:\n    arr (list): A list of integers\n    \n    Returns:\n    tuple: (max_length, subarray) where max_length is the maximum length and \n            subarray is the sublist with that length. If multiple exist, returns the first one.\n    \"\"\"\n    if not arr:\n        return 0, []\n    \n    max_len = 1\n    current_max_len = 1\n    start = 0\n    \n    for i in range(1, len(arr)):\n        if arr[i] > arr[i - 1]:\n            # Sublist is increasing\n            current_max_len += 1\n            start = i\n        else:\n            # Sublist is decreasing or equal\n            current_max_len = max(current_max_len, 1)\n            start = i\n    \n    return current_max_len, arr[start:]",
+  "latency_s": 2.557408094406128,
+  "ollama_load_duration_s": 0.000462638,
+  "ollama_total_duration_s": 2.556064849,
+  "prompt_tokens": 45,
+  "output_tokens": 207,
+  "attempt": 1,
+  "error": null
+}

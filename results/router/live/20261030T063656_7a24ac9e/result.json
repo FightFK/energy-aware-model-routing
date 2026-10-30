@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063656_7a24ac9e",
+  "query_id": "squad_v2_feb4518fe68b75d5",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAn early important political response to the opening of hostilities was the convening of the Albany Congress in June and July, 1754. The goal of the congress was to formalize a unified front in trade and negotiations with various Indians, since allegiance of the various tribes and nations was seen to be pivotal in the success in the war that was unfolding. The plan that the delegates agreed to was never ratified by the colonial legislatures nor approved of by the crown. Nevertheless, the format of the congress and many specifics of the plan became the prototype for confederation during the War of Independence.\n\nQuestion: Was the plan informalized?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:56.774012+00:00",
+  "request_end": "2026-10-30T06:36:56.956044+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18390006601111963,
+    "cpu_package_energy_j": 2.95,
+    "cpu_core_energy_j": 2.56,
+    "cpu_package_avg_power_w": 16.04132104999694,
+    "cpu_core_avg_power_w": 13.920604029827853,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.986103161375212,
+    "gpu_avg_power_w": 70.615,
+    "gpu_peak_power_w": 70.88,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.664e-06,
+    "preflight_health_model_residency_s": 0.004931738,
+    "measurement_setup_s": 0.000868048,
+    "switch_unload_s": 0.000960066,
+    "request_wall_s": 0.182057901,
+    "ollama_load_s": 0.000458941,
+    "ollama_total_s": 0.180029877,
+    "ollama_after_load_s": 0.17957093600000001,
+    "http_minus_ollama_s": 0.0020280239999999894,
+    "measurement_finalize_s": 0.06544451,
+    "postflight_residency_s": 0.001247795,
+    "observed_decision_to_response_s": 0.189086716,
+    "minimal_hot_route_path_s": 0.18206156499999998,
+    "minimal_route_path_with_unload_s": 0.183021631
+  },
+  "model_was_loaded_before": true,
+  "response": "No.",
+  "latency_s": 0.18195414543151855,
+  "ollama_load_duration_s": 0.000458941,
+  "ollama_total_duration_s": 0.180029877,
+  "prompt_tokens": 168,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

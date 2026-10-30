@@ -1,0 +1,4 @@
+# started on Tue Oct 27 15:30:40 2026
+
+196.46,Joules,power/energy-pkg/,6693147323,100.00,,
+184.15,Joules,power/energy-cores/,6693147652,100.00,,

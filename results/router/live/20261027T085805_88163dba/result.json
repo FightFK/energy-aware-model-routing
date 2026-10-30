@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085805_88163dba",
+  "query_id": "mbpp_023849c38925e2af",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the smallest range that includes at-least one element from each of the given arrays.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 215,
+      "prompt_word_count": 36,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:58:06.083134+00:00",
+  "request_end": "2026-10-27T08:58:23.604744+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 17.701442255000075,
+    "cpu_package_energy_j": 292.81,
+    "cpu_core_energy_j": 260.98,
+    "cpu_package_avg_power_w": 16.54158998921632,
+    "cpu_core_avg_power_w": 14.743431424424287,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1216.868549835984,
+    "gpu_avg_power_w": 68.7440340909091,
+    "gpu_peak_power_w": 85.88,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000125853,
+    "preflight_health_model_residency_s": 0.004983591,
+    "measurement_setup_s": 0.001232813,
+    "switch_unload_s": 0.178558535,
+    "request_wall_s": 17.521634339,
+    "ollama_load_s": 3.490630237,
+    "ollama_total_s": 17.519665851,
+    "ollama_after_load_s": 14.029035614,
+    "http_minus_ollama_s": 0.001968487999999269,
+    "measurement_finalize_s": 0.065696302,
+    "postflight_residency_s": 0.001150637,
+    "observed_decision_to_response_s": 17.706767611,
+    "minimal_hot_route_path_s": 17.521760192,
+    "minimal_route_path_with_unload_s": 17.700318727
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef smallest_range_in_arrays(arrays):\n    \"\"\"\n    Find the smallest range [a, b] such that every array in the input list\n    contains at least one number within [a, b].\n\n    Args:\n        arrays (list of lists): List of integer arrays.\n\n    Returns:\n        tuple: (start, end) representing the smallest range [start, end].\n               If no valid range exists (e.g., empty input), returns None.\n    \"\"\"\n    if not arrays or any(len(arr) == 0 for arr in arrays):\n        return None\n\n    min_range = None\n    min_len = float('inf')\n\n    # Sort all numbers across all arrays to enable efficient sliding window\n    all_numbers = []\n    for arr in arrays:\n        all_numbers.extend(arr)\n\n    all_numbers.sort()\n\n    left = 0\n    right = len(all_numbers) - 1\n    current_range_len = 0\n\n    while left < right:\n        # Try to expand the window to the right as long as we have at least one number from each array\n        while right < len(arrays) - 1 and all_numbers[right + 1] <= all_numbers[right]:\n            right += 1\n\n        # Now, check if the current range [all_numbers[left], all_numbers[right]]\n        # contains at least one element from each array.\n        # We do this by verifying that for every array i, there is some index k such that\n        # all_numbers[k] == all_numbers[i]. Since we sorted all numbers and checked\n        # the right boundary condition above, if we haven't found a mismatch yet,\n        # then the current window covers at least one element from each array.\n\n        if left < len(arrays) - 1:\n            # Check if there's any number in this range that belongs to array 'left'\n            # We look for all_numbers[left] in the rest of the sorted list\n            found = False\n            for i in range(left + 1, right):\n                if all_numbers[i] == all_numbers[left]:\n                    found = True\n                    break\n\n            if not found:\n                # This means array 'left' has no element in the current window\n                left += 1\n                continue\n\n        # If we successfully covered at least one element from each array, update min_range\n        if",
+  "latency_s": 17.521525621414185,
+  "ollama_load_duration_s": 3.490630237,
+  "ollama_total_duration_s": 17.519665851,
+  "prompt_tokens": 55,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

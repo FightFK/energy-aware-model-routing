@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063235_82a05ea9",
+  "query_id": "gsm8k_2b9449f314bf9314",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nBoris has 100 apples. Beck has 23 fewer apples than Boris. If Boris gives Beck 10 apples, how many fewer apples does Beck have than Boris now?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:35.481534+00:00",
+  "request_end": "2026-10-30T06:32:38.763360+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.2836324050149415,
+    "cpu_package_energy_j": 49.12,
+    "cpu_core_energy_j": 43.28,
+    "cpu_package_avg_power_w": 14.959043504681361,
+    "cpu_core_avg_power_w": 13.180525302984718,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 256.80791519560495,
+    "gpu_avg_power_w": 78.20848484848486,
+    "gpu_peak_power_w": 83.24,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.264e-06,
+    "preflight_health_model_residency_s": 0.004668766,
+    "measurement_setup_s": 0.000860089,
+    "switch_unload_s": 0.000936593,
+    "request_wall_s": 3.281825255,
+    "ollama_load_s": 0.000534161,
+    "ollama_total_s": 3.280929564,
+    "ollama_after_load_s": 3.280395403,
+    "http_minus_ollama_s": 0.0008956910000001983,
+    "measurement_finalize_s": 0.068230118,
+    "postflight_residency_s": 0.003533312,
+    "observed_decision_to_response_s": 3.288536965,
+    "minimal_hot_route_path_s": 3.2818295190000004,
+    "minimal_route_path_with_unload_s": 3.282766112
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we will break it down into logical steps:\n\n1.  **Calculate the initial number of apples Beck has.**\n    *   Boris has 100 apples.\n    *   Beck has 23 fewer apples than Boris.\n    *   Calculation: $100 - 23 = 77$.\n    *   So, Beck starts with 77 apples.\n\n2.  **Calculate the number of apples Boris gives to Beck.**\n    *   Boris gives 10 apples.\n    *   Calculation: $10$.\n\n3.  **Calculate the final number of apples Beck has.**\n    *   Start with 77 (from step 1).\n    *   Subtract the 10 given by Boris.\n    *   Calculation: $77 - 10 = 67$.\n\n4.  **Determine how many fewer apples Beck has than Boris now.**\n    *   Boris's current number of apples is 100.\n    *   Beck's current number of apples is 67.\n    *   Difference: $100 - 67 = 33$.\n\nThe final result is 33.\n\nFINAL ANSWER: 33",
+  "latency_s": 3.2817981243133545,
+  "ollama_load_duration_s": 0.000534161,
+  "ollama_total_duration_s": 3.280929564,
+  "prompt_tokens": 75,
+  "output_tokens": 268,
+  "attempt": 1,
+  "error": null
+}

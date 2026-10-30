@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062330_b6d8f4cb",
+  "query_id": "gsm8k_972fb81a3b9e6076",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJack had $100. Sophia gave him 1/5 of her $100. How many dollars does Jack have now?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:30.276858+00:00",
+  "request_end": "2026-10-30T06:23:32.116613+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.8417170690081548,
+    "cpu_package_energy_j": 28.75,
+    "cpu_core_energy_j": 25.47,
+    "cpu_package_avg_power_w": 15.610432505511355,
+    "cpu_core_avg_power_w": 13.829485770969537,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 141.21979532309697,
+    "gpu_avg_power_w": 76.67833333333334,
+    "gpu_peak_power_w": 82.42,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.355e-06,
+    "preflight_health_model_residency_s": 0.005643563,
+    "measurement_setup_s": 0.00086835,
+    "switch_unload_s": 0.001079484,
+    "request_wall_s": 1.839756626,
+    "ollama_load_s": 0.000493649,
+    "ollama_total_s": 1.838671248,
+    "ollama_after_load_s": 1.838177599,
+    "http_minus_ollama_s": 0.0010853779999999702,
+    "measurement_finalize_s": 0.036502832,
+    "postflight_residency_s": 0.003996211,
+    "observed_decision_to_response_s": 1.847602595,
+    "minimal_hot_route_path_s": 1.839760981,
+    "minimal_route_path_with_unload_s": 1.840840465
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to follow the steps described in the scenario:\n\n1.  **Identify the initial amount**: Jack starts with $\\$100$.\n2.  **Calculate Sophia's contribution**: Sophia gives him $1/5$ of her $\\$100$.\n    *   Calculation: $\\frac{1}{5} \\times 100 = \\$20$.\n3.  **Determine the remaining amount**: Subtract Sophia's share from Jack's original amount to find what is left.\n    *   Calculation: $100 - 20 = 80$.\n\nJack now has $\\$80$.\n\n<number>80</number>",
+  "latency_s": 1.839714527130127,
+  "ollama_load_duration_s": 0.000493649,
+  "ollama_total_duration_s": 1.838671248,
+  "prompt_tokens": 65,
+  "output_tokens": 150,
+  "attempt": 1,
+  "error": null
+}

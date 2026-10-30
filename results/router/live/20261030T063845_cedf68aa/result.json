@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063845_cedf68aa",
+  "query_id": "gsm8k_d59a23c3feff6c21",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJustin has a jar with many coins in it. The jar has 32 quarters, 95 dimes, 120 nickels, and 750 pennies. What is the total dollar amount in the jar?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:45.123547+00:00",
+  "request_end": "2026-10-30T06:38:50.149334+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.027114044001792,
+    "cpu_package_energy_j": 75.87,
+    "cpu_core_energy_j": 66.86,
+    "cpu_package_avg_power_w": 15.09215811217291,
+    "cpu_core_avg_power_w": 13.299877308288925,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 399.1417954428455,
+    "gpu_avg_power_w": 79.3978,
+    "gpu_peak_power_w": 82.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.855e-06,
+    "preflight_health_model_residency_s": 0.004025622,
+    "measurement_setup_s": 0.000603222,
+    "switch_unload_s": 0.000699615,
+    "request_wall_s": 5.02580188,
+    "ollama_load_s": 0.000499703,
+    "ollama_total_s": 5.024401546,
+    "ollama_after_load_s": 5.023901843,
+    "http_minus_ollama_s": 0.0014003340000003917,
+    "measurement_finalize_s": 0.06482704,
+    "postflight_residency_s": 0.001031959,
+    "observed_decision_to_response_s": 5.031298004,
+    "minimal_hot_route_path_s": 5.0258057350000005,
+    "minimal_route_path_with_unload_s": 5.026505350000001
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total dollar amount in the jar, we need to calculate the value of each type of coin individually and then sum them up. The conversion factor from cents to dollars is $1 \\text{ cent} = 0.01 \\text{ dollars}$.\n\n**1. Calculate the value of quarters:**\n*   Number of quarters: 32\n*   Value per quarter: $0.25$\n*   Total value of quarters: $32 \\times 0.25 = 8.00$ dollars\n\n**2. Calculate the value of dimes:**\n*   Number of dimes: 95\n*   Value per dime: $0.10$\n*   Total value of dimes: $95 \\times 0.10 = 9.50$ dollars\n\n**3. Calculate the value of nickels:**\n*   Number of nickels: 120\n*   Value per nickel: $0.05$\n*   Total value of nickels: $120 \\times 0.05 = 6.00$ dollars\n\n**4. Calculate the value of pennies:**\n*   Number of pennies: 750\n*   Value per penny: $0.01$\n*   Total value of pennies: $750 \\times 0.01 = 7.50$ dollars\n\n**5. Sum all the values:**\n$$ \\text{Total} = 8.00 + 9.50 + 6.00 + 7.50 $$\n$$ \\text{Total} = 23.00 + 13.50 $$\n$$ \\text{Total} = 36.50 $$\n\nThe total dollar amount in the jar is $36.50$.\n\nFINAL ANSWER: 36.50",
+  "latency_s": 5.025733709335327,
+  "ollama_load_duration_s": 0.000499703,
+  "ollama_total_duration_s": 5.024401546,
+  "prompt_tokens": 85,
+  "output_tokens": 410,
+  "attempt": 1,
+  "error": null
+}

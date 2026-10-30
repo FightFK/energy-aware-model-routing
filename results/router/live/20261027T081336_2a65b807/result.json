@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081336_2a65b807",
+  "query_id": "gsm8k_1158e7e12c5e7362",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMariah’s grandma was teaching her to knit. Mariah used 1/4 of a skein of yarn. Her grandma used 1/2 of a skein of yarn. There are 364 yards in a skein of yarn. How many yards of yarn did they use altogether?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 312,
+      "prompt_word_count": 62,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.022435897435897436,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 45,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T08:13:36.654576+00:00",
+  "request_end": "2026-10-27T08:14:21.364388+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 44.77289802500036,
+    "cpu_package_energy_j": 3288.62,
+    "cpu_core_energy_j": 3187.69,
+    "cpu_package_avg_power_w": 73.45113104279503,
+    "cpu_core_avg_power_w": 71.19686552833933,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1695.2916519109694,
+    "gpu_avg_power_w": 37.86423766816144,
+    "gpu_peak_power_w": 54.0,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00020425,
+    "preflight_health_model_residency_s": 0.005536749,
+    "measurement_setup_s": 0.001215821,
+    "switch_unload_s": 0.061855657,
+    "request_wall_s": 44.709813348,
+    "ollama_load_s": 5.557888268,
+    "ollama_total_s": 44.708800278,
+    "ollama_after_load_s": 39.15091201,
+    "http_minus_ollama_s": 0.0010130699999990611,
+    "measurement_finalize_s": 0.0653478,
+    "postflight_residency_s": 0.001238663,
+    "observed_decision_to_response_s": 44.778859735,
+    "minimal_hot_route_path_s": 44.710017598,
+    "minimal_route_path_with_unload_s": 44.771873254999996
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the total number of yards of yarn used, we need to calculate the amount each person used and then sum them up.\n\n1.  **Calculate Mariah's usage:**\n    Mariah used $1/4$ of a skein.\n    Since one skein is 364 yards:\n    $$ \\text{Mariah's yards} = \\frac{1}{4} \\times 364 = \\frac{364}{4} = 91 \\text{ yards} $$\n\n2.  **Calculate Grandma's usage:**\n    Grandma used $1/2$ of a skein.\n    $$ \\text{Grandma's yards} = \\frac{1}{2} \\times 364 = \\frac{364}{2} = 182 \\text{ yards} $$\n\n3.  **Calculate the total usage:**\n    Add Mariah's yards and Grandma's yards together:\n    $$ \\text{Total yards} = 91 + 182 = 273 \\text{ yards} $$\n\nAlternatively, we can add the fractions first:\n$$ \\frac{1}{4} + \\frac{1}{2} = \\frac{1}{4} + \\frac{2}{4} = \\frac{3}{4} $$\nThen multiply by the total length of a skein:\n$$ \\frac{3}{4} \\times 364 = 3 \\times \\left(\\frac{364}{4}\\right) = 3 \\times 91 = 273 $$\n\nFINAL ANSWER: 273",
+  "latency_s": 44.70977425575256,
+  "ollama_load_duration_s": 5.557888268,
+  "ollama_total_duration_s": 44.708800278,
+  "prompt_tokens": 98,
+  "output_tokens": 353,
+  "attempt": 1,
+  "error": null
+}

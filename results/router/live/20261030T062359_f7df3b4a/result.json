@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062359_f7df3b4a",
+  "query_id": "squad_v2_9c57b787ddea188f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn addition to identifying rocks in the field, petrologists identify rock samples in the laboratory. Two of the primary methods for identifying rocks in the laboratory are through optical microscopy and by using an electron microprobe. In an optical mineralogy analysis, thin sections of rock samples are analyzed through a petrographic microscope, where the minerals can be identified through their different properties in plane-polarized and cross-polarized light, including their birefringence, pleochroism, twinning, and interference properties with a conoscopic lens. In the electron microprobe, individual locations are analyzed for their exact chemical compositions and variation in composition within individual crystals. Stable and radioactive isotope studies provide insight into the geochemical evolution of rock units.\n\nQuestion: What do petrologists use electron microprobes in the laboratory for?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:59.965469+00:00",
+  "request_end": "2026-10-30T06:24:00.999386+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.0351457930228207,
+    "cpu_package_energy_j": 21.55,
+    "cpu_core_energy_j": 19.71,
+    "cpu_package_avg_power_w": 20.818323510807055,
+    "cpu_core_avg_power_w": 19.04079612055717,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 73.03574657251814,
+    "gpu_avg_power_w": 70.556,
+    "gpu_peak_power_w": 76.18,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.121e-06,
+    "preflight_health_model_residency_s": 0.00390159,
+    "measurement_setup_s": 0.000502064,
+    "switch_unload_s": 0.000711408,
+    "request_wall_s": 1.033924033,
+    "ollama_load_s": 0.000487422,
+    "ollama_total_s": 1.03300404,
+    "ollama_after_load_s": 1.032516618,
+    "http_minus_ollama_s": 0.0009199929999998968,
+    "measurement_finalize_s": 0.016725279,
+    "postflight_residency_s": 0.001177881,
+    "observed_decision_to_response_s": 1.039207568,
+    "minimal_hot_route_path_s": 1.0339281539999998,
+    "minimal_route_path_with_unload_s": 1.034639562
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that \"two of the primary methods... are through optical microscopy and by using an electron microprobe.\" It does not explicitly state what specific purpose or function the electron microprobe is used for, other than as a method for analyzing chemical compositions. Therefore, based strictly on the context provided, the answer cannot be determined.\n\nAnswer: UNANSWERABLE",
+  "latency_s": 1.0338807106018066,
+  "ollama_load_duration_s": 0.000487422,
+  "ollama_total_duration_s": 1.03300404,
+  "prompt_tokens": 208,
+  "output_tokens": 75,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062846_dced22ad",
+  "query_id": "gsm8k_67e0bdb7b6c549d4",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA herd consists of camels and dromedaries. There are 180 heads and 304 bumps. How many dromedaries are there if camels have two humps each and dromedaries have one hump each?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:46.872666+00:00",
+  "request_end": "2026-10-30T06:28:53.108998+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.2375987579871435,
+    "cpu_package_energy_j": 97.77,
+    "cpu_core_energy_j": 86.67,
+    "cpu_package_avg_power_w": 15.674300927870217,
+    "cpu_core_avg_power_w": 13.89476998484721,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 501.4808067272186,
+    "gpu_avg_power_w": 80.39645161290322,
+    "gpu_peak_power_w": 82.22,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.092e-06,
+    "preflight_health_model_residency_s": 0.004183912,
+    "measurement_setup_s": 0.000588283,
+    "switch_unload_s": 0.000657679,
+    "request_wall_s": 6.236343775,
+    "ollama_load_s": 0.000419395,
+    "ollama_total_s": 6.235256717,
+    "ollama_after_load_s": 6.234837322000001,
+    "http_minus_ollama_s": 0.00108705799999953,
+    "measurement_finalize_s": 0.065510974,
+    "postflight_residency_s": 0.001213024,
+    "observed_decision_to_response_s": 6.241948752,
+    "minimal_hot_route_path_s": 6.236347867,
+    "minimal_route_path_with_unload_s": 6.237005546
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's define the variables and set up an equation based on the given information.\n\n**1. Define Variables:**\n*   Let $C$ be the number of camels.\n*   Let $D$ be the number of dromedaries.\n\n**2. Translate Information into Equations:**\n*   **Total Heads:** The problem states there are 180 heads. Since a camel has 2 heads and a dromedary has 1 head, we can write:\n    $$2C + 1D = 180$$\n*   **Total Bumps:** The problem states there are 304 bumps. A camel has two humps (2 bumps) and a dromedary has one hump (1 bump). We can write:\n    $$2C + 1D = 304$$\n\n**3. Analyze the System of Equations:**\nNotice that both equations represent the same relationship between the number of camels ($C$) and dromedaries ($D$):\n$$2C + D = 180$$\n$$2C + D = 304$$\n\nSince $180 \\neq 304$, there is a contradiction in the problem statement as written. However, let's look at the structure of such problems. Usually, in these types of word problems, the \"bumps\" count might be a distractor or implies a specific relationship not immediately obvious from the head count alone if we assume standard camel/dromedary definitions (which are fixed).\n\nLet's re-read carefully: \"A herd consists of camels and dromedaries. There are 180 heads and 304 bumps.\"\nIf this is a trick question where the numbers don't fit, let's check if there's an alternative interpretation. Perhaps the \"bumps\" refer to something else? No, standard biology defines humps as bumps.\n\nLet's reconsider the possibility that the problem implies a specific ratio or that I should solve for $D$ assuming one of the equations is correct based on context (often in these puzzles, the number of heads might be the primary constraint if bumps are variable, but here they are fixed).\n\nWait, let's look at the numbers again.\nEquation 1: $2C + D = 180$\nEquation 2: $2C + D =",
+  "latency_s": 6.236289978027344,
+  "ollama_load_duration_s": 0.000419395,
+  "ollama_total_duration_s": 6.235256717,
+  "prompt_tokens": 89,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

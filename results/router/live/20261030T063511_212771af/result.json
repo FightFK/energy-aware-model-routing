@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063511_212771af",
+  "query_id": "gsm8k_7987e36c43f067b5",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nLauren is a cartoonist.  She can draw 5 large-sized picture scenes per day, or she can draw 6 medium-sized picture scenes per day, or she can draw 7 small-sized picture scenes per day.  She was hired for a big project to create 45 large-sized picture scenes, 36 medium-sized picture scenes, and 49 small-sized picture scenes.  How many days will it take for her to create all of the picture scenes?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:11.844912+00:00",
+  "request_end": "2026-10-30T06:35:16.274360+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.430822894995799,
+    "cpu_package_energy_j": 106.52,
+    "cpu_core_energy_j": 98.4,
+    "cpu_package_avg_power_w": 24.040681048277598,
+    "cpu_core_avg_power_w": 22.208064355524932,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 355.0559366488611,
+    "gpu_avg_power_w": 80.13318181818182,
+    "gpu_peak_power_w": 83.9,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.966e-06,
+    "preflight_health_model_residency_s": 0.004300276,
+    "measurement_setup_s": 0.0006951,
+    "switch_unload_s": 0.000659382,
+    "request_wall_s": 4.429459379,
+    "ollama_load_s": 0.000347713,
+    "ollama_total_s": 4.428241001,
+    "ollama_after_load_s": 4.427893288,
+    "http_minus_ollama_s": 0.001218377999999909,
+    "measurement_finalize_s": 0.065272323,
+    "postflight_residency_s": 0.001211026,
+    "observed_decision_to_response_s": 4.435295042,
+    "minimal_hot_route_path_s": 4.429463345,
+    "minimal_route_path_with_unload_s": 4.430122727
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine how many days are required to complete the specific set of picture scenes based on Lauren's daily production rates.\n\n**1. Identify the daily production rates:**\n*   Large-sized: 5 pictures/day\n*   Medium-sized: 6 pictures/day\n*   Small-sized: 7 pictures/day\n\n**2. Calculate the total number of each type of scene needed:**\n*   Large scenes required: $45$\n*   Medium scenes required: $36$\n*   Small scenes required: $49$\n\n**3. Determine the daily capacity for each category:**\n*   Daily large capacity = $5 \\times 1 = 5$ pictures/day\n*   Daily medium capacity = $6 \\times 1 = 6$ pictures/day\n*   Daily small capacity = $7 \\times 1 = 7$ pictures/day\n\n**4. Calculate the total number of days required:**\nWe need to find the sum of the days needed for each category individually, then add them together.\n\n*   **Days for large scenes:**\n    $$ \\frac{45}{5} = 9 \\text{ days} $$\n\n*   **Days for medium scenes:**\n    $$ \\frac{36}{6} = 6 \\text{ days} $$\n\n*   **Days for small scenes:**\n    $$ \\frac{49}{7} = 7 \\text{ days} $$\n\n**5. Sum the total days:**\n$$ \\text{Total Days} = 9 + 6 + 7 = 22 \\text{ days} $$\n\nThe problem asks for the final result on its own line as a number.\n\nFINAL ANSWER: 22",
+  "latency_s": 4.429395914077759,
+  "ollama_load_duration_s": 0.000347713,
+  "ollama_total_duration_s": 4.428241001,
+  "prompt_tokens": 134,
+  "output_tokens": 368,
+  "attempt": 1,
+  "error": null
+}

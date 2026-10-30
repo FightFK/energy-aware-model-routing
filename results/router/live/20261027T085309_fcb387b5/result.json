@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085309_fcb387b5",
+  "query_id": "squad_v2_59ed9f9dafbede10",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nMany complexity classes are defined using the concept of a reduction. A reduction is a transformation of one problem into another problem. It captures the informal notion of a problem being at least as difficult as another problem. For instance, if a problem X can be solved using an algorithm for Y, X is no more difficult than Y, and we say that X reduces to Y. There are many different types of reductions, based on the method of reduction, such as Cook reductions, Karp reductions and Levin reductions, and the bound on the complexity of reductions, such as polynomial-time reductions or log-space reductions.\n\nQuestion: According to reduction, if X and Y can be solved by the same algorithm then X performs what function in relationship to Y?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 858,
+      "prompt_word_count": 146,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:53:09.330500+00:00",
+  "request_end": "2026-10-27T08:53:17.836921+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.618466251000427,
+    "cpu_package_energy_j": 353.8,
+    "cpu_core_energy_j": 337.27,
+    "cpu_package_avg_power_w": 41.05138776391114,
+    "cpu_core_avg_power_w": 39.13341308969561,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 369.0194043121003,
+    "gpu_avg_power_w": 42.81729411764706,
+    "gpu_peak_power_w": 76.56,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000162082,
+    "preflight_health_model_residency_s": 0.005469853,
+    "measurement_setup_s": 0.001161447,
+    "switch_unload_s": 0.110871594,
+    "request_wall_s": 8.50641922,
+    "ollama_load_s": 5.56121286,
+    "ollama_total_s": 8.505590397,
+    "ollama_after_load_s": 2.9443775370000003,
+    "http_minus_ollama_s": 0.0008288229999990904,
+    "measurement_finalize_s": 0.064956975,
+    "postflight_residency_s": 0.001073537,
+    "observed_decision_to_response_s": 8.624318985,
+    "minimal_hot_route_path_s": 8.506581301999999,
+    "minimal_route_path_with_unload_s": 8.617452896
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.506388425827026,
+  "ollama_load_duration_s": 5.56121286,
+  "ollama_total_duration_s": 8.505590397,
+  "prompt_tokens": 187,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

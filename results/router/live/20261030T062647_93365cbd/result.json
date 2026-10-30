@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062647_93365cbd",
+  "query_id": "squad_v2_d399d3da715be180",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe first item of business on Wednesdays is usually Time for Reflection, at which a speaker addresses members for up to four minutes, sharing a perspective on issues of faith. This contrasts with the formal style of \"Prayers\", which is the first item of business in meetings of the House of Commons. Speakers are drawn from across Scotland and are chosen to represent the balance of religious beliefs according to the Scottish census. Invitations to address Parliament in this manner are determined by the Presiding Officer on the advice of the parliamentary bureau. Faith groups can make direct representations to the Presiding Officer to nominate speakers.\n\nQuestion: Who decides who gets to address the members of Parliament to share their thoughts on issues of faith?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:47.016786+00:00",
+  "request_end": "2026-10-30T06:26:47.306573+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.29116714699193835,
+    "cpu_package_energy_j": 7.38,
+    "cpu_core_energy_j": 6.73,
+    "cpu_package_avg_power_w": 25.346266143839134,
+    "cpu_core_avg_power_w": 23.11387142927336,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 22.0064129696507,
+    "gpu_avg_power_w": 75.58,
+    "gpu_peak_power_w": 75.93,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.186e-06,
+    "preflight_health_model_residency_s": 0.004235848,
+    "measurement_setup_s": 0.000618513,
+    "switch_unload_s": 0.000750948,
+    "request_wall_s": 0.289789499,
+    "ollama_load_s": 0.000501994,
+    "ollama_total_s": 0.289029077,
+    "ollama_after_load_s": 0.288527083,
+    "http_minus_ollama_s": 0.0007604219999999828,
+    "measurement_finalize_s": 0.118525461,
+    "postflight_residency_s": 0.003451379,
+    "observed_decision_to_response_s": 0.295572882,
+    "minimal_hot_route_path_s": 0.289793685,
+    "minimal_route_path_with_unload_s": 0.290544633
+  },
+  "model_was_loaded_before": true,
+  "response": "The Presiding Officer on the advice of the parliamentary bureau.",
+  "latency_s": 0.2897636890411377,
+  "ollama_load_duration_s": 0.000501994,
+  "ollama_total_duration_s": 0.289029077,
+  "prompt_tokens": 182,
+  "output_tokens": 13,
+  "attempt": 1,
+  "error": null
+}

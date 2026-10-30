@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062701_7d6d3304",
+  "query_id": "gsm8k_18959bb5d775ec36",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nRyan’s allowance is $6 each week he completes his chores. He did his chores for 3 weeks. Then he bought ice cream cones for himself and 3 friends at $1.25 each. Now they all want to go to the movies and tickets cost $6.50 each. How many movie tickets can Ryan buy?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:01.604980+00:00",
+  "request_end": "2026-10-30T06:27:07.697244+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.093574101018021,
+    "cpu_package_energy_j": 89.26,
+    "cpu_core_energy_j": 78.33,
+    "cpu_package_avg_power_w": 14.648217699541524,
+    "cpu_core_avg_power_w": 12.854524898107634,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 483.80081417018664,
+    "gpu_avg_power_w": 79.39524590163934,
+    "gpu_peak_power_w": 81.52,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.805e-06,
+    "preflight_health_model_residency_s": 0.004108062,
+    "measurement_setup_s": 0.0006372,
+    "switch_unload_s": 0.000661687,
+    "request_wall_s": 6.092267481,
+    "ollama_load_s": 0.000504717,
+    "ollama_total_s": 6.091419447,
+    "ollama_after_load_s": 6.09091473,
+    "http_minus_ollama_s": 0.0008480340000005526,
+    "measurement_finalize_s": 0.114965453,
+    "postflight_residency_s": 0.000990139,
+    "observed_decision_to_response_s": 6.097858822,
+    "minimal_hot_route_path_s": 6.092271286000001,
+    "minimal_route_path_with_unload_s": 6.092932973000001
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total amount of money Ryan has after buying ice cream cones and then determine how many movie tickets he can afford.\n\n**Step 1: Calculate the cost of ice cream cones.**\nRyan bought ice cream cones for himself and 3 friends.\n*   Number of people: $1 \\text{ (Ryan)} + 3 \\text{ (friends)} = 4$ people.\n*   Price per cone: $\\$1.25$.\n*   Total cost: $4 \\times \\$1.25 = \\$5.00$.\n\n**Step 2: Calculate the total money Ryan has.**\n*   Initial allowance: $\\$6.00$.\n*   Cost of ice cream cones: $\\$5.00$.\n*   Total money: $\\$6.00 + \\$5.00 = \\$11.00$.\n\n**Step 3: Calculate the cost of movie tickets.**\nRyan wants to go to the movies and needs tickets for himself and his friends.\n*   Number of people: $1 \\text{ (Ryan)} + 3 \\text{ (friends)} = 4$ people.\n*   Price per ticket: $\\$6.50$.\n*   Total cost: $4 \\times \\$6.50 = \\$26.00$.\n\n**Step 4: Determine how many tickets Ryan can buy.**\nRyan has $\\$11.00$, and each ticket costs $\\$6.50$.\nTo find the number of tickets, divide the total money by the cost per ticket:\n$$ \\text{Number of tickets} = \\frac{\\$11.00}{\\$6.50} $$\n\nPerforming the division:\n$$ 11 \\div 6.5 = \\frac{110}{65} $$\nDividing both numerator and denominator by 5:\n$$ \\frac{22}{13} $$\nConverting to a decimal:\n$$ 22 \\div 13 \\approx 1.6923... $$\n\nSince Ryan cannot buy a fraction of a ticket, he can only buy the whole number of tickets he can afford. He buys 1 full set of tickets.\n\n**Final Answer:**\n1",
+  "latency_s": 6.092238664627075,
+  "ollama_load_duration_s": 0.000504717,
+  "ollama_total_duration_s": 6.091419447,
+  "prompt_tokens": 105,
+  "output_tokens": 492,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T075455_7089b8ff",
+  "query_id": "mbpp_85daaf6f7055cd57",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\n[link text](https:// [link text](https:// [link text](https://)))write a function to convert a string to a list.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 218,
+      "prompt_word_count": 35,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T07:54:55.405784+00:00",
+  "request_end": "2026-10-27T07:55:01.275403+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.032974710999952,
+    "cpu_package_energy_j": 180.25,
+    "cpu_core_energy_j": 169.19,
+    "cpu_package_avg_power_w": 29.877466529297614,
+    "cpu_core_avg_power_w": 28.044208388859158,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 241.46478532884723,
+    "gpu_avg_power_w": 40.024166666666666,
+    "gpu_peak_power_w": 55.55,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000124321,
+    "preflight_health_model_residency_s": 0.005592554,
+    "measurement_setup_s": 0.000948294,
+    "switch_unload_s": 0.162393662,
+    "request_wall_s": 5.869620175,
+    "ollama_load_s": 3.485326832,
+    "ollama_total_s": 5.868791632,
+    "ollama_after_load_s": 2.3834647999999996,
+    "http_minus_ollama_s": 0.0008285429999999039,
+    "measurement_finalize_s": 0.068336891,
+    "postflight_residency_s": 0.00355796,
+    "observed_decision_to_response_s": 6.038848083,
+    "minimal_hot_route_path_s": 5.869744496,
+    "minimal_route_path_with_unload_s": 6.0321381579999995
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef string_to_list(s):\n    \"\"\"Converts a string into a list of characters.\"\"\"\n    return list(s)\n```",
+  "latency_s": 5.869586706161499,
+  "ollama_load_duration_s": 3.485326832,
+  "ollama_total_duration_s": 5.868791632,
+  "prompt_tokens": 63,
+  "output_tokens": 31,
+  "attempt": 1,
+  "error": null
+}

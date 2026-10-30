@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062456_f4568c1d",
+  "query_id": "gsm8k_ac1270c5058af650",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nCharisma works for 8 hours every day.  She has a timer to remind her to get up and walk for 5 minutes every hour she’s at work.  After 5 days at the office, how many minutes has she walked?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:56.133356+00:00",
+  "request_end": "2026-10-30T06:24:59.160556+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.0283514540060423,
+    "cpu_package_energy_j": 47.86,
+    "cpu_core_energy_j": 42.45,
+    "cpu_package_avg_power_w": 15.803978080776785,
+    "cpu_core_avg_power_w": 14.017527570601224,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 241.61197350544873,
+    "gpu_avg_power_w": 79.78333333333333,
+    "gpu_peak_power_w": 82.54,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.05e-06,
+    "preflight_health_model_residency_s": 0.005892054,
+    "measurement_setup_s": 0.000436733,
+    "switch_unload_s": 0.000704097,
+    "request_wall_s": 3.027202668,
+    "ollama_load_s": 0.000294119,
+    "ollama_total_s": 3.026414493,
+    "ollama_after_load_s": 3.026120374,
+    "http_minus_ollama_s": 0.0007881750000002796,
+    "measurement_finalize_s": 0.067977284,
+    "postflight_residency_s": 0.003683121,
+    "observed_decision_to_response_s": 3.034411043,
+    "minimal_hot_route_path_s": 3.027206718,
+    "minimal_route_path_with_unload_s": 3.0279108150000003
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total distance Charisma walks over the given period of time.\n\n**1. Calculate the number of hours worked:**\nCharisma works for 8 hours every day.\nThere are 5 days at the office.\n$$ \\text{Total Hours} = 8 \\text{ hours/day} \\times 5 \\text{ days} = 40 \\text{ hours} $$\n\n**2. Calculate the total walking time in minutes:**\nCharisma walks for 5 minutes every hour she is at work.\nWe need to convert the total hours into minutes first, or calculate directly.\n$$ \\text{Total Minutes} = 40 \\text{ hours} \\times 60 \\text{ minutes/hour} $$\n$$ \\text{Total Minutes} = 2400 \\text{ minutes} $$\n\n**3. Convert total walking time to minutes:**\nThe problem asks for the number of minutes she has walked. Since we calculated the total minutes directly, no further conversion is needed.\n$$ \\text{Total Minutes} = 2400 $$\n\n**Final Answer:**\n2400",
+  "latency_s": 3.0271761417388916,
+  "ollama_load_duration_s": 0.000294119,
+  "ollama_total_duration_s": 3.026414493,
+  "prompt_tokens": 86,
+  "output_tokens": 247,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063012_0d0a6001",
+  "query_id": "squad_v2_cddbb04ac3e0e2bf",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn 2014, economists with the Standard & Poor's rating agency concluded that the widening disparity between the U.S.'s wealthiest citizens and the rest of the nation had slowed its recovery from the 2008-2009 recession and made it more prone to boom-and-bust cycles. To partially remedy the wealth gap and the resulting slow growth, S&P recommended increasing access to education. It estimated that if the average United States worker had completed just one more year of school, it would add an additional $105 billion in growth to the country's economy over five years.\n\nQuestion: What is the United States at risk for because of the recession of 2000?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:12.012804+00:00",
+  "request_end": "2026-10-30T06:30:12.199887+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18890536000253633,
+    "cpu_package_energy_j": 5.7,
+    "cpu_core_energy_j": 5.31,
+    "cpu_package_avg_power_w": 30.173839429031922,
+    "cpu_core_avg_power_w": 28.109313573361312,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.009221497788094,
+    "gpu_avg_power_w": 74.16,
+    "gpu_peak_power_w": 74.59,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.361e-06,
+    "preflight_health_model_residency_s": 0.005469017,
+    "measurement_setup_s": 0.000889206,
+    "switch_unload_s": 0.000919209,
+    "request_wall_s": 0.18708595,
+    "ollama_load_s": 0.000528871,
+    "ollama_total_s": 0.186089574,
+    "ollama_after_load_s": 0.18556070300000002,
+    "http_minus_ollama_s": 0.0009963759999999933,
+    "measurement_finalize_s": 0.065308042,
+    "postflight_residency_s": 0.001239205,
+    "observed_decision_to_response_s": 0.194611404,
+    "minimal_hot_route_path_s": 0.187090311,
+    "minimal_route_path_with_unload_s": 0.18800952
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.18704724311828613,
+  "ollama_load_duration_s": 0.000528871,
+  "ollama_total_duration_s": 0.186089574,
+  "prompt_tokens": 184,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

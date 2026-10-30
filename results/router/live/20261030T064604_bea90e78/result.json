@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064604_bea90e78",
+  "query_id": "squad_v2_9abe088e1711db49",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn many parts of the United States, after the 1954 decision in the landmark court case Brown v. Board of Education of Topeka that demanded United States schools desegregate \"with all deliberate speed\", local families organized a wave of private \"Christian academies\". In much of the U.S. South, many white students migrated to the academies, while public schools became in turn more heavily concentrated with African-American students (see List of private schools in Mississippi). The academic content of the academies was usually College Preparatory. Since the 1970s, many of these \"segregation academies\" have shut down, although some continue to operate.[citation needed]\n\nQuestion: What was organized by local families before the Supreme Court case went to court?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:04.182176+00:00",
+  "request_end": "2026-10-30T06:46:04.373920+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19329229000140913,
+    "cpu_package_energy_j": 7.02,
+    "cpu_core_energy_j": 6.6,
+    "cpu_package_avg_power_w": 36.3180548999074,
+    "cpu_core_avg_power_w": 34.14517982042577,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.541091376048717,
+    "gpu_avg_power_w": 70.055,
+    "gpu_peak_power_w": 70.56,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.689e-06,
+    "preflight_health_model_residency_s": 0.00395975,
+    "measurement_setup_s": 0.000598409,
+    "switch_unload_s": 0.00093784,
+    "request_wall_s": 0.191743944,
+    "ollama_load_s": 0.000506338,
+    "ollama_total_s": 0.190798036,
+    "ollama_after_load_s": 0.190291698,
+    "http_minus_ollama_s": 0.0009459079999999953,
+    "measurement_finalize_s": 0.067835711,
+    "postflight_residency_s": 0.003294242,
+    "observed_decision_to_response_s": 0.197423653,
+    "minimal_hot_route_path_s": 0.191747633,
+    "minimal_route_path_with_unload_s": 0.192685473
+  },
+  "model_was_loaded_before": true,
+  "response": "Christian academies.",
+  "latency_s": 0.19171404838562012,
+  "ollama_load_duration_s": 0.000506338,
+  "ollama_total_duration_s": 0.190798036,
+  "prompt_tokens": 199,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

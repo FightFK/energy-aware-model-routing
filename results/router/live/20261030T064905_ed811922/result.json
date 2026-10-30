@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064905_ed811922",
+  "query_id": "gsm8k_b62764dc19af7e6a",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nDigimon had its 20th anniversary.  When it came out John was twice as old as Jim.  If John is 28 now how old is Jim?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:05.737696+00:00",
+  "request_end": "2026-10-30T06:49:08.446225+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.709802700992441,
+    "cpu_package_energy_j": 42.8,
+    "cpu_core_energy_j": 37.94,
+    "cpu_package_avg_power_w": 15.79450783790454,
+    "cpu_core_avg_power_w": 14.001019331077062,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 210.39510348883312,
+    "gpu_avg_power_w": 77.64222222222223,
+    "gpu_peak_power_w": 81.5,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 5.073e-06,
+    "preflight_health_model_residency_s": 0.00415191,
+    "measurement_setup_s": 0.000515588,
+    "switch_unload_s": 0.000739134,
+    "request_wall_s": 2.708513837,
+    "ollama_load_s": 0.000551162,
+    "ollama_total_s": 2.707445834,
+    "ollama_after_load_s": 2.7068946720000002,
+    "http_minus_ollama_s": 0.001068002999999873,
+    "measurement_finalize_s": 0.064901799,
+    "postflight_residency_s": 0.00101061,
+    "observed_decision_to_response_s": 2.714132642,
+    "minimal_hot_route_path_s": 2.70851891,
+    "minimal_route_path_with_unload_s": 2.709258044
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the information given:\n\n1.  **Total Age**: Digimon had its 20th anniversary. This means the current age of Digimon is $20 + 1 = 21$ years old.\n2.  **Relationship between John and Jim**: John is twice as old as Jim. Let $J$ be John's age and $I$ be Jim's age. The equation is:\n    $$J = 2 \\times I$$\n3.  **Current Age of John**: We are told that John is currently 28 years old. So, $J = 28$.\n\nNow we can set up the equation using these values:\n$$28 = 2 \\times I$$\n\nTo find Jim's age ($I$), divide both sides by 2:\n$$I = \\frac{28}{2}$$\n$$I = 14$$\n\nSo, Jim is 14 years old.\n\nFINAL ANSWER: 14",
+  "latency_s": 2.708465337753296,
+  "ollama_load_duration_s": 0.000551162,
+  "ollama_total_duration_s": 2.707445834,
+  "prompt_tokens": 72,
+  "output_tokens": 218,
+  "attempt": 1,
+  "error": null
+}

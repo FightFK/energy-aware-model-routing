@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064115_667b187a",
+  "query_id": "squad_v2_51d9713b18388a19",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nDuring the mass high school education movement from 1910–1940, there was an increase in skilled workers, which led to a decrease in the price of skilled labor. High school education during the period was designed to equip students with necessary skill sets to be able to perform at work. In fact, it differs from the present high school education, which is regarded as a stepping-stone to acquire college and advanced degrees. This decrease in wages caused a period of compression and decreased inequality between skilled and unskilled workers. Education is very important for the growth of the economy, however educational inequality in gender also influence towards the economy. Lagerlof and Galor stated that gender inequality in education can result to low economic growth, and continued gender inequality in education, thus creating a poverty trap. It is suggested that a large gap in male and female education may indicate backwardness and so may be associated with lower economic growth, which can explain why there is economic inequality between countries.\n\nQuestion: What is very important for the growth of the economy?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:15.957749+00:00",
+  "request_end": "2026-10-30T06:41:16.249326+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2934742739889771,
+    "cpu_package_energy_j": 3.88,
+    "cpu_core_energy_j": 3.3,
+    "cpu_package_avg_power_w": 13.220920345971221,
+    "cpu_core_avg_power_w": 11.244597201470368,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 20.866999128196234,
+    "gpu_avg_power_w": 71.10333333333334,
+    "gpu_peak_power_w": 71.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.332e-06,
+    "preflight_health_model_residency_s": 0.00519952,
+    "measurement_setup_s": 0.000839403,
+    "switch_unload_s": 0.001041602,
+    "request_wall_s": 0.291581392,
+    "ollama_load_s": 0.000491764,
+    "ollama_total_s": 0.290371393,
+    "ollama_after_load_s": 0.28987962899999997,
+    "http_minus_ollama_s": 0.0012099990000000171,
+    "measurement_finalize_s": 0.118136321,
+    "postflight_residency_s": 0.003718793,
+    "observed_decision_to_response_s": 0.298911286,
+    "minimal_hot_route_path_s": 0.291585724,
+    "minimal_route_path_with_unload_s": 0.292627326
+  },
+  "model_was_loaded_before": true,
+  "response": "Education is very important for the growth of the economy.",
+  "latency_s": 0.29153895378112793,
+  "ollama_load_duration_s": 0.000491764,
+  "ollama_total_duration_s": 0.290371393,
+  "prompt_tokens": 253,
+  "output_tokens": 12,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063508_6fa08fa8",
+  "query_id": "squad_v2_b55ed0b666d70afb",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAlmost all ctenophores are predators – there are no vegetarians and only one genus that is partly parasitic. If food is plentiful, they can eat 10 times their own weight per day. While Beroe preys mainly on other ctenophores, other surface-water species prey on zooplankton (planktonic animals) ranging in size from the microscopic, including mollusc and fish larvae, to small adult crustaceans such as copepods, amphipods, and even krill. Members of the genus Haeckelia prey on jellyfish and incorporate their prey's nematocysts (stinging cells) into their own tentacles instead of colloblasts. Ctenophores have been compared to spiders in their wide range of techniques from capturing prey – some hang motionless in the water using their tentacles as \"webs\", some are ambush predators like Salticid jumping spiders, and some dangle a sticky droplet at the end of a fine thread, as bolas spiders do. This variety explains the wide range of body forms in a phylum with rather few species. The two-tentacled \"cydippid\" Lampea feeds exclusively on salps, close relatives of sea-squirts that form large chain-like floating colonies, and juveniles of Lampea attach themselves like parasites to salps that are too large for them to swallow. Members of the cydippid genus Pleurobrachia and the lobate Bolinopsis often reach high population densities at the same place and time because they specialize in different types of prey: Pleurobrachia's long tentacles mainly capture relatively strong swimmers such as adult copepods, while Bolinopsis generally feeds on smaller, weaker swimmers such as rotifers and mollusc and crustacean larvae.\n\nQuestion: How much food can crustacean larvae eat per day?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:08.274684+00:00",
+  "request_end": "2026-10-30T06:35:09.671661+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3985503560106736,
+    "cpu_package_energy_j": 29.37,
+    "cpu_core_energy_j": 26.81,
+    "cpu_package_avg_power_w": 21.000316416047482,
+    "cpu_core_avg_power_w": 19.169849612333437,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 110.42454128790276,
+    "gpu_avg_power_w": 78.95642857142857,
+    "gpu_peak_power_w": 86.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.273e-06,
+    "preflight_health_model_residency_s": 0.005029182,
+    "measurement_setup_s": 0.000583065,
+    "switch_unload_s": 0.00096956,
+    "request_wall_s": 1.396984627,
+    "ollama_load_s": 0.000590364,
+    "ollama_total_s": 1.395586742,
+    "ollama_after_load_s": 1.394996378,
+    "http_minus_ollama_s": 0.001397884999999821,
+    "measurement_finalize_s": 0.065501304,
+    "postflight_residency_s": 0.000909223,
+    "observed_decision_to_response_s": 1.403765559,
+    "minimal_hot_route_path_s": 1.3969889,
+    "minimal_route_path_with_unload_s": 1.39795846
+  },
+  "model_was_loaded_before": true,
+  "response": "The text states that \"other surface-water species prey on zooplankton... ranging in size from the microscopic, including mollusc and fish larvae, to small adult crustaceans such as copepods, amphipods, and even krill.\" However, it does not specify the exact amount of food (calories or weight) a single crustacean larva can eat per day. Therefore, based on the provided context alone, the answer is unavailable.\n\nAnswer: UNANSWERABLE",
+  "latency_s": 1.3969264030456543,
+  "ollama_load_duration_s": 0.000590364,
+  "ollama_total_duration_s": 1.395586742,
+  "prompt_tokens": 428,
+  "output_tokens": 102,
+  "attempt": 1,
+  "error": null
+}

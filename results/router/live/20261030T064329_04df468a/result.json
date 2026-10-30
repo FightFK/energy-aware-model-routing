@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064329_04df468a",
+  "query_id": "squad_v2_c60dfea5177cd469",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn 1846, the natural history lectures of Louis Agassiz were acclaimed both in New York and on the campus at Harvard College. Agassiz's approach was distinctly idealist and posited Americans' \"participation in the Divine Nature\" and the possibility of understanding \"intellectual existences\". Agassiz's perspective on science combined observation with intuition and the assumption that a person can grasp the \"divine plan\" in all phenomena. When it came to explaining life-forms, Agassiz resorted to matters of shape based on a presumed archetype for his evidence. This dual view of knowledge was in concert with the teachings of Common Sense Realism derived from Scottish philosophers Thomas Reid and Dugald Stewart, whose works were part of the Harvard curriculum at the time. The popularity of Agassiz's efforts to \"soar with Plato\" probably also derived from other writings to which Harvard students were exposed, including Platonic treatises by Ralph Cudworth, John Norrisand, in a Romantic vein, Samuel Coleridge. The library records at Harvard reveal that the writings of Plato and his early modern and Romantic followers were almost as regularly read during the 19th century as those of the \"official philosophy\" of the more empirical and more deistic Scottish school.\n\nQuestion: Common Sense Realism of what Scottish philosophers did Agassiz incorporate in his dual view of knowedge?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:29.369364+00:00",
+  "request_end": "2026-10-30T06:43:29.622645+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2546101009938866,
+    "cpu_package_energy_j": 5.98,
+    "cpu_core_energy_j": 5.42,
+    "cpu_package_avg_power_w": 23.48689221934516,
+    "cpu_core_avg_power_w": 21.287450807500125,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 19.66353809975786,
+    "gpu_avg_power_w": 77.23,
+    "gpu_peak_power_w": 77.67,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.005e-06,
+    "preflight_health_model_residency_s": 0.005155247,
+    "measurement_setup_s": 0.000635462,
+    "switch_unload_s": 0.000663594,
+    "request_wall_s": 0.253299919,
+    "ollama_load_s": 0.000503837,
+    "ollama_total_s": 0.251828883,
+    "ollama_after_load_s": 0.251325046,
+    "http_minus_ollama_s": 0.0014710359999999811,
+    "measurement_finalize_s": 0.115334382,
+    "postflight_residency_s": 0.001152052,
+    "observed_decision_to_response_s": 0.259943343,
+    "minimal_hot_route_path_s": 0.25330392399999996,
+    "minimal_route_path_with_unload_s": 0.253967518
+  },
+  "model_was_loaded_before": true,
+  "response": "Common Sense Realism",
+  "latency_s": 0.25322437286376953,
+  "ollama_load_duration_s": 0.000503837,
+  "ollama_total_duration_s": 0.251828883,
+  "prompt_tokens": 324,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

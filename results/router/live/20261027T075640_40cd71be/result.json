@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T075640_40cd71be",
+  "query_id": "gsm8k_b572ebd3a02e4754",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMark's car breaks down and he needs to get a new radiator.  The cost for a new radiator is $400 but he goes to get it at a junk shop and gets it for 80% off.  He then hires a mechanic to install it and it takes 3 hours at $50 an hour.  How much did he pay?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 361,
+      "prompt_word_count": 76,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.0221606648199446,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 59,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T07:56:40.250251+00:00",
+  "request_end": "2026-10-27T07:57:05.905346+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 25.656711730999632,
+    "cpu_package_energy_j": 1942.87,
+    "cpu_core_energy_j": 1883.3,
+    "cpu_package_avg_power_w": 75.7256042929513,
+    "cpu_core_avg_power_w": 73.40379467741805,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1022.5562637614062,
+    "gpu_avg_power_w": 39.8553125,
+    "gpu_peak_power_w": 61.25,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000204254,
+    "preflight_health_model_residency_s": 0.005082893,
+    "measurement_setup_s": 0.000958935,
+    "switch_unload_s": 0.000645336,
+    "request_wall_s": 25.655099284,
+    "ollama_load_s": 0.000543628,
+    "ollama_total_s": 25.654146244,
+    "ollama_after_load_s": 25.653602616,
+    "http_minus_ollama_s": 0.0009530399999988504,
+    "measurement_finalize_s": 0.115562951,
+    "postflight_residency_s": 0.001209127,
+    "observed_decision_to_response_s": 25.662155832,
+    "minimal_hot_route_path_s": 25.655303538,
+    "minimal_route_path_with_unload_s": 25.655948874
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount Mark paid, we need to calculate the cost of the radiator after the discount and the cost of the labor separately, then add them together.\n\n1.  **Calculate the cost of the new radiator:**\n    *   Original price: $\\$400$\n    *   Discount: $80\\%$ off\n    *   This means Mark pays $20\\%$ of the original price ($100\\% - 80\\% = 20\\%$).\n    *   Calculation: $400 \\times 0.20 = \\$80$.\n\n2.  **Calculate the cost of the mechanic's labor:**\n    *   Rate: $\\$50$ per hour\n    *   Time: $3$ hours\n    *   Calculation: $50 \\times 3 = \\$150$.\n\n3.  **Calculate the total cost:**\n    *   Total = Cost of radiator + Cost of labor\n    *   Total = $80 + 150 = \\$230$.\n\nFINAL ANSWER: 230",
+  "latency_s": 25.655063152313232,
+  "ollama_load_duration_s": 0.000543628,
+  "ollama_total_duration_s": 25.654146244,
+  "prompt_tokens": 111,
+  "output_tokens": 241,
+  "attempt": 1,
+  "error": null
+}

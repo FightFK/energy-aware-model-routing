@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061839_70cf93ee",
+  "query_id": "squad_v2_828b3d9a21304c9b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nPetrologists can also use fluid inclusion data and perform high temperature and pressure physical experiments to understand the temperatures and pressures at which different mineral phases appear, and how they change through igneous and metamorphic processes. This research can be extrapolated to the field to understand metamorphic processes and the conditions of crystallization of igneous rocks. This work can also help to explain processes that occur within the Earth, such as subduction and magma chamber evolution.\n\nQuestion: How does the flow of magma change?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:39.190623+00:00",
+  "request_end": "2026-10-30T06:18:39.384746+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19591833400772884,
+    "cpu_package_energy_j": 4.91,
+    "cpu_core_energy_j": 4.51,
+    "cpu_package_avg_power_w": 25.061462598014455,
+    "cpu_core_avg_power_w": 23.019795583919592,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.339262866025674,
+    "gpu_avg_power_w": 73.19,
+    "gpu_peak_power_w": 73.55,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.031e-06,
+    "preflight_health_model_residency_s": 0.004940045,
+    "measurement_setup_s": 0.000706191,
+    "switch_unload_s": 0.001071223,
+    "request_wall_s": 0.194128506,
+    "ollama_load_s": 0.000507321,
+    "ollama_total_s": 0.193060523,
+    "ollama_after_load_s": 0.192553202,
+    "http_minus_ollama_s": 0.0010679829999999946,
+    "measurement_finalize_s": 0.064983773,
+    "postflight_residency_s": 0.001210513,
+    "observed_decision_to_response_s": 0.20103477,
+    "minimal_hot_route_path_s": 0.194132537,
+    "minimal_route_path_with_unload_s": 0.19520376
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.19408035278320312,
+  "ollama_load_duration_s": 0.000507321,
+  "ollama_total_duration_s": 0.193060523,
+  "prompt_tokens": 141,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

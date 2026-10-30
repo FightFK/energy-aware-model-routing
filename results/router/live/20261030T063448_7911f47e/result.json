@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063448_7911f47e",
+  "query_id": "gsm8k_9168e84786142923",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTatiana is deciding how much of her weekend she wants to spend playing soccer. She has 7 hours on Saturday and 5 hours on Sunday. She is dividing her time between soccer, video games, and reading. If she reads for 3 hours and plays video games for 1/3 of the remaining time, what percentage of her weekend does she spend playing soccer?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:48.554479+00:00",
+  "request_end": "2026-10-30T06:34:53.070043+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.517278242012253,
+    "cpu_package_energy_j": 69.47,
+    "cpu_core_energy_j": 61.4,
+    "cpu_package_avg_power_w": 15.378729464549012,
+    "cpu_core_avg_power_w": 13.5922554933541,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 358.28842568500653,
+    "gpu_avg_power_w": 79.31511111111111,
+    "gpu_peak_power_w": 82.72,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.198e-06,
+    "preflight_health_model_residency_s": 0.004878957,
+    "measurement_setup_s": 0.000822098,
+    "switch_unload_s": 0.000872251,
+    "request_wall_s": 4.515572936,
+    "ollama_load_s": 0.000411794,
+    "ollama_total_s": 4.51445697,
+    "ollama_after_load_s": 4.514045176000001,
+    "http_minus_ollama_s": 0.0011159659999995242,
+    "measurement_finalize_s": 0.064699594,
+    "postflight_residency_s": 0.001007251,
+    "observed_decision_to_response_s": 4.522333302,
+    "minimal_hot_route_path_s": 4.515577134,
+    "minimal_route_path_with_unload_s": 4.516449385
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we will break it down step by step:\n\n**Step 1: Calculate the total number of hours available.**\nTatiana has a total of $7 + 5 = 12$ hours on her weekend.\n\n**Step 2: Calculate the time spent reading.**\nShe reads for 3 hours.\n\n**Step 3: Calculate the remaining time after reading.**\nSubtract the reading time from the total available time:\n$$12 - 3 = 9 \\text{ hours}$$\n\n**Step 4: Calculate the time spent playing video games.**\nThe problem states she plays video games for $\\frac{1}{3}$ of the remaining time.\n$$\\text{Time}_{\\text{games}} = \\frac{1}{3} \\times 9 = 3 \\text{ hours}$$\n\n**Step 5: Calculate the time spent playing soccer.**\nSubtract the video game time from the remaining time to find the soccer time:\n$$\\text{Time}_{\\text{soccer}} = 9 - 3 = 6 \\text{ hours}$$\n\n**Step 6: Convert the soccer time to a percentage of the total weekend time.**\nThe total weekend time is 12 hours.\n$$\\text{Percentage} = \\left( \\frac{\\text{Time}_{\\text{soccer}}}{\\text{Total Time}} \\right) \\times 100$$\n$$\\text{Percentage} = \\left( \\frac{6}{12} \\right) \\times 100$$\n$$\\text{Percentage} = 0.5 \\times 100 = 50\\%$$\n\n**Final Answer:**\n50",
+  "latency_s": 4.515521764755249,
+  "ollama_load_duration_s": 0.000411794,
+  "ollama_total_duration_s": 4.51445697,
+  "prompt_tokens": 113,
+  "output_tokens": 370,
+  "attempt": 1,
+  "error": null
+}

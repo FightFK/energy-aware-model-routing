@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063713_eddb26cf",
+  "query_id": "gsm8k_cd70bea023f752a0",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nChristina is planning a birthday party and needs .75 gift bags per invited guest, because 1/4 of attendees don't show up. She invited 16 friends. Gift bags are $2 each. How much will she spend?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:13.609650+00:00",
+  "request_end": "2026-10-30T06:37:16.393588+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.7856714880035724,
+    "cpu_package_energy_j": 38.99,
+    "cpu_core_energy_j": 33.99,
+    "cpu_package_avg_power_w": 13.996625290494412,
+    "cpu_core_avg_power_w": 12.201725920079637,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 219.0453081631152,
+    "gpu_avg_power_w": 78.63285714285715,
+    "gpu_peak_power_w": 83.06,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.086e-06,
+    "preflight_health_model_residency_s": 0.004892381,
+    "measurement_setup_s": 0.000787767,
+    "switch_unload_s": 0.000926282,
+    "request_wall_s": 2.783945335,
+    "ollama_load_s": 0.000422489,
+    "ollama_total_s": 2.782565781,
+    "ollama_after_load_s": 2.782143292,
+    "http_minus_ollama_s": 0.001379553999999672,
+    "measurement_finalize_s": 0.065044461,
+    "postflight_residency_s": 0.000950046,
+    "observed_decision_to_response_s": 2.790798447,
+    "minimal_hot_route_path_s": 2.783949421,
+    "minimal_route_path_with_unload_s": 2.784875703
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total number of gift bags Christina needs and then calculate the total cost based on the price per bag.\n\n**Step 1: Calculate the number of guests who show up.**\nChristina plans for a party with $16$ friends. She needs $\\frac{75}{100}$ (or 0.75) gift bags per invited guest.\n$$ \\text{Total Bags Needed} = 16 \\times 0.75 $$\n$$ 16 \\times 0.75 = 16 \\times \\frac{3}{4} = 4 \\times 3 = 12 $$\nSo, she needs **12** gift bags.\n\n**Step 2: Calculate the total cost.**\nThe price of each gift bag is $\\$2$.\n$$ \\text{Total Cost} = 12 \\text{ bags} \\times \\$2/\\text{bag} $$\n$$ \\text{Total Cost} = \\$24 $$\n\n**Final Answer:**\n<24>",
+  "latency_s": 2.7838943004608154,
+  "ollama_load_duration_s": 0.000422489,
+  "ollama_total_duration_s": 2.782565781,
+  "prompt_tokens": 86,
+  "output_tokens": 229,
+  "attempt": 1,
+  "error": null
+}

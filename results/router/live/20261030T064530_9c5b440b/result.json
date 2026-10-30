@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064530_9c5b440b",
+  "query_id": "mbpp_ad48ff99415b2f00",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the minimum length of sublist.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:30.117497+00:00",
+  "request_end": "2026-10-30T06:45:32.097256+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9810689739824738,
+    "cpu_package_energy_j": 31.96,
+    "cpu_core_energy_j": 28.29,
+    "cpu_package_avg_power_w": 16.132704322632407,
+    "cpu_core_avg_power_w": 14.280169126635505,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 154.90176414466362,
+    "gpu_avg_power_w": 78.191,
+    "gpu_peak_power_w": 82.68,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.995e-06,
+    "preflight_health_model_residency_s": 0.00507066,
+    "measurement_setup_s": 0.000586779,
+    "switch_unload_s": 0.000703157,
+    "request_wall_s": 1.979769824,
+    "ollama_load_s": 0.000456946,
+    "ollama_total_s": 1.978590565,
+    "ollama_after_load_s": 1.978133619,
+    "http_minus_ollama_s": 0.0011792589999999326,
+    "measurement_finalize_s": 0.115593455,
+    "postflight_residency_s": 0.001255087,
+    "observed_decision_to_response_s": 1.98630998,
+    "minimal_hot_route_path_s": 1.9797738189999998,
+    "minimal_route_path_with_unload_s": 1.9804769759999998
+  },
+  "model_was_loaded_before": true,
+  "response": "def min_sublist_length(sublist):\n    \"\"\"\n    Find the minimum length of any sublist within the given list.\n    \n    Parameters:\n    sublist (list): A list of integers\n    \n    Returns:\n    int: The minimum length of a sublist in the input list\n    \n    Raises:\n    ValueError: If the input is not a list\n    \"\"\"\n    if not isinstance(sublist, list):\n        raise ValueError(\"Input must be a list\")\n    \n    min_length = float('inf')\n    \n    for i in range(len(sublist)):\n        for j in range(i + 1, len(sublist)):\n            length = j - i + 1\n            if length < min_length:\n                min_length = length\n    \n    return min_length",
+  "latency_s": 1.9797143936157227,
+  "ollama_load_duration_s": 0.000456946,
+  "ollama_total_duration_s": 1.978590565,
+  "prompt_tokens": 45,
+  "output_tokens": 163,
+  "attempt": 1,
+  "error": null
+}

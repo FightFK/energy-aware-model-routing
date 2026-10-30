@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063825_d1141c58",
+  "query_id": "mbpp_8cd2510271575d84",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find two distinct numbers such that their lcm lies within the given range.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:25.284959+00:00",
+  "request_end": "2026-10-30T06:38:28.805845+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.5221834990079515,
+    "cpu_package_energy_j": 54.07,
+    "cpu_core_energy_j": 47.77,
+    "cpu_package_avg_power_w": 15.351272872418262,
+    "cpu_core_avg_power_w": 13.562609674781218,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 280.6274544381021,
+    "gpu_avg_power_w": 79.67428571428572,
+    "gpu_peak_power_w": 82.87,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.674e-06,
+    "preflight_health_model_residency_s": 0.004794756,
+    "measurement_setup_s": 0.000652805,
+    "switch_unload_s": 0.000622915,
+    "request_wall_s": 3.520897667,
+    "ollama_load_s": 0.000313445,
+    "ollama_total_s": 3.519770428,
+    "ollama_after_load_s": 3.519456983,
+    "http_minus_ollama_s": 0.001127238999999669,
+    "measurement_finalize_s": 0.065070635,
+    "postflight_residency_s": 0.001246391,
+    "observed_decision_to_response_s": 3.527144884,
+    "minimal_hot_route_path_s": 3.5209013409999996,
+    "minimal_route_path_with_unload_s": 3.5215242559999997
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef find_lcm_range(l, r):\n    \"\"\"\n    Find two distinct numbers x and y such that LCM(x, y) is in [l, r].\n    \n    Parameters:\n        l (int): Lower bound of the LCM range\n        r (int): Upper bound of the LCM range\n    \n    Returns:\n        tuple: (x, y) where LCM(x, y) is in [l, r] and x != y\n    \"\"\"\n    # Try all pairs of distinct numbers from 1 to 2000\n    for i in range(1, 2001):\n        for j in range(i + 1, 2001):\n            lcm_val = (i * j) // gcd(i, j)\n            if l <= lcm_val <= r:\n                return (i, j)\n    return None\n\n\ndef main():\n    # Example usage\n    l, r = 10, 50\n    result = find_lcm_range(l, r)\n    if result:\n        print(f\"Two numbers {result[0]} and {result[1]} have LCM in range [{l}, {r}].\")\n    else:\n        print(\"No such pair found.\")\n\n\nif __name__ == \"__main__\":\n    main()\n```",
+  "latency_s": 3.5208404064178467,
+  "ollama_load_duration_s": 0.000313445,
+  "ollama_total_duration_s": 3.519770428,
+  "prompt_tokens": 52,
+  "output_tokens": 292,
+  "attempt": 1,
+  "error": null
+}

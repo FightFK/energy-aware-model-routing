@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062318_0cef4f78",
+  "query_id": "mbpp_75c3e223190bf1a1",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count the occurence of all elements of list in a tuple.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:18.804170+00:00",
+  "request_end": "2026-10-30T06:23:22.161778+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.359183521999512,
+    "cpu_package_energy_j": 50.81,
+    "cpu_core_energy_j": 44.91,
+    "cpu_package_avg_power_w": 15.125699345463563,
+    "cpu_core_avg_power_w": 13.369320165415637,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 266.4207971103954,
+    "gpu_avg_power_w": 79.31117647058824,
+    "gpu_peak_power_w": 82.85,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.455e-06,
+    "preflight_health_model_residency_s": 0.005686544,
+    "measurement_setup_s": 0.000632692,
+    "switch_unload_s": 0.000924153,
+    "request_wall_s": 3.357614501,
+    "ollama_load_s": 0.000474398,
+    "ollama_total_s": 3.356583472,
+    "ollama_after_load_s": 3.356109074,
+    "http_minus_ollama_s": 0.0010310289999999611,
+    "measurement_finalize_s": 0.004809187,
+    "postflight_residency_s": 0.000916124,
+    "observed_decision_to_response_s": 3.365068427,
+    "minimal_hot_route_path_s": 3.357618956,
+    "minimal_route_path_with_unload_s": 3.358543109
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_elements_in_tuple(lst, t):\n    \"\"\"\n    Count the occurrences of each element in 'lst' that exists in 't'.\n    \n    Parameters:\n    lst (list): The list to search within.\n    t (tuple): The tuple containing elements to check against.\n    \n    Returns:\n    dict: A dictionary mapping each element from 'lst' to its count in 't'.\n    \n    Raises:\n    ValueError: If 't' is not a tuple or if any element in 't' is not an integer.\n    \"\"\"\n    # Validate input types and values\n    if not isinstance(t, tuple):\n        raise ValueError(\"Input 't' must be a tuple.\")\n    \n    for item in t:\n        if not isinstance(item, int) or item < 0:\n            raise ValueError(f\"Each element in 't' must be an integer.\")\n    \n    # Initialize result dictionary\n    result = {}\n    \n    # Iterate through each element of 'lst'\n    for item in lst:\n        count = 0\n        # Check if the item exists in 't'\n        for t_item in t:\n            if t_item == item:\n                count += 1\n                break\n        \n        result[item] = count\n    \n    return result",
+  "latency_s": 3.357567548751831,
+  "ollama_load_duration_s": 0.000474398,
+  "ollama_total_duration_s": 3.356583472,
+  "prompt_tokens": 51,
+  "output_tokens": 276,
+  "attempt": 1,
+  "error": null
+}

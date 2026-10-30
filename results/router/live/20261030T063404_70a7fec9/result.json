@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063404_70a7fec9",
+  "query_id": "squad_v2_c9d0a423e6563865",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe neighborhood features restaurants, live theater and nightclubs, as well as several independent shops and bookstores, currently operating on or near Olive Avenue, and all within a few hundred feet of each other. Since renewal, the Tower District has become an attractive area for restaurant and other local businesses. Today, the Tower District is also known as the center of Fresno's LGBT and hipster Communities.; Additionally, Tower District is also known as the center of Fresno's local punk/goth/deathrock and heavy metal community.[citation needed]\n\nQuestion: What type of nightclubs does Fresno have?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:04.498580+00:00",
+  "request_end": "2026-10-30T06:34:05.339724+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.8424869790032972,
+    "cpu_package_energy_j": 15.13,
+    "cpu_core_energy_j": 13.51,
+    "cpu_package_avg_power_w": 17.958734528929483,
+    "cpu_core_avg_power_w": 16.035856145792287,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 62.99743190329321,
+    "gpu_avg_power_w": 74.77555555555556,
+    "gpu_peak_power_w": 75.26,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.822e-06,
+    "preflight_health_model_residency_s": 0.005232361,
+    "measurement_setup_s": 0.000620604,
+    "switch_unload_s": 0.000701958,
+    "request_wall_s": 0.841153202,
+    "ollama_load_s": 0.000412881,
+    "ollama_total_s": 0.840008652,
+    "ollama_after_load_s": 0.8395957709999999,
+    "http_minus_ollama_s": 0.001144550000000022,
+    "measurement_finalize_s": 0.115624679,
+    "postflight_residency_s": 0.001221106,
+    "observed_decision_to_response_s": 0.84789242,
+    "minimal_hot_route_path_s": 0.841157024,
+    "minimal_route_path_with_unload_s": 0.841858982
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text mentions that the neighborhood features \"nightclubs\" but does not specify which types (e.g., club, bar, lounge) or whether they are located in the Tower District. Therefore, based strictly on the given context, the answer is not available.\n\nUNANSWERABLE",
+  "latency_s": 0.8410961627960205,
+  "ollama_load_duration_s": 0.000412881,
+  "ollama_total_duration_s": 0.840008652,
+  "prompt_tokens": 157,
+  "output_tokens": 59,
+  "attempt": 1,
+  "error": null
+}

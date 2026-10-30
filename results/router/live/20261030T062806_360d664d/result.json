@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062806_360d664d",
+  "query_id": "gsm8k_549a2fac47d713cc",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA car is on a road trip and drives 60 mph for 2 hours, and then 30 mph for 1 hour. What is the car's average speed in mph during this trip?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:06.043373+00:00",
+  "request_end": "2026-10-30T06:28:11.029818+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.9878115040191915,
+    "cpu_package_energy_j": 77.48,
+    "cpu_core_energy_j": 68.55,
+    "cpu_package_avg_power_w": 15.533866894842841,
+    "cpu_core_avg_power_w": 13.74350252505778,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 399.2433864654114,
+    "gpu_avg_power_w": 80.0438,
+    "gpu_peak_power_w": 82.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.989e-06,
+    "preflight_health_model_residency_s": 0.003859685,
+    "measurement_setup_s": 0.000643683,
+    "switch_unload_s": 0.00071199,
+    "request_wall_s": 4.986444296,
+    "ollama_load_s": 0.000397115,
+    "ollama_total_s": 4.985576475,
+    "ollama_after_load_s": 4.98517936,
+    "http_minus_ollama_s": 0.0008678209999999353,
+    "measurement_finalize_s": 0.118187757,
+    "postflight_residency_s": 0.003433887,
+    "observed_decision_to_response_s": 4.991856024,
+    "minimal_hot_route_path_s": 4.986448285,
+    "minimal_route_path_with_unload_s": 4.987160275
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the car's average speed, we need to calculate the total distance traveled and the total time spent traveling.\n\n**Step 1: Calculate the distance traveled.**\nThe car drives at two different speeds for different durations. We must multiply each speed by its corresponding time duration.\n*   Distance 1 ($d_1$) = Speed 1 $\\times$ Time 1\n    $d_1 = 60 \\text{ mph} \\times 2 \\text{ hours} = 120 \\text{ miles}$\n*   Distance 2 ($d_2$) = Speed 2 $\\times$ Time 2\n    $d_2 = 30 \\text{ mph} \\times 1 \\text{ hour} = 30 \\text{ miles}$\n\nTotal Distance ($D_{total}$) = $d_1 + d_2$\n$D_{total} = 120 \\text{ miles} + 30 \\text{ miles} = 150 \\text{ miles}$\n\n**Step 2: Calculate the total time spent.**\nWe sum the times for both segments of the trip.\n*   Time 1 ($t_1$) = 2 hours\n*   Time 2 ($t_2$) = 1 hour\n\nTotal Time ($T_{total}$) = $t_1 + t_2$\n$T_{total} = 2 \\text{ hours} + 1 \\text{ hour} = 3 \\text{ hours}$\n\n**Step 3: Calculate the average speed.**\nThe formula for average speed is Total Distance divided by Total Time.\n$\\text{Average Speed} = \\frac{D_{total}}{T_{total}}$\n$\\text{Average Speed} = \\frac{150 \\text{ miles}}{3 \\text{ hours}} = 50 \\text{ mph}$\n\nFINAL ANSWER: 50",
+  "latency_s": 4.986417770385742,
+  "ollama_load_duration_s": 0.000397115,
+  "ollama_total_duration_s": 4.985576475,
+  "prompt_tokens": 78,
+  "output_tokens": 417,
+  "attempt": 1,
+  "error": null
+}

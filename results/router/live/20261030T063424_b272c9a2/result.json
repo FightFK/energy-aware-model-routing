@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063424_b272c9a2",
+  "query_id": "gsm8k_fabf5b7fedb3e62a",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nShannon makes her own madeleine cookies and eats 2 a night as a treat.  She wants to make enough cookies to last her for 30 days by storing them in the freezer. Her recipe makes 1 dozen madeleine cookies.  How many dozens of cookies will she need to make so she has enough for 30 days?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:24.063024+00:00",
+  "request_end": "2026-10-30T06:34:27.595812+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.5341321210144088,
+    "cpu_package_energy_j": 48.8,
+    "cpu_core_energy_j": 42.53,
+    "cpu_package_avg_power_w": 13.80819910773252,
+    "cpu_core_avg_power_w": 12.034071886308691,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 278.5360597295259,
+    "gpu_avg_power_w": 78.81314285714286,
+    "gpu_peak_power_w": 82.11,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.18e-06,
+    "preflight_health_model_residency_s": 0.004746499,
+    "measurement_setup_s": 0.000630126,
+    "switch_unload_s": 0.000701027,
+    "request_wall_s": 3.532791908,
+    "ollama_load_s": 0.000573302,
+    "ollama_total_s": 3.531921108,
+    "ollama_after_load_s": 3.5313478060000003,
+    "http_minus_ollama_s": 0.0008707999999999494,
+    "measurement_finalize_s": 0.068608108,
+    "postflight_residency_s": 0.004475619,
+    "observed_decision_to_response_s": 3.539050767,
+    "minimal_hot_route_path_s": 3.532796088,
+    "minimal_route_path_with_unload_s": 3.5334971150000003
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine how many dozen cookies Shannon needs to store over a period of 30 days.\n\n**Step 1: Calculate the daily consumption.**\nShannon eats 2 cookies per night.\n$$ \\text{Daily Consumption} = 2 \\text{ cookies/night} $$\n\n**Step 2: Determine the total number of nights in 30 days.**\n$$ \\text{Total Nights} = 30 \\text{ days} \\times 1 \\text{ night/day} = 30 \\text{ nights} $$\n\n**Step 3: Calculate the total cookies needed for the duration.**\n$$ \\text{Total Cookies Needed} = \\text{Daily Consumption} \\times \\text{Total Nights} $$\n$$ \\text{Total Cookies Needed} = 2 \\times 30 = 60 \\text{ cookies} $$\n\n**Step 4: Convert the total cookies to dozens.**\nThe recipe makes 1 dozen cookies.\n$$ \\text{Dozens of Cookies} = \\frac{\\text{Total Cookies Needed}}{1 \\text{ dozen}} $$\n$$ \\text{Dozens of Cookies} = \\frac{60}{1} = 60 $$\n\nShannon needs to make 60 dozens of cookies.\n\nFINAL ANSWER: 60",
+  "latency_s": 3.5327553749084473,
+  "ollama_load_duration_s": 0.000573302,
+  "ollama_total_duration_s": 3.531921108,
+  "prompt_tokens": 107,
+  "output_tokens": 284,
+  "attempt": 1,
+  "error": null
+}

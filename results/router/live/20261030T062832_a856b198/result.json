@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062832_a856b198",
+  "query_id": "gsm8k_36790ecd55c2030d",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIt takes Carmen 10 minutes to finish a crossword puzzle and 5 minutes to finish a sudoku puzzle.  Over the weekend she solved 3 crossword puzzles and 8 sudoku puzzles.  How much time did she spend playing these games?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:32.485261+00:00",
+  "request_end": "2026-10-30T06:28:35.114297+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.630896891001612,
+    "cpu_package_energy_j": 37.34,
+    "cpu_core_energy_j": 32.7,
+    "cpu_package_avg_power_w": 14.192878530402705,
+    "cpu_core_avg_power_w": 12.42922142325036,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 201.02076014091546,
+    "gpu_avg_power_w": 76.4076923076923,
+    "gpu_peak_power_w": 81.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.944e-06,
+    "preflight_health_model_residency_s": 0.005181057,
+    "measurement_setup_s": 0.000817399,
+    "switch_unload_s": 0.001029062,
+    "request_wall_s": 2.629038529,
+    "ollama_load_s": 0.00048437,
+    "ollama_total_s": 2.628018693,
+    "ollama_after_load_s": 2.627534323,
+    "http_minus_ollama_s": 0.0010198359999997741,
+    "measurement_finalize_s": 0.036126532,
+    "postflight_residency_s": 0.002001355,
+    "observed_decision_to_response_s": 2.636320916,
+    "minimal_hot_route_path_s": 2.6290424729999997,
+    "minimal_route_path_with_unload_s": 2.630071535
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total time Carmen spent playing, we need to calculate the time for each type of puzzle separately and then add them together.\n\n1.  **Time for Crossword Puzzles**:\n    She solved 3 crossword puzzles at a rate of 10 minutes per puzzle.\n    $$ \\text{Total time} = 3 \\times 10 \\text{ minutes} = 30 \\text{ minutes} $$\n\n2.  **Time for Sudoku Puzzles**:\n    She solved 8 sudoku puzzles at a rate of 5 minutes per puzzle.\n    $$ \\text{Total time} = 8 \\times 5 \\text{ minutes} = 40 \\text{ minutes} $$\n\n3.  **Total Time Spent**:\n    Add the time for both types of puzzles.\n    $$ 30 \\text{ minutes} + 40 \\text{ minutes} = 70 \\text{ minutes} $$\n\nFINAL ANSWER: 70",
+  "latency_s": 2.6289987564086914,
+  "ollama_load_duration_s": 0.00048437,
+  "ollama_total_duration_s": 2.628018693,
+  "prompt_tokens": 85,
+  "output_tokens": 210,
+  "attempt": 1,
+  "error": null
+}

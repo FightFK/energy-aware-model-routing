@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062454_c71c62ed",
+  "query_id": "mbpp_e7866fdc6672f827",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count integers from a given list.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:54.073175+00:00",
+  "request_end": "2026-10-30T06:24:56.005019+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.933750414988026,
+    "cpu_package_energy_j": 30.03,
+    "cpu_core_energy_j": 26.6,
+    "cpu_package_avg_power_w": 15.529408432052463,
+    "cpu_core_avg_power_w": 13.755653156596587,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 147.49732178489984,
+    "gpu_avg_power_w": 76.27526315789474,
+    "gpu_peak_power_w": 81.99,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.68e-06,
+    "preflight_health_model_residency_s": 0.00442326,
+    "measurement_setup_s": 0.000874943,
+    "switch_unload_s": 0.001022125,
+    "request_wall_s": 1.931844788,
+    "ollama_load_s": 0.000419749,
+    "ollama_total_s": 1.931059628,
+    "ollama_after_load_s": 1.9306398790000001,
+    "http_minus_ollama_s": 0.0007851599999999515,
+    "measurement_finalize_s": 0.008896187,
+    "postflight_residency_s": 0.001244005,
+    "observed_decision_to_response_s": 1.938400694,
+    "minimal_hot_route_path_s": 1.931848468,
+    "minimal_route_path_with_unload_s": 1.932870593
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_integers(lst):\n    \"\"\"\n    Count the number of integers in a list.\n    \n    Parameters:\n    lst (list): A list of integers\n    \n    Returns:\n    int: The count of integers in the list\n    \n    Raises:\n    TypeError: If the input is not a list or contains non-integer elements\n    ValueError: If the list is empty\n    \"\"\"\n    if not isinstance(lst, list):\n        raise TypeError(\"Input must be a list\")\n    \n    if len(lst) == 0:\n        raise ValueError(\"List cannot be empty\")\n    \n    count = 0\n    for item in lst:\n        if isinstance(item, int):\n            count += 1\n    \n    return count",
+  "latency_s": 1.9318172931671143,
+  "ollama_load_duration_s": 0.000419749,
+  "ollama_total_duration_s": 1.931059628,
+  "prompt_tokens": 45,
+  "output_tokens": 157,
+  "attempt": 1,
+  "error": null
+}

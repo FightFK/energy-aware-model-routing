@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062442_34d14342",
+  "query_id": "squad_v2_1f601402bad06bac",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSinglet oxygen is a name given to several higher-energy species of molecular O\n2 in which all the electron spins are paired. It is much more reactive towards common organic molecules than is molecular oxygen per se. In nature, singlet oxygen is commonly formed from water during photosynthesis, using the energy of sunlight. It is also produced in the troposphere by the photolysis of ozone by light of short wavelength, and by the immune system as a source of active oxygen. Carotenoids in photosynthetic organisms (and possibly also in animals) play a major role in absorbing energy from singlet oxygen and converting it to the unexcited ground state before it can cause harm to tissues.\n\nQuestion: What plays a major role in absorbing oxygen?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:42.580969+00:00",
+  "request_end": "2026-10-30T06:24:42.765623+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1858204060117714,
+    "cpu_package_energy_j": 8.64,
+    "cpu_core_energy_j": 8.22,
+    "cpu_package_avg_power_w": 46.496508028578255,
+    "cpu_core_avg_power_w": 44.23626111052237,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.979269144265562,
+    "gpu_avg_power_w": 75.22999999999999,
+    "gpu_peak_power_w": 75.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.102e-06,
+    "preflight_health_model_residency_s": 0.003786946,
+    "measurement_setup_s": 0.000547704,
+    "switch_unload_s": 0.000595434,
+    "request_wall_s": 0.184667759,
+    "ollama_load_s": 0.000469731,
+    "ollama_total_s": 0.183437326,
+    "ollama_after_load_s": 0.182967595,
+    "http_minus_ollama_s": 0.0012304329999999752,
+    "measurement_finalize_s": 0.065381752,
+    "postflight_residency_s": 0.001181439,
+    "observed_decision_to_response_s": 0.189802074,
+    "minimal_hot_route_path_s": 0.184671861,
+    "minimal_route_path_with_unload_s": 0.185267295
+  },
+  "model_was_loaded_before": true,
+  "response": "Carotenoids",
+  "latency_s": 0.18460583686828613,
+  "ollama_load_duration_s": 0.000469731,
+  "ollama_total_duration_s": 0.183437326,
+  "prompt_tokens": 191,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

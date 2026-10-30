@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061954_b96a10e2",
+  "query_id": "mbpp_1e472b39b105d349",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count the occcurences of an element in a tuple.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:54.605135+00:00",
+  "request_end": "2026-10-30T06:19:56.425166+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.821252622990869,
+    "cpu_package_energy_j": 29.12,
+    "cpu_core_energy_j": 25.83,
+    "cpu_package_avg_power_w": 15.988995503643537,
+    "cpu_core_avg_power_w": 14.182546492414577,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 138.63374966206496,
+    "gpu_avg_power_w": 76.12,
+    "gpu_peak_power_w": 82.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.821e-06,
+    "preflight_health_model_residency_s": 0.004500888,
+    "measurement_setup_s": 0.000607913,
+    "switch_unload_s": 0.000602348,
+    "request_wall_s": 1.820034368,
+    "ollama_load_s": 0.000351252,
+    "ollama_total_s": 1.819335149,
+    "ollama_after_load_s": 1.818983897,
+    "http_minus_ollama_s": 0.0006992189999999177,
+    "measurement_finalize_s": 0.068330359,
+    "postflight_residency_s": 0.003256167,
+    "observed_decision_to_response_s": 1.825920884,
+    "minimal_hot_route_path_s": 1.820038189,
+    "minimal_route_path_with_unload_s": 1.820640537
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_occurrences(element, tuple_list):\n    \"\"\"\n    Count the number of times an element appears in a given tuple.\n    \n    Parameters:\n    - element (int/float): The value to search for in the tuple.\n    - tuple_list (tuple): The input tuple containing elements to search within.\n    \n    Returns:\n    - int: The count of occurrences of 'element' in the tuple.\n    \n    Raises:\n    - ValueError: If 'element' is not an integer or float.\n    \"\"\"\n    if not isinstance(element, (int, float)):\n        raise ValueError(\"Element must be an integer or a float.\")\n    \n    return tuple_list.count(element)",
+  "latency_s": 1.8200063705444336,
+  "ollama_load_duration_s": 0.000351252,
+  "ollama_total_duration_s": 1.819335149,
+  "prompt_tokens": 51,
+  "output_tokens": 149,
+  "attempt": 1,
+  "error": null
+}

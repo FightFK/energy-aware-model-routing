@@ -1,0 +1,26 @@
+experiment_id: qwen35_08b_batch_profile
+model: qwen3.5:0.8b-bf16
+ollama_url: http://127.0.0.1:11434
+temperature: 0
+think: false
+num_ctx: 4096
+num_predict: 512
+keep_alive: -1
+concurrent_requests: 1
+repetitions: 3
+seed: 42
+timeout_s: 180
+measurement:
+  mode: batch
+  batch_size: 10
+  monitor_timeout_s: 90
+  interval_ms: 100
+  monitor_startup_s: 1.0
+  use_sudo: true
+  components: [cpu, ram, gpu]
+  cpu_profile:
+    target_cpu: Intel Core i7-12700F
+    processor_base_power_w: 65
+    p_core_base_mhz: 2100
+    e_core_base_mhz: 1600
+    note: "EcoFloc cpu_voltage_tdp remains an unvalidated installed-tool setting; do not call CPU estimates calibrated measurements."

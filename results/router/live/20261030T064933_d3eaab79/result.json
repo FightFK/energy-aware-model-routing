@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064933_d3eaab79",
+  "query_id": "squad_v2_89eb72ffd1342e4c",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nGuo Shoujing applied mathematics to the construction of calendars. He was one of the first mathematicians in China to work on spherical trigonometry. Gou derived a cubic interpolation formula for his astronomical calculations. His calendar, the Shoushi Li (授時暦) or Calendar for Fixing the Seasons, was disseminated in 1281 as the official calendar of the Yuan dynasty. The calendar may have been influenced solely by the work of Song dynasty astronomer Shen Kuo or possibly by the work of Arab astronomers. There are no explicit signs of Muslim influences in the Shoushi calendar, but Mongol rulers were known to be interested in Muslim calendars. Mathematical knowledge from the Middle East was introduced to China under the Mongols, and Muslim astronomers brought Arabic numerals to China in the 13th century.\n\nQuestion:  What did Gou use for science?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:33.036614+00:00",
+  "request_end": "2026-10-30T06:49:33.339441+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.30457456299336627,
+    "cpu_package_energy_j": 9.32,
+    "cpu_core_energy_j": 8.69,
+    "cpu_package_avg_power_w": 30.600060321527877,
+    "cpu_core_avg_power_w": 28.531601308377386,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 22.964922049699815,
+    "gpu_avg_power_w": 75.39999999999999,
+    "gpu_peak_power_w": 75.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.961e-06,
+    "preflight_health_model_residency_s": 0.004523647,
+    "measurement_setup_s": 0.000761767,
+    "switch_unload_s": 0.000966895,
+    "request_wall_s": 0.302834458,
+    "ollama_load_s": 0.000391437,
+    "ollama_total_s": 0.301522943,
+    "ollama_after_load_s": 0.301131506,
+    "http_minus_ollama_s": 0.0013115149999999853,
+    "measurement_finalize_s": 0.064983544,
+    "postflight_residency_s": 0.001044766,
+    "observed_decision_to_response_s": 0.309344089,
+    "minimal_hot_route_path_s": 0.30283841899999997,
+    "minimal_route_path_with_unload_s": 0.303805314
+  },
+  "model_was_loaded_before": true,
+  "response": "Guo Shoujing applied mathematics to the construction of calendars.",
+  "latency_s": 0.30278587341308594,
+  "ollama_load_duration_s": 0.000391437,
+  "ollama_total_duration_s": 0.301522943,
+  "prompt_tokens": 220,
+  "output_tokens": 14,
+  "attempt": 1,
+  "error": null
+}

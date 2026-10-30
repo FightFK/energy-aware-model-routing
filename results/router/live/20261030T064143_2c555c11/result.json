@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064143_2c555c11",
+  "query_id": "mbpp_2dfe70c43208f52b",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the surface area of a cube.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:43.345244+00:00",
+  "request_end": "2026-10-30T06:41:44.859385+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.516105233982671,
+    "cpu_package_energy_j": 26.42,
+    "cpu_core_energy_j": 23.66,
+    "cpu_package_avg_power_w": 17.426230981735387,
+    "cpu_core_avg_power_w": 15.605776874635097,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 117.0069375378466,
+    "gpu_avg_power_w": 77.17599999999999,
+    "gpu_peak_power_w": 83.01,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.922e-06,
+    "preflight_health_model_residency_s": 0.004474548,
+    "measurement_setup_s": 0.000896912,
+    "switch_unload_s": 0.001049148,
+    "request_wall_s": 1.514148938,
+    "ollama_load_s": 0.000463146,
+    "ollama_total_s": 1.513140182,
+    "ollama_after_load_s": 1.512677036,
+    "http_minus_ollama_s": 0.001008756000000055,
+    "measurement_finalize_s": 0.065093982,
+    "postflight_residency_s": 0.000996997,
+    "observed_decision_to_response_s": 1.520848001,
+    "minimal_hot_route_path_s": 1.51415286,
+    "minimal_route_path_with_unload_s": 1.515202008
+  },
+  "model_was_loaded_before": true,
+  "response": "def surface_area_of_cube(side_length: float) -> float:\n    \"\"\"\n    Calculate the surface area of a cube given its side length.\n    \n    Parameters:\n        side_length (float): The length of one edge of the cube.\n        \n    Returns:\n        float: The total surface area of the cube.\n        \n    Raises:\n        ValueError: If side_length is not a number.\n    \"\"\"\n    if not isinstance(side_length, (int, float)):\n        raise TypeError(\"side_length must be a number\")\n    \n    return side_length ** 2 * 6",
+  "latency_s": 1.5141031742095947,
+  "ollama_load_duration_s": 0.000463146,
+  "ollama_total_duration_s": 1.513140182,
+  "prompt_tokens": 45,
+  "output_tokens": 126,
+  "attempt": 1,
+  "error": null
+}

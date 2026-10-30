@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063459_13a80991",
+  "query_id": "gsm8k_70d432707ec24786",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nEdgar eats 18 pretzels a day. If his brother eats 1/2 as many, how many does his brother eat in a week?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:59.789078+00:00",
+  "request_end": "2026-10-30T06:35:03.559075+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.771714263013564,
+    "cpu_package_energy_j": 58.49,
+    "cpu_core_energy_j": 51.67,
+    "cpu_package_avg_power_w": 15.507537401114538,
+    "cpu_core_avg_power_w": 13.699341041470134,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 298.5113327898235,
+    "gpu_avg_power_w": 79.14473684210526,
+    "gpu_peak_power_w": 82.71,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.943e-06,
+    "preflight_health_model_residency_s": 0.00580563,
+    "measurement_setup_s": 0.000812064,
+    "switch_unload_s": 0.000884414,
+    "request_wall_s": 3.770008555,
+    "ollama_load_s": 0.000429566,
+    "ollama_total_s": 3.768850472,
+    "ollama_after_load_s": 3.768420906,
+    "http_minus_ollama_s": 0.0011580829999999764,
+    "measurement_finalize_s": 0.115508897,
+    "postflight_residency_s": 0.001221359,
+    "observed_decision_to_response_s": 3.77776176,
+    "minimal_hot_route_path_s": 3.770012498,
+    "minimal_route_path_with_unload_s": 3.770896912
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the number of pretzels Edgar eats in a week and then subtract that from the total amount he eats per day.\n\n**Step 1: Calculate the number of pretzels Edgar eats in a week.**\n*   Edgar eats $18$ pretzels per day.\n*   There are $7$ days in a week.\n*   Total eaten by Edgar in a week = $18 \\times 7$.\n    $$18 \\times 7 = 126$$\n\n**Step 2: Calculate the number of pretzels his brother eats.**\n*   The problem states the brother eats $\\frac{1}{2}$ as many as Edgar.\n*   Brother's daily amount = $\\frac{1}{2} \\times 18$.\n    $$\\frac{1}{2} \\times 18 = 9$$\n*   Total eaten by the brother in a week = $9 \\times 7$.\n    $$9 \\times 7 = 63$$\n\n**Step 3: Calculate how many pretzels his brother eats in a week.**\n*   Brother's weekly amount = $63$.\n\n**Step 4: Determine the final result.**\n*   The question asks \"how many does his brother eat in a week?\" (implying the total amount).\n*   Total eaten by brother = $63$.\n\nFinal Answer: 63",
+  "latency_s": 3.769954204559326,
+  "ollama_load_duration_s": 0.000429566,
+  "ollama_total_duration_s": 3.768850472,
+  "prompt_tokens": 69,
+  "output_tokens": 311,
+  "attempt": 1,
+  "error": null
+}

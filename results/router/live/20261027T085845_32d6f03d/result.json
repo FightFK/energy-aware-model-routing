@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085845_32d6f03d",
+  "query_id": "gsm8k_6f90a5a0d3234433",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA tomato vendor decides to switch who he buys his tomatoes for.  He sells 500 tomatoes a day.  He used to buy them for $.5 each but he gets a new vendor who sells them for $.4 each.  How much money does he save a week?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 323,
+      "prompt_word_count": 63,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.015479876160990712,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 46,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:58:45.479742+00:00",
+  "request_end": "2026-10-27T08:59:22.927890+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 37.56031645300027,
+    "cpu_package_energy_j": 2530.22,
+    "cpu_core_energy_j": 2446.43,
+    "cpu_package_avg_power_w": 67.36418217258894,
+    "cpu_core_avg_power_w": 65.13337029684642,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1450.6539378603804,
+    "gpu_avg_power_w": 38.62198391420912,
+    "gpu_peak_power_w": 77.33,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000195861,
+    "preflight_health_model_residency_s": 0.005299293,
+    "measurement_setup_s": 0.001110963,
+    "switch_unload_s": 0.111043701,
+    "request_wall_s": 37.448149731,
+    "ollama_load_s": 5.575405671,
+    "ollama_total_s": 37.447148522,
+    "ollama_after_load_s": 31.871742851,
+    "http_minus_ollama_s": 0.0010012090000017793,
+    "measurement_finalize_s": 0.017184408,
+    "postflight_residency_s": 0.001231246,
+    "observed_decision_to_response_s": 37.566032812,
+    "minimal_hot_route_path_s": 37.448345592,
+    "minimal_route_path_with_unload_s": 37.559389293
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how much money the tomato vendor saves in a week, we need to calculate the daily savings and then multiply that by the number of days in a week.\n\n1.  **Calculate the daily cost with the old vendor:**\n    *   Number of tomatoes sold per day: 500\n    *   Cost per tomato (old): $0.50\n    *   Total daily cost = $500 \\times \\$0.50 = \\$250$\n\n2.  **Calculate the daily cost with the new vendor:**\n    *   Number of tomatoes sold per day: 500\n    *   Cost per tomato (new): $0.40\n    *   Total daily cost = $500 \\times \\$0.40 = \\$200$\n\n3.  **Calculate the daily savings:**\n    *   Daily Savings = Old Daily Cost - New Daily Cost\n    *   Daily Savings = $\\$250 - \\$200 = \\$50$\n\n4.  **Calculate the weekly savings:**\n    *   Days in a week: 7\n    *   Weekly Savings = Daily Savings $\\times$ 7\n    *   Weekly Savings = $\\$50 \\times 7 = \\$350$\n\nFINAL ANSWER: 350",
+  "latency_s": 37.448111057281494,
+  "ollama_load_duration_s": 5.575405671,
+  "ollama_total_duration_s": 37.447148522,
+  "prompt_tokens": 94,
+  "output_tokens": 284,
+  "attempt": 1,
+  "error": null
+}

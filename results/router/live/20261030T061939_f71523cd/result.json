@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061939_f71523cd",
+  "query_id": "gsm8k_79bf08685d3138f9",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe number of students in a school hall was 1000. The hall had 3 entrances A, B, and C which also served as the exits. If after a meeting 30% of the students went out of the building through exit A, 3/5 of the remaining went out through exit B, and the rest went out through exit C, calculate the number of students who went out through exit C.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:39.404327+00:00",
+  "request_end": "2026-10-30T06:19:44.401712+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.99935076298425,
+    "cpu_package_energy_j": 74.85,
+    "cpu_core_energy_j": 65.89,
+    "cpu_package_avg_power_w": 14.971944068057343,
+    "cpu_core_avg_power_w": 13.179711351293232,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 398.97918686087365,
+    "gpu_avg_power_w": 79.8062,
+    "gpu_peak_power_w": 82.42,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.948e-06,
+    "preflight_health_model_residency_s": 0.005624899,
+    "measurement_setup_s": 0.000903596,
+    "switch_unload_s": 0.001041907,
+    "request_wall_s": 4.997391682,
+    "ollama_load_s": 0.00092739,
+    "ollama_total_s": 4.995983411,
+    "ollama_after_load_s": 4.995056021,
+    "http_minus_ollama_s": 0.00140827099999985,
+    "measurement_finalize_s": 0.115418772,
+    "postflight_residency_s": 0.00121726,
+    "observed_decision_to_response_s": 5.005221026,
+    "minimal_hot_route_path_s": 4.99739563,
+    "minimal_route_path_with_unload_s": 4.998437537
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we will break it down step by step:\n\n1.  **Initial Number of Students**: The total number of students is $1000$.\n2.  **Students Exiting Through Exit A**: $30\\%$ of the students went out through exit A.\n    $$ \\text{Students out via A} = 1000 \\times 0.30 = 300 $$\n3.  **Remaining Students**: Subtract the students who left through exit A from the total.\n    $$ \\text{Remaining students} = 1000 - 300 = 700 $$\n4.  **Students Exiting Through Exit B**: $3/5$ of the remaining students went out through exit B.\n    $$ \\text{Students out via B} = 700 \\times \\frac{3}{5} = 140 \\times 3 = 420 $$\n5.  **Remaining Students after Exit B**: Subtract the students who left through exit B from the remaining count.\n    $$ \\text{Remaining students} = 700 - 420 = 280 $$\n6.  **Students Exiting Through Exit C**: The rest of the students went out through exit C.\n    Since the total number of students who left is $300 + 420 = 720$, and we know there are $1000$ students in total, the remaining students ($280$) must have gone through exit C. Alternatively, we can calculate directly:\n    $$ \\text{Students out via C} = 1000 - (300 + 420) = 1000 - 720 = 280 $$\n\nThe number of students who went out through exit C is 280.\n\nFINAL ANSWER: 280",
+  "latency_s": 4.9973320960998535,
+  "ollama_load_duration_s": 0.00092739,
+  "ollama_total_duration_s": 4.995983411,
+  "prompt_tokens": 124,
+  "output_tokens": 411,
+  "attempt": 1,
+  "error": null
+}

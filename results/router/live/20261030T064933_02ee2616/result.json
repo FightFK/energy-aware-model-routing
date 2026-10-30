@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064933_02ee2616",
+  "query_id": "squad_v2_b5f87d92349dd8d0",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn Sweden, pupils are free to choose a private school and the private school gets paid the same amount as municipal schools. Over 10% of Swedish pupils were enrolled in private schools in 2008. Sweden is internationally known for this innovative school voucher model that provides Swedish pupils with the opportunity to choose the school they prefer. For instance, the biggest school chain, Kunskapsskolan (“The Knowledge School”), offers 30 schools and a web-based environment, has 700 employees and teaches nearly 10,000 pupils. The Swedish system has been recommended to Barack Obama.\n\nQuestion: About many students attend Kunskapsskolan schools?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:33.522946+00:00",
+  "request_end": "2026-10-30T06:49:34.416870+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.8953117539931554,
+    "cpu_package_energy_j": 19.09,
+    "cpu_core_energy_j": 17.44,
+    "cpu_package_avg_power_w": 21.322181815280782,
+    "cpu_core_avg_power_w": 19.479248342509003,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 62.93345276985443,
+    "gpu_avg_power_w": 70.29222222222222,
+    "gpu_peak_power_w": 75.9,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.13e-06,
+    "preflight_health_model_residency_s": 0.005385527,
+    "measurement_setup_s": 0.000563566,
+    "switch_unload_s": 0.000805872,
+    "request_wall_s": 0.893928582,
+    "ollama_load_s": 0.000456334,
+    "ollama_total_s": 0.892786246,
+    "ollama_after_load_s": 0.892329912,
+    "http_minus_ollama_s": 0.0011423360000000216,
+    "measurement_finalize_s": 0.064989905,
+    "postflight_residency_s": 0.001479374,
+    "observed_decision_to_response_s": 0.900879075,
+    "minimal_hot_route_path_s": 0.893932712,
+    "minimal_route_path_with_unload_s": 0.8947385840000001
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text mentions that the biggest school chain, Kunskapsskolan (\"The Knowledge School\"), offers 30 schools and teaches nearly 10,000 pupils, but it does not specify how many students attend these specific schools. Therefore, the answer is UNANSWERABLE.",
+  "latency_s": 0.8938775062561035,
+  "ollama_load_duration_s": 0.000456334,
+  "ollama_total_duration_s": 0.892786246,
+  "prompt_tokens": 178,
+  "output_tokens": 61,
+  "attempt": 1,
+  "error": null
+}

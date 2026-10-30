@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083918_ef57d9ef",
+  "query_id": "squad_v2_4dceb6c844175534",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Rhine was not known to Herodotus and first enters the historical period in the 1st century BC in Roman-era geography. At that time, it formed the boundary between Gaul and Germania. The Upper Rhine had been part of the areal of the late Hallstatt culture since the 6th century BC, and by the 1st century BC, the areal of the La Tène culture covered almost its entire length, forming a contact zone with the Jastorf culture, i.e. the locus of early Celtic-Germanic cultural contact. In Roman geography, the Rhine formed the boundary between Gallia and Germania by definition; e.g. Maurus Servius Honoratus, Commentary on the Aeneid of Vergil (8.727) (Rhenus) fluvius Galliae, qui Germanos a Gallia dividit \"(The Rhine is a) river of Gaul, which divides the Germanic people from Gaul.\"\n\nQuestion: What century was the Hallstatt culture discovered?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 960,
+      "prompt_word_count": 161,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.007291666666666667,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:39:18.245088+00:00",
+  "request_end": "2026-10-27T08:39:19.586928+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3433782479996808,
+    "cpu_package_energy_j": 89.73,
+    "cpu_core_energy_j": 86.8,
+    "cpu_package_avg_power_w": 66.79429277168208,
+    "cpu_core_avg_power_w": 64.61322425701553,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 67.316684007264,
+    "gpu_avg_power_w": 50.11,
+    "gpu_peak_power_w": 71.72,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000176156,
+    "preflight_health_model_residency_s": 0.004756924,
+    "measurement_setup_s": 0.000903029,
+    "switch_unload_s": 0.0006218,
+    "request_wall_s": 1.341845359,
+    "ollama_load_s": 0.000408768,
+    "ollama_total_s": 1.340914373,
+    "ollama_after_load_s": 1.340505605,
+    "http_minus_ollama_s": 0.000930985999999967,
+    "measurement_finalize_s": 0.115443849,
+    "postflight_residency_s": 0.001272607,
+    "observed_decision_to_response_s": 1.348502707,
+    "minimal_hot_route_path_s": 1.3420215149999999,
+    "minimal_route_path_with_unload_s": 1.342643315
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 1.3418097496032715,
+  "ollama_load_duration_s": 0.000408768,
+  "ollama_total_duration_s": 1.340914373,
+  "prompt_tokens": 250,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

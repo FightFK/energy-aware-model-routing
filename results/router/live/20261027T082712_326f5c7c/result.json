@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T082712_326f5c7c",
+  "query_id": "gsm8k_8f97d9164b8fa131",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nGeorge, a grade six teacher, ordered 600 burritos for the sixth-grade class picnic. If there were 50 students at the picnic, and each student was given ten burritos, with Mr. George eating 20 of them, calculate the total number of leftover burritos from the picnic?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 370,
+      "prompt_word_count": 63,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.01891891891891892,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 46,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:27:12.283260+00:00",
+  "request_end": "2026-10-27T08:27:36.745271+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 24.46408872000029,
+    "cpu_package_energy_j": 2040.53,
+    "cpu_core_energy_j": 1983.5,
+    "cpu_package_avg_power_w": 83.40919718508836,
+    "cpu_core_avg_power_w": 81.07802512907075,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 962.8273245188474,
+    "gpu_avg_power_w": 39.356762295081964,
+    "gpu_peak_power_w": 58.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000200133,
+    "preflight_health_model_residency_s": 0.004780784,
+    "measurement_setup_s": 0.001156659,
+    "switch_unload_s": 0.000909388,
+    "request_wall_s": 24.462012454,
+    "ollama_load_s": 0.000423047,
+    "ollama_total_s": 24.461058662,
+    "ollama_after_load_s": 24.460635614999998,
+    "http_minus_ollama_s": 0.000953792000000675,
+    "measurement_finalize_s": 0.115140009,
+    "postflight_residency_s": 0.000838579,
+    "observed_decision_to_response_s": 24.469313097,
+    "minimal_hot_route_path_s": 24.462212587,
+    "minimal_route_path_with_unload_s": 24.463121975
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of leftover burritos, we need to subtract the total number of burritos eaten by the students and Mr. George from the initial order.\n\n1.  **Calculate the number of burritos eaten by the students:**\n    There are 50 students, and each student received 10 burritos.\n    $$50 \\text{ students} \\times 10 \\text{ burritos/student} = 500 \\text{ burritos}$$\n\n2.  **Calculate the total number of burritos eaten:**\n    Add the burritos eaten by the students to the burritos eaten by Mr. George (20).\n    $$500 \\text{ (students)} + 20 \\text{ (Mr. George)} = 520 \\text{ burritos}$$\n\n3.  **Calculate the leftover burritos:**\n    Subtract the total eaten from the original order of 600 burritos.\n    $$600 - 520 = 80$$\n\nFINAL ANSWER: 80",
+  "latency_s": 24.461982488632202,
+  "ollama_load_duration_s": 0.000423047,
+  "ollama_total_duration_s": 24.461058662,
+  "prompt_tokens": 100,
+  "output_tokens": 229,
+  "attempt": 1,
+  "error": null
+}

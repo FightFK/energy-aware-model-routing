@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063738_a2a19ede",
+  "query_id": "squad_v2_030479bcffea1e28",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nWithin southern California are two major cities, Los Angeles and San Diego, as well as three of the country's largest metropolitan areas. With a population of 3,792,621, Los Angeles is the most populous city in California and the second most populous in the United States. To the south and with a population of 1,307,402 is San Diego, the second most populous city in the state and the eighth most populous in the nation.\n\nQuestion: What city has a population of 1,307,204?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:38.255058+00:00",
+  "request_end": "2026-10-30T06:37:38.437469+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1837886220018845,
+    "cpu_package_energy_j": 7.06,
+    "cpu_core_energy_j": 6.59,
+    "cpu_package_avg_power_w": 38.41369461885191,
+    "cpu_core_avg_power_w": 35.856408999749874,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.214401921935497,
+    "gpu_avg_power_w": 71.9,
+    "gpu_peak_power_w": 71.94,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.501e-06,
+    "preflight_health_model_residency_s": 0.003944091,
+    "measurement_setup_s": 0.000663149,
+    "switch_unload_s": 0.000702758,
+    "request_wall_s": 0.182414579,
+    "ollama_load_s": 0.000423781,
+    "ollama_total_s": 0.181600212,
+    "ollama_after_load_s": 0.181176431,
+    "http_minus_ollama_s": 0.0008143669999999825,
+    "measurement_finalize_s": 0.118392564,
+    "postflight_residency_s": 0.003490421,
+    "observed_decision_to_response_s": 0.187909177,
+    "minimal_hot_route_path_s": 0.18241907999999998,
+    "minimal_route_path_with_unload_s": 0.18312183799999998
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.1823878288269043,
+  "ollama_load_duration_s": 0.000423781,
+  "ollama_total_duration_s": 0.181600212,
+  "prompt_tokens": 158,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

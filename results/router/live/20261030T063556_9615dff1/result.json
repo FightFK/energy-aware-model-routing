@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063556_9615dff1",
+  "query_id": "gsm8k_16badfc6202cb3f8",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThere are 4 roses in the vase. There are 7 more dahlias than roses in the vase. How many flowers are there in the vase in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:56.505687+00:00",
+  "request_end": "2026-10-30T06:35:58.486339+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9824818109918851,
+    "cpu_package_energy_j": 27.77,
+    "cpu_core_energy_j": 24.25,
+    "cpu_package_avg_power_w": 14.007694721852694,
+    "cpu_core_avg_power_w": 12.232142492075184,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 148.48887888419767,
+    "gpu_avg_power_w": 74.9005,
+    "gpu_peak_power_w": 81.37,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.986e-06,
+    "preflight_health_model_residency_s": 0.004750856,
+    "measurement_setup_s": 0.000870206,
+    "switch_unload_s": 0.000946462,
+    "request_wall_s": 1.980653621,
+    "ollama_load_s": 0.000528335,
+    "ollama_total_s": 1.979596678,
+    "ollama_after_load_s": 1.979068343,
+    "http_minus_ollama_s": 0.0010569430000000324,
+    "measurement_finalize_s": 0.068915408,
+    "postflight_residency_s": 0.004467237,
+    "observed_decision_to_response_s": 1.987467812,
+    "minimal_hot_route_path_s": 1.9806576070000002,
+    "minimal_route_path_with_unload_s": 1.981604069
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this word problem, we follow these steps:\n\n1.  **Identify the number of roses**: The problem states there are **4** roses in the vase.\n2.  **Calculate the number of dahlias**: The problem states there are \"7 more dahlias than roses\".\n    *   Calculation: $4 + 7 = 11$.\n3.  **Calculate the total number of flowers**: Add the number of roses and the number of dahlias together.\n    *   Calculation: $4 \\text{ (roses)} + 11 \\text{ (dahlias)} = 15$.\n\nThe total number of flowers in the vase is 15.\n\nFINAL ANSWER: 15",
+  "latency_s": 1.9806122779846191,
+  "ollama_load_duration_s": 0.000528335,
+  "ollama_total_duration_s": 1.979596678,
+  "prompt_tokens": 69,
+  "output_tokens": 156,
+  "attempt": 1,
+  "error": null
+}

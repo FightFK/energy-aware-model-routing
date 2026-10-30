@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064839_969ebd0b",
+  "query_id": "mbpp_748064be03a08df8",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find out the maximum sum such that no two chosen numbers are adjacent for the given rectangular grid of dimension 2 x n.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:39.952176+00:00",
+  "request_end": "2026-10-30T06:48:45.838346+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.887507377017755,
+    "cpu_package_energy_j": 87.78,
+    "cpu_core_energy_j": 77.22,
+    "cpu_package_avg_power_w": 14.909535458529461,
+    "cpu_core_avg_power_w": 13.11590713269133,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 473.746763093887,
+    "gpu_avg_power_w": 80.4664406779661,
+    "gpu_peak_power_w": 83.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.928e-06,
+    "preflight_health_model_residency_s": 0.005000007,
+    "measurement_setup_s": 0.000623042,
+    "switch_unload_s": 0.000704756,
+    "request_wall_s": 5.886171348,
+    "ollama_load_s": 0.000400055,
+    "ollama_total_s": 5.88538367,
+    "ollama_after_load_s": 5.884983615,
+    "http_minus_ollama_s": 0.0007876780000000139,
+    "measurement_finalize_s": 0.118437641,
+    "postflight_residency_s": 0.003402764,
+    "observed_decision_to_response_s": 5.892716994,
+    "minimal_hot_route_path_s": 5.886175276,
+    "minimal_route_path_with_unload_s": 5.8868800320000005
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef max_sum_no_adjacent(grid):\n    \"\"\"\n    Find the maximum sum of non-adjacent elements in a 2xN grid.\n    \n    Parameters:\n        grid (List[List[int]]): A 2D list representing the grid where each cell contains an integer.\n        \n    Returns:\n        int: The maximum sum of non-adjacent numbers.\n    \"\"\"\n    if not grid or len(grid) != 2:\n        raise ValueError(\"Grid must be a 2xN matrix.\")\n    \n    rows = len(grid)\n    cols = len(grid[0])\n    \n    # Initialize DP table with -1 (indicating unvisited)\n    dp = [[-1 for _ in range(cols)] for _ in range(rows)]\n    \n    def is_valid(r, c):\n        return 0 <= r < rows and 0 <= c < cols\n    \n    def get_neighbors(r, c):\n        neighbors = []\n        if r == 0:\n            # Top row: only left neighbor (column -1) is valid\n            neighbors.append(-1)\n        else:\n            # Left neighbor\n            if is_valid(r - 1, c - 1):\n                neighbors.append(c - 1)\n            # Right neighbor\n            if is_valid(r - 1, c + 1):\n                neighbors.append(c + 1)\n        return neighbors\n    \n    def solve(r, c):\n        if r == rows:\n            return 0\n        \n        current_sum = grid[r][c]\n        \n        # Try all valid left neighbors\n        for neighbor in get_neighbors(r, c):\n            val = grid[neighbor][c]\n            dp[neighbor][c] = max(dp[neighbor][c], current_sum + val)\n        \n        # Try all valid right neighbors\n        for neighbor in get_neighbors(r, c):\n            val = grid[r][neighbor]\n            dp[neighbor][c] = max(dp[neighbor][c], current_sum + val)\n        \n        return dp[r][c]\n    \n    # Fill DP table\n    for r in range(rows):\n        for c in range(cols):\n            solve(r, c)\n    \n    return max(row for row in dp) if dp else 0\n```",
+  "latency_s": 5.886144638061523,
+  "ollama_load_duration_s": 0.000400055,
+  "ollama_total_duration_s": 5.88538367,
+  "prompt_tokens": 62,
+  "output_tokens": 491,
+  "attempt": 1,
+  "error": null
+}

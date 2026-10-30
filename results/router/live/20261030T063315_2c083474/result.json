@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063315_2c083474",
+  "query_id": "gsm8k_fa88d374b9cf5e05",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nCalvin is making soup for his family for dinner. He has a pot with enough soup to fill four adult's bowls or eight child's bowls. He is an adult and will be eating with his adult wife and their two children. If everyone eats one bowl at a meal, how many times will each child be able to have a bowl of soup for lunch from the leftover soup?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:15.441280+00:00",
+  "request_end": "2026-10-30T06:33:19.878977+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.439588735986035,
+    "cpu_package_energy_j": 70.14,
+    "cpu_core_energy_j": 62.31,
+    "cpu_package_avg_power_w": 15.798760689580375,
+    "cpu_core_avg_power_w": 14.0350838119155,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 350.5751515294573,
+    "gpu_avg_power_w": 78.96568181818182,
+    "gpu_peak_power_w": 83.62,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 2.7856e-05,
+    "preflight_health_model_residency_s": 0.005358381,
+    "measurement_setup_s": 0.000875658,
+    "switch_unload_s": 0.00099476,
+    "request_wall_s": 4.437705376,
+    "ollama_load_s": 0.000442449,
+    "ollama_total_s": 4.436387266,
+    "ollama_after_load_s": 4.435944816999999,
+    "http_minus_ollama_s": 0.001318110000000594,
+    "measurement_finalize_s": 0.03559126,
+    "postflight_residency_s": 0.002667061,
+    "observed_decision_to_response_s": 4.445210234,
+    "minimal_hot_route_path_s": 4.437733232,
+    "minimal_route_path_with_unload_s": 4.4387279920000005
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Calculate the total number of bowls needed:**\n    *   Adult's bowls: 4\n    *   Child's bowls: 8\n    *   Total bowls = $4 + 8 = 12$ bowls.\n\n2.  **Determine how many adult and child bowls are eaten in one meal:**\n    *   Calvin is an adult, so he eats 1 bowl.\n    *   His wife (adult) eats 1 bowl.\n    *   Their two children eat 1 bowl each.\n    *   Total per meal = $1 (\\text{Calvin}) + 1 (\\text{Wife}) + 1 (\\text{Child 1}) + 1 (\\text{Child 2}) = 4$ bowls.\n\n3.  **Calculate the number of meals:**\n    *   Total bowls available = 12.\n    *   Bowls per meal = 4.\n    *   Number of meals = $12 \\div 4 = 3$ meals.\n\n4.  **Determine how many children are served in each meal:**\n    *   Since there are 4 bowls eaten per meal, and the children eat one bowl each, they can share the remaining bowls among themselves.\n    *   Number of children per meal = $12 \\div 4 = 3$ children.\n\n5.  **Calculate the total number of times each child can have a bowl:**\n    *   Since there are 3 meals and each meal serves 3 children, the total number of times each child can have a bowl is $3 \\times 3 = 9$.\n\nFinal Answer: 9",
+  "latency_s": 4.437647819519043,
+  "ollama_load_duration_s": 0.000442449,
+  "ollama_total_duration_s": 4.436387266,
+  "prompt_tokens": 113,
+  "output_tokens": 370,
+  "attempt": 1,
+  "error": null
+}

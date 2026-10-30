@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064159_fe0b5a31",
+  "query_id": "gsm8k_841a05fd378a2c06",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nGrayson recycles cans and bottles for money each week. An aluminum can is worth two cents and a plastic bottle is worth three cents. She drinks three aluminum cans of soda and five plastic bottles of water a week. How many cents does Grayson earn from recycling in a four-week month?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:59.894684+00:00",
+  "request_end": "2026-10-30T06:42:03.005132+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.11179178400198,
+    "cpu_package_energy_j": 46.39,
+    "cpu_core_energy_j": 40.82,
+    "cpu_package_avg_power_w": 14.907809782934526,
+    "cpu_core_avg_power_w": 13.117844262543379,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 242.02111170645594,
+    "gpu_avg_power_w": 77.77548387096775,
+    "gpu_peak_power_w": 81.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.646e-06,
+    "preflight_health_model_residency_s": 0.004420346,
+    "measurement_setup_s": 0.000664905,
+    "switch_unload_s": 0.000658916,
+    "request_wall_s": 3.110458816,
+    "ollama_load_s": 0.0003935,
+    "ollama_total_s": 3.109280055,
+    "ollama_after_load_s": 3.108886555,
+    "http_minus_ollama_s": 0.001178760999999806,
+    "measurement_finalize_s": 0.065411146,
+    "postflight_residency_s": 0.001200926,
+    "observed_decision_to_response_s": 3.116375316,
+    "minimal_hot_route_path_s": 3.110462462,
+    "minimal_route_path_with_unload_s": 3.111121378
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total earnings, we need to calculate the value of the items Grayson buys each week and then multiply by the number of weeks in a month.\n\n**Step 1: Calculate the cost per item.**\n*   Cost of one aluminum can = $2 \\text{ cents}$\n*   Cost of one plastic bottle = $3 \\text{ cents}$\n\n**Step 2: Calculate the total cost for one week.**\nGrayson buys:\n*   3 cans of soda ($3 \\times \\$2$)\n*   5 bottles of water ($5 \\times \\$3$)\n\nTotal cost per week = $(3 \\times 2) + (5 \\times 3)$\nTotal cost per week = $6 + 15$\nTotal cost per week = $\\$21$\n\n**Step 3: Calculate the total earnings for a four-week month.**\nSince she buys items every week, we multiply the weekly cost by 4.\nTotal earnings = $\\$21 \\times 4$\nTotal earnings = $84$ cents\n\nThe question asks for the answer in cents.\n\nFINAL ANSWER: 84",
+  "latency_s": 3.110403060913086,
+  "ollama_load_duration_s": 0.0003935,
+  "ollama_total_duration_s": 3.109280055,
+  "prompt_tokens": 95,
+  "output_tokens": 246,
+  "attempt": 1,
+  "error": null
+}

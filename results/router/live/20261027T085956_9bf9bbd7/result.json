@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085956_9bf9bbd7",
+  "query_id": "squad_v2_569f04d68cdded03",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIt is tempting to think that the notion of function problems is much richer than the notion of decision problems. However, this is not really the case, since function problems can be recast as decision problems. For example, the multiplication of two integers can be expressed as the set of triples (a, b, c) such that the relation a × b = c holds. Deciding whether a given triple is a member of this set corresponds to solving the problem of multiplying two numbers.\n\nQuestion: What is the expression set called where three integers are multiplied?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 660,
+      "prompt_word_count": 110,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:59:56.959995+00:00",
+  "request_end": "2026-10-27T09:00:01.820117+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.972801261999848,
+    "cpu_package_energy_j": 183.03,
+    "cpu_core_energy_j": 173.83,
+    "cpu_package_avg_power_w": 36.80621652802452,
+    "cpu_core_avg_power_w": 34.956152647470375,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 212.69864469876228,
+    "gpu_avg_power_w": 42.7724,
+    "gpu_peak_power_w": 79.21,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000155784,
+    "preflight_health_model_residency_s": 0.005167732,
+    "measurement_setup_s": 0.000976247,
+    "switch_unload_s": 0.111691833,
+    "request_wall_s": 4.860119075,
+    "ollama_load_s": 2.994831898,
+    "ollama_total_s": 4.859273237,
+    "ollama_after_load_s": 1.8644413389999999,
+    "http_minus_ollama_s": 0.0008458380000000432,
+    "measurement_finalize_s": 0.118523666,
+    "postflight_residency_s": 0.003817124,
+    "observed_decision_to_response_s": 4.978298289,
+    "minimal_hot_route_path_s": 4.8602748590000004,
+    "minimal_route_path_with_unload_s": 4.9719666920000005
+  },
+  "model_was_loaded_before": false,
+  "response": "The expression set is called the **multiplication table** (or simply the multiplication relation).",
+  "latency_s": 4.860091209411621,
+  "ollama_load_duration_s": 2.994831898,
+  "ollama_total_duration_s": 4.859273237,
+  "prompt_tokens": 151,
+  "output_tokens": 19,
+  "attempt": 1,
+  "error": null
+}

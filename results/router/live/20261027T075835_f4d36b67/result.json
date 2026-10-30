@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T075835_f4d36b67",
+  "query_id": "mbpp_76ebdb6d45c61ca1",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the nested list elements which are present in another list.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 190,
+      "prompt_word_count": 31,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T07:58:35.545962+00:00",
+  "request_end": "2026-10-27T07:58:38.304325+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.7605726900001173,
+    "cpu_package_energy_j": 28.23,
+    "cpu_core_energy_j": 23.58,
+    "cpu_package_avg_power_w": 10.226138982777085,
+    "cpu_core_avg_power_w": 8.541705887845684,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 228.014430924649,
+    "gpu_avg_power_w": 82.59678571428572,
+    "gpu_peak_power_w": 87.46,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00012498,
+    "preflight_health_model_residency_s": 0.005343475,
+    "measurement_setup_s": 0.001220224,
+    "switch_unload_s": 0.00095145,
+    "request_wall_s": 2.758386659,
+    "ollama_load_s": 0.000428997,
+    "ollama_total_s": 2.756148561,
+    "ollama_after_load_s": 2.7557195639999996,
+    "http_minus_ollama_s": 0.0022380980000002992,
+    "measurement_finalize_s": 0.115739918,
+    "postflight_residency_s": 0.001057335,
+    "observed_decision_to_response_s": 2.766250329,
+    "minimal_hot_route_path_s": 2.758511639,
+    "minimal_route_path_with_unload_s": 2.759463089
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef find_nested_elements(nested_list, outer_list):\n    \"\"\"\n    Find all elements from 'nested_list' that are also present in 'outer_list'.\n    \n    Parameters:\n        nested_list (list): The list to search within.\n        outer_list (list): The list containing the target elements.\n    \n    Returns:\n        set: A set of elements found in both lists for efficient lookup.\n    \"\"\"\n    return set(nested_list) & set(outer_list)\n```",
+  "latency_s": 2.758288860321045,
+  "ollama_load_duration_s": 0.000428997,
+  "ollama_total_duration_s": 2.756148561,
+  "prompt_tokens": 49,
+  "output_tokens": 109,
+  "attempt": 1,
+  "error": null
+}

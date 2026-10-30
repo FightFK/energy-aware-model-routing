@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064029_cc87c89d",
+  "query_id": "gsm8k_df4011e630c0cda9",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJanet goes to the mall and spends $3.50 on ice cream, $7.50 each for movie tickets for herself and her younger sister, and $8.50 on a bracelet. If her parents gave her $40, how many dollars does she have left?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:29.886045+00:00",
+  "request_end": "2026-10-30T06:40:33.104978+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.2202343399985693,
+    "cpu_package_energy_j": 48.94,
+    "cpu_core_energy_j": 43.22,
+    "cpu_package_avg_power_w": 15.197651733638038,
+    "cpu_core_avg_power_w": 13.4213834885132,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 254.62191661722437,
+    "gpu_avg_power_w": 79.069375,
+    "gpu_peak_power_w": 82.31,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.865e-06,
+    "preflight_health_model_residency_s": 0.004903435,
+    "measurement_setup_s": 0.000557515,
+    "switch_unload_s": 0.000722434,
+    "request_wall_s": 3.218944957,
+    "ollama_load_s": 0.000490678,
+    "ollama_total_s": 3.217702486,
+    "ollama_after_load_s": 3.217211808,
+    "http_minus_ollama_s": 0.0012424710000003003,
+    "measurement_finalize_s": 0.06550882,
+    "postflight_residency_s": 0.001256932,
+    "observed_decision_to_response_s": 3.225303142,
+    "minimal_hot_route_path_s": 3.218948822,
+    "minimal_route_path_with_unload_s": 3.2196712560000003
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total amount Janet spends and subtract it from her initial allowance of $40.\n\n**Step 1: Calculate the cost of movie tickets.**\nJanet has one younger sister, so there are two people buying tickets.\nCost per ticket = $7.50\nNumber of tickets = 2\nTotal ticket cost = $7.50 \\times 2 = \\$15.00$\n\n**Step 2: Calculate the total amount spent.**\n*   Ice cream: $3.50\n*   Movie tickets: $15.00\n*   Bracelet: $8.50\n\nTotal Spent = $3.50 + $15.00 + $8.50\nTotal Spent = $18.50 + $8.50\nTotal Spent = $27.00$\n\n**Step 3: Calculate the remaining amount.**\nInitial Amount = $40.00\nRemaining Amount = Initial Amount - Total Spent\nRemaining Amount = $40.00 - $27.00\nRemaining Amount = $13.00$\n\nFINAL ANSWER: 13",
+  "latency_s": 3.218886613845825,
+  "ollama_load_duration_s": 0.000490678,
+  "ollama_total_duration_s": 3.217702486,
+  "prompt_tokens": 96,
+  "output_tokens": 260,
+  "attempt": 1,
+  "error": null
+}

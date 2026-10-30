@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T080629_80eb4506",
+  "query_id": "gsm8k_f7d7736a8f77a494",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe Kennel house keeps 3 German Shepherds and 2 Bulldogs. If a German Shepherd consumes 5 kilograms of dog food and a bulldog consumes 3 kilograms of dog food per day. How many kilograms of dog food will they need in a week?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 329,
+      "prompt_word_count": 60,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.0121580547112462,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 43,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:06:29.052193+00:00",
+  "request_end": "2026-10-27T08:06:50.975938+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 21.92530077200081,
+    "cpu_package_energy_j": 1801.01,
+    "cpu_core_energy_j": 1750.05,
+    "cpu_package_avg_power_w": 82.14300085223631,
+    "cpu_core_avg_power_w": 79.81874539367142,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 908.777567558146,
+    "gpu_avg_power_w": 41.448807339449544,
+    "gpu_peak_power_w": 68.23,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000186047,
+    "preflight_health_model_residency_s": 0.003971101,
+    "measurement_setup_s": 0.000890091,
+    "switch_unload_s": 0.000654436,
+    "request_wall_s": 21.923748748,
+    "ollama_load_s": 0.000403888,
+    "ollama_total_s": 21.923024462,
+    "ollama_after_load_s": 21.922620574,
+    "http_minus_ollama_s": 0.000724286000000518,
+    "measurement_finalize_s": 0.004605052,
+    "postflight_residency_s": 0.000984367,
+    "observed_decision_to_response_s": 21.929615706,
+    "minimal_hot_route_path_s": 21.923934795,
+    "minimal_route_path_with_unload_s": 21.924589231000002
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount of dog food needed for a week, we can break the problem down into steps:\n\n1.  **Calculate the daily consumption for German Shepherds:**\n    There are 3 German Shepherds, and each eats 5 kg per day.\n    $3 \\times 5 = 15$ kg/day\n\n2.  **Calculate the daily consumption for Bulldogs:**\n    There are 2 Bulldogs, and each eats 3 kg per day.\n    $2 \\times 3 = 6$ kg/day\n\n3.  **Calculate the total daily consumption:**\n    Add the consumption of both breeds together.\n    $15 + 6 = 21$ kg/day\n\n4.  **Calculate the weekly consumption:**\n    There are 7 days in a week. Multiply the daily total by 7.\n    $21 \\times 7 = 147$ kg\n\nFINAL ANSWER: 147",
+  "latency_s": 21.92371916770935,
+  "ollama_load_duration_s": 0.000403888,
+  "ollama_total_duration_s": 21.923024462,
+  "prompt_tokens": 90,
+  "output_tokens": 206,
+  "attempt": 1,
+  "error": null
+}

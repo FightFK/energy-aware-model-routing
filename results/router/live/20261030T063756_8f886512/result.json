@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063756_8f886512",
+  "query_id": "gsm8k_6c658ee83fb7e812",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nRyan plants 2 flowers a day in his garden. After 15 days, how many flowers does he have if 5 did not grow?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:56.505472+00:00",
+  "request_end": "2026-10-30T06:37:59.425872+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.9222585769894067,
+    "cpu_package_energy_j": 43.28,
+    "cpu_core_energy_j": 38.06,
+    "cpu_package_avg_power_w": 14.8104621339116,
+    "cpu_core_avg_power_w": 13.024172569701374,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 229.53534981954687,
+    "gpu_avg_power_w": 78.54724137931034,
+    "gpu_peak_power_w": 82.94,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.81e-06,
+    "preflight_health_model_residency_s": 0.00476144,
+    "measurement_setup_s": 0.000860256,
+    "switch_unload_s": 0.000984355,
+    "request_wall_s": 2.920400801,
+    "ollama_load_s": 0.000398077,
+    "ollama_total_s": 2.919367135,
+    "ollama_after_load_s": 2.918969058,
+    "http_minus_ollama_s": 0.0010336660000000997,
+    "measurement_finalize_s": 0.068380741,
+    "postflight_residency_s": 0.004595364,
+    "observed_decision_to_response_s": 2.927255785,
+    "minimal_hot_route_path_s": 2.920404611,
+    "minimal_route_path_with_unload_s": 2.921388966
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total number of flowers Ryan planted over the given period and subtract the number of flowers that did not grow.\n\n**Step 1: Calculate the total number of flowers planted.**\nRyan plants 2 flowers a day for 15 days.\n$$ \\text{Total Flowers} = \\text{Flowers per day} \\times \\text{Number of days} $$\n$$ \\text{Total Flowers} = 2 \\times 15 = 30 \\text{ flowers} $$\n\n**Step 2: Calculate the number of flowers that did not grow.**\nThe problem states that 5 flowers did not grow.\n$$ \\text{Unplanted Flowers} = 5 $$\n\n**Step 3: Calculate the final result.**\nTo find out how many flowers Ryan has now, subtract the un-planted flowers from the total planted flowers.\n$$ \\text{Remaining Flowers} = \\text{Total Flowers} - \\text{Unplanted Flowers} $$\n$$ \\text{Remaining Flowers} = 30 - 5 = 25 $$\n\nFINAL ANSWER: 25",
+  "latency_s": 2.920363426208496,
+  "ollama_load_duration_s": 0.000398077,
+  "ollama_total_duration_s": 2.919367135,
+  "prompt_tokens": 66,
+  "output_tokens": 242,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T080203_99ff77e6",
+  "query_id": "gsm8k_01d54579da446ae1",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nRani has ten more crabs than Monic, who has 4 fewer crabs than Bo. If Bo has 40 crabs, calculate the total number of crabs the three have together.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 252,
+      "prompt_word_count": 46,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.011904761904761904,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 29,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:02:03.930637+00:00",
+  "request_end": "2026-10-27T08:02:12.424094+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.495111035000264,
+    "cpu_package_energy_j": 85.23,
+    "cpu_core_energy_j": 71.47,
+    "cpu_package_avg_power_w": 10.032829429638804,
+    "cpu_core_avg_power_w": 8.413074261836035,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 710.6010467053574,
+    "gpu_avg_power_w": 83.64823529411765,
+    "gpu_peak_power_w": 87.35,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00017513,
+    "preflight_health_model_residency_s": 0.00484468,
+    "measurement_setup_s": 0.000943718,
+    "switch_unload_s": 0.000698061,
+    "request_wall_s": 8.493460807,
+    "ollama_load_s": 0.000371499,
+    "ollama_total_s": 8.492617751,
+    "ollama_after_load_s": 8.492246252,
+    "http_minus_ollama_s": 0.0008430560000007858,
+    "measurement_finalize_s": 0.118576817,
+    "postflight_residency_s": 0.003790801,
+    "observed_decision_to_response_s": 8.500281291,
+    "minimal_hot_route_path_s": 8.493635937,
+    "minimal_route_path_with_unload_s": 8.494333998
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of crabs Rani, Monic, and Bo have together, let's break down the information step by step:\n\n1.  **Find the number of crabs Bo has:**\n    The problem states directly that Bo has **40** crabs.\n\n2.  **Calculate the number of crabs Monic has:**\n    We are told that Monic has 4 fewer crabs than Bo.\n    $$ \\text{Monic's crabs} = \\text{Bo's crabs} - 4 $$\n    $$ \\text{Monic's crabs} = 40 - 4 = 36 $$\n\n3.  **Calculate the number of crabs Rani has:**\n    We are told that Rani has ten more crabs than Monic.\n    $$ \\text{Rani's crabs} = \\text{Monic's crabs} + 10 $$\n    $$ \\text{Rani's crabs} = 36 + 10 = 46 $$\n\n4.  **Calculate the total number of crabs:**\n    Add the number of crabs for all three individuals together:\n    $$ \\text{Total} = \\text{Bo's crabs} + \\text{Monic's crabs} + \\text{Rani's crabs} $$\n    $$ \\text{Total} = 40 + 36 + 46 $$\n    $$ \\text{Total} = 122 $$\n\nFINAL ANSWER: 122",
+  "latency_s": 8.493430376052856,
+  "ollama_load_duration_s": 0.000371499,
+  "ollama_total_duration_s": 8.492617751,
+  "prompt_tokens": 78,
+  "output_tokens": 334,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061831_22794d73",
+  "query_id": "gsm8k_db55da3fc3098e9c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTo fund his store, Mr. Josue solicited money from two banks. The first bank gave him $4000, and the second company gave him twice as much. If he initially had $5000 in capital, how much capital does he have now?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:31.068937+00:00",
+  "request_end": "2026-10-30T06:18:34.120921+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.0536694030161016,
+    "cpu_package_energy_j": 43.91,
+    "cpu_core_energy_j": 38.52,
+    "cpu_package_avg_power_w": 14.37942167434045,
+    "cpu_core_avg_power_w": 12.614332108758694,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 235.28325739309838,
+    "gpu_avg_power_w": 77.04935483870969,
+    "gpu_peak_power_w": 81.97,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.188e-06,
+    "preflight_health_model_residency_s": 0.00493018,
+    "measurement_setup_s": 0.000745422,
+    "switch_unload_s": 0.000928662,
+    "request_wall_s": 3.051983534,
+    "ollama_load_s": 0.000486637,
+    "ollama_total_s": 3.051042844,
+    "ollama_after_load_s": 3.050556207,
+    "http_minus_ollama_s": 0.0009406900000001883,
+    "measurement_finalize_s": 0.118532773,
+    "postflight_residency_s": 0.004564539,
+    "observed_decision_to_response_s": 3.058839728,
+    "minimal_hot_route_path_s": 3.0519877220000002,
+    "minimal_route_path_with_unload_s": 3.052916384
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the initial amount of money:** Mr. Josue started with an initial capital of **$5000**.\n2.  **Determine the amount from the first bank:** The first bank gave him $4000.\n3.  **Calculate the additional amount from the second bank:** The problem states that the second company gave him \"twice as much\" as the first bank.\n    *   Amount from second bank = $2 \\times \\$4000 = \\$8000$.\n4.  **Calculate the total capital now:** Add the initial amount and the additional amounts together.\n    *   Total Capital = Initial Capital + (Amount from Bank 1) + (Amount from Bank 2)\n    *   Total Capital = $5000 + \\$4000 + \\$8000$\n    *   Total Capital = $9000 + \\$8000$\n    *   Total Capital = **$17,000**\n\nFINAL ANSWER: 17000",
+  "latency_s": 3.0519535541534424,
+  "ollama_load_duration_s": 0.000486637,
+  "ollama_total_duration_s": 3.051042844,
+  "prompt_tokens": 93,
+  "output_tokens": 246,
+  "attempt": 1,
+  "error": null
+}

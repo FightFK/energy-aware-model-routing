@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062511_e630e4eb",
+  "query_id": "squad_v2_c0a557457599a3d5",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nLike sponges and cnidarians, ctenophores have two main layers of cells that sandwich a middle layer of jelly-like material, which is called the mesoglea in cnidarians and ctenophores; more complex animals have three main cell layers and no intermediate jelly-like layer. Hence ctenophores and cnidarians have traditionally been labelled diploblastic, along with sponges. Both ctenophores and cnidarians have a type of muscle that, in more complex animals, arises from the middle cell layer, and as a result some recent text books classify ctenophores as triploblastic, while others still regard them as diploblastic.\n\nQuestion: Sponges have three main cell layers and no what?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:11.208720+00:00",
+  "request_end": "2026-10-30T06:25:11.402162+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19461648099240847,
+    "cpu_package_energy_j": 7.59,
+    "cpu_core_energy_j": 7.18,
+    "cpu_package_avg_power_w": 38.99978029248236,
+    "cpu_core_avg_power_w": 36.89307279315196,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.018869495987163,
+    "gpu_avg_power_w": 66.895,
+    "gpu_peak_power_w": 66.91,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.664e-06,
+    "preflight_health_model_residency_s": 0.005000312,
+    "measurement_setup_s": 0.000574063,
+    "switch_unload_s": 0.000591134,
+    "request_wall_s": 0.193443247,
+    "ollama_load_s": 0.000387523,
+    "ollama_total_s": 0.192713706,
+    "ollama_after_load_s": 0.192326183,
+    "http_minus_ollama_s": 0.0007295410000000002,
+    "measurement_finalize_s": 0.067880755,
+    "postflight_residency_s": 0.003448911,
+    "observed_decision_to_response_s": 0.199786963,
+    "minimal_hot_route_path_s": 0.193446911,
+    "minimal_route_path_with_unload_s": 0.19403804500000002
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.19341707229614258,
+  "ollama_load_duration_s": 0.000387523,
+  "ollama_total_duration_s": 0.192713706,
+  "prompt_tokens": 194,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063908_c386c048",
+  "query_id": "gsm8k_f64f410744d9470f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nAt Allan's house, there is twice as much corn as cannolis. He has a total of 40 cannolis in his house. Allan bought 60 more cannolis at the store and 40 fewer corns than the number of cannolis. Find the combined total of the number of corns and cannolis Allan has in the house?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:08.093130+00:00",
+  "request_end": "2026-10-30T06:39:14.361632+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.2699095410062,
+    "cpu_package_energy_j": 96.56,
+    "cpu_core_energy_j": 85.31,
+    "cpu_package_avg_power_w": 15.400541167058684,
+    "cpu_core_avg_power_w": 13.60625690722635,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 499.3843618088306,
+    "gpu_avg_power_w": 79.64777777777779,
+    "gpu_peak_power_w": 82.41,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.655e-06,
+    "preflight_health_model_residency_s": 0.003938559,
+    "measurement_setup_s": 0.000670776,
+    "switch_unload_s": 0.000709741,
+    "request_wall_s": 6.268518842,
+    "ollama_load_s": 0.00038748,
+    "ollama_total_s": 6.266994193,
+    "ollama_after_load_s": 6.266606713000001,
+    "http_minus_ollama_s": 0.0015246489999993784,
+    "measurement_finalize_s": 0.115250505,
+    "postflight_residency_s": 0.000907416,
+    "observed_decision_to_response_s": 6.274011381,
+    "minimal_hot_route_path_s": 6.268522497,
+    "minimal_route_path_with_unload_s": 6.269232238
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the combined total of the number of corns and cannolis, let's break down the information given step by step.\n\n**1. Analyze the Cannolis:**\n*   Total cannolis = 40.\n*   Allan bought 60 more cannolis than he had before (implied by \"bought 60 more\"). Let $C$ be the number of cannolis he had at home initially.\n    *   Equation: $C + 60 = \\text{Total Cannolis}$.\n    *   Wait, let's re-read carefully: \"He has a total of 40 cannolis in his house.\" This usually implies the current total. However, later it says \"bought 60 more\". If he bought 60 more to reach 40, then $C + 60 = 40$, which means he had -20 cannolis, which is impossible.\n    *   Let's re-read the sentence structure: \"He has a total of 40 cannolis in his house.\" This likely refers to the state *after* buying more (the current inventory). So, Total Cannolis = 40.\n    *   He bought 60 more than he had before. Let $C_{before}$ be the number of cannolis at home.\n    *   Equation: $C_{before} + 60 = 40$. This leads to a negative number, which is impossible.\n    *   Alternative interpretation: \"He has a total of 40 cannolis in his house\" refers to the amount he currently possesses (after buying). The phrase \"bought 60 more\" might refer to an action taken *to* reach that state, or it implies there was a previous stock.\n    *   Let's look at the other sentence: \"and 40 fewer corns than the number of cannolis.\" This suggests a relationship between the two quantities.\n\nLet's try a different interpretation of the first sentence: \"He has a total of 40 cannolis in his house.\" Maybe this is the *current* total, and the \"bought 60 more\" refers to an action he took *to* get there? No, that doesn't make sense with \"fewer corns\".\nLet's reconsider the sentence: \"He has a total of 40 cannolis in his house.\" This is likely the current total",
+  "latency_s": 6.26845121383667,
+  "ollama_load_duration_s": 0.00038748,
+  "ollama_total_duration_s": 6.266994193,
+  "prompt_tokens": 109,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

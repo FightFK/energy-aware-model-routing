@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083036_d3a84ad4",
+  "query_id": "squad_v2_26dca4df3a5f13ce",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nVaudreuil and Montcalm were minimally resupplied in 1758, as the British blockade of the French coastline limited French shipping. The situation in New France was further exacerbated by a poor harvest in 1757, a difficult winter, and the allegedly corrupt machinations of François Bigot, the intendant of the territory. His schemes to supply the colony inflated prices and were believed by Montcalm to line his pockets and those of his associates. A massive outbreak of smallpox among western tribes led many of them to stay away from trading in 1758. While many parties to the conflict blamed others (the Indians blamed the French for bringing \"bad medicine\" as well as denying them prizes at Fort William Henry), the disease was probably spread through the crowded conditions at William Henry after the battle. Montcalm focused his meager resources on the defense of the St. Lawrence, with primary defenses at Carillon, Quebec, and Louisbourg, while Vaudreuil argued unsuccessfully for a continuation of the raiding tactics that had worked quite effectively in previous years.\n\nQuestion: What was causing New France to have no issues with resupplying?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1264,
+      "prompt_word_count": 199,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.00949367088607595,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:30:36.980754+00:00",
+  "request_end": "2026-10-27T08:30:38.954936+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9757825010001397,
+    "cpu_package_energy_j": 115.06,
+    "cpu_core_energy_j": 111.09,
+    "cpu_package_avg_power_w": 58.23515490280773,
+    "cpu_core_avg_power_w": 56.22582442336964,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 107.4618223381471,
+    "gpu_avg_power_w": 54.3895,
+    "gpu_peak_power_w": 82.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000194727,
+    "preflight_health_model_residency_s": 0.005413746,
+    "measurement_setup_s": 0.000892166,
+    "switch_unload_s": 0.000694512,
+    "request_wall_s": 1.97418763,
+    "ollama_load_s": 0.000412823,
+    "ollama_total_s": 1.973344764,
+    "ollama_after_load_s": 1.972931941,
+    "http_minus_ollama_s": 0.0008428660000001642,
+    "measurement_finalize_s": 0.115365963,
+    "postflight_residency_s": 0.00120682,
+    "observed_decision_to_response_s": 1.981582462,
+    "minimal_hot_route_path_s": 1.974382357,
+    "minimal_route_path_with_unload_s": 1.975076869
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 1.9741506576538086,
+  "ollama_load_duration_s": 0.000412823,
+  "ollama_total_duration_s": 1.973344764,
+  "prompt_tokens": 282,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

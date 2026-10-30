@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T075838_bc12cd8b",
+  "query_id": "gsm8k_108c995b953c8a35",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJim spends 2 hours watching TV and then decides to go to bed and reads for half as long.  He does this 3 times a week.  How many hours does he spend on TV and reading in 4 weeks?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 283,
+      "prompt_word_count": 56,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.01060070671378092,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 39,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T07:58:38.640790+00:00",
+  "request_end": "2026-10-27T07:59:07.876374+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 29.346945121000317,
+    "cpu_package_energy_j": 1922.63,
+    "cpu_core_energy_j": 1857.81,
+    "cpu_package_avg_power_w": 65.51380363689675,
+    "cpu_core_avg_power_w": 63.30505585300508,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1153.3299180934766,
+    "gpu_avg_power_w": 39.29982876712329,
+    "gpu_peak_power_w": 79.51,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000196898,
+    "preflight_health_model_residency_s": 0.005074535,
+    "measurement_setup_s": 0.000975901,
+    "switch_unload_s": 0.110370071,
+    "request_wall_s": 29.23558646,
+    "ollama_load_s": 5.530357849,
+    "ollama_total_s": 29.234558408,
+    "ollama_after_load_s": 23.704200559,
+    "http_minus_ollama_s": 0.0010280519999987803,
+    "measurement_finalize_s": 0.065209871,
+    "postflight_residency_s": 0.001225325,
+    "observed_decision_to_response_s": 29.352373042,
+    "minimal_hot_route_path_s": 29.235783358,
+    "minimal_route_path_with_unload_s": 29.346153429
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the total number of hours Jim spends on TV and reading in 4 weeks, let's break down the problem step by step:\n\n1.  **Calculate daily time spent:**\n    *   Time watching TV: 2 hours.\n    *   Time reading: Half as long as watching TV = $2 / 2 = 1$ hour.\n    *   Total daily time (TV + Reading): $2 + 1 = 3$ hours.\n\n2.  **Calculate weekly time spent:**\n    *   He does this routine 3 times a week.\n    *   Weekly total: $3 \\text{ days} \\times 3 \\text{ hours/day} = 9$ hours.\n\n3.  **Calculate total time for 4 weeks:**\n    *   Total time: $9 \\text{ hours/week} \\times 4 \\text{ weeks} = 36$ hours.\n\nFINAL ANSWER: 36",
+  "latency_s": 29.235546827316284,
+  "ollama_load_duration_s": 5.530357849,
+  "ollama_total_duration_s": 29.234558408,
+  "prompt_tokens": 83,
+  "output_tokens": 206,
+  "attempt": 1,
+  "error": null
+}

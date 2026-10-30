@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062647_7ab4a184",
+  "query_id": "squad_v2_2149815b72f910b6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAt the begin of the Holocene (~11,700 years ago), the Rhine occupied its Late-Glacial valley. As a meandering river, it reworked its ice-age braidplain. As sea-level continued to rise in the Netherlands, the formation of the Holocene Rhine-Meuse delta began (~8,000 years ago). Coeval absolute sea-level rise and tectonic subsidence have strongly influenced delta evolution. Other factors of importance to the shape of the delta are the local tectonic activities of the Peel Boundary Fault, the substrate and geomorphology, as inherited from the Last Glacial and the coastal-marine dynamics, such as barrier and tidal inlet formations.\n\nQuestion: When did the formation of the Holocene Rhine-Meuse delta begin?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:47.537304+00:00",
+  "request_end": "2026-10-30T06:26:47.773500+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.23748041898943484,
+    "cpu_package_energy_j": 7.67,
+    "cpu_core_energy_j": 7.25,
+    "cpu_package_avg_power_w": 32.29739964515233,
+    "cpu_core_avg_power_w": 30.528832780619872,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.925436897431501,
+    "gpu_avg_power_w": 67.06,
+    "gpu_peak_power_w": 67.65,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.354e-06,
+    "preflight_health_model_residency_s": 0.004655309,
+    "measurement_setup_s": 0.000618651,
+    "switch_unload_s": 0.000656048,
+    "request_wall_s": 0.236197307,
+    "ollama_load_s": 0.000483433,
+    "ollama_total_s": 0.235404302,
+    "ollama_after_load_s": 0.234920869,
+    "http_minus_ollama_s": 0.0007930049999999855,
+    "measurement_finalize_s": 0.019438831,
+    "postflight_residency_s": 0.002744299,
+    "observed_decision_to_response_s": 0.242312315,
+    "minimal_hot_route_path_s": 0.236201661,
+    "minimal_route_path_with_unload_s": 0.236857709
+  },
+  "model_was_loaded_before": true,
+  "response": "~8,000 years ago",
+  "latency_s": 0.23617124557495117,
+  "ollama_load_duration_s": 0.000483433,
+  "ollama_total_duration_s": 0.235404302,
+  "prompt_tokens": 202,
+  "output_tokens": 9,
+  "attempt": 1,
+  "error": null
+}

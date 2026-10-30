@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063744_758cae64",
+  "query_id": "squad_v2_94bca6444c382b49",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSouthern California contains a Mediterranean climate, with infrequent rain and many sunny days. Summers are hot and dry, while winters are a bit warm or mild and wet. Serious rain can occur unusually. In the summers, temperature ranges are 90-60's while as winters are 70-50's, usually all of Southern California have Mediterranean climate. But snow is very rare in the Southwest of the state, it occurs on the Southeast of the state.\n\nQuestion: Other than many sunny days, what characteristic is typical for the climate in souther California?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:44.955714+00:00",
+  "request_end": "2026-10-30T06:37:45.149069+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1947682669851929,
+    "cpu_package_energy_j": 9.24,
+    "cpu_core_energy_j": 8.8,
+    "cpu_package_avg_power_w": 47.440993047920195,
+    "cpu_core_avg_power_w": 45.18189814087638,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.59690776920528,
+    "gpu_avg_power_w": 74.945,
+    "gpu_peak_power_w": 75.01,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.934e-06,
+    "preflight_health_model_residency_s": 0.004127103,
+    "measurement_setup_s": 0.000648963,
+    "switch_unload_s": 0.000749728,
+    "request_wall_s": 0.193360889,
+    "ollama_load_s": 0.000449868,
+    "ollama_total_s": 0.19255774,
+    "ollama_after_load_s": 0.192107872,
+    "http_minus_ollama_s": 0.000803149000000003,
+    "measurement_finalize_s": 0.065085996,
+    "postflight_residency_s": 0.001209903,
+    "observed_decision_to_response_s": 0.19906151,
+    "minimal_hot_route_path_s": 0.19336482300000002,
+    "minimal_route_path_with_unload_s": 0.194114551
+  },
+  "model_was_loaded_before": true,
+  "response": "Mediterranean climate",
+  "latency_s": 0.19332122802734375,
+  "ollama_load_duration_s": 0.000449868,
+  "ollama_total_duration_s": 0.19255774,
+  "prompt_tokens": 155,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

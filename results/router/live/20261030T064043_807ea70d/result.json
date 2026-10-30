@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064043_807ea70d",
+  "query_id": "squad_v2_0f493ea4266c5cf0",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nUndergraduate students are required to take a distribution of courses to satisfy the university's core curriculum known as the Common Core. In 2012-2013, the Core classes at Chicago were limited to 17 students, and are generally led by a full-time professor (as opposed to a teaching assistant). As of the 2013–2014 school year, 15 courses and demonstrated proficiency in a foreign language are required under the Core. Undergraduate courses at the University of Chicago are known for their demanding standards, heavy workload and academic difficulty; according to Uni in the USA, \"Among the academic cream of American universities – Harvard, Yale, Princeton, MIT, and the University of Chicago – it is UChicago that can most convincingly claim to provide the most rigorous, intense learning experience.\"\n\nQuestion: UChicago claims to have what kind of learning experience compared to other universities? \nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:43.141742+00:00",
+  "request_end": "2026-10-30T06:40:43.440815+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.3009806009940803,
+    "cpu_package_energy_j": 4.39,
+    "cpu_core_energy_j": 3.91,
+    "cpu_package_avg_power_w": 14.58565763208886,
+    "cpu_core_avg_power_w": 12.990870465026754,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 18.63571554488347,
+    "gpu_avg_power_w": 61.916666666666664,
+    "gpu_peak_power_w": 63.85,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.322e-06,
+    "preflight_health_model_residency_s": 0.004715274,
+    "measurement_setup_s": 0.000824752,
+    "switch_unload_s": 0.001068248,
+    "request_wall_s": 0.299075006,
+    "ollama_load_s": 0.000550656,
+    "ollama_total_s": 0.297962884,
+    "ollama_after_load_s": 0.297412228,
+    "http_minus_ollama_s": 0.0011121219999999932,
+    "measurement_finalize_s": 0.019782467,
+    "postflight_residency_s": 0.00381344,
+    "observed_decision_to_response_s": 0.305936754,
+    "minimal_hot_route_path_s": 0.299079328,
+    "minimal_route_path_with_unload_s": 0.30014757599999997
+  },
+  "model_was_loaded_before": true,
+  "response": "UChicago claims to provide the most rigorous, intense learning experience.",
+  "latency_s": 0.29903507232666016,
+  "ollama_load_duration_s": 0.000550656,
+  "ollama_total_duration_s": 0.297962884,
+  "prompt_tokens": 227,
+  "output_tokens": 14,
+  "attempt": 1,
+  "error": null
+}

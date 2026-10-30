@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064252_dc58fd09",
+  "query_id": "squad_v2_5421a0d0daf83ec8",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOther: Civil rights leader W. E. B. Du Bois; philosopher Henry David Thoreau; authors Ralph Waldo Emerson and William S. Burroughs; educators Werner Baer, Harlan Hanson; poets Wallace Stevens, T. S. Eliot and E. E. Cummings; conductor Leonard Bernstein; cellist Yo Yo Ma; pianist and composer Charlie Albright; composer John Alden Carpenter; comedian, television show host and writer Conan O'Brien; actors Tatyana Ali, Nestor Carbonell, Matt Damon, Fred Gwynne, Hill Harper, Rashida Jones, Tommy Lee Jones, Ashley Judd, Jack Lemmon, Natalie Portman, Mira Sorvino, Elisabeth Shue, and Scottie Thompson; film directors Darren Aronofsky, Terrence Malick, Mira Nair, and Whit Stillman; architect Philip Johnson; musicians Rivers Cuomo, Tom Morello, and Gram Parsons; musician, producer and composer Ryan Leslie; serial killer Ted Kaczynski; programmer and activist Richard Stallman; NFL quarterback Ryan Fitzpatrick; NFL center Matt Birk; NBA player Jeremy Lin; US Ski Team skier Ryan Max Riley; physician Sachin H. Jain; physicist J. Robert Oppenheimer; computer pioneer and inventor An Wang; Tibetologist George de Roerich; and Marshall Admiral Isoroku Yamamoto.\n\nQuestion: What famous conductor went to Harvard?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:52.236196+00:00",
+  "request_end": "2026-10-30T06:42:52.482398+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.24746257800143212,
+    "cpu_package_energy_j": 9.49,
+    "cpu_core_energy_j": 9.06,
+    "cpu_package_avg_power_w": 38.34923274720382,
+    "cpu_core_avg_power_w": 36.611596279206175,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 19.000176738949957,
+    "gpu_avg_power_w": 76.78,
+    "gpu_peak_power_w": 77.34,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.562e-06,
+    "preflight_health_model_residency_s": 0.004906314,
+    "measurement_setup_s": 0.000583696,
+    "switch_unload_s": 0.000666259,
+    "request_wall_s": 0.246204114,
+    "ollama_load_s": 0.000434459,
+    "ollama_total_s": 0.245508778,
+    "ollama_after_load_s": 0.245074319,
+    "http_minus_ollama_s": 0.0006953359999999909,
+    "measurement_finalize_s": 0.004654492,
+    "postflight_residency_s": 0.001037814,
+    "observed_decision_to_response_s": 0.252536526,
+    "minimal_hot_route_path_s": 0.24620767600000001,
+    "minimal_route_path_with_unload_s": 0.246873935
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.24617767333984375,
+  "ollama_load_duration_s": 0.000434459,
+  "ollama_total_duration_s": 0.245508778,
+  "prompt_tokens": 326,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

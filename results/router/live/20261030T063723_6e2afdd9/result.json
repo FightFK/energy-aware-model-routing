@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063723_6e2afdd9",
+  "query_id": "squad_v2_428f5c751315830f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFollowing the Nice Treaty, there was an attempt to reform the constitutional law of the European Union and make it more transparent; this would have also produced a single constitutional document. However, as a result of the referendum in France and the referendum in the Netherlands, the 2004 Treaty establishing a Constitution for Europe never came into force. Instead, the Lisbon Treaty was enacted. Its substance was very similar to the proposed constitutional treaty, but it was formally an amending treaty, and – though it significantly altered the existing treaties – it did not completely replace them.\n\nQuestion: What type of treaty was the Lisbon Treaty?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:23.181088+00:00",
+  "request_end": "2026-10-30T06:37:23.445269+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2661274090060033,
+    "cpu_package_energy_j": 7.95,
+    "cpu_core_energy_j": 7.34,
+    "cpu_package_avg_power_w": 29.872909482317414,
+    "cpu_core_avg_power_w": 27.580774289334567,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 19.30222097520542,
+    "gpu_avg_power_w": 72.53,
+    "gpu_peak_power_w": 73.25,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.137e-06,
+    "preflight_health_model_residency_s": 0.0056111,
+    "measurement_setup_s": 0.000892649,
+    "switch_unload_s": 0.001042447,
+    "request_wall_s": 0.264181124,
+    "ollama_load_s": 0.000520705,
+    "ollama_total_s": 0.263071595,
+    "ollama_after_load_s": 0.26255089,
+    "http_minus_ollama_s": 0.001109528999999998,
+    "measurement_finalize_s": 0.115384705,
+    "postflight_residency_s": 0.001202095,
+    "observed_decision_to_response_s": 0.271979934,
+    "minimal_hot_route_path_s": 0.264185261,
+    "minimal_route_path_with_unload_s": 0.265227708
+  },
+  "model_was_loaded_before": true,
+  "response": "The Lisbon Treaty was a formal amending treaty.",
+  "latency_s": 0.26414966583251953,
+  "ollama_load_duration_s": 0.000520705,
+  "ollama_total_duration_s": 0.263071595,
+  "prompt_tokens": 164,
+  "output_tokens": 11,
+  "attempt": 1,
+  "error": null
+}

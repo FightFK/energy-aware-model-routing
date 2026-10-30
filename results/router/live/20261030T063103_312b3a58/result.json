@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063103_312b3a58",
+  "query_id": "squad_v2_62e8c094bf2ba9f4",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nPushing against an object on a frictional surface can result in a situation where the object does not move because the applied force is opposed by static friction, generated between the object and the table surface. For a situation with no movement, the static friction force exactly balances the applied force resulting in no acceleration. The static friction increases or decreases in response to the applied force up to an upper limit determined by the characteristics of the contact between the surface and the object.\n\nQuestion: What makes static friction go up or down in responce to contact characteristics between an object and the surface it is on?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:03.684797+00:00",
+  "request_end": "2026-10-30T06:31:04.531676+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.848617565992754,
+    "cpu_package_energy_j": 18.06,
+    "cpu_core_energy_j": 16.43,
+    "cpu_package_avg_power_w": 21.281671183500116,
+    "cpu_core_avg_power_w": 19.360900196284987,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 64.45344704555632,
+    "gpu_avg_power_w": 75.9511111111111,
+    "gpu_peak_power_w": 76.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.716e-06,
+    "preflight_health_model_residency_s": 0.004940525,
+    "measurement_setup_s": 0.000771115,
+    "switch_unload_s": 0.000953559,
+    "request_wall_s": 0.846881196,
+    "ollama_load_s": 0.00051887,
+    "ollama_total_s": 0.845823542,
+    "ollama_after_load_s": 0.845304672,
+    "http_minus_ollama_s": 0.001057654000000019,
+    "measurement_finalize_s": 0.115386588,
+    "postflight_residency_s": 0.001256751,
+    "observed_decision_to_response_s": 0.853812657,
+    "minimal_hot_route_path_s": 0.846885912,
+    "minimal_route_path_with_unload_s": 0.847839471
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that static friction increases or decreases in response to the applied force, but it does not explicitly mention what determines its upper limit or specific characteristics of the contact between the object and the surface. Therefore, based strictly on the given context, the answer is absent.\n\nUNANSWERABLE",
+  "latency_s": 0.8468425273895264,
+  "ollama_load_duration_s": 0.00051887,
+  "ollama_total_duration_s": 0.845823542,
+  "prompt_tokens": 158,
+  "output_tokens": 61,
+  "attempt": 1,
+  "error": null
+}

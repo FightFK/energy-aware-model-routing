@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063516_19e12cf4",
+  "query_id": "squad_v2_8b9bcd4e2743491d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAlthough most are non-aligned, some of the best known independent schools also belong to the large, long-established religious foundations, such as the Anglican Church, Uniting Church and Presbyterian Church, but in most cases, they do not insist on their students’ religious allegiance. These schools are typically viewed as 'elite schools'. Many of the 'grammar schools' also fall in this category. They are usually expensive schools that tend to be up-market and traditional in style, some Catholic schools fall into this category as well, e.g. St Joseph's College, Gregory Terrace, Saint Ignatius' College, Riverview, St Gregory's College, Campbelltown, St Aloysius' College (Sydney) and St Joseph's College, Hunters Hill, as well as Loreto Kirribilli, Monte Sant Angelo Mercy College, St Ursula's College and Loreto Normanhurst for girls.\n\nQuestion: Where is St. Gregory's College located?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:16.466231+00:00",
+  "request_end": "2026-10-30T06:35:16.762316+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2975704529962968,
+    "cpu_package_energy_j": 5.0,
+    "cpu_core_energy_j": 4.42,
+    "cpu_package_avg_power_w": 16.802743517220858,
+    "cpu_core_avg_power_w": 14.853625269223237,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 22.130314589334592,
+    "gpu_avg_power_w": 74.36999999999999,
+    "gpu_peak_power_w": 74.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.357e-06,
+    "preflight_health_model_residency_s": 0.005037436,
+    "measurement_setup_s": 0.000595634,
+    "switch_unload_s": 0.000868293,
+    "request_wall_s": 0.296093388,
+    "ollama_load_s": 0.000504989,
+    "ollama_total_s": 0.294765238,
+    "ollama_after_load_s": 0.294260249,
+    "http_minus_ollama_s": 0.001328150000000028,
+    "measurement_finalize_s": 0.065401483,
+    "postflight_residency_s": 0.001150765,
+    "observed_decision_to_response_s": 0.302785447,
+    "minimal_hot_route_path_s": 0.296097745,
+    "minimal_route_path_with_unload_s": 0.296966038
+  },
+  "model_was_loaded_before": true,
+  "response": "St. Gregory's College is located in Sydney, Australia.",
+  "latency_s": 0.2960336208343506,
+  "ollama_load_duration_s": 0.000504989,
+  "ollama_total_duration_s": 0.294765238,
+  "prompt_tokens": 231,
+  "output_tokens": 13,
+  "attempt": 1,
+  "error": null
+}

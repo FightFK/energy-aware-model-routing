@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064042_7aaaf34d",
+  "query_id": "squad_v2_9a716af46dcde096",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Yuan dynasty was the first time that non-native Chinese people ruled all of China. In the historiography of Mongolia, it is generally considered to be the continuation of the Mongol Empire. Mongols are widely known to worship the Eternal Heaven, and according to the traditional Mongolian ideology Yuan is considered to be \"the beginning of an infinite number of beings, the foundation of peace and happiness, state power, the dream of many peoples, besides it there is nothing great or precious.\" In traditional historiography of China, on the other hand, the Yuan dynasty is usually considered to be the legitimate dynasty between the Song dynasty and the Ming dynasty. Note, however, Yuan dynasty is traditionally often extended to cover the Mongol Empire before Kublai Khan's formal establishment of the Yuan in 1271, partly because Kublai had his grandfather Genghis Khan placed on the official record as the founder of the dynasty or Taizu (Chinese: 太祖). Despite the traditional historiography as well as the official views (including the government of the Ming dynasty which overthrew the Yuan dynasty), there also exist Chinese people[who?] who did not consider the Yuan dynasty as a legitimate dynasty of China, but rather as a period of foreign domination. The latter believe that Han Chinese were treated as second-class citizens,[citation needed] and that China stagnated economically and scientifically.\n\nQuestion: What legitimate dynasty came after the Yuan?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:42.285014+00:00",
+  "request_end": "2026-10-30T06:40:42.537990+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2543387360055931,
+    "cpu_package_energy_j": 6.6,
+    "cpu_core_energy_j": 6.04,
+    "cpu_package_avg_power_w": 25.949645357421534,
+    "cpu_core_avg_power_w": 23.747857266488797,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 19.328896140638392,
+    "gpu_avg_power_w": 75.99666666666667,
+    "gpu_peak_power_w": 76.71,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.346e-06,
+    "preflight_health_model_residency_s": 0.00494745,
+    "measurement_setup_s": 0.000608812,
+    "switch_unload_s": 0.000720898,
+    "request_wall_s": 0.252996736,
+    "ollama_load_s": 0.001009508,
+    "ollama_total_s": 0.251055653,
+    "ollama_after_load_s": 0.250046145,
+    "http_minus_ollama_s": 0.00194108300000001,
+    "measurement_finalize_s": 0.115055863,
+    "postflight_residency_s": 0.000868212,
+    "observed_decision_to_response_s": 0.259454086,
+    "minimal_hot_route_path_s": 0.253001082,
+    "minimal_route_path_with_unload_s": 0.25372198
+  },
+  "model_was_loaded_before": true,
+  "response": "The Ming dynasty.",
+  "latency_s": 0.2529127597808838,
+  "ollama_load_duration_s": 0.001009508,
+  "ollama_total_duration_s": 0.251055653,
+  "prompt_tokens": 326,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

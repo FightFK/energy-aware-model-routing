@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062605_26d3e294",
+  "query_id": "mbpp_15a26c6fa5151c71",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find out the minimum no of swaps required for bracket balancing in the given string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:05.188101+00:00",
+  "request_end": "2026-10-30T06:26:10.554075+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.367165872012265,
+    "cpu_package_energy_j": 78.64,
+    "cpu_core_energy_j": 69.07,
+    "cpu_package_avg_power_w": 14.652053220504659,
+    "cpu_core_avg_power_w": 12.868989266788615,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 425.9591559146178,
+    "gpu_avg_power_w": 79.36388888888888,
+    "gpu_peak_power_w": 82.61,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.858e-06,
+    "preflight_health_model_residency_s": 0.004306934,
+    "measurement_setup_s": 0.000588131,
+    "switch_unload_s": 0.000590615,
+    "request_wall_s": 5.365979014,
+    "ollama_load_s": 0.000314244,
+    "ollama_total_s": 5.365173733,
+    "ollama_after_load_s": 5.364859489,
+    "http_minus_ollama_s": 0.00080528099999988,
+    "measurement_finalize_s": 0.118215389,
+    "postflight_residency_s": 0.003294209,
+    "observed_decision_to_response_s": 5.371642867,
+    "minimal_hot_route_path_s": 5.365982872,
+    "minimal_route_path_with_unload_s": 5.366573486999999
+  },
+  "model_was_loaded_before": true,
+  "response": "def min_swaps(s):\n    \"\"\"\n    Find the minimum number of swaps required to make a string balanced.\n    \n    A string is considered balanced if it contains only '(' and ')' and \n    the number of open parentheses equals the number of closed parentheses.\n    Swapping two characters in-place changes their positions, but we can't directly\n    swap arbitrary pairs; instead, we count how many swaps are needed to make\n    the string valid by ensuring each opening bracket has a matching closing bracket\n    and that all brackets are properly nested.\n    \n    Approach:\n    - Count total open '(' and total ')' in the string.\n    - If counts differ, return 0 (already balanced).\n    - Use a stack to track unmatched open brackets as we iterate through the string.\n    - For each bracket, if it's an opening bracket, push onto stack; otherwise, pop from stack\n      until we find a matching closing bracket or end of string.\n    - The number of swaps needed is the total count of unmatched open brackets.\n    \n    Time Complexity: O(n)\n    Space Complexity: O(1) (ignoring input/output storage)\n    \"\"\"\n    if not s:\n        return 0\n    \n    open_count = 0\n    stack = []\n    \n    for char in s:\n        if char == '(':\n            open_count += 1\n            stack.append(char)\n        elif char == ')':\n            if stack and stack[-1] == '(':\n                stack.pop()\n            else:\n                return 0\n    \n    # If we successfully processed all characters, the string is balanced.\n    # Otherwise, unmatched open brackets need swaps.\n    return len(stack)\n\n# Example usage:\nif __name__ == \"__main__\":\n    print(min_swaps(\"(()())\"))   # Output: 1\n    print(min_swaps(\"()\"))       # Output: 0\n    print(min_swaps(\")(()))\"))   # Output: 2\n    print(min_swaps(\"(()))\"))    # Output: 3",
+  "latency_s": 5.365942001342773,
+  "ollama_load_duration_s": 0.000314244,
+  "ollama_total_duration_s": 5.365173733,
+  "prompt_tokens": 53,
+  "output_tokens": 441,
+  "attempt": 1,
+  "error": null
+}

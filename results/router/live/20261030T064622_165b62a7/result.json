@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064622_165b62a7",
+  "query_id": "mbpp_7b69759630f869f2",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to calculate distance between two points using latitude and longitude.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:22.008699+00:00",
+  "request_end": "2026-10-30T06:46:27.057013+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.049398249015212,
+    "cpu_package_energy_j": 75.84,
+    "cpu_core_energy_j": 66.95,
+    "cpu_package_avg_power_w": 15.01961149821984,
+    "cpu_core_avg_power_w": 13.25900566727081,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 407.2854726452168,
+    "gpu_avg_power_w": 80.6602,
+    "gpu_peak_power_w": 83.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.657e-06,
+    "preflight_health_model_residency_s": 0.004426261,
+    "measurement_setup_s": 0.00051357,
+    "switch_unload_s": 0.000559877,
+    "request_wall_s": 5.048316343,
+    "ollama_load_s": 0.000414356,
+    "ollama_total_s": 5.047552674,
+    "ollama_after_load_s": 5.047138318,
+    "http_minus_ollama_s": 0.0007636689999994672,
+    "measurement_finalize_s": 0.019528122,
+    "postflight_residency_s": 0.003103513,
+    "observed_decision_to_response_s": 5.053996689,
+    "minimal_hot_route_path_s": 5.0483199999999995,
+    "minimal_route_path_with_unload_s": 5.048879877
+  },
+  "model_was_loaded_before": true,
+  "response": "import math\n\ndef calculate_distance(lat1, lon1, lat2, lon2):\n    \"\"\"\n    Calculate the great-circle distance between two points on the Earth's surface.\n    \n    Parameters:\n    lat1 (float): Latitude of the first point in degrees (-90 to 90)\n    lon1 (float): Longitude of the first point in degrees (-180 to 180)\n    lat2 (float): Latitude of the second point in degrees (-90 to 90)\n    lon2 (float): Longitude of the second point in degrees (-180 to 180)\n    \n    Returns:\n    float: Distance in kilometers\n    \n    Raises:\n    ValueError: If latitudes or longitudes are outside valid ranges\n    \"\"\"\n    # Validate input parameters\n    if not all(-90 <= lat1 <= 90 and -180 <= lon1 <= 180 and \n              -90 <= lat2 <= 90 and -180 <= lon2 <= 180):\n        raise ValueError(\"All coordinates must be within valid ranges (-90 to 90 for latitude, -180 to 180 for longitude).\")\n    \n    # Convert degrees to radians\n    lat1_rad = math.radians(lat1)\n    lat2_rad = math.radians(lat2)\n    lon1_rad = math.radians(lon1)\n    lon2_rad = math.radians(lon2)\n    \n    # Haversine formula\n    dlat = lat2_rad - lat1_rad\n    dlon = lon2_rad - lon1_rad\n    \n    a = math.sin(dlat / 2)**2 + math.cos(lat1_rad) * math.cos(lat2_rad) * math.sin(dlon / 2)**2\n    c = 2 * math.asin(math.sqrt(a))\n    \n    # Earth's radius in kilometers\n    R = 6371.0\n    \n    return R * c",
+  "latency_s": 5.048290491104126,
+  "ollama_load_duration_s": 0.000414356,
+  "ollama_total_duration_s": 5.047552674,
+  "prompt_tokens": 47,
+  "output_tokens": 425,
+  "attempt": 1,
+  "error": null
+}

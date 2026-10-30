@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062518_a6e3d407",
+  "query_id": "squad_v2_fba610f32f178c16",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe rainforest contains several species that can pose a hazard. Among the largest predatory creatures are the black caiman, jaguar, cougar, and anaconda. In the river, electric eels can produce an electric shock that can stun or kill, while piranha are known to bite and injure humans. Various species of poison dart frogs secrete lipophilic alkaloid toxins through their flesh. There are also numerous parasites and disease vectors. Vampire bats dwell in the rainforest and can spread the rabies virus. Malaria, yellow fever and Dengue fever can also be contracted in the Amazon region.\n\nQuestion: Various species of lizards secrete what?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:18.132762+00:00",
+  "request_end": "2026-10-30T06:25:18.322067+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19070224298047833,
+    "cpu_package_energy_j": 6.95,
+    "cpu_core_energy_j": 6.49,
+    "cpu_package_avg_power_w": 36.44424885296946,
+    "cpu_core_avg_power_w": 34.03211151881608,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.447601928201037,
+    "gpu_avg_power_w": 75.75999999999999,
+    "gpu_peak_power_w": 76.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.528e-06,
+    "preflight_health_model_residency_s": 0.004117366,
+    "measurement_setup_s": 0.000637673,
+    "switch_unload_s": 0.000748438,
+    "request_wall_s": 0.189308117,
+    "ollama_load_s": 0.00052112,
+    "ollama_total_s": 0.188567003,
+    "ollama_after_load_s": 0.188045883,
+    "http_minus_ollama_s": 0.0007411139999999872,
+    "measurement_finalize_s": 0.118148413,
+    "postflight_residency_s": 0.003258681,
+    "observed_decision_to_response_s": 0.194985143,
+    "minimal_hot_route_path_s": 0.189311645,
+    "minimal_route_path_with_unload_s": 0.190060083
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.18928098678588867,
+  "ollama_load_duration_s": 0.00052112,
+  "ollama_total_duration_s": 0.188567003,
+  "prompt_tokens": 173,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

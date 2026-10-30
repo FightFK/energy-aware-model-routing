@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061746_412c117d",
+  "query_id": "squad_v2_d97f28fe569d77e9",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSteven Barkan writes that if defendants plead not guilty, \"they must decide whether their primary goal will be to win an acquittal and avoid imprisonment or a fine, or to use the proceedings as a forum to inform the jury and the public of the political circumstances surrounding the case and their reasons for breaking the law via civil disobedience.\" A technical defense may enhance the chances for acquittal but make for more boring proceedings and reduced press coverage. During the Vietnam War era, the Chicago Eight used a political defense, while Benjamin Spock used a technical defense. In countries such as the United States whose laws guarantee the right to a jury trial but do not excuse lawbreaking for political purposes, some civil disobedients seek jury nullification. Over the years, this has been made more difficult by court decisions such as Sparf v. United States, which held that the judge need not inform jurors of their nullification prerogative, and United States v. Dougherty, which held that the judge need not allow defendants to openly seek jury nullification.\n\nQuestion: What did the judge have to let the jurors know about in the Chicago Eight case?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:17:46.433908+00:00",
+  "request_end": "2026-10-30T06:17:47.306759+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.8740025179868098,
+    "cpu_package_energy_j": 26.05,
+    "cpu_core_energy_j": 24.45,
+    "cpu_package_avg_power_w": 29.805406121716846,
+    "cpu_core_avg_power_w": 27.974747780267826,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 54.97767172309696,
+    "gpu_avg_power_w": 62.903333333333336,
+    "gpu_peak_power_w": 71.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.162e-06,
+    "preflight_health_model_residency_s": 0.004504712,
+    "measurement_setup_s": 0.000510257,
+    "switch_unload_s": 0.000630003,
+    "request_wall_s": 0.872853621,
+    "ollama_load_s": 0.000344199,
+    "ollama_total_s": 0.872157119,
+    "ollama_after_load_s": 0.87181292,
+    "http_minus_ollama_s": 0.0006965019999999322,
+    "measurement_finalize_s": 0.067934891,
+    "postflight_residency_s": 0.003277727,
+    "observed_decision_to_response_s": 0.878673137,
+    "minimal_hot_route_path_s": 0.8728577829999999,
+    "minimal_route_path_with_unload_s": 0.873487786
+  },
+  "model_was_loaded_before": true,
+  "response": "The judge had to let the jurors know about the political circumstances surrounding the case and their reasons for breaking the law via civil disobedience.",
+  "latency_s": 0.8728277683258057,
+  "ollama_load_duration_s": 0.000344199,
+  "ollama_total_duration_s": 0.872157119,
+  "prompt_tokens": 268,
+  "output_tokens": 28,
+  "attempt": 1,
+  "error": null
+}

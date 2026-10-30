@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T090408_997fc4d8",
+  "query_id": "gsm8k_e3f6959781c353c2",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe area of Billie's rectangular bedroom is 360 square feet. If the length of his room is 3 yards, what is the perimeter of the room in feet?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 246,
+      "prompt_word_count": 46,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.016260162601626018,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 29,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T09:04:08.525998+00:00",
+  "request_end": "2026-10-27T09:04:23.112475+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 14.784738380001727,
+    "cpu_package_energy_j": 296.68,
+    "cpu_core_energy_j": 270.01,
+    "cpu_package_avg_power_w": 20.06663847371815,
+    "cpu_core_avg_power_w": 18.26275129529674,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 983.6711758606901,
+    "gpu_avg_power_w": 66.53287671232876,
+    "gpu_peak_power_w": 87.08,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000178801,
+    "preflight_health_model_residency_s": 0.005265203,
+    "measurement_setup_s": 0.001055168,
+    "switch_unload_s": 0.197189032,
+    "request_wall_s": 14.586481939,
+    "ollama_load_s": 3.521104693,
+    "ollama_total_s": 14.585429262,
+    "ollama_after_load_s": 11.064324569,
+    "http_minus_ollama_s": 0.001052677000000557,
+    "measurement_finalize_s": 0.01982559,
+    "postflight_residency_s": 0.003860983,
+    "observed_decision_to_response_s": 14.790407616,
+    "minimal_hot_route_path_s": 14.586660740000001,
+    "minimal_route_path_with_unload_s": 14.783849772
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the perimeter of Billie's bedroom, we need to determine the dimensions of the rectangle and then apply the perimeter formula.\n\n**Step 1: Convert all units to the same system.**\nThe area is given in square feet ($ft^2$), but the length is given in yards ($yd$). We must convert the length from yards to feet.\nWe know that $1 \\text{ yard} = 3 \\text{ feet}$.\nTherefore, if the length is $3$ yards:\n$$ \\text{Length in feet} = 3 \\times 3 = 9 \\text{ feet} $$\n\n**Step 2: Use the area formula to find the width.**\nThe formula for the area of a rectangle is:\n$$ \\text{Area} = \\text{length} \\times \\text{width} $$\n\nWe are given:\n*   $\\text{Area} = 360 \\text{ sq ft}$\n*   $\\text{Length} = 9 \\text{ ft}$\n\nSubstitute these values into the formula to solve for the width ($w$):\n$$ 360 = 9 \\times w $$\n$$ w = \\frac{360}{9} $$\n$$ w = 40 \\text{ feet} $$\n\n**Step 3: Calculate the perimeter.**\nThe formula for the perimeter ($P$) of a rectangle is:\n$$ P = 2 \\times (\\text{length} + \\text{width}) $$\n\nSubstitute the length and width we found:\n$$ P = 2 \\times (9 + 40) $$\n$$ P = 2 \\times (49) $$\n$$ P = 98 $$\n\nThe perimeter of the room is 98 feet.\n\nFINAL ANSWER: 98",
+  "latency_s": 14.586446285247803,
+  "ollama_load_duration_s": 3.521104693,
+  "ollama_total_duration_s": 14.585429262,
+  "prompt_tokens": 73,
+  "output_tokens": 389,
+  "attempt": 1,
+  "error": null
+}

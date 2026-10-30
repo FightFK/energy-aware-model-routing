@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081505_8933e141",
+  "query_id": "mbpp_6208ef0f7750c111",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the given two integers have opposite sign or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 196,
+      "prompt_word_count": 32,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:15:05.882078+00:00",
+  "request_end": "2026-10-27T08:15:11.745921+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.038131846000397,
+    "cpu_package_energy_j": 209.19,
+    "cpu_core_energy_j": 197.82,
+    "cpu_package_avg_power_w": 34.64482150030651,
+    "cpu_core_avg_power_w": 32.76178875276368,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 259.032837127494,
+    "gpu_avg_power_w": 42.899499999999996,
+    "gpu_peak_power_w": 84.62,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000125534,
+    "preflight_health_model_residency_s": 0.004944374,
+    "measurement_setup_s": 0.000980844,
+    "switch_unload_s": 0.173267893,
+    "request_wall_s": 5.863867214,
+    "ollama_load_s": 3.516872884,
+    "ollama_total_s": 5.861858256,
+    "ollama_after_load_s": 2.3449853719999996,
+    "http_minus_ollama_s": 0.002008958000000227,
+    "measurement_finalize_s": 0.115559968,
+    "postflight_residency_s": 0.001203636,
+    "observed_decision_to_response_s": 6.043354966,
+    "minimal_hot_route_path_s": 5.863992748,
+    "minimal_route_path_with_unload_s": 6.037260641
+  },
+  "model_was_loaded_before": false,
+  "response": "def has_opposite_sign(a, b):\n    return (a > 0 and b < 0) or (a < 0 and b > 0)",
+  "latency_s": 5.863760232925415,
+  "ollama_load_duration_s": 3.516872884,
+  "ollama_total_duration_s": 5.861858256,
+  "prompt_tokens": 50,
+  "output_tokens": 36,
+  "attempt": 1,
+  "error": null
+}

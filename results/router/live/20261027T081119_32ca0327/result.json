@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081119_32ca0327",
+  "query_id": "squad_v2_fab12fdb5e0a9dd2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe unusually high concentration of oxygen gas on Earth is the result of the oxygen cycle. This biogeochemical cycle describes the movement of oxygen within and between its three main reservoirs on Earth: the atmosphere, the biosphere, and the lithosphere. The main driving factor of the oxygen cycle is photosynthesis, which is responsible for modern Earth's atmosphere. Photosynthesis releases oxygen into the atmosphere, while respiration and decay remove it from the atmosphere. In the present equilibrium, production and consumption occur at the same rate of roughly 1/2000th of the entire atmospheric oxygen per year.\n\nQuestion: What are the three main oxygen cycles on Earth?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 793,
+      "prompt_word_count": 122,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.006305170239596469,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:11:19.614324+00:00",
+  "request_end": "2026-10-27T08:11:21.000836+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3887413129996276,
+    "cpu_package_energy_j": 92.01,
+    "cpu_core_energy_j": 89.1,
+    "cpu_package_avg_power_w": 66.25423982041836,
+    "cpu_core_avg_power_w": 64.15881717203864,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 63.24327939400304,
+    "gpu_avg_power_w": 45.54,
+    "gpu_peak_power_w": 65.47,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000159987,
+    "preflight_health_model_residency_s": 0.004588887,
+    "measurement_setup_s": 0.001230538,
+    "switch_unload_s": 0.000985353,
+    "request_wall_s": 1.386514223,
+    "ollama_load_s": 0.000426896,
+    "ollama_total_s": 1.385455168,
+    "ollama_after_load_s": 1.385028272,
+    "http_minus_ollama_s": 0.001059055000000031,
+    "measurement_finalize_s": 0.065304641,
+    "postflight_residency_s": 0.001272849,
+    "observed_decision_to_response_s": 1.393702768,
+    "minimal_hot_route_path_s": 1.38667421,
+    "minimal_route_path_with_unload_s": 1.3876595630000002
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 1.3864781856536865,
+  "ollama_load_duration_s": 0.000426896,
+  "ollama_total_duration_s": 1.385455168,
+  "prompt_tokens": 174,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

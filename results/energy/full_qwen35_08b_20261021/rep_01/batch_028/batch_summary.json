@@ -1,0 +1,47 @@
+{
+  "batch_start": "2026-10-21T09:47:49.653657+00:00",
+  "batch_end": "2026-10-21T09:50:33.990666+00:00",
+  "pre_monitor_error": null,
+  "components": {
+    "cpu": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_CPU_PID_16194\n*****************************\nAverage Power : 4.22 Watts\nTotal Energy : 102.03 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_028/cpu/ECOFLOC_CPU_PID_16194.csv"
+      ],
+      "sample_count": 242,
+      "energy_j": 102.04,
+      "first_sample": "2026-10-21 16:47:49",
+      "last_sample": "2026-10-21 16:49:04",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    },
+    "ram": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_RAM_PID_16194\n*****************************\nAverage Power : 0.38 Watts\nTotal Energy : 34.38 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_028/ram/ECOFLOC_RAM_PID_16194.csv"
+      ],
+      "sample_count": 900,
+      "energy_j": 34.12,
+      "first_sample": "2026-10-21 16:47:48",
+      "last_sample": "2026-10-21 16:49:43",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    },
+    "gpu": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_GPU_PID_16194\n*****************************\nAverage Power : 10.15 Watts\nTotal Energy : 766.13 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_028/gpu/ECOFLOC_GPU_PID_16194.csv"
+      ],
+      "sample_count": 755,
+      "energy_j": 766.19,
+      "first_sample": "2026-10-21 16:47:48",
+      "last_sample": "2026-10-21 16:50:33",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    }
+  },
+  "warning": "Do not allocate or divide batch energy into per-query values."
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T083115_a851db89",
+  "query_id": "gsm8k_677fe64a8ea7e98a",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nStudents in class 3B are collecting school points for behavior. If they get enough points in total, they can go on a trip. In the class, there are Adam, Martha, Betty, and Tom. Adam has collected 50 points. Betty was better than Adam and collected 30% more. Marta managed to collect 3 times more points than Tom, who has 30 points less than Betty. How many points is the class missing to go on the trip if the minimum threshold is 400 points?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 547,
+      "prompt_word_count": 100,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.02010968921389397,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 83,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:31:15.652253+00:00",
+  "request_end": "2026-10-27T08:32:09.795730+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 54.14503220899951,
+    "cpu_package_energy_j": 4204.07,
+    "cpu_core_energy_j": 4078.29,
+    "cpu_package_avg_power_w": 77.64461167503445,
+    "cpu_core_avg_power_w": 75.32159154062046,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 2103.7510814484667,
+    "gpu_avg_power_w": 38.854,
+    "gpu_peak_power_w": 71.74,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000219564,
+    "preflight_health_model_residency_s": 0.004980046,
+    "measurement_setup_s": 0.000972913,
+    "switch_unload_s": 0.000568917,
+    "request_wall_s": 54.143482303,
+    "ollama_load_s": 0.000972421,
+    "ollama_total_s": 54.142632777,
+    "ollama_after_load_s": 54.141660356,
+    "http_minus_ollama_s": 0.0008495259999961036,
+    "measurement_finalize_s": 0.115679565,
+    "postflight_residency_s": 0.001240404,
+    "observed_decision_to_response_s": 54.150394454,
+    "minimal_hot_route_path_s": 54.143701867,
+    "minimal_route_path_with_unload_s": 54.144270784
+  },
+  "model_was_loaded_before": true,
+  "response": "To find out how many points the class is missing, we need to calculate the total points collected by each student and then subtract that sum from the required threshold of 400.\n\n**Step 1: Calculate Adam's points.**\nThe problem states: \"Adam has collected 50 points.\"\n$$Adam = 50$$\n\n**Step 2: Calculate Betty's points.**\nThe problem states: \"Betty was better than Adam and collected 30% more.\"\nFirst, calculate 30% of Adam's points:\n$$30\\% \\text{ of } 50 = 0.30 \\times 50 = 15$$\nNow add this to Adam's total:\n$$Betty = 50 + 15 = 65$$\n\n**Step 3: Calculate Tom's points.**\nThe problem states: \"Tom, who has 30 points less than Betty.\"\n$$Tom = Betty - 30$$\n$$Tom = 65 - 30 = 35$$\n\n**Step 4: Calculate Marta's points.**\nThe problem states: \"Marta managed to collect 3 times more points than Tom\".\nNote: The phrasing \"3 times more\" can sometimes be ambiguous (meaning $x + 3x$ or just $3x$). In standard math word problems of this level, it usually implies multiplication ($3 \\times x$). If it meant \"3 times *more than*\" in the additive sense, it would typically specify \"three times as many plus three times the amount\" or similar. Given the context of simple arithmetic progression, we interpret \"3 times more points than Tom\" as $3 \\times Tom$.\n$$Marta = 3 \\times Tom$$\n$$Marta = 3 \\times 35 = 105$$\n\n**Step 5: Calculate the total points collected.**\nSum the points of all four students (Adam, Betty, Marta, Tom):\n$$Total = Adam + Betty + Marta + Tom$$\n$$Total = 50 + 65 + 105 + 35$$\n$$Total = 255$$\n\n**Step 6: Calculate the missing points.**\nThe minimum threshold is 400 points.\n$$Missing = Threshold - Total$$\n$$Missing = 400 - 255$$\n$$Missing =",
+  "latency_s": 54.14344620704651,
+  "ollama_load_duration_s": 0.000972421,
+  "ollama_total_duration_s": 54.142632777,
+  "prompt_tokens": 145,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

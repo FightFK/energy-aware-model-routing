@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064438_bd18dbf0",
+  "query_id": "gsm8k_b7e307660e1611cb",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe temperature was 2 degrees Celsius. It dropped 8 degrees Celsius overnight and then increased 3 degrees Celsius in the morning. What was the temperature, in degrees Celsius, in the morning?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:44:38.428553+00:00",
+  "request_end": "2026-10-30T06:44:40.451985+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.0252055199816823,
+    "cpu_package_energy_j": 29.51,
+    "cpu_core_energy_j": 25.96,
+    "cpu_package_avg_power_w": 14.571360639125118,
+    "cpu_core_avg_power_w": 12.818452124421825,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 156.90786067438077,
+    "gpu_avg_power_w": 77.47749999999999,
+    "gpu_peak_power_w": 82.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.083e-06,
+    "preflight_health_model_residency_s": 0.004454443,
+    "measurement_setup_s": 0.000869937,
+    "switch_unload_s": 0.000882901,
+    "request_wall_s": 2.023441314,
+    "ollama_load_s": 0.000506666,
+    "ollama_total_s": 2.022040742,
+    "ollama_after_load_s": 2.021534076,
+    "http_minus_ollama_s": 0.0014005719999996558,
+    "measurement_finalize_s": 0.019904933,
+    "postflight_residency_s": 0.003731052,
+    "observed_decision_to_response_s": 2.029899401,
+    "minimal_hot_route_path_s": 2.0234453969999997,
+    "minimal_route_path_with_unload_s": 2.024328298
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the temperature in the morning, let's break down the events chronologically:\n\n1.  **Start Temperature**: The initial temperature is given as $2^\\circ\\text{C}$.\n2.  **First Change**: The temperature dropped by $8^\\circ\\text{C}$ overnight.\n    *   Calculation: $2 - 8 = -6^\\circ\\text{C}$.\n3.  **Second Change**: The temperature increased by $3^\\circ\\text{C}$ in the morning.\n    *   Calculation: $-6 + 3 = -3^\\circ\\text{C}$.\n\nThe final temperature after both events is $-3^\\circ\\text{C}$.\n\nFINAL ANSWER: -3",
+  "latency_s": 2.0233826637268066,
+  "ollama_load_duration_s": 0.000506666,
+  "ollama_total_duration_s": 2.022040742,
+  "prompt_tokens": 75,
+  "output_tokens": 161,
+  "attempt": 1,
+  "error": null
+}

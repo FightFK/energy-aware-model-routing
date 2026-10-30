@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084711_b69a1726",
+  "query_id": "gsm8k_93411f44e228b500",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nAt the local Pick Your Own fruit orchard, you could pick your own peaches for $2.00 per pound, plums were $1.00 per pound and apricots were $3.00 per pound.  If Winston picked 6 pounds of peaches, 8 pounds of plums and 6 pounds of apricots, how much did he spend on fruit?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 377,
+      "prompt_word_count": 72,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 6,
+      "numeric_character_ratio": 0.03183023872679045,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 55,
+      "question_numeric_literal_count": 6
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:47:11.796308+00:00",
+  "request_end": "2026-10-27T08:47:36.110989+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 24.316310090000115,
+    "cpu_package_energy_j": 1994.33,
+    "cpu_core_energy_j": 1937.84,
+    "cpu_package_avg_power_w": 82.0161444157661,
+    "cpu_core_avg_power_w": 79.69301233730035,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 953.1561488613155,
+    "gpu_avg_power_w": 39.19822314049586,
+    "gpu_peak_power_w": 60.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000192211,
+    "preflight_health_model_residency_s": 0.005283275,
+    "measurement_setup_s": 0.000922176,
+    "switch_unload_s": 0.000695613,
+    "request_wall_s": 24.314684164,
+    "ollama_load_s": 0.000560255,
+    "ollama_total_s": 24.313913927,
+    "ollama_after_load_s": 24.313353672,
+    "http_minus_ollama_s": 0.0007702369999975645,
+    "measurement_finalize_s": 0.016801038,
+    "postflight_residency_s": 0.001030367,
+    "observed_decision_to_response_s": 24.321942423,
+    "minimal_hot_route_path_s": 24.314876375,
+    "minimal_route_path_with_unload_s": 24.315571988
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount Winston spent, we need to calculate the cost for each type of fruit separately and then sum them up.\n\n1.  **Peaches**:\n    *   Price: $2.00 per pound\n    *   Quantity: 6 pounds\n    *   Cost: $2.00 \\times 6 = \\$12.00$\n\n2.  **Plums**:\n    *   Price: $1.00 per pound\n    *   Quantity: 8 pounds\n    *   Cost: $1.00 \\times 8 = \\$8.00$\n\n3.  **Apricots**:\n    *   Price: $3.00 per pound\n    *   Quantity: 6 pounds\n    *   Cost: $3.00 \\times 6 = \\$18.00$\n\n**Total Cost**:\n$$12.00 + 8.00 + 18.00 = 38.00$$\n\nFINAL ANSWER: 38",
+  "latency_s": 24.31465482711792,
+  "ollama_load_duration_s": 0.000560255,
+  "ollama_total_duration_s": 24.313913927,
+  "prompt_tokens": 119,
+  "output_tokens": 228,
+  "attempt": 1,
+  "error": null
+}

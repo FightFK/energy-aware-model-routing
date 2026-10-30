@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064033_e138309a",
+  "query_id": "gsm8k_39700d452c77592c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJulie had $500. She spent 20% of it on clothes and then 25% of the remaining money on CDs. How much money did Julie have left?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:33.297638+00:00",
+  "request_end": "2026-10-30T06:40:35.572376+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.276668188016629,
+    "cpu_package_energy_j": 37.43,
+    "cpu_core_energy_j": 33.28,
+    "cpu_package_avg_power_w": 16.44069179558748,
+    "cpu_core_avg_power_w": 14.61785260371764,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 178.56601497628165,
+    "gpu_avg_power_w": 78.43304347826087,
+    "gpu_peak_power_w": 82.63,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.057e-06,
+    "preflight_health_model_residency_s": 0.004999037,
+    "measurement_setup_s": 0.00091838,
+    "switch_unload_s": 0.000987591,
+    "request_wall_s": 2.274751723,
+    "ollama_load_s": 0.000492753,
+    "ollama_total_s": 2.273472121,
+    "ollama_after_load_s": 2.272979368,
+    "http_minus_ollama_s": 0.0012796019999998798,
+    "measurement_finalize_s": 0.115692861,
+    "postflight_residency_s": 0.001234934,
+    "observed_decision_to_response_s": 2.28190575,
+    "minimal_hot_route_path_s": 2.27475578,
+    "minimal_route_path_with_unload_s": 2.275743371
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we will break it down into two steps: calculating the amount spent on clothes and then subtracting that from the original total to find the remaining money.\n\n**Step 1: Calculate the amount spent on clothes.**\nJulie started with $500. She spent 20% of it on clothes.\n$$ \\text{Amount spent} = 500 \\times 0.20 $$\n$$ \\text{Amount spent} = 100 $$\n\n**Step 2: Calculate the remaining money.**\nSubtract the amount spent on clothes from the original total ($500).\n$$ \\text{Remaining money} = 500 - 100 $$\n$$ \\text{Remaining money} = 400 $$\n\nThe final result is $400.\n\nFINAL ANSWER: 400",
+  "latency_s": 2.2746875286102295,
+  "ollama_load_duration_s": 0.000492753,
+  "ollama_total_duration_s": 2.273472121,
+  "prompt_tokens": 75,
+  "output_tokens": 185,
+  "attempt": 1,
+  "error": null
+}

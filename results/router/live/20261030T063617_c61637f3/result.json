@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063617_c61637f3",
+  "query_id": "squad_v2_b140afa44b39b835",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn addition to identifying rocks in the field, petrologists identify rock samples in the laboratory. Two of the primary methods for identifying rocks in the laboratory are through optical microscopy and by using an electron microprobe. In an optical mineralogy analysis, thin sections of rock samples are analyzed through a petrographic microscope, where the minerals can be identified through their different properties in plane-polarized and cross-polarized light, including their birefringence, pleochroism, twinning, and interference properties with a conoscopic lens. In the electron microprobe, individual locations are analyzed for their exact chemical compositions and variation in composition within individual crystals. Stable and radioactive isotope studies provide insight into the geochemical evolution of rock units.\n\nQuestion: What does optical microscopy identify about individual locations?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:17.925764+00:00",
+  "request_end": "2026-10-30T06:36:18.597343+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.6735572320176288,
+    "cpu_package_energy_j": 10.28,
+    "cpu_core_energy_j": 8.99,
+    "cpu_package_avg_power_w": 15.262251686031846,
+    "cpu_core_avg_power_w": 13.347046951111508,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 51.13261615630971,
+    "gpu_avg_power_w": 75.91428571428571,
+    "gpu_peak_power_w": 76.23,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.836e-06,
+    "preflight_health_model_residency_s": 0.004769866,
+    "measurement_setup_s": 0.00090291,
+    "switch_unload_s": 0.001065101,
+    "request_wall_s": 0.671576685,
+    "ollama_load_s": 0.000529969,
+    "ollama_total_s": 0.67042394,
+    "ollama_after_load_s": 0.669893971,
+    "http_minus_ollama_s": 0.001152744999999955,
+    "measurement_finalize_s": 0.118170724,
+    "postflight_residency_s": 0.003301338,
+    "observed_decision_to_response_s": 0.678579818,
+    "minimal_hot_route_path_s": 0.671580521,
+    "minimal_route_path_with_unload_s": 0.672645622
+  },
+  "model_was_loaded_before": true,
+  "response": "Optical microscopy identifies minerals through their different properties in plane-polarized and cross-polarized light, including their birefringence, pleochroism, twinning, and interference properties with a conoscopic lens.",
+  "latency_s": 0.6715455055236816,
+  "ollama_load_duration_s": 0.000529969,
+  "ollama_total_duration_s": 0.67042394,
+  "prompt_tokens": 201,
+  "output_tokens": 46,
+  "attempt": 1,
+  "error": null
+}

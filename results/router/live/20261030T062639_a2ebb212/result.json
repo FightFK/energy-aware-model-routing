@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062639_a2ebb212",
+  "query_id": "mbpp_dbae772db29058a8",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to extract elements that occur singly in the given tuple list.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:39.214303+00:00",
+  "request_end": "2026-10-30T06:26:40.545936+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3329846519918647,
+    "cpu_package_energy_j": 20.03,
+    "cpu_core_energy_j": 17.67,
+    "cpu_package_avg_power_w": 15.02642957671672,
+    "cpu_core_avg_power_w": 13.255966581157487,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 95.40991452553155,
+    "gpu_avg_power_w": 71.57615384615384,
+    "gpu_peak_power_w": 82.12,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.749e-06,
+    "preflight_health_model_residency_s": 0.005131282,
+    "measurement_setup_s": 0.000658549,
+    "switch_unload_s": 0.00067244,
+    "request_wall_s": 1.331644083,
+    "ollama_load_s": 0.000444971,
+    "ollama_total_s": 1.330506429,
+    "ollama_after_load_s": 1.3300614579999999,
+    "http_minus_ollama_s": 0.001137654000000099,
+    "measurement_finalize_s": 0.019846829,
+    "postflight_residency_s": 0.003028571,
+    "observed_decision_to_response_s": 1.338281531,
+    "minimal_hot_route_path_s": 1.331647832,
+    "minimal_route_path_with_unload_s": 1.332320272
+  },
+  "model_was_loaded_before": true,
+  "response": "def single_occurrence_elements(tup):\n    \"\"\"\n    Extracts elements that appear exactly once in the input tuple.\n    \n    Parameters:\n        tup (tuple): A tuple of elements.\n        \n    Returns:\n        list: List of elements that occur only once in the input tuple.\n    \"\"\"\n    seen = set()\n    result = []\n    for element in tup:\n        if element not in seen:\n            seen.add(element)\n            result.append(element)\n    return result",
+  "latency_s": 1.3315882682800293,
+  "ollama_load_duration_s": 0.000444971,
+  "ollama_total_duration_s": 1.330506429,
+  "prompt_tokens": 48,
+  "output_tokens": 108,
+  "attempt": 1,
+  "error": null
+}

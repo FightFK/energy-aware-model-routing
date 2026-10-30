@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085530_b0897f0f",
+  "query_id": "squad_v2_362f02df50e9d3ca",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nGovernor Vaudreuil, who harboured ambitions to become the French commander in chief (in addition to his role as governor), acted during the winter of 1756 before those reinforcements arrived. Scouts had reported the weakness of the British supply chain, so he ordered an attack against the forts Shirley had erected at the Oneida Carry. In the March Battle of Fort Bull, French forces destroyed the fort and large quantities of supplies, including 45,000 pounds of gunpowder. They set back any British hopes for campaigns on Lake Ontario, and endangered the Oswego garrison, already short on supplies. French forces in the Ohio valley also continued to intrigue with Indians throughout the area, encouraging them to raid frontier settlements. This led to ongoing alarms along the western frontiers, with streams of refugees returning east to get away from the action.\n\nQuestion: How much gun powder was saved?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1020,
+      "prompt_word_count": 162,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.008823529411764706,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:55:30.610113+00:00",
+  "request_end": "2026-10-27T08:55:39.149356+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.649585596998804,
+    "cpu_package_energy_j": 360.05,
+    "cpu_core_energy_j": 343.44,
+    "cpu_package_avg_power_w": 41.62627168230217,
+    "cpu_core_avg_power_w": 39.70594846985101,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 374.2957302236169,
+    "gpu_avg_power_w": 43.27325581395349,
+    "gpu_peak_power_w": 79.06,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000157437,
+    "preflight_health_model_residency_s": 0.00487823,
+    "measurement_setup_s": 0.000900698,
+    "switch_unload_s": 0.109426725,
+    "request_wall_s": 8.539245204,
+    "ollama_load_s": 5.603244323,
+    "ollama_total_s": 8.538280872,
+    "ollama_after_load_s": 2.9350365489999994,
+    "http_minus_ollama_s": 0.0009643320000005673,
+    "measurement_finalize_s": 0.065205888,
+    "postflight_residency_s": 0.001249984,
+    "observed_decision_to_response_s": 8.654778364,
+    "minimal_hot_route_path_s": 8.539402641,
+    "minimal_route_path_with_unload_s": 8.648829366000001
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.53920602798462,
+  "ollama_load_duration_s": 5.603244323,
+  "ollama_total_duration_s": 8.538280872,
+  "prompt_tokens": 224,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

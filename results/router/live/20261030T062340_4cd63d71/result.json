@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062340_4cd63d71",
+  "query_id": "squad_v2_a6499906220b48ad",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe outcome was one of the most significant developments in a century of Anglo-French conflict. France ceded its territory east of the Mississippi to Great Britain. It ceded French Louisiana west of the Mississippi River (including New Orleans) to its ally Spain, in compensation for Spain's loss to Britain of Florida (Spain had ceded this to Britain in exchange for the return of Havana, Cuba). France's colonial presence north of the Caribbean was reduced to the islands of Saint Pierre and Miquelon, confirming Britain's position as the dominant colonial power in eastern North America.\n\nQuestion: What territory wasn't ceded to Britain?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:40.302896+00:00",
+  "request_end": "2026-10-30T06:23:40.495901+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19410772700211965,
+    "cpu_package_energy_j": 9.8,
+    "cpu_core_energy_j": 9.29,
+    "cpu_package_avg_power_w": 50.48742856018805,
+    "cpu_core_avg_power_w": 47.86002156368846,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.218391002905264,
+    "gpu_avg_power_w": 73.25,
+    "gpu_peak_power_w": 73.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 5.057e-06,
+    "preflight_health_model_residency_s": 0.004440593,
+    "measurement_setup_s": 0.000518758,
+    "switch_unload_s": 0.000574751,
+    "request_wall_s": 0.193006024,
+    "ollama_load_s": 0.000461397,
+    "ollama_total_s": 0.192270312,
+    "ollama_after_load_s": 0.191808915,
+    "http_minus_ollama_s": 0.0007357119999999995,
+    "measurement_finalize_s": 0.118251558,
+    "postflight_residency_s": 0.003329458,
+    "observed_decision_to_response_s": 0.198734709,
+    "minimal_hot_route_path_s": 0.193011081,
+    "minimal_route_path_with_unload_s": 0.19358583199999999
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.1929795742034912,
+  "ollama_load_duration_s": 0.000461397,
+  "ollama_total_duration_s": 0.192270312,
+  "prompt_tokens": 165,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

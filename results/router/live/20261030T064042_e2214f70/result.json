@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064042_e2214f70",
+  "query_id": "squad_v2_c131a910bd4b9346",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFor example, consider the deterministic sorting algorithm quicksort. This solves the problem of sorting a list of integers that is given as the input. The worst-case is when the input is sorted or sorted in reverse order, and the algorithm takes time O(n2) for this case. If we assume that all possible permutations of the input list are equally likely, the average time taken for sorting is O(n log n). The best case occurs when each pivoting divides the list in half, also needing O(n log n) time.\n\nQuestion: What is the expression used to denote a worst case complexity as expressed by time taken?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:42.770527+00:00",
+  "request_end": "2026-10-30T06:40:42.959829+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19066856399876997,
+    "cpu_package_energy_j": 4.27,
+    "cpu_core_energy_j": 3.89,
+    "cpu_package_avg_power_w": 22.394882042681907,
+    "cpu_core_avg_power_w": 20.401894881974854,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.791000615857484,
+    "gpu_avg_power_w": 67.08500000000001,
+    "gpu_peak_power_w": 67.59,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.122e-06,
+    "preflight_health_model_residency_s": 0.005756771,
+    "measurement_setup_s": 0.000643426,
+    "switch_unload_s": 0.000698577,
+    "request_wall_s": 0.189318399,
+    "ollama_load_s": 0.000436929,
+    "ollama_total_s": 0.187851333,
+    "ollama_after_load_s": 0.187414404,
+    "http_minus_ollama_s": 0.001467065999999989,
+    "measurement_finalize_s": 0.065210336,
+    "postflight_residency_s": 0.000871173,
+    "observed_decision_to_response_s": 0.196763682,
+    "minimal_hot_route_path_s": 0.189322521,
+    "minimal_route_path_with_unload_s": 0.190021098
+  },
+  "model_was_loaded_before": true,
+  "response": "O(n2)",
+  "latency_s": 0.18924999237060547,
+  "ollama_load_duration_s": 0.000436929,
+  "ollama_total_duration_s": 0.187851333,
+  "prompt_tokens": 165,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

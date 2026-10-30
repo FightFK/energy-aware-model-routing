@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062742_a82463f7",
+  "query_id": "gsm8k_ee47968ec53bbe68",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMatthew has a collection of 12 unique toy soldiers. He wants to sell them for a fair price. He found a buyer who is willing to pay for half his collection $5 per toy, and for the other half $7 per toy. If Matthew would agree to that offer, how much money would he earn?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:42.028518+00:00",
+  "request_end": "2026-10-30T06:27:45.495288+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.4685770929791033,
+    "cpu_package_energy_j": 56.0,
+    "cpu_core_energy_j": 49.7,
+    "cpu_package_avg_power_w": 16.144948922528496,
+    "cpu_core_avg_power_w": 14.328642168744041,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 272.1881636843093,
+    "gpu_avg_power_w": 78.47257142857143,
+    "gpu_peak_power_w": 82.4,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.228e-06,
+    "preflight_health_model_residency_s": 0.004872406,
+    "measurement_setup_s": 0.000789828,
+    "switch_unload_s": 0.000995699,
+    "request_wall_s": 3.46677806,
+    "ollama_load_s": 0.000603172,
+    "ollama_total_s": 3.465463873,
+    "ollama_after_load_s": 3.464860701,
+    "http_minus_ollama_s": 0.0013141870000001887,
+    "measurement_finalize_s": 0.115554863,
+    "postflight_residency_s": 0.001249413,
+    "observed_decision_to_response_s": 3.473679243,
+    "minimal_hot_route_path_s": 3.466782288,
+    "minimal_route_path_with_unload_s": 3.4677779870000003
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total earnings based on the two different prices offered by the buyer.\n\n**Step 1: Calculate the cost of the first half of the collection.**\nMatthew has a collection of **12** unique toy soldiers.\nThe buyer offers half of the collection for $5 per toy.\n$$ \\text{Cost}_1 = 12 \\times 5 = 60 $$\n\n**Step 2: Calculate the cost of the second half of the collection.**\nSince there are 12 toys in total, the other half is:\n$$ \\text{Half} = \\frac{12}{2} = 6 $$\nThe buyer offers this half for $7 per toy.\n$$ \\text{Cost}_2 = 6 \\times 7 = 42 $$\n\n**Step 3: Calculate the total earnings.**\nMatthew would earn the difference between the second half's price and the first half's price.\n$$ \\text{Total Earnings} = \\text{Cost}_2 - \\text{Cost}_1 $$\n$$ \\text{Total Earnings} = 42 - 60 = -18 $$\n\nThe negative result indicates that Matthew would lose money rather than earn money from this specific arrangement.\n\nFINAL ANSWER: -18",
+  "latency_s": 3.466719150543213,
+  "ollama_load_duration_s": 0.000603172,
+  "ollama_total_duration_s": 3.465463873,
+  "prompt_tokens": 101,
+  "output_tokens": 278,
+  "attempt": 1,
+  "error": null
+}

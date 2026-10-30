@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T082255_2cfdb345",
+  "query_id": "squad_v2_94e0ab83baa82983",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nNon-revolutionary civil disobedience is a simple disobedience of laws on the grounds that they are judged \"wrong\" by an individual conscience, or as part of an effort to render certain laws ineffective, to cause their repeal, or to exert pressure to get one's political wishes on some other issue. Revolutionary civil disobedience is more of an active attempt to overthrow a government (or to change cultural traditions, social customs, religious beliefs, etc...revolution doesn't have to be political, i.e. \"cultural revolution\", it simply implies sweeping and widespread change to a section of the social fabric). Gandhi's acts have been described as revolutionary civil disobedience. It has been claimed that the Hungarians under Ferenc Deák directed revolutionary civil disobedience against the Austrian government. Thoreau also wrote of civil disobedience accomplishing \"peaceable revolution.\" Howard Zinn, Harvey Wheeler, and others have identified the right espoused in The Declaration of Independence to \"alter or abolish\" an unjust government to be a principle of civil disobedience. \n\nQuestion: What group of people performed revolutionary civil disobedience toward the Austrian government?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1311,
+      "prompt_word_count": 195,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:22:55.994848+00:00",
+  "request_end": "2026-10-27T08:22:57.963122+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9702962880000996,
+    "cpu_package_energy_j": 138.65,
+    "cpu_core_energy_j": 134.46,
+    "cpu_package_avg_power_w": 70.3701269927952,
+    "cpu_core_avg_power_w": 68.24354327768657,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 125.80637343323836,
+    "gpu_avg_power_w": 63.8515,
+    "gpu_peak_power_w": 85.79,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000189682,
+    "preflight_health_model_residency_s": 0.005117771,
+    "measurement_setup_s": 0.001088286,
+    "switch_unload_s": 0.000922307,
+    "request_wall_s": 1.968273404,
+    "ollama_load_s": 0.000495068,
+    "ollama_total_s": 1.967320639,
+    "ollama_after_load_s": 1.966825571,
+    "http_minus_ollama_s": 0.0009527650000000776,
+    "measurement_finalize_s": 0.115055273,
+    "postflight_residency_s": 0.001005545,
+    "observed_decision_to_response_s": 1.975763505,
+    "minimal_hot_route_path_s": 1.968463086,
+    "minimal_route_path_with_unload_s": 1.969385393
+  },
+  "model_was_loaded_before": true,
+  "response": "The Hungarians under Ferenc Deák",
+  "latency_s": 1.9682438373565674,
+  "ollama_load_duration_s": 0.000495068,
+  "ollama_total_duration_s": 1.967320639,
+  "prompt_tokens": 266,
+  "output_tokens": 9,
+  "attempt": 1,
+  "error": null
+}

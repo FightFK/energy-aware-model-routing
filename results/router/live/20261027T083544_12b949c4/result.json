@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T083544_12b949c4",
+  "query_id": "gsm8k_bc10b57514d76124",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nGomer ate 5 less than 23 scoops of mashed potatoes.  If it takes 3 less than 6 potatoes to make 1 less than 3 scoops of mashed potatoes, how many potatoes did Gomer eat?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 274,
+      "prompt_word_count": 51,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 6,
+      "numeric_character_ratio": 0.025547445255474453,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 34,
+      "question_numeric_literal_count": 6
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:35:44.738627+00:00",
+  "request_end": "2026-10-27T08:36:38.778976+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 54.15991338399999,
+    "cpu_package_energy_j": 3879.57,
+    "cpu_core_energy_j": 3756.89,
+    "cpu_package_avg_power_w": 71.63176152984965,
+    "cpu_core_avg_power_w": 69.36661758232918,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 2102.7651684777147,
+    "gpu_avg_power_w": 38.82512059369203,
+    "gpu_peak_power_w": 82.3,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000188098,
+    "preflight_health_model_residency_s": 0.005118205,
+    "measurement_setup_s": 0.001040367,
+    "switch_unload_s": 0.118513206,
+    "request_wall_s": 54.040347602,
+    "ollama_load_s": 5.602531915,
+    "ollama_total_s": 54.039504624,
+    "ollama_after_load_s": 48.436972709,
+    "http_minus_ollama_s": 0.0008429779999943321,
+    "measurement_finalize_s": 0.115207819,
+    "postflight_residency_s": 0.00091215,
+    "observed_decision_to_response_s": 54.165451168,
+    "minimal_hot_route_path_s": 54.0405357,
+    "minimal_route_path_with_unload_s": 54.159048905999995
+  },
+  "model_was_loaded_before": false,
+  "response": "To solve this problem, we need to break down the information given in two steps: first determining the number of scoops Gomer ate, and then calculating the number of potatoes required for those scoops.\n\n**Step 1: Calculate the number of scoops Gomer ate.**\nThe problem states: \"Gomer ate 5 less than 23 scoops of mashed potatoes.\"\n$$ \\text{Scoops} = 23 - 5 $$\n$$ \\text{Scoops} = 18 $$\n\n**Step 2: Determine the number of potatoes needed per scoop.**\nThe problem states: \"it takes 3 less than 6 potatoes to make 1 less than 3 scoops of mashed potatoes.\"\nLet's break this down into two parts:\n1.  **Potatoes needed**: \"3 less than 6\"\n    $$ \\text{Potatoes} = 6 - 3 = 3 \\text{ potatoes} $$\n2.  **Scoops made**: \"1 less than 3 scoops\"\n    $$ \\text{Target Scoops} = 3 - 1 = 2 \\text{ scoops} $$\n\nSo, it takes 3 potatoes to make 2 scoops of mashed potatoes. We can find the rate of potatoes per scoop:\n$$ \\text{Potatoes per scoop} = \\frac{\\text{Total Potatoes}}{\\text{Total Scoops}} = \\frac{3}{2} = 1.5 \\text{ potatoes/scoop} $$\n\n**Step 3: Calculate the total potatoes Gomer ate.**\nGomer ate 18 scoops (from Step 1). We multiply the number of scoops by the rate calculated in Step 2.\n$$ \\text{Total Potatoes} = \\text{Scoops} \\times \\text{Potatoes per scoop} $$\n$$ \\text{Total Potatoes} = 18 \\times 1.5 $$\n$$ \\text{Total Potatoes} = 18 + 9 = 27 $$\n\nFINAL ANSWER: 27",
+  "latency_s": 54.04031705856323,
+  "ollama_load_duration_s": 5.602531915,
+  "ollama_total_duration_s": 54.039504624,
+  "prompt_tokens": 85,
+  "output_tokens": 444,
+  "attempt": 1,
+  "error": null
+}

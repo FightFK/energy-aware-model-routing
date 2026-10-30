@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085728_7689cd0d",
+  "query_id": "gsm8k_5cf4e26bd3d87da5",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMicheal loves riding a bike. He rode it at least 5 times a week and makes 25 kilometers each time. He did that for four weeks, and then he decided, to ride the bike only 2 times a week, but for 60 kilometers each time, and he did that for 3 weeks. How many kilometers did Micheal do in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 397,
+      "prompt_word_count": 77,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.017632241813602016,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 60,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:57:28.440849+00:00",
+  "request_end": "2026-10-27T08:58:05.760460+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 37.431957900998896,
+    "cpu_package_energy_j": 2583.33,
+    "cpu_core_energy_j": 2499.67,
+    "cpu_package_avg_power_w": 69.01402290610778,
+    "cpu_core_avg_power_w": 66.77903428431925,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1445.2277698490184,
+    "gpu_avg_power_w": 38.6094623655914,
+    "gpu_peak_power_w": 76.89,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000205826,
+    "preflight_health_model_residency_s": 0.005673953,
+    "measurement_setup_s": 0.001113663,
+    "switch_unload_s": 0.11122133,
+    "request_wall_s": 37.319610762,
+    "ollama_load_s": 5.56920605,
+    "ollama_total_s": 37.318665064,
+    "ollama_after_load_s": 31.749459014000003,
+    "http_minus_ollama_s": 0.0009456980000024373,
+    "measurement_finalize_s": 0.032893127,
+    "postflight_residency_s": 0.000986229,
+    "observed_decision_to_response_s": 37.43807439,
+    "minimal_hot_route_path_s": 37.319816588,
+    "minimal_route_path_with_unload_s": 37.431037918
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the total distance Michael rode, we need to calculate the distance for each period separately and then add them together.\n\n**Period 1:**\n- Frequency: At least 5 times a week (we use 5 as the base calculation).\n- Distance per ride: 25 kilometers.\n- Duration: 4 weeks.\n- Calculation: $5 \\text{ rides/week} \\times 25 \\text{ km/ride} \\times 4 \\text{ weeks}$\n- $5 \\times 25 = 125$ km per week\n- $125 \\times 4 = 500$ km\n\n**Period 2:**\n- Frequency: 2 times a week.\n- Distance per ride: 60 kilometers.\n- Duration: 3 weeks.\n- Calculation: $2 \\text{ rides/week} \\times 60 \\text{ km/ride} \\times 3 \\text{ weeks}$\n- $2 \\times 60 = 120$ km per week\n- $120 \\times 3 = 360$ km\n\n**Total Distance:**\n- Add the distances from both periods: $500 + 360 = 860$ km.\n\nFINAL ANSWER: 860",
+  "latency_s": 37.319580078125,
+  "ollama_load_duration_s": 5.56920605,
+  "ollama_total_duration_s": 37.318665064,
+  "prompt_tokens": 114,
+  "output_tokens": 284,
+  "attempt": 1,
+  "error": null
+}

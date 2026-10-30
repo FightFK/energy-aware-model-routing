@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062151_d1f84092",
+  "query_id": "squad_v2_40cdff7315381251",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nVictoria is the centre of dairy farming in Australia. It is home to 60% of Australia's 3 million dairy cattle and produces nearly two-thirds of the nation's milk, almost 6.4 billion litres. The state also has 2.4 million beef cattle, with more than 2.2 million cattle and calves slaughtered each year. In 2003–04, Victorian commercial fishing crews and aquaculture industry produced 11,634 tonnes of seafood valued at nearly A$109 million. Blacklipped abalone is the mainstay of the catch, bringing in A$46 million, followed by southern rock lobster worth A$13.7 million. Most abalone and rock lobster is exported to Asia.\n\nQuestion: To where is most of the abalone and lobster caught in Victorian waters shipped?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:51.573512+00:00",
+  "request_end": "2026-10-30T06:21:51.759408+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1870865410019178,
+    "cpu_package_energy_j": 9.19,
+    "cpu_core_energy_j": 8.77,
+    "cpu_package_avg_power_w": 49.121652208566914,
+    "cpu_core_avg_power_w": 46.8767018355965,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.519831323848338,
+    "gpu_avg_power_w": 66.92,
+    "gpu_peak_power_w": 67.3,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.639e-06,
+    "preflight_health_model_residency_s": 0.004111552,
+    "measurement_setup_s": 0.000503378,
+    "switch_unload_s": 0.00067027,
+    "request_wall_s": 0.18590442,
+    "ollama_load_s": 0.00041556,
+    "ollama_total_s": 0.184919394,
+    "ollama_after_load_s": 0.18450383399999998,
+    "http_minus_ollama_s": 0.000985026,
+    "measurement_finalize_s": 0.065387025,
+    "postflight_residency_s": 0.001177312,
+    "observed_decision_to_response_s": 0.191364457,
+    "minimal_hot_route_path_s": 0.185908059,
+    "minimal_route_path_with_unload_s": 0.186578329
+  },
+  "model_was_loaded_before": true,
+  "response": "To Asia.",
+  "latency_s": 0.18586111068725586,
+  "ollama_load_duration_s": 0.00041556,
+  "ollama_total_duration_s": 0.184919394,
+  "prompt_tokens": 216,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

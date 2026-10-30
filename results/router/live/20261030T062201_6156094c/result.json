@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062201_6156094c",
+  "query_id": "mbpp_7045d16ae7f043ec",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the first missing positive number.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:01.553001+00:00",
+  "request_end": "2026-10-30T06:22:03.756455+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.204704903997481,
+    "cpu_package_energy_j": 36.81,
+    "cpu_core_energy_j": 32.81,
+    "cpu_package_avg_power_w": 16.69611199814434,
+    "cpu_core_avg_power_w": 14.881810232521483,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 169.57187127518804,
+    "gpu_avg_power_w": 76.91363636363636,
+    "gpu_peak_power_w": 81.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.536e-06,
+    "preflight_health_model_residency_s": 0.00474188,
+    "measurement_setup_s": 0.000580784,
+    "switch_unload_s": 0.000648798,
+    "request_wall_s": 2.203465726,
+    "ollama_load_s": 0.000393357,
+    "ollama_total_s": 2.202323044,
+    "ollama_after_load_s": 2.201929687,
+    "http_minus_ollama_s": 0.001142682000000228,
+    "measurement_finalize_s": 0.065176768,
+    "postflight_residency_s": 0.001192774,
+    "observed_decision_to_response_s": 2.209612644,
+    "minimal_hot_route_path_s": 2.203469262,
+    "minimal_route_path_with_unload_s": 2.2041180600000003
+  },
+  "model_was_loaded_before": true,
+  "response": "def first_missing_positive(nums):\n    \"\"\"\n    Find the first missing positive integer in the list of integers.\n    \n    Parameters:\n        nums (list[int]): A list of integers.\n        \n    Returns:\n        int: The first missing positive integer, or 0 if no positive numbers are present.\n    \"\"\"\n    # Initialize a set to store seen positive numbers\n    seen = set()\n    result = 0\n    \n    for num in nums:\n        # Check if the number is within the valid range [1, len(nums)]\n        if 1 <= num <= len(nums):\n            seen.add(num)\n    \n    # Find the first missing positive number\n    for i in range(1, len(nums) + 1):\n        if i not in seen:\n            return i\n    \n    return result",
+  "latency_s": 2.2034053802490234,
+  "ollama_load_duration_s": 0.000393357,
+  "ollama_total_duration_s": 2.202323044,
+  "prompt_tokens": 45,
+  "output_tokens": 176,
+  "attempt": 1,
+  "error": null
+}

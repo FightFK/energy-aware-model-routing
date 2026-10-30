@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063427_5fc387af",
+  "query_id": "gsm8k_9c499c3ddf63c6ea",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJake is shopping at a clothing store. The store has a buy one get one 50% off deal on T-shirts. Jake buys 2 T-shirts. The original price of each T-shirt is $8. Then, Jake buys a pair of shoes that is 40% off the original price. The original price of the shoes is $40. What is the total amount of money Jake spends at the store?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:27.797605+00:00",
+  "request_end": "2026-10-30T06:34:31.857767+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.061412726005074,
+    "cpu_package_energy_j": 60.45,
+    "cpu_core_energy_j": 53.27,
+    "cpu_package_avg_power_w": 14.883983499864694,
+    "cpu_core_avg_power_w": 13.116125740906407,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 322.8112369946983,
+    "gpu_avg_power_w": 79.4825,
+    "gpu_peak_power_w": 82.48,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.77e-06,
+    "preflight_health_model_residency_s": 0.004539201,
+    "measurement_setup_s": 0.00053629,
+    "switch_unload_s": 0.000692397,
+    "request_wall_s": 4.060173901,
+    "ollama_load_s": 0.000337377,
+    "ollama_total_s": 4.059040398,
+    "ollama_after_load_s": 4.0587030209999995,
+    "http_minus_ollama_s": 0.0011335030000001467,
+    "measurement_finalize_s": 0.019726738,
+    "postflight_residency_s": 0.003767536,
+    "observed_decision_to_response_s": 4.066116716,
+    "minimal_hot_route_path_s": 4.060177671,
+    "minimal_route_path_with_unload_s": 4.060870068
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount of money Jake spends, we need to calculate the cost for each item separately and then sum them up.\n\n**Step 1: Calculate the cost of the T-shirts.**\n*   **Original Price:** $8 per shirt.\n*   **Discount:** Buy one get one 50% off. This means he gets two shirts for the price of one, or effectively, he pays half the original price for each shirt.\n    *   Cost per shirt = $\\$8 \\times 0.50 = \\$4$.\n*   **Total T-shirt Cost:** $2 \\text{ shirts} \\times \\$4/\\text{shirt} = \\$8$.\n\n**Step 2: Calculate the cost of the shoes.**\n*   **Original Price:** $40.\n*   **Discount:** 40% off. This means he pays 60% of the original price ($100\\% - 40\\%$).\n    *   Cost per shoe = $\\$40 \\times (1 - 0.40) = \\$40 \\times 0.60 = \\$24$.\n*   **Total Shoe Cost:** $1 \\text{ pair of shoes} \\times \\$24/\\text{pair} = \\$24$.\n\n**Step 3: Calculate the total amount spent.**\n*   Total Spent = Cost of T-shirts + Cost of Shoes\n*   Total Spent = $\\$8 + \\$24 = \\$32$.\n\nFINAL ANSWER: 32",
+  "latency_s": 4.060116529464722,
+  "ollama_load_duration_s": 0.000337377,
+  "ollama_total_duration_s": 4.059040398,
+  "prompt_tokens": 123,
+  "output_tokens": 332,
+  "attempt": 1,
+  "error": null
+}

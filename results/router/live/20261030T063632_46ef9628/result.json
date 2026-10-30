@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063632_46ef9628",
+  "query_id": "gsm8k_bdc5d8a48c238979",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nDenise and Daniel are reading the same book. Yesterday, Denise read 10 pages while Daniel read 13 pages. Today, Denise read 5 more than as many pages as what Daniel read yesterday, while Daniel was not able to read any pages today. How many more pages did Denise read more than Daniel?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:32.603134+00:00",
+  "request_end": "2026-10-30T06:36:38.157558+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.555617398000322,
+    "cpu_package_energy_j": 84.64,
+    "cpu_core_energy_j": 74.82,
+    "cpu_package_avg_power_w": 15.235030409125212,
+    "cpu_core_avg_power_w": 13.467450085193152,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 447.5655881441769,
+    "gpu_avg_power_w": 80.56090909090909,
+    "gpu_peak_power_w": 82.97,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.418e-06,
+    "preflight_health_model_residency_s": 0.003800385,
+    "measurement_setup_s": 0.00051323,
+    "switch_unload_s": 0.000661323,
+    "request_wall_s": 5.554433952,
+    "ollama_load_s": 0.000473827,
+    "ollama_total_s": 5.553407037,
+    "ollama_after_load_s": 5.55293321,
+    "http_minus_ollama_s": 0.0010269149999997396,
+    "measurement_finalize_s": 0.019075444,
+    "postflight_residency_s": 0.001707509,
+    "observed_decision_to_response_s": 5.559581546,
+    "minimal_hot_route_path_s": 5.5544373700000005,
+    "minimal_route_path_with_unload_s": 5.555098693
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the known values:**\n    *   Pages Denise read yesterday ($D_{yesterday}$) = 10 pages.\n    *   Pages Daniel read yesterday ($D_{yesterday}$) = 13 pages.\n\n2.  **Calculate what Daniel read today:**\n    *   The problem states: \"Daniel was not able to read any pages today.\"\n    *   Therefore, $D_{today} = 0$ pages.\n\n3.  **Calculate what Denise read today:**\n    *   The problem states: \"Today, Denise read 5 more than as many pages as what Daniel read yesterday.\"\n    *   First, find the amount of pages Daniel read yesterday (from step 2): $13$ pages.\n    *   Next, add 5 to that amount: $13 + 5 = 18$.\n    *   So, Denise read 18 pages today.\n\n4.  **Calculate the difference in pages read:**\n    *   The question asks: \"How many more pages did Denise read more than Daniel?\"\n    *   Denise's total today ($D_{today}$) = 18 pages.\n    *   Daniel's total today ($D_{today}$) = 0 pages.\n    *   Difference = $18 - 0 = 18$.\n\nAlternatively, we can calculate the difference based on yesterday:\n*   Denise read 10 pages yesterday.\n*   Daniel read 13 pages yesterday.\n*   The difference in pages read yesterday is $10 - 13 = -3$ (Daniel read more).\n*   Since today's reading for both is 0, the total difference remains the same: $-3$.\n\nLet's double-check the wording \"How many more pages did Denise read more than Daniel?\"\nThis implies finding the absolute difference or simply stating how much Denise exceeded Daniel.\nDenise's total = 18.\nDaniel's total = 0.\n$18 - 0 = 18$.\n\nFinal Answer: 18",
+  "latency_s": 5.554386854171753,
+  "ollama_load_duration_s": 0.000473827,
+  "ollama_total_duration_s": 5.553407037,
+  "prompt_tokens": 101,
+  "output_tokens": 460,
+  "attempt": 1,
+  "error": null
+}

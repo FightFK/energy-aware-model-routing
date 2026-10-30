@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064941_da347469",
+  "query_id": "mbpp_83f814f7a92e365c",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to delete the smallest element from the given heap and then insert a new item.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:41.391092+00:00",
+  "request_end": "2026-10-30T06:49:44.130579+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.740942657983396,
+    "cpu_package_energy_j": 42.28,
+    "cpu_core_energy_j": 37.4,
+    "cpu_package_avg_power_w": 15.425350062269022,
+    "cpu_core_avg_power_w": 13.64494068895131,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 214.45338388851573,
+    "gpu_avg_power_w": 78.24074074074075,
+    "gpu_peak_power_w": 82.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.432e-06,
+    "preflight_health_model_residency_s": 0.005211183,
+    "measurement_setup_s": 0.00056959,
+    "switch_unload_s": 0.000874925,
+    "request_wall_s": 2.739485805,
+    "ollama_load_s": 0.000492157,
+    "ollama_total_s": 2.738545324,
+    "ollama_after_load_s": 2.738053167,
+    "http_minus_ollama_s": 0.0009404810000002151,
+    "measurement_finalize_s": 0.035141224,
+    "postflight_residency_s": 0.004498835,
+    "observed_decision_to_response_s": 2.746332269,
+    "minimal_hot_route_path_s": 2.739490237,
+    "minimal_route_path_with_unload_s": 2.7403651620000002
+  },
+  "model_was_loaded_before": true,
+  "response": "import heapq\n\ndef delete_smallest(heap):\n    \"\"\"\n    Deletes the smallest element from a heap and inserts a new item at its position.\n    \n    Parameters:\n        heap (list): The current heap structure.\n    \n    Returns:\n        list: A new heap with the smallest element removed and an inserted item.\n    \"\"\"\n    # Create a copy of the heap to avoid modifying the original\n    new_heap = heap.copy()\n    \n    # Remove the smallest element\n    min_element = heapq.heappop(new_heap)\n    \n    # Insert the new item at the position where the smallest element was\n    heapq.heappush(new_heap, min_element)\n    \n    return new_heap\n\n# Example usage:\nif __name__ == \"__main__\":\n    original_heap = [5, 3, 8, 1, 2]\n    print(\"Original heap:\", original_heap)\n    result_heap = delete_smallest(original_heap)\n    print(\"Result heap:\", result_heap)",
+  "latency_s": 2.739454984664917,
+  "ollama_load_duration_s": 0.000492157,
+  "ollama_total_duration_s": 2.738545324,
+  "prompt_tokens": 52,
+  "output_tokens": 214,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,7 @@
+def remove_char(s, char):
+    """Remove all occurrences of a character from a string."""
+    return s.replace(char, "")
+
+assert remove_Char("aba",'a') == "b"
+assert remove_Char("toggle",'g') == "tole"
+assert remove_Char("aabbc",'b') == "aac"

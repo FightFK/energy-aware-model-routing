@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083106_0b0060bf",
+  "query_id": "squad_v2_f47610067e812b2a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAs interesting examples of expositions the most notable are: the world's first Museum of Posters boasting one of the largest collections of art posters in the world, Museum of Hunting and Riding and the Railway Museum. From among Warsaw's 60 museums, the most prestigious ones are National Museum with a collection of works whose origin ranges in time from antiquity till the present epoch as well as one of the best collections of paintings in the country including some paintings from Adolf Hitler's private collection, and Museum of the Polish Army whose set portrays the history of arms.\n\nQuestion: What is Warsaw's Riding Museum one of?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 752,
+      "prompt_word_count": 126,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.0026595744680851063,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:31:06.988883+00:00",
+  "request_end": "2026-10-27T08:31:15.518564+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.643199849000666,
+    "cpu_package_energy_j": 350.68,
+    "cpu_core_energy_j": 334.2,
+    "cpu_package_avg_power_w": 40.57293665846983,
+    "cpu_core_avg_power_w": 38.66623540338946,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 362.2253203541663,
+    "gpu_avg_power_w": 41.90870588235294,
+    "gpu_peak_power_w": 75.32,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000141931,
+    "preflight_health_model_residency_s": 0.005088701,
+    "measurement_setup_s": 0.000868238,
+    "switch_unload_s": 0.112638443,
+    "request_wall_s": 8.529679941,
+    "ollama_load_s": 5.55744251,
+    "ollama_total_s": 8.528842876,
+    "ollama_after_load_s": 2.971400366000001,
+    "http_minus_ollama_s": 0.0008370649999989155,
+    "measurement_finalize_s": 0.022604457,
+    "postflight_residency_s": 0.000828999,
+    "observed_decision_to_response_s": 8.648584516,
+    "minimal_hot_route_path_s": 8.529821872,
+    "minimal_route_path_with_unload_s": 8.642460315
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.52964973449707,
+  "ollama_load_duration_s": 5.55744251,
+  "ollama_total_duration_s": 8.528842876,
+  "prompt_tokens": 163,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

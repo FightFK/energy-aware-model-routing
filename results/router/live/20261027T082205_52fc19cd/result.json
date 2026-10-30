@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T082205_52fc19cd",
+  "query_id": "gsm8k_eaf89db7108470dc",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMike decides he wants to replace his movie collection with digital versions.  He has 600 movies.  A third of the movies are in various series and he knows he can get those for only $6 of the cost of a normal movie by just buying the series together.  40% of the remaining movies are older movies which are $5.  How much does replacing the movies cost if a normal movie costs $10?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 484,
+      "prompt_word_count": 89,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.01859504132231405,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 72,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:22:05.862327+00:00",
+  "request_end": "2026-10-27T08:22:55.818283+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 49.957898057999955,
+    "cpu_package_energy_j": 4277.4,
+    "cpu_core_energy_j": 4160.92,
+    "cpu_package_avg_power_w": 85.62009544584998,
+    "cpu_core_avg_power_w": 83.2885321790214,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1915.334649840888,
+    "gpu_avg_power_w": 38.33897590361446,
+    "gpu_peak_power_w": 59.97,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000211344,
+    "preflight_health_model_residency_s": 0.005382241,
+    "measurement_setup_s": 0.000980883,
+    "switch_unload_s": 0.000948632,
+    "request_wall_s": 49.955957287,
+    "ollama_load_s": 0.000464178,
+    "ollama_total_s": 49.955168595,
+    "ollama_after_load_s": 49.954704417,
+    "http_minus_ollama_s": 0.0007886919999933184,
+    "measurement_finalize_s": 0.065038123,
+    "postflight_residency_s": 0.001001553,
+    "observed_decision_to_response_s": 49.96365347,
+    "minimal_hot_route_path_s": 49.956168631,
+    "minimal_route_path_with_unload_s": 49.957117262999994
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total cost, let's break down the problem step by step:\n\n1.  **Total number of movies**: 600.\n2.  **Cost of a normal movie**: $10.\n\n**Step 1: Calculate the cost for the movies in series.**\n*   Number of movies in series = $\\frac{1}{3}$ of 600.\n    $$ \\frac{1}{3} \\times 600 = 200 \\text{ movies} $$\n*   Cost per \"series pack\" = $6 (which is the cost for these specific movies).\n*   Total cost for series movies = $200 \\times \\$6 = \\$1,200$.\n\n**Step 2: Calculate the number of remaining movies.**\n*   Remaining movies = Total - Series movies.\n    $$ 600 - 200 = 400 \\text{ movies} $$\n\n**Step 3: Calculate the cost for the older movies.**\n*   Number of older movies = 40% of the remaining movies.\n    $$ 0.40 \\times 400 = 160 \\text{ movies} $$\n*   Cost per older movie = $5.\n*   Total cost for older movies = $160 \\times \\$5 = \\$800$.\n\n**Step 4: Calculate the cost for the remaining non-series, non-older movies.**\n*   These are the movies that are neither in a series nor older.\n    $$ \\text{Remaining count} = 400 - 160 = 240 \\text{ movies} $$\n*   Cost per normal movie = $10.\n*   Total cost for these movies = $240 \\times \\$10 = \\$2,400$.\n\n**Step 5: Calculate the total cost.**\n*   Total Cost = (Cost of series) + (Cost of older) + (Cost of normal)\n    $$ \\$1,200 + \\$800 + \\$2,400 = \\$4,400 $$\n\nFINAL ANSWER: 4400",
+  "latency_s": 49.95592713356018,
+  "ollama_load_duration_s": 0.000464178,
+  "ollama_total_duration_s": 49.955168595,
+  "prompt_tokens": 127,
+  "output_tokens": 472,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063723_f732046d",
+  "query_id": "squad_v2_c29a7724c6c013cd",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSeveral procedures enable the Scottish Parliament to scrutinise the Government. The First Minister or members of the cabinet can deliver statements to Parliament upon which MSPs are invited to question. For example, at the beginning of each parliamentary year, the First Minister delivers a statement to the chamber setting out the Government's legislative programme for the forthcoming year. After the statement has been delivered, the leaders of the opposition parties and other MSPs question the First Minister on issues related to the substance of the statement.\n\nQuestion: What enables the Scottish Parliament to scrutinize the government?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:23.677861+00:00",
+  "request_end": "2026-10-30T06:37:24.455736+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.7798507020052057,
+    "cpu_package_energy_j": 9.77,
+    "cpu_core_energy_j": 8.37,
+    "cpu_package_avg_power_w": 12.52803898858936,
+    "cpu_core_avg_power_w": 10.732823575690167,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 51.882492391028826,
+    "gpu_avg_power_w": 66.52875,
+    "gpu_peak_power_w": 72.27,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.035e-06,
+    "preflight_health_model_residency_s": 0.004769514,
+    "measurement_setup_s": 0.000894659,
+    "switch_unload_s": 0.001066974,
+    "request_wall_s": 0.77787739,
+    "ollama_load_s": 0.000383035,
+    "ollama_total_s": 0.776832305,
+    "ollama_after_load_s": 0.77644927,
+    "http_minus_ollama_s": 0.0010450850000000012,
+    "measurement_finalize_s": 0.068913589,
+    "postflight_residency_s": 0.004119944,
+    "observed_decision_to_response_s": 0.784856966,
+    "minimal_hot_route_path_s": 0.777881425,
+    "minimal_route_path_with_unload_s": 0.778948399
+  },
+  "model_was_loaded_before": true,
+  "response": "The context states that \"Several procedures enable the Scottish Parliament to scrutinise the Government.\" It further explains that these procedures allow the First Minister or cabinet members to deliver statements, which then invite MSPs to question them. Therefore, several procedures are the answer.",
+  "latency_s": 0.7778387069702148,
+  "ollama_load_duration_s": 0.000383035,
+  "ollama_total_duration_s": 0.776832305,
+  "prompt_tokens": 150,
+  "output_tokens": 52,
+  "attempt": 1,
+  "error": null
+}

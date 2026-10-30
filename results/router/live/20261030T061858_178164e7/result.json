@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061858_178164e7",
+  "query_id": "squad_v2_f399840c1f46d90b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nParliamentary time is also set aside for question periods in the debating chamber. A \"General Question Time\" takes place on a Thursday between 11:40 a.m. and 12 p.m. where members can direct questions to any member of the Scottish Government. At 2.30pm, a 40-minute long themed \"Question Time\" takes place, where members can ask questions of ministers in departments that are selected for questioning that sitting day, such as health and justice or education and transport. Between 12 p.m. and 12:30 p.m. on Thursdays, when Parliament is sitting, First Minister's Question Time takes place. This gives members an opportunity to question the First Minister directly on issues under their jurisdiction. Opposition leaders ask a general question of the First Minister and then supplementary questions. Such a practice enables a \"lead-in\" to the questioner, who then uses their supplementary question to ask the First Minister any issue. The four general questions available to opposition leaders are:\n\nQuestion: What is the time when members can ask questions to only particular members of Scottiish Government?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:58.887125+00:00",
+  "request_end": "2026-10-30T06:18:59.915468+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.0297705449920613,
+    "cpu_package_energy_j": 15.26,
+    "cpu_core_energy_j": 13.47,
+    "cpu_package_avg_power_w": 14.818835199949948,
+    "cpu_core_avg_power_w": 13.080583888815584,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 75.39053136941381,
+    "gpu_avg_power_w": 73.211,
+    "gpu_peak_power_w": 75.36,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.846e-06,
+    "preflight_health_model_residency_s": 0.005185543,
+    "measurement_setup_s": 0.000590687,
+    "switch_unload_s": 0.000822932,
+    "request_wall_s": 1.028345546,
+    "ollama_load_s": 0.000390374,
+    "ollama_total_s": 1.027300644,
+    "ollama_after_load_s": 1.0269102700000001,
+    "http_minus_ollama_s": 0.0010449019999998477,
+    "measurement_finalize_s": 0.036678921,
+    "postflight_residency_s": 0.004230981,
+    "observed_decision_to_response_s": 1.0351349,
+    "minimal_hot_route_path_s": 1.028349392,
+    "minimal_route_path_with_unload_s": 1.029172324
+  },
+  "model_was_loaded_before": true,
+  "response": "The text states that a \"General Question Time\" takes place on a Thursday between 11:40 a.m. and 12 p.m., where members can direct questions to **any** member of the Scottish Government, not just particular ones. Therefore, the answer is not explicitly provided in the context.\n\nUNANSWERABLE",
+  "latency_s": 1.0283069610595703,
+  "ollama_load_duration_s": 0.000390374,
+  "ollama_total_duration_s": 1.027300644,
+  "prompt_tokens": 272,
+  "output_tokens": 70,
+  "attempt": 1,
+  "error": null
+}

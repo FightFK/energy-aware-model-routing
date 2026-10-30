@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064934_36f87719",
+  "query_id": "squad_v2_2ab726f3950692cb",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nUntil the early 1980s, industry was a major source of water pollution. Although many plants and factories can be found along the Rhine up into Switzerland, it is along the Lower Rhine that the bulk of them are concentrated, as the river passes the major cities of Cologne, Düsseldorf and Duisburg. Duisburg is the home of Europe's largest inland port and functions as a hub to the sea ports of Rotterdam, Antwerp and Amsterdam. The Ruhr, which joins the Rhine in Duisburg, is nowadays a clean river, thanks to a combination of stricter environmental controls, a transition from heavy industry to light industry and cleanup measures, such as the reforestation of Slag and brownfields. The Ruhr currently provides the region with drinking water. It contributes 70 m3/s (2,500 cu ft/s) to the Rhine. Other rivers in the Ruhr Area, above all, the Emscher, still carry a considerable degree of pollution.\n\nQuestion: What was a major source of water pollution after the early 1980s?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:34.619631+00:00",
+  "request_end": "2026-10-30T06:49:34.829011+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.21112206199904904,
+    "cpu_package_energy_j": 5.33,
+    "cpu_core_energy_j": 4.92,
+    "cpu_package_avg_power_w": 25.24605884165724,
+    "cpu_core_avg_power_w": 23.304054315375915,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.492136909490217,
+    "gpu_avg_power_w": 73.38,
+    "gpu_peak_power_w": 73.47,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 7.735e-06,
+    "preflight_health_model_residency_s": 0.006870037,
+    "measurement_setup_s": 0.000724796,
+    "switch_unload_s": 0.001002587,
+    "request_wall_s": 0.209381378,
+    "ollama_load_s": 0.000514446,
+    "ollama_total_s": 0.208351842,
+    "ollama_after_load_s": 0.207837396,
+    "http_minus_ollama_s": 0.0010295359999999976,
+    "measurement_finalize_s": 0.035903412,
+    "postflight_residency_s": 0.003969235,
+    "observed_decision_to_response_s": 0.218300588,
+    "minimal_hot_route_path_s": 0.20938911300000002,
+    "minimal_route_path_with_unload_s": 0.21039170000000001
+  },
+  "model_was_loaded_before": true,
+  "response": "Industry",
+  "latency_s": 0.20934057235717773,
+  "ollama_load_duration_s": 0.000514446,
+  "ollama_total_duration_s": 0.208351842,
+  "prompt_tokens": 261,
+  "output_tokens": 2,
+  "attempt": 1,
+  "error": null
+}

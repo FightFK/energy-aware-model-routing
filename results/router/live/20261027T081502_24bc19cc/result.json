@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081502_24bc19cc",
+  "query_id": "squad_v2_c861611ae8b3bad6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nParliamentary time is also set aside for question periods in the debating chamber. A \"General Question Time\" takes place on a Thursday between 11:40 a.m. and 12 p.m. where members can direct questions to any member of the Scottish Government. At 2.30pm, a 40-minute long themed \"Question Time\" takes place, where members can ask questions of ministers in departments that are selected for questioning that sitting day, such as health and justice or education and transport. Between 12 p.m. and 12:30 p.m. on Thursdays, when Parliament is sitting, First Minister's Question Time takes place. This gives members an opportunity to question the First Minister directly on issues under their jurisdiction. Opposition leaders ask a general question of the First Minister and then supplementary questions. Such a practice enables a \"lead-in\" to the questioner, who then uses their supplementary question to ask the First Minister any issue. The four general questions available to opposition leaders are:\n\nQuestion: The Second Minister's Question Time takes place between what times on Thursdays?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1200,
+      "prompt_word_count": 195,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 8,
+      "numeric_character_ratio": 0.014166666666666666,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:15:02.046060+00:00",
+  "request_end": "2026-10-27T08:15:04.030075+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9860914689998026,
+    "cpu_package_energy_j": 124.35,
+    "cpu_core_energy_j": 120.44,
+    "cpu_package_avg_power_w": 62.61040941010776,
+    "cpu_core_avg_power_w": 60.641718611607395,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 101.96494297271536,
+    "gpu_avg_power_w": 51.3395,
+    "gpu_peak_power_w": 82.18,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000183998,
+    "preflight_health_model_residency_s": 0.005186227,
+    "measurement_setup_s": 0.001049528,
+    "switch_unload_s": 0.001014658,
+    "request_wall_s": 1.984016171,
+    "ollama_load_s": 0.000531202,
+    "ollama_total_s": 1.982972077,
+    "ollama_after_load_s": 1.9824408750000002,
+    "http_minus_ollama_s": 0.0010440939999998289,
+    "measurement_finalize_s": 0.064851341,
+    "postflight_residency_s": 0.00092787,
+    "observed_decision_to_response_s": 1.991681152,
+    "minimal_hot_route_path_s": 1.984200169,
+    "minimal_route_path_with_unload_s": 1.9852148269999998
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 1.9839818477630615,
+  "ollama_load_duration_s": 0.000531202,
+  "ollama_total_duration_s": 1.982972077,
+  "prompt_tokens": 268,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

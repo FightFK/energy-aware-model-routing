@@ -1,0 +1,18 @@
+{
+  "state": "stopped_by_user",
+  "updated_at": "2026-10-30T06:49:50.723919+00:00",
+  "planned": 4800,
+  "completed": 760,
+  "successful": 760,
+  "failed": 0,
+  "by_dataset": {
+    "gsm8k": 249,
+    "squad_v2": 252,
+    "mbpp": 259
+  },
+  "by_scenario": {
+    "small": 760
+  },
+  "phase": "small",
+  "error": null
+}

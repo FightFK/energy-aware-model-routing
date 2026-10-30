@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081813_38dd2449",
+  "query_id": "squad_v2_2e90ff5df2c57da7",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSubject Committees are established at the beginning of each parliamentary session, and again the members on each committee reflect the balance of parties across Parliament. Typically each committee corresponds with one (or more) of the departments (or ministries) of the Scottish Government. The current Subject Committees in the fourth Session are: Economy, Energy and Tourism; Education and Culture; Health and Sport; Justice; Local Government and Regeneration; Rural Affairs, Climate Change and Environment; Welfare Reform; and Infrastructure and Capital Investment.\n\nQuestion: When are subject committees established?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 732,
+      "prompt_word_count": 101,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:18:13.734397+00:00",
+  "request_end": "2026-10-27T08:18:18.551824+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.012447891000193,
+    "cpu_package_energy_j": 191.5,
+    "cpu_core_energy_j": 182.25,
+    "cpu_package_avg_power_w": 38.20488594880689,
+    "cpu_core_avg_power_w": 36.359480230653034,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 193.59276742536582,
+    "gpu_avg_power_w": 38.6224,
+    "gpu_peak_power_w": 43.08,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000158236,
+    "preflight_health_model_residency_s": 0.004456375,
+    "measurement_setup_s": 0.000812911,
+    "switch_unload_s": 0.19419375,
+    "request_wall_s": 4.817426807,
+    "ollama_load_s": 3.027126944,
+    "ollama_total_s": 4.816490982,
+    "ollama_after_load_s": 1.7893640380000004,
+    "http_minus_ollama_s": 0.0009358250000000012,
+    "measurement_finalize_s": 0.118300665,
+    "postflight_residency_s": 0.003521271,
+    "observed_decision_to_response_s": 5.017217823,
+    "minimal_hot_route_path_s": 4.817585043,
+    "minimal_route_path_with_unload_s": 5.011778793
+  },
+  "model_was_loaded_before": false,
+  "response": "Subject Committees are established at the beginning of each parliamentary session.",
+  "latency_s": 4.8173909187316895,
+  "ollama_load_duration_s": 3.027126944,
+  "ollama_total_duration_s": 4.816490982,
+  "prompt_tokens": 146,
+  "output_tokens": 13,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084010_74971352",
+  "query_id": "squad_v2_aa293be335f07d21",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nMuch of the work of the Scottish Parliament is done in committee. The role of committees is stronger in the Scottish Parliament than in other parliamentary systems, partly as a means of strengthening the role of backbenchers in their scrutiny of the government and partly to compensate for the fact that there is no revising chamber. The principal role of committees in the Scottish Parliament is to take evidence from witnesses, conduct inquiries and scrutinise legislation. Committee meetings take place on Tuesday, Wednesday and Thursday morning when Parliament is sitting. Committees can also meet at other locations throughout Scotland.\n\nQuestion: Where is much of the work of the Scottish Parliament done?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 822,
+      "prompt_word_count": 127,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:40:10.806211+00:00",
+  "request_end": "2026-10-27T08:40:11.927247+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.1229795399995055,
+    "cpu_package_energy_j": 69.42,
+    "cpu_core_energy_j": 67.16,
+    "cpu_package_avg_power_w": 61.81768903824425,
+    "cpu_core_avg_power_w": 59.80518576503145,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 48.45554626048775,
+    "gpu_avg_power_w": 43.14909090909091,
+    "gpu_peak_power_w": 60.14,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000157969,
+    "preflight_health_model_residency_s": 0.004736092,
+    "measurement_setup_s": 0.000872109,
+    "switch_unload_s": 0.001057055,
+    "request_wall_s": 1.121037728,
+    "ollama_load_s": 0.000497385,
+    "ollama_total_s": 1.119973884,
+    "ollama_after_load_s": 1.119476499,
+    "http_minus_ollama_s": 0.001063843999999925,
+    "measurement_finalize_s": 0.033157733,
+    "postflight_residency_s": 0.001212161,
+    "observed_decision_to_response_s": 1.128036083,
+    "minimal_hot_route_path_s": 1.1211956969999999,
+    "minimal_route_path_with_unload_s": 1.1222527519999999
+  },
+  "model_was_loaded_before": true,
+  "response": "in committee",
+  "latency_s": 1.1209990978240967,
+  "ollama_load_duration_s": 0.000497385,
+  "ollama_total_duration_s": 1.119973884,
+  "prompt_tokens": 165,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

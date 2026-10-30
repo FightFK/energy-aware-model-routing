@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063928_8f6b2a50",
+  "query_id": "mbpp_ddfe0e8d462af661",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the maximum occurring character in a given string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:28.544866+00:00",
+  "request_end": "2026-10-30T06:39:30.711875+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.1686616159859113,
+    "cpu_package_energy_j": 37.76,
+    "cpu_core_energy_j": 33.75,
+    "cpu_package_avg_power_w": 17.41166059363929,
+    "cpu_core_avg_power_w": 15.562593883350798,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 170.11868895545481,
+    "gpu_avg_power_w": 78.4440909090909,
+    "gpu_peak_power_w": 81.17,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.195e-06,
+    "preflight_health_model_residency_s": 0.004327522,
+    "measurement_setup_s": 0.000727652,
+    "switch_unload_s": 0.000911503,
+    "request_wall_s": 2.167011414,
+    "ollama_load_s": 0.000402915,
+    "ollama_total_s": 2.165880956,
+    "ollama_after_load_s": 2.165478041,
+    "http_minus_ollama_s": 0.0011304580000000009,
+    "measurement_finalize_s": 0.115276778,
+    "postflight_residency_s": 0.001148555,
+    "observed_decision_to_response_s": 2.173243152,
+    "minimal_hot_route_path_s": 2.167015609,
+    "minimal_route_path_with_unload_s": 2.167927112
+  },
+  "model_was_loaded_before": true,
+  "response": "def max_occuring_char(s):\n    \"\"\"\n    Find the character that appears most frequently in the string s.\n    \n    Parameters:\n        s (str): The input string containing characters.\n        \n    Returns:\n        str: The character with the maximum frequency.\n        \n    Raises:\n        ValueError: If the input string is empty or contains only non-alphanumeric characters.\n    \"\"\"\n    if not s:\n        raise ValueError(\"Input string cannot be empty.\")\n    \n    char_counts = {}\n    for ch in s:\n        if ch.isalnum():\n            char_counts[ch] = char_counts.get(ch, 0) + 1\n    \n    # Find the character with the highest count\n    max_char = max(char_counts.keys(), key=lambda x: char_counts[x])\n    \n    return max_char",
+  "latency_s": 2.166971445083618,
+  "ollama_load_duration_s": 0.000402915,
+  "ollama_total_duration_s": 2.165880956,
+  "prompt_tokens": 48,
+  "output_tokens": 174,
+  "attempt": 1,
+  "error": null
+}

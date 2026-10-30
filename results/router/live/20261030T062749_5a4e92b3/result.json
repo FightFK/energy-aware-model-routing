@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062749_5a4e92b3",
+  "query_id": "squad_v2_fe9e45fb7d9b76e5",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThere are also several smaller freight operators and numerous tourist railways operating over lines which were once parts of a state-owned system. Victorian lines mainly use the 1,600 mm (5 ft 3 in) broad gauge. However, the interstate trunk routes, as well as a number of branch lines in the west of the state have been converted to 1,435 mm (4 ft 8 1⁄2 in) standard gauge. Two tourist railways operate over 760 mm (2 ft 6 in) narrow gauge lines, which are the remnants of five formerly government-owned lines which were built in mountainous areas.\n\nQuestion: Where were the narrow gauge rail lines built in Victoria?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:49.015575+00:00",
+  "request_end": "2026-10-30T06:27:49.295164+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.28095732498331927,
+    "cpu_package_energy_j": 8.13,
+    "cpu_core_energy_j": 7.57,
+    "cpu_package_avg_power_w": 28.936778923570287,
+    "cpu_core_avg_power_w": 26.943593659462124,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 18.122683985840702,
+    "gpu_avg_power_w": 64.50333333333333,
+    "gpu_peak_power_w": 64.81,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.436e-06,
+    "preflight_health_model_residency_s": 0.003957446,
+    "measurement_setup_s": 0.00067404,
+    "switch_unload_s": 0.000684612,
+    "request_wall_s": 0.279591334,
+    "ollama_load_s": 0.000485386,
+    "ollama_total_s": 0.278889343,
+    "ollama_after_load_s": 0.27840395700000004,
+    "http_minus_ollama_s": 0.0007019910000000129,
+    "measurement_finalize_s": 0.068018148,
+    "postflight_residency_s": 0.003640919,
+    "observed_decision_to_response_s": 0.285086224,
+    "minimal_hot_route_path_s": 0.27959577,
+    "minimal_route_path_with_unload_s": 0.28028038200000005
+  },
+  "model_was_loaded_before": true,
+  "response": "The narrow gauge rail lines were built in mountainous areas.",
+  "latency_s": 0.27956461906433105,
+  "ollama_load_duration_s": 0.000485386,
+  "ollama_total_duration_s": 0.278889343,
+  "prompt_tokens": 185,
+  "output_tokens": 13,
+  "attempt": 1,
+  "error": null
+}

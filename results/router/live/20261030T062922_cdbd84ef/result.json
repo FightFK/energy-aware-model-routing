@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062922_cdbd84ef",
+  "query_id": "gsm8k_8111eb1556229541",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMisha picks out 4 blouses from the 30% off rack.  The regular price for each blouse is $20.  How much is the total cost of the discounted blouses?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:22.579250+00:00",
+  "request_end": "2026-10-30T06:29:25.410110+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.8323866319842637,
+    "cpu_package_energy_j": 39.58,
+    "cpu_core_energy_j": 34.6,
+    "cpu_package_avg_power_w": 13.974080922798219,
+    "cpu_core_avg_power_w": 12.21584638526575,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 215.42019999552602,
+    "gpu_avg_power_w": 76.05607142857143,
+    "gpu_peak_power_w": 82.03,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.104e-06,
+    "preflight_health_model_residency_s": 0.005122122,
+    "measurement_setup_s": 0.000608686,
+    "switch_unload_s": 0.00090793,
+    "request_wall_s": 2.830858489,
+    "ollama_load_s": 0.00056239,
+    "ollama_total_s": 2.829751803,
+    "ollama_after_load_s": 2.8291894130000004,
+    "http_minus_ollama_s": 0.0011066859999999679,
+    "measurement_finalize_s": 0.008720465,
+    "postflight_residency_s": 0.001281245,
+    "observed_decision_to_response_s": 2.837708924,
+    "minimal_hot_route_path_s": 2.830862593,
+    "minimal_route_path_with_unload_s": 2.8317705230000003
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total cost, we need to calculate the discount amount and subtract it from the original price per blouse.\n\n1.  **Identify the original price:** The regular price for each blouse is $20.\n2.  **Calculate the discount percentage:** Misha picks out 4 blouses from a rack that is currently 30% off. This means the discount is 30% of the original price.\n    $$ \\text{Discount} = 30\\% \\times \\$20 = 0.30 \\times 20 = \\$6 $$\n3.  **Calculate the total cost:** Subtract the discount from the regular price to find the discounted price per blouse, then multiply by the number of blouses purchased.\n    *   Price per blouse after discount: $20 - \\$6 = \\$14$\n    *   Total cost for 4 blouses: $4 \\times \\$14 = \\$56$\n\nThe total cost of the discounted blouses is $56.\n\nFINAL ANSWER: 56",
+  "latency_s": 2.830829381942749,
+  "ollama_load_duration_s": 0.00056239,
+  "ollama_total_duration_s": 2.829751803,
+  "prompt_tokens": 78,
+  "output_tokens": 226,
+  "attempt": 1,
+  "error": null
+}

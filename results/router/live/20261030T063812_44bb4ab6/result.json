@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063812_44bb4ab6",
+  "query_id": "squad_v2_f14d3f1fcaf9aec3",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nHarvard has purchased tracts of land in Allston, a walk across the Charles River from Cambridge, with the intent of major expansion southward. The university now owns approximately fifty percent more land in Allston than in Cambridge. Proposals to connect the Cambridge campus with the new Allston campus include new and enlarged bridges, a shuttle service and/or a tram. Plans also call for sinking part of Storrow Drive (at Harvard's expense) for replacement with park land and pedestrian access to the Charles River, as well as the construction of bike paths, and buildings throughout the Allston campus. The institution asserts that such expansion will benefit not only the school, but surrounding community, pointing to such features as the enhanced transit infrastructure, possible shuttles open to the public, and park space which will also be publicly accessible.\n\nQuestion: How much more land does the school own in Allston than Cambridge?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:12.869616+00:00",
+  "request_end": "2026-10-30T06:38:13.196716+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.32825706800213084,
+    "cpu_package_energy_j": 9.29,
+    "cpu_core_energy_j": 8.67,
+    "cpu_package_avg_power_w": 28.30099000317548,
+    "cpu_core_avg_power_w": 26.412226407699833,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 21.48989605187283,
+    "gpu_avg_power_w": 65.46666666666665,
+    "gpu_peak_power_w": 66.03,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.417e-06,
+    "preflight_health_model_residency_s": 0.004518617,
+    "measurement_setup_s": 0.000479502,
+    "switch_unload_s": 0.000659395,
+    "request_wall_s": 0.327109248,
+    "ollama_load_s": 0.000420614,
+    "ollama_total_s": 0.326149149,
+    "ollama_after_load_s": 0.32572853500000004,
+    "http_minus_ollama_s": 0.000960098999999992,
+    "measurement_finalize_s": 0.035253619,
+    "postflight_residency_s": 0.002319283,
+    "observed_decision_to_response_s": 0.332946139,
+    "minimal_hot_route_path_s": 0.327113665,
+    "minimal_route_path_with_unload_s": 0.32777306
+  },
+  "model_was_loaded_before": true,
+  "response": "The school owns approximately fifty percent more land in Allston than in Cambridge.",
+  "latency_s": 0.32706499099731445,
+  "ollama_load_duration_s": 0.000420614,
+  "ollama_total_duration_s": 0.326149149,
+  "prompt_tokens": 221,
+  "output_tokens": 16,
+  "attempt": 1,
+  "error": null
+}

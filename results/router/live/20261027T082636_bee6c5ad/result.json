@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T082636_bee6c5ad",
+  "query_id": "squad_v2_6d6b6f902e0eeaf7",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAround 1685, Huguenot refugees found a safe haven in the Lutheran and Reformed states in Germany and Scandinavia. Nearly 50,000 Huguenots established themselves in Germany, 20,000 of whom were welcomed in Brandenburg-Prussia, where they were granted special privileges (Edict of Potsdam) and churches in which to worship (such as the Church of St. Peter and St. Paul, Angermünde) by Frederick William, Elector of Brandenburg and Duke of Prussia. The Huguenots furnished two new regiments of his army: the Altpreußische Infantry Regiments No. 13 (Regiment on foot Varenne) and 15 (Regiment on foot Wylich). Another 4,000 Huguenots settled in the German territories of Baden, Franconia (Principality of Bayreuth, Principality of Ansbach), Landgraviate of Hesse-Kassel, Duchy of Württemberg, in the Wetterau Association of Imperial Counts, in the Palatinate and Palatinate-Zweibrücken, in the Rhine-Main-Area (Frankfurt), in modern-day Saarland; and 1,500 found refuge in Hamburg, Bremen and Lower Saxony. Three hundred refugees were granted asylum at the court of George William, Duke of Brunswick-Lüneburg in Celle.\n\nQuestion: What protestant religions made Northern European counties safe for Huguenot immigration?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1325,
+      "prompt_word_count": 201,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 7,
+      "numeric_character_ratio": 0.019622641509433963,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:26:36.985522+00:00",
+  "request_end": "2026-10-27T08:26:39.344893+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.361018558000069,
+    "cpu_package_energy_j": 154.28,
+    "cpu_core_energy_j": 149.46,
+    "cpu_package_avg_power_w": 65.34467909082632,
+    "cpu_core_avg_power_w": 63.30318730175591,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 125.88655823936618,
+    "gpu_avg_power_w": 53.31875,
+    "gpu_peak_power_w": 82.88,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000197137,
+    "preflight_health_model_residency_s": 0.004292347,
+    "measurement_setup_s": 0.00087201,
+    "switch_unload_s": 0.000760378,
+    "request_wall_s": 2.359377312,
+    "ollama_load_s": 0.000618706,
+    "ollama_total_s": 2.358507526,
+    "ollama_after_load_s": 2.35788882,
+    "http_minus_ollama_s": 0.0008697859999999835,
+    "measurement_finalize_s": 0.115325833,
+    "postflight_residency_s": 0.001186661,
+    "observed_decision_to_response_s": 2.365690427,
+    "minimal_hot_route_path_s": 2.3595744489999997,
+    "minimal_route_path_with_unload_s": 2.360334827
+  },
+  "model_was_loaded_before": true,
+  "response": "Lutheran and Reformed states",
+  "latency_s": 2.359334945678711,
+  "ollama_load_duration_s": 0.000618706,
+  "ollama_total_duration_s": 2.358507526,
+  "prompt_tokens": 352,
+  "output_tokens": 8,
+  "attempt": 1,
+  "error": null
+}

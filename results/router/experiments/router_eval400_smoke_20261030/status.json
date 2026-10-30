@@ -1,0 +1,19 @@
+{
+  "state": "complete",
+  "updated_at": "2026-10-30T06:15:23.733162+00:00",
+  "planned": 4,
+  "completed": 4,
+  "successful": 4,
+  "failed": 0,
+  "by_dataset": {
+    "squad_v2": 4
+  },
+  "by_scenario": {
+    "small": 1,
+    "medium": 1,
+    "large": 1,
+    "router": 1
+  },
+  "phase": null,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085648_abc61406",
+  "query_id": "gsm8k_98f1f17f9a73ccfe",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nPrince Thaddeus slew 100 dragons with his mighty sword, while Prince Arthur, using a spear, slew three quarters as many dragons as Prince Thaddeus.  Using a rusty iron axe, Prince Walter slew twice as many dragons as Prince Arthur.  But Prince Bruce, having forgot his sword at home, slew one-fifth as many dragons as Prince Walter using a nail file.  How many Dragons has Prince Bruce slain?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 497,
+      "prompt_word_count": 85,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.006036217303822937,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 68,
+      "question_numeric_literal_count": 1
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:56:48.956358+00:00",
+  "request_end": "2026-10-27T08:57:14.979479+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 26.025260287000492,
+    "cpu_package_energy_j": 1969.76,
+    "cpu_core_energy_j": 1909.5,
+    "cpu_package_avg_power_w": 75.68646685097274,
+    "cpu_core_avg_power_w": 73.37102411051724,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1051.2607466224017,
+    "gpu_avg_power_w": 40.393861003861005,
+    "gpu_peak_power_w": 66.13,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000209642,
+    "preflight_health_model_residency_s": 0.005806582,
+    "measurement_setup_s": 0.001241891,
+    "switch_unload_s": 0.00088492,
+    "request_wall_s": 26.023124128,
+    "ollama_load_s": 0.000443334,
+    "ollama_total_s": 26.02239111,
+    "ollama_after_load_s": 26.021947776,
+    "http_minus_ollama_s": 0.0007330179999982533,
+    "measurement_finalize_s": 0.008714252,
+    "postflight_residency_s": 0.000984377,
+    "observed_decision_to_response_s": 26.031506166,
+    "minimal_hot_route_path_s": 26.02333377,
+    "minimal_route_path_with_unload_s": 26.024218689999998
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the number of dragons slain by Prince Bruce, we will calculate the number of dragons slain by each prince step-by-step based on the information provided.\n\n1.  **Prince Thaddeus**: The problem states he slew **100** dragons.\n    $$D_{Thaddeus} = 100$$\n\n2.  **Prince Arthur**: He slew three quarters ($\\frac{3}{4}$) as many dragons as Prince Thaddeus.\n    $$D_{Arthur} = 100 \\times \\frac{3}{4} = 75$$\n\n3.  **Prince Walter**: He slew twice (2 times) as many dragons as Prince Arthur.\n    $$D_{Walter} = 75 \\times 2 = 150$$\n\n4.  **Prince Bruce**: He slew one-fifth ($\\frac{1}{5}$) as many dragons as Prince Walter.\n    $$D_{Bruce} = 150 \\times \\frac{1}{5} = 30$$\n\nPrince Bruce has slain 30 dragons.\n\nFINAL ANSWER: 30",
+  "latency_s": 26.023095846176147,
+  "ollama_load_duration_s": 0.000443334,
+  "ollama_total_duration_s": 26.02239111,
+  "prompt_tokens": 127,
+  "output_tokens": 245,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "dataset": "squad_v2",
+    "queries": 3,
+    "successful_inference": 3,
+    "latency": {
+      "n": 3,
+      "mean": 0.37682334582010907,
+      "median": 0.3005514144897461,
+      "p95": 0.3005514144897461,
+      "std": 0.2313994322595032
+    },
+    "prompt_tokens": {
+      "n": 3,
+      "mean": 228.33333333333334,
+      "median": 187.0,
+      "p95": 187.0,
+      "std": 109.04280505073837
+    },
+    "output_tokens": {
+      "n": 3,
+      "mean": 11.333333333333334,
+      "median": 13.0,
+      "p95": 13.0,
+      "std": 2.8867513459481287
+    },
+    "cpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "gpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ram_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ollama_attributed_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "valid_energy_measurements": 0
+  },
+  {
+    "dataset": "mbpp",
+    "queries": 3,
+    "successful_inference": 3,
+    "latency": {
+      "n": 3,
+      "mean": 3.211606582005819,
+      "median": 3.2317657470703125,
+      "p95": 3.2317657470703125,
+      "std": 0.7913835756044372
+    },
+    "prompt_tokens": {
+      "n": 3,
+      "mean": 50.666666666666664,
+      "median": 51.0,
+      "p95": 51.0,
+      "std": 1.5275252316519468
+    },
+    "output_tokens": {
+      "n": 3,
+      "mean": 237.33333333333334,
+      "median": 228.0,
+      "p95": 228.0,
+      "std": 59.55109850652071
+    },
+    "cpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "gpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ram_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ollama_attributed_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "valid_energy_measurements": 0
+  },
+  {
+    "dataset": "gsm8k",
+    "queries": 3,
+    "successful_inference": 3,
+    "latency": {
+      "n": 3,
+      "mean": 6.163691123326619,
+      "median": 6.507087230682373,
+      "p95": 6.507087230682373,
+      "std": 0.8060296330923379
+    },
+    "prompt_tokens": {
+      "n": 3,
+      "mean": 91.0,
+      "median": 91.0,
+      "p95": 91.0,
+      "std": 6.0
+    },
+    "output_tokens": {
+      "n": 3,
+      "mean": 456.3333333333333,
+      "median": 473.0,
+      "p95": 473.0,
+      "std": 65.60741827974435
+    },
+    "cpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "gpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ram_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ollama_attributed_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "valid_energy_measurements": 0
+  }
+]

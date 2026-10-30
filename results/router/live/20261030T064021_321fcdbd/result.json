@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064021_321fcdbd",
+  "query_id": "gsm8k_7c4e3e519f7e8481",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nDaisy bought a bag of potatoes that weighed 5 pounds. She also bought a bag of sweet potatoes that weighed 2 times as much as the potatoes and a bag of carrots that weighed 3 pounds fewer than the sweet potatoes. How many pounds of carrots did Daisy buy?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:21.186663+00:00",
+  "request_end": "2026-10-30T06:40:23.987570+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.8023822940012906,
+    "cpu_package_energy_j": 40.12,
+    "cpu_core_energy_j": 35.13,
+    "cpu_package_avg_power_w": 14.316390767198275,
+    "cpu_core_avg_power_w": 12.535762902584134,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 216.82131893769915,
+    "gpu_avg_power_w": 77.37035714285715,
+    "gpu_peak_power_w": 81.71,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.041e-06,
+    "preflight_health_model_residency_s": 0.004885631,
+    "measurement_setup_s": 0.000724107,
+    "switch_unload_s": 0.0007297,
+    "request_wall_s": 2.800917372,
+    "ollama_load_s": 0.000489018,
+    "ollama_total_s": 2.799731884,
+    "ollama_after_load_s": 2.7992428659999997,
+    "http_minus_ollama_s": 0.0011854879999999568,
+    "measurement_finalize_s": 0.065193818,
+    "postflight_residency_s": 0.001241918,
+    "observed_decision_to_response_s": 2.807516501,
+    "minimal_hot_route_path_s": 2.8009214129999997,
+    "minimal_route_path_with_unload_s": 2.8016511129999997
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the weight of the potatoes:**\n    The problem states that Daisy bought a bag of potatoes weighing **5 pounds**.\n    $$P = 5 \\text{ lbs}$$\n\n2.  **Calculate the weight of the sweet potatoes:**\n    The problem states that the sweet potatoes weighed \"2 times as much\" as the potatoes.\n    $$S = 2 \\times P$$\n    $$S = 2 \\times 5 = 10 \\text{ lbs}$$\n\n3.  **Calculate the weight of the carrots:**\n    The problem states that the carrots weighed \"3 pounds fewer\" than the sweet potatoes.\n    Let $C$ be the weight of the carrots.\n    $$C = S - 3$$\n    $$C = 10 - 3$$\n    $$C = 7 \\text{ lbs}$$\n\n**Conclusion:**\nDaisy bought 7 pounds of carrots.\n\nFINAL ANSWER: 7",
+  "latency_s": 2.800859212875366,
+  "ollama_load_duration_s": 0.000489018,
+  "ollama_total_duration_s": 2.799731884,
+  "prompt_tokens": 92,
+  "output_tokens": 223,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062218_b9063283",
+  "query_id": "mbpp_600b4cdf20cc06a7",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the largest product of the pair of adjacent elements from a given list of integers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:18.389597+00:00",
+  "request_end": "2026-10-30T06:22:21.024603+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.636923490004847,
+    "cpu_package_energy_j": 39.03,
+    "cpu_core_energy_j": 34.36,
+    "cpu_package_avg_power_w": 14.801339571641595,
+    "cpu_core_avg_power_w": 13.030336348491037,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 207.8940337506398,
+    "gpu_avg_power_w": 78.83961538461539,
+    "gpu_peak_power_w": 82.46,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.048e-06,
+    "preflight_health_model_residency_s": 0.005126412,
+    "measurement_setup_s": 0.000841085,
+    "switch_unload_s": 0.001052165,
+    "request_wall_s": 2.635017158,
+    "ollama_load_s": 0.000388185,
+    "ollama_total_s": 2.633597023,
+    "ollama_after_load_s": 2.6332088380000003,
+    "http_minus_ollama_s": 0.0014201350000000446,
+    "measurement_finalize_s": 0.035030058,
+    "postflight_residency_s": 0.00239594,
+    "observed_decision_to_response_s": 2.642283953,
+    "minimal_hot_route_path_s": 2.6350212060000002,
+    "minimal_route_path_with_unload_s": 2.636073371
+  },
+  "model_was_loaded_before": true,
+  "response": "def max_adjacent_product(nums):\n    \"\"\"\n    Find the largest product of two adjacent elements in the list.\n    \n    Parameters:\n        nums (list[int]): List of integers.\n        \n    Returns:\n        int: The maximum product of any pair of adjacent elements.\n        \n    Raises:\n        ValueError: If the input is empty or contains only one element.\n    \"\"\"\n    if not nums or len(nums) < 2:\n        raise ValueError(\"Input list must contain at least two elements.\")\n    \n    max_product = -float('inf')\n    current_max = -float('inf')\n    \n    for i in range(len(nums) - 1):\n        a, b = nums[i], nums[i + 1]\n        \n        # Calculate product of adjacent elements\n        prod = a * b\n        \n        # Update max_product if this is greater than the current maximum\n        if prod > max_product:\n            max_product = prod\n            current_max = prod\n    \n    return max_product",
+  "latency_s": 2.6349551677703857,
+  "ollama_load_duration_s": 0.000388185,
+  "ollama_total_duration_s": 2.633597023,
+  "prompt_tokens": 55,
+  "output_tokens": 215,
+  "attempt": 1,
+  "error": null
+}

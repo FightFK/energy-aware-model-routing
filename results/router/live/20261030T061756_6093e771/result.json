@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061756_6093e771",
+  "query_id": "mbpp_043066daf2109523",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to sort the given array by using merge sort.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:17:56.159467+00:00",
+  "request_end": "2026-10-30T06:17:58.747359+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.589345375978155,
+    "cpu_package_energy_j": 36.12,
+    "cpu_core_energy_j": 31.49,
+    "cpu_package_avg_power_w": 13.94947168311035,
+    "cpu_core_avg_power_w": 12.16137495296636,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 201.49090633380783,
+    "gpu_avg_power_w": 77.81538461538462,
+    "gpu_peak_power_w": 80.69,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.443e-06,
+    "preflight_health_model_residency_s": 0.004071168,
+    "measurement_setup_s": 0.000687835,
+    "switch_unload_s": 0.000755042,
+    "request_wall_s": 2.587894496,
+    "ollama_load_s": 0.000493598,
+    "ollama_total_s": 2.587100387,
+    "ollama_after_load_s": 2.586606789,
+    "http_minus_ollama_s": 0.0007941090000000983,
+    "measurement_finalize_s": 0.067973223,
+    "postflight_residency_s": 0.003481462,
+    "observed_decision_to_response_s": 2.593607201,
+    "minimal_hot_route_path_s": 2.5878979390000003,
+    "minimal_route_path_with_unload_s": 2.588652981
+  },
+  "model_was_loaded_before": true,
+  "response": "def merge_sort(arr):\n    if len(arr) <= 1:\n        return arr\n    \n    mid = len(arr) // 2\n    left = merge_sort(arr[:mid])\n    right = merge_sort(arr[mid:])\n    \n    return merge(left, right)\n\ndef merge(left, right):\n    result = []\n    i = j = 0\n    \n    while i < len(left) and j < len(right):\n        if left[i] <= right[j]:\n            result.append(left[i])\n            i += 1\n        else:\n            result.append(right[j])\n            j += 1\n    \n    result.extend(left[i:])\n    result.extend(right[j:])\n    \n    return result\n\n# Example usage:\nif __name__ == \"__main__\":\n    arr = [5, 2, 9, 1, 5, 6]\n    sorted_arr = merge_sort(arr)\n    print(\"Sorted array:\", sorted_arr)",
+  "latency_s": 2.587869644165039,
+  "ollama_load_duration_s": 0.000493598,
+  "ollama_total_duration_s": 2.587100387,
+  "prompt_tokens": 46,
+  "output_tokens": 207,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062315_5a1109d1",
+  "query_id": "gsm8k_59e19706d51d39f6",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nHenry made two stops during his 60-mile bike trip. He first stopped after 20 miles. His second stop was 15 miles before the end of the trip. How many miles did he travel between his first and second stops?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:15.618506+00:00",
+  "request_end": "2026-10-30T06:23:18.615153+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.998068090004381,
+    "cpu_package_energy_j": 44.01,
+    "cpu_core_energy_j": 38.69,
+    "cpu_package_avg_power_w": 14.67945312740902,
+    "cpu_core_avg_power_w": 12.904977084741082,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 230.65436979242705,
+    "gpu_avg_power_w": 76.93433333333334,
+    "gpu_peak_power_w": 81.94,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.299e-06,
+    "preflight_health_model_residency_s": 0.004062923,
+    "measurement_setup_s": 0.000629145,
+    "switch_unload_s": 0.000771469,
+    "request_wall_s": 2.996656715,
+    "ollama_load_s": 0.000521732,
+    "ollama_total_s": 2.995493547,
+    "ollama_after_load_s": 2.994971815,
+    "http_minus_ollama_s": 0.0011631679999997147,
+    "measurement_finalize_s": 0.064683886,
+    "postflight_residency_s": 0.000950282,
+    "observed_decision_to_response_s": 3.002312071,
+    "minimal_hot_route_path_s": 2.996661014,
+    "minimal_route_path_with_unload_s": 2.997432483
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the distance Henry traveled between his two stops.\n\n**Step 1: Determine the total length of the trip.**\nThe total distance of the bike trip is given as 60 miles.\n\n**Step 2: Calculate the distance from the first stop to the end of the trip.**\nHenry stopped after 20 miles. This means he traveled for 20 miles before his second stop.\nDistance = Total Trip Length - Distance from First Stop\nDistance = $60 \\text{ miles} - 20 \\text{ miles} = 40 \\text{ miles}$.\n\n**Step 3: Calculate the distance from the first stop to the second stop.**\nThe problem states that his second stop was 15 miles *before* the end of the trip.\nDistance = Distance from First Stop - Distance from Second Stop\nDistance = $40 \\text{ miles} - 15 \\text{ miles} = 25 \\text{ miles}$.\n\n**Conclusion:**\nHenry traveled 25 miles between his first and second stops.\n\nFINAL ANSWER: 25",
+  "latency_s": 2.9966061115264893,
+  "ollama_load_duration_s": 0.000521732,
+  "ollama_total_duration_s": 2.995493547,
+  "prompt_tokens": 86,
+  "output_tokens": 241,
+  "attempt": 1,
+  "error": null
+}

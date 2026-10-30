@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T090118_d3232c59",
+  "query_id": "gsm8k_09eac95eb995b821",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJohn decides to take a cooking class.  The class meets 4 times a week for 2 hours each time for 6 weeks.  If he learns a new recipe for every 1.5 hours of class time, how many recipes does he learn?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 303,
+      "prompt_word_count": 59,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.0165016501650165,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 42,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T09:01:18.120072+00:00",
+  "request_end": "2026-10-27T09:01:42.391567+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 24.27318049800124,
+    "cpu_package_energy_j": 1925.57,
+    "cpu_core_energy_j": 1869.27,
+    "cpu_package_avg_power_w": 79.32911800159687,
+    "cpu_core_avg_power_w": 77.00968565507614,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 951.6380656160387,
+    "gpu_avg_power_w": 39.205330578512395,
+    "gpu_peak_power_w": 58.67,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000197714,
+    "preflight_health_model_residency_s": 0.005825317,
+    "measurement_setup_s": 0.000971913,
+    "switch_unload_s": 0.000702302,
+    "request_wall_s": 24.271497539,
+    "ollama_load_s": 0.000470731,
+    "ollama_total_s": 24.27074527,
+    "ollama_after_load_s": 24.270274539,
+    "http_minus_ollama_s": 0.0007522689999994725,
+    "measurement_finalize_s": 0.064985204,
+    "postflight_residency_s": 0.000996388,
+    "observed_decision_to_response_s": 24.279371879,
+    "minimal_hot_route_path_s": 24.271695252999997,
+    "minimal_route_path_with_unload_s": 24.272397554999998
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of recipes John learns, we need to calculate the total amount of class time he spends and then divide that by the rate at which he learns recipes.\n\n1.  **Calculate the weekly class time:**\n    The class meets 4 times a week for 2 hours each time.\n    $$4 \\text{ sessions/week} \\times 2 \\text{ hours/session} = 8 \\text{ hours/week}$$\n\n2.  **Calculate the total class time over 6 weeks:**\n    He attends the class for 6 weeks.\n    $$8 \\text{ hours/week} \\times 6 \\text{ weeks} = 48 \\text{ total hours}$$\n\n3.  **Calculate the number of recipes learned:**\n    He learns a new recipe for every 1.5 hours of class time.\n    $$\\frac{48 \\text{ total hours}}{1.5 \\text{ hours/recipe}} = 32 \\text{ recipes}$$\n\nFINAL ANSWER: 32",
+  "latency_s": 24.27146887779236,
+  "ollama_load_duration_s": 0.000470731,
+  "ollama_total_duration_s": 24.27074527,
+  "prompt_tokens": 89,
+  "output_tokens": 226,
+  "attempt": 1,
+  "error": null
+}

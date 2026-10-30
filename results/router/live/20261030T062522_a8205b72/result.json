@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062522_a8205b72",
+  "query_id": "squad_v2_abdcd2da7b352031",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nLike many cities in Central and Eastern Europe, infrastructure in Warsaw suffered considerably during its time as an Eastern Bloc economy – though it is worth mentioning that the initial Three-Year Plan to rebuild Poland (especially Warsaw) was a major success, but what followed was very much the opposite. However, over the past decade Warsaw has seen many improvements due to solid economic growth, an increase in foreign investment as well as funding from the European Union. In particular, the city's metro, roads, sidewalks, health care facilities and sanitation facilities have improved markedly.\n\nQuestion: Why has Bloc seen many improvements over the past decade?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:22.666985+00:00",
+  "request_end": "2026-10-30T06:25:23.156309+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.4906830850231927,
+    "cpu_package_energy_j": 11.73,
+    "cpu_core_energy_j": 10.82,
+    "cpu_package_avg_power_w": 23.90545009197855,
+    "cpu_core_avg_power_w": 22.050892582711672,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 37.1133058188142,
+    "gpu_avg_power_w": 75.636,
+    "gpu_peak_power_w": 76.03,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.706e-06,
+    "preflight_health_model_residency_s": 0.004002295,
+    "measurement_setup_s": 0.000662903,
+    "switch_unload_s": 0.000686014,
+    "request_wall_s": 0.489326393,
+    "ollama_load_s": 0.00052794,
+    "ollama_total_s": 0.488526432,
+    "ollama_after_load_s": 0.487998492,
+    "http_minus_ollama_s": 0.0007999610000000157,
+    "measurement_finalize_s": 0.068036635,
+    "postflight_residency_s": 0.003570554,
+    "observed_decision_to_response_s": 0.494850373,
+    "minimal_hot_route_path_s": 0.489330099,
+    "minimal_route_path_with_unload_s": 0.49001611300000003
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that Warsaw has seen many improvements due to \"solid economic growth,\" an increase in foreign investment, and funding from the European Union.",
+  "latency_s": 0.4892997741699219,
+  "ollama_load_duration_s": 0.00052794,
+  "ollama_total_duration_s": 0.488526432,
+  "prompt_tokens": 161,
+  "output_tokens": 31,
+  "attempt": 1,
+  "error": null
+}

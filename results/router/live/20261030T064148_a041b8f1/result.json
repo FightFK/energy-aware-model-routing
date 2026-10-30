@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064148_a041b8f1",
+  "query_id": "gsm8k_4e07408562bedb8b",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJames decides to run 3 sprints 3 times a week.  He runs 60 meters each sprint.  How many total meters does he run a week?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:48.637310+00:00",
+  "request_end": "2026-10-30T06:41:50.613261+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9771025189838838,
+    "cpu_package_energy_j": 31.57,
+    "cpu_core_energy_j": 27.93,
+    "cpu_package_avg_power_w": 15.967811328380256,
+    "cpu_core_avg_power_w": 14.126733303822,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 153.4300753319658,
+    "gpu_avg_power_w": 77.6035,
+    "gpu_peak_power_w": 81.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.304e-06,
+    "preflight_health_model_residency_s": 0.005629001,
+    "measurement_setup_s": 0.00051738,
+    "switch_unload_s": 0.000624786,
+    "request_wall_s": 1.975952534,
+    "ollama_load_s": 0.00049422,
+    "ollama_total_s": 1.975094676,
+    "ollama_after_load_s": 1.9746004560000001,
+    "http_minus_ollama_s": 0.0008578579999998226,
+    "measurement_finalize_s": 0.118493828,
+    "postflight_residency_s": 0.003526223,
+    "observed_decision_to_response_s": 1.982904699,
+    "minimal_hot_route_path_s": 1.975955838,
+    "minimal_route_path_with_unload_s": 1.976580624
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total distance James runs in a week, we need to calculate the distance for each of his three weekly sprints and then sum them up.\n\n1.  **Distance per sprint**: James runs 60 meters.\n2.  **Number of sprints per week**: He runs 3 times a week.\n3.  **Total distance calculation**:\n    $$ \\text{Total Distance} = (\\text{Distance per sprint}) \\times (\\text{Number of sprints}) $$\n    $$ \\text{Total Distance} = 60 \\text{ meters} \\times 3 $$\n    $$ \\text{Total Distance} = 180 \\text{ meters} $$\n\nFINAL ANSWER: 180",
+  "latency_s": 1.9759259223937988,
+  "ollama_load_duration_s": 0.00049422,
+  "ollama_total_duration_s": 1.975094676,
+  "prompt_tokens": 71,
+  "output_tokens": 157,
+  "attempt": 1,
+  "error": null
+}

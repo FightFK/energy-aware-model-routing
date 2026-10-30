@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063739_dd376a20",
+  "query_id": "mbpp_7acc684a848a9b95",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the sum of arithmetic progression.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:39.878043+00:00",
+  "request_end": "2026-10-30T06:37:41.951161+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.0746756530134007,
+    "cpu_package_energy_j": 27.62,
+    "cpu_core_energy_j": 23.89,
+    "cpu_package_avg_power_w": 13.312924340671191,
+    "cpu_core_avg_power_w": 11.515052950710889,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 159.23728401350138,
+    "gpu_avg_power_w": 76.75285714285714,
+    "gpu_peak_power_w": 81.13,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.72e-06,
+    "preflight_health_model_residency_s": 0.005229871,
+    "measurement_setup_s": 0.000627168,
+    "switch_unload_s": 0.000911171,
+    "request_wall_s": 2.073124188,
+    "ollama_load_s": 0.000449476,
+    "ollama_total_s": 2.07187503,
+    "ollama_after_load_s": 2.071425554,
+    "http_minus_ollama_s": 0.001249157999999806,
+    "measurement_finalize_s": 0.065129584,
+    "postflight_residency_s": 0.001071065,
+    "observed_decision_to_response_s": 2.080088704,
+    "minimal_hot_route_path_s": 2.073128908,
+    "minimal_route_path_with_unload_s": 2.074040079
+  },
+  "model_was_loaded_before": true,
+  "response": "def sum_arithmetic_progression(a, b, n):\n    \"\"\"\n    Calculate the sum of an arithmetic progression from index 0 to n-1.\n    \n    Parameters:\n        a (int): First term of the AP\n        b (int): Common difference\n        n (int): Number of terms\n    \n    Returns:\n        int: Sum of the arithmetic progression\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n    \n    # Calculate sum using formula: S_n = (n/2) * (first_term + last_term)\n    first_term = a\n    last_term = a + (n - 1) * b\n    \n    return (n / 2) * (first_term + last_term)",
+  "latency_s": 2.0730743408203125,
+  "ollama_load_duration_s": 0.000449476,
+  "ollama_total_duration_s": 2.07187503,
+  "prompt_tokens": 44,
+  "output_tokens": 165,
+  "attempt": 1,
+  "error": null
+}

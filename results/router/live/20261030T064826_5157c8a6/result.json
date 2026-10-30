@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064826_5157c8a6",
+  "query_id": "mbpp_0a2d643bfd24a028",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to set all even bits of a given number.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:26.741051+00:00",
+  "request_end": "2026-10-30T06:48:28.959760+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.2199471420026384,
+    "cpu_package_energy_j": 30.34,
+    "cpu_core_energy_j": 26.4,
+    "cpu_package_avg_power_w": 13.666992076500504,
+    "cpu_core_avg_power_w": 11.892175043494175,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 172.36981397456032,
+    "gpu_avg_power_w": 77.64590909090909,
+    "gpu_peak_power_w": 81.77,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.179e-06,
+    "preflight_health_model_residency_s": 0.004009314,
+    "measurement_setup_s": 0.000607637,
+    "switch_unload_s": 0.00062053,
+    "request_wall_s": 2.218711033,
+    "ollama_load_s": 0.000536181,
+    "ollama_total_s": 2.218029429,
+    "ollama_after_load_s": 2.217493248,
+    "http_minus_ollama_s": 0.0006816039999999468,
+    "measurement_finalize_s": 0.036323597,
+    "postflight_residency_s": 0.003249492,
+    "observed_decision_to_response_s": 2.224132191,
+    "minimal_hot_route_path_s": 2.2187152119999998,
+    "minimal_route_path_with_unload_s": 2.2193357419999997
+  },
+  "model_was_loaded_before": true,
+  "response": "def set_even_bits(n):\n    \"\"\"\n    Set all even bits of a given number n to 1 and leave odd bits unchanged.\n    \n    Parameters:\n        n (int): The input integer.\n        \n    Returns:\n        int: A new integer where only even positions are set to 1.\n    \"\"\"\n    result = 0\n    # Iterate from the least significant bit (bit 0) up to the highest set bit of n\n    while n > 0:\n        if n & 1:  # If the current bit is odd (1), leave it as is\n            result |= 1\n        else:  # If the current bit is even (0), set it to 1\n            result |= 2\n        n >>= 1  # Move to the next bit\n    return result",
+  "latency_s": 2.218684673309326,
+  "ollama_load_duration_s": 0.000536181,
+  "ollama_total_duration_s": 2.218029429,
+  "prompt_tokens": 47,
+  "output_tokens": 178,
+  "attempt": 1,
+  "error": null
+}

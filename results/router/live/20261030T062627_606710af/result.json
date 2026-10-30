@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062627_606710af",
+  "query_id": "mbpp_b6cb293891dd6274",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the given list contains consecutive numbers or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:27.314793+00:00",
+  "request_end": "2026-10-30T06:26:30.626657+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.313101067993557,
+    "cpu_package_energy_j": 52.37,
+    "cpu_core_energy_j": 46.44,
+    "cpu_package_avg_power_w": 15.806943079981476,
+    "cpu_core_avg_power_w": 14.017079179574944,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 262.168699420392,
+    "gpu_avg_power_w": 79.1309090909091,
+    "gpu_peak_power_w": 84.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.156e-06,
+    "preflight_health_model_residency_s": 0.004780279,
+    "measurement_setup_s": 0.000605838,
+    "switch_unload_s": 0.000613183,
+    "request_wall_s": 3.311872053,
+    "ollama_load_s": 0.000478953,
+    "ollama_total_s": 3.310799607,
+    "ollama_after_load_s": 3.310320654,
+    "http_minus_ollama_s": 0.0010724460000002267,
+    "measurement_finalize_s": 0.065085637,
+    "postflight_residency_s": 0.000970725,
+    "observed_decision_to_response_s": 3.318057609,
+    "minimal_hot_route_path_s": 3.3118762090000002,
+    "minimal_route_path_with_unload_s": 3.3124893920000003
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_consecutive(nums):\n    \"\"\"\n    Check if the input list contains consecutive numbers.\n    \n    A list of consecutive numbers means that for every pair (i, i+1),\n    nums[i] == nums[i+1].\n    \n    Parameters:\n        nums (list[int]): List of integers to check.\n        \n    Returns:\n        bool: True if all adjacent elements are consecutive, False otherwise.\n    \"\"\"\n    n = len(nums)\n    for i in range(n - 1):\n        if nums[i] != nums[i + 1]:\n            return False\n    return True\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_cases = [\n        [1, 2, 3],\n        [1, 2, 4],\n        [1, 2, 3, 4, 5],\n        [1, 2, 3, 4, 6],\n        [],\n        [1, 2, 3, 4, 5, 6]\n    ]\n\n    for test in test_cases:\n        print(f\"Input: {test}\")\n        print(f\"Output: {'Consecutive' if is_consecutive(test) else 'Not Consecutive'}\")",
+  "latency_s": 3.31182861328125,
+  "ollama_load_duration_s": 0.000478953,
+  "ollama_total_duration_s": 3.310799607,
+  "prompt_tokens": 49,
+  "output_tokens": 277,
+  "attempt": 1,
+  "error": null
+}

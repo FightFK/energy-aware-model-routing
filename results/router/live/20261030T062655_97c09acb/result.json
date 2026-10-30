@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062655_97c09acb",
+  "query_id": "squad_v2_bd32009565c31472",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThough there is no official definition for the northern boundary of southern California, such a division has existed from the time when Mexico ruled California, and political disputes raged between the Californios of Monterey in the upper part and Los Angeles in the lower part of Alta California. Following the acquisition of California by the United States, the division continued as part of the attempt by several pro-slavery politicians to arrange the division of Alta California at 36 degrees, 30 minutes, the line of the Missouri Compromise. Instead, the passing of the Compromise of 1850 enabled California to be admitted to the Union as a free state, preventing southern California from becoming its own separate slave state.\n\nQuestion: Which Californio is located in the upper part?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:55.292671+00:00",
+  "request_end": "2026-10-30T06:26:55.582374+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.29090903198812157,
+    "cpu_package_energy_j": 4.68,
+    "cpu_core_energy_j": 4.12,
+    "cpu_package_avg_power_w": 16.087503258376294,
+    "cpu_core_avg_power_w": 14.162502868485117,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 21.852116786174395,
+    "gpu_avg_power_w": 75.11666666666666,
+    "gpu_peak_power_w": 76.16,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.934e-06,
+    "preflight_health_model_residency_s": 0.004663911,
+    "measurement_setup_s": 0.000569534,
+    "switch_unload_s": 0.000608343,
+    "request_wall_s": 0.289720948,
+    "ollama_load_s": 0.000516172,
+    "ollama_total_s": 0.288318214,
+    "ollama_after_load_s": 0.28780204200000004,
+    "http_minus_ollama_s": 0.001402733999999961,
+    "measurement_finalize_s": 0.065218248,
+    "postflight_residency_s": 0.001161861,
+    "observed_decision_to_response_s": 0.295740437,
+    "minimal_hot_route_path_s": 0.28972488199999996,
+    "minimal_route_path_with_unload_s": 0.290333225
+  },
+  "model_was_loaded_before": true,
+  "response": "The Californios of Monterey are located in the upper part.",
+  "latency_s": 0.28965139389038086,
+  "ollama_load_duration_s": 0.000516172,
+  "ollama_total_duration_s": 0.288318214,
+  "prompt_tokens": 193,
+  "output_tokens": 13,
+  "attempt": 1,
+  "error": null
+}

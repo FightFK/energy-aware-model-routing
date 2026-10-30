@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062544_42a75075",
+  "query_id": "gsm8k_7f2253d7e228b22a",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nKelian has two recipes for preparing dishes, one having 20 instructions and the second one having twice as many instructions as the first one. How many instructions does Kelian have to read to prepare the two dishes?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:44.469871+00:00",
+  "request_end": "2026-10-30T06:25:46.928082+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.4596144009847194,
+    "cpu_package_energy_j": 40.47,
+    "cpu_core_energy_j": 35.97,
+    "cpu_package_avg_power_w": 16.45379860509746,
+    "cpu_core_avg_power_w": 14.62424353410812,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 190.25019007040763,
+    "gpu_avg_power_w": 77.3496,
+    "gpu_peak_power_w": 81.04,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.277e-06,
+    "preflight_health_model_residency_s": 0.00631225,
+    "measurement_setup_s": 0.000604302,
+    "switch_unload_s": 0.000784823,
+    "request_wall_s": 2.458213442,
+    "ollama_load_s": 0.00043972,
+    "ollama_total_s": 2.457159722,
+    "ollama_after_load_s": 2.456720002,
+    "http_minus_ollama_s": 0.0010537199999998137,
+    "measurement_finalize_s": 0.117661774,
+    "postflight_residency_s": 0.002690293,
+    "observed_decision_to_response_s": 2.4661222,
+    "minimal_hot_route_path_s": 2.458217719,
+    "minimal_route_path_with_unload_s": 2.459002542
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the number of instructions in the first recipe:**\n    The problem states that the first recipe has **20** instructions.\n\n2.  **Determine the number of instructions in the second recipe:**\n    The problem states that the second recipe has \"twice as many instructions\" as the first one.\n    Calculation: $20 \\times 2 = 40$.\n    So, the second recipe has 40 instructions.\n\n3.  **Calculate the total number of instructions:**\n    To find out how many instructions Kelian needs to read to prepare *both* dishes, we add the number of instructions from both recipes together.\n    Calculation: $20 + 40 = 60$.\n\nThe total number of instructions is 60.\n\nFINAL ANSWER: 60",
+  "latency_s": 2.4581732749938965,
+  "ollama_load_duration_s": 0.00043972,
+  "ollama_total_duration_s": 2.457159722,
+  "prompt_tokens": 80,
+  "output_tokens": 192,
+  "attempt": 1,
+  "error": null
+}

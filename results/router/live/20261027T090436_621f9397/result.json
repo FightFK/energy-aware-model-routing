@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T090436_621f9397",
+  "query_id": "gsm8k_a4e00d7e6aa82111",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nElaine initially had 20 Pokemon cards. After a month, she collected three times that number. In the second month, she collected 20 fewer cards than those she collected in the first month. In the third month, she collected twice the combined number of pokemon cards she collected in the first and second months. How many pokemon cards does she have now in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 466,
+      "prompt_word_count": 80,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.008583690987124463,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 63,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T09:04:37.064535+00:00",
+  "request_end": "2026-10-27T09:05:31.217774+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 54.267205134001415,
+    "cpu_package_energy_j": 4012.23,
+    "cpu_core_energy_j": 3889.18,
+    "cpu_package_avg_power_w": 73.93470863466516,
+    "cpu_core_avg_power_w": 71.66722499153016,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 2082.8014616972982,
+    "gpu_avg_power_w": 38.38048148148148,
+    "gpu_peak_power_w": 76.12,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000192962,
+    "preflight_health_model_residency_s": 0.005097309,
+    "measurement_setup_s": 0.00088789,
+    "switch_unload_s": 0.113066119,
+    "request_wall_s": 54.153238405,
+    "ollama_load_s": 5.599168415,
+    "ollama_total_s": 54.152429978,
+    "ollama_after_load_s": 48.553261563,
+    "http_minus_ollama_s": 0.0008084270000026095,
+    "measurement_finalize_s": 0.115210402,
+    "postflight_residency_s": 0.000973794,
+    "observed_decision_to_response_s": 54.272649003,
+    "minimal_hot_route_path_s": 54.153431367,
+    "minimal_route_path_with_unload_s": 54.266497486000006
+  },
+  "model_was_loaded_before": false,
+  "response": "Let's break down the problem step by step to calculate the total number of Pokemon cards Elaine has.\n\n1.  **Initial Amount**:\n    Elaine starts with 20 cards.\n    $$ \\text{Initial} = 20 $$\n\n2.  **First Month Collection**:\n    She collects three times her initial number.\n    $$ \\text{Month 1} = 3 \\times 20 = 60 $$\n    *Total so far*: $20 + 60 = 80$\n\n3.  **Second Month Collection**:\n    She collects 20 fewer cards than those she collected in the first month.\n    $$ \\text{Month 2} = 60 - 20 = 40 $$\n    *Total so far*: $80 + 40 = 120$\n\n4.  **Third Month Collection**:\n    She collects twice the combined number of cards she collected in the first and second months.\n    First, find the sum of Month 1 and Month 2 collections:\n    $$ \\text{Sum (Month 1 + Month 2)} = 60 + 40 = 100 $$\n    Now, calculate the collection for the third month:\n    $$ \\text{Month 3} = 2 \\times 100 = 200 $$\n\n5.  **Final Total**:\n    Add the initial amount and all collected amounts together.\n    $$ \\text{Total} = \\text{Initial} + \\text{Month 1} + \\text{Month 2} + \\text{Month 3} $$\n    $$ \\text{Total} = 20 + 60 + 40 + 200 $$\n    $$ \\text{Total} = 80 + 40 + 200 $$\n    $$ \\text{Total} = 120 + 200 $$\n    $$ \\text{Total} = 320 $$\n\nFINAL ANSWER: 320",
+  "latency_s": 54.15320920944214,
+  "ollama_load_duration_s": 5.599168415,
+  "ollama_total_duration_s": 54.152429978,
+  "prompt_tokens": 112,
+  "output_tokens": 444,
+  "attempt": 1,
+  "error": null
+}

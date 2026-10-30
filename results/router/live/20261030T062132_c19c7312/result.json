@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062132_c19c7312",
+  "query_id": "squad_v2_14fd1a88d63a5e91",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nHarvard's 209-acre (85 ha) main campus is centered on Harvard Yard in Cambridge, about 3 miles (5 km) west-northwest of the State House in downtown Boston, and extends into the surrounding Harvard Square neighborhood. Harvard Yard itself contains the central administrative offices and main libraries of the university, academic buildings including Sever Hall and University Hall, Memorial Church, and the majority of the freshman dormitories. Sophomore, junior, and senior undergraduates live in twelve residential Houses, nine of which are south of Harvard Yard along or near the Charles River. The other three are located in a residential neighborhood half a mile northwest of the Yard at the Quadrangle (commonly referred to as the Quad), which formerly housed Radcliffe College students until Radcliffe merged its residential system with Harvard. Each residential house contains rooms for undergraduates, House masters, and resident tutors, as well as a dining hall and library. The facilities were made possible by a gift from Yale University alumnus Edward Harkness.\n\nQuestion: Where is the office of Edward Harkness located?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:32.328894+00:00",
+  "request_end": "2026-10-30T06:21:32.827920+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.5000979870092124,
+    "cpu_package_energy_j": 13.16,
+    "cpu_core_energy_j": 12.21,
+    "cpu_package_avg_power_w": 26.314842974478076,
+    "cpu_core_avg_power_w": 24.415215252156333,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 34.58277599766105,
+    "gpu_avg_power_w": 69.152,
+    "gpu_peak_power_w": 69.55,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.773e-06,
+    "preflight_health_model_residency_s": 0.004326655,
+    "measurement_setup_s": 0.00047226,
+    "switch_unload_s": 0.000589923,
+    "request_wall_s": 0.499027633,
+    "ollama_load_s": 0.000360641,
+    "ollama_total_s": 0.498241002,
+    "ollama_after_load_s": 0.497880361,
+    "http_minus_ollama_s": 0.0007866310000000376,
+    "measurement_finalize_s": 0.068534717,
+    "postflight_residency_s": 0.00432813,
+    "observed_decision_to_response_s": 0.504592131,
+    "minimal_hot_route_path_s": 0.499031406,
+    "minimal_route_path_with_unload_s": 0.499621329
+  },
+  "model_was_loaded_before": true,
+  "response": "The office of Edward Harkness is located in Harvard Yard, which contains the central administrative offices and main libraries of the university.",
+  "latency_s": 0.49900245666503906,
+  "ollama_load_duration_s": 0.000360641,
+  "ollama_total_duration_s": 0.498241002,
+  "prompt_tokens": 261,
+  "output_tokens": 27,
+  "attempt": 1,
+  "error": null
+}

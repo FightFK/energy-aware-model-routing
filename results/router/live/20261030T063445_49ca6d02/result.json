@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063445_49ca6d02",
+  "query_id": "squad_v2_2078ddd6436415b6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nNone of the original treaties establishing the European Union mention protection for fundamental rights. It was not envisaged for European Union measures, that is legislative and administrative actions by European Union institutions, to be subject to human rights. At the time the only concern was that member states should be prevented from violating human rights, hence the establishment of the European Convention on Human Rights in 1950 and the establishment of the European Court of Human Rights. The European Court of Justice recognised fundamental rights as general principle of European Union law as the need to ensure that European Union measures are compatible with the human rights enshrined in member states' constitution became ever more apparent. In 1999 the European Council set up a body tasked with drafting a European Charter of Human Rights, which could form the constitutional basis for the European Union and as such tailored specifically to apply to the European Union and its institutions. The Charter of Fundamental Rights of the European Union draws a list of fundamental rights from the European Convention on Human Rights and Fundamental Freedoms, the Declaration on Fundamental Rights produced by the European Parliament in 1989 and European Union Treaties.\n\nQuestion: Which entities were not originally concerned with preventing violation of human rights?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:45.217522+00:00",
+  "request_end": "2026-10-30T06:34:45.453549+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2373296029982157,
+    "cpu_package_energy_j": 3.31,
+    "cpu_core_energy_j": 2.92,
+    "cpu_package_avg_power_w": 13.946848425920493,
+    "cpu_core_avg_power_w": 12.30356417029844,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 18.028743291759458,
+    "gpu_avg_power_w": 75.965,
+    "gpu_peak_power_w": 76.12,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.114e-06,
+    "preflight_health_model_residency_s": 0.004164779,
+    "measurement_setup_s": 0.000622075,
+    "switch_unload_s": 0.000662004,
+    "request_wall_s": 0.236034835,
+    "ollama_load_s": 0.000462394,
+    "ollama_total_s": 0.235031065,
+    "ollama_after_load_s": 0.234568671,
+    "http_minus_ollama_s": 0.0010037699999999872,
+    "measurement_finalize_s": 0.035671143,
+    "postflight_residency_s": 0.002439223,
+    "observed_decision_to_response_s": 0.241677044,
+    "minimal_hot_route_path_s": 0.236038949,
+    "minimal_route_path_with_unload_s": 0.236700953
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.23598670959472656,
+  "ollama_load_duration_s": 0.000462394,
+  "ollama_total_duration_s": 0.235031065,
+  "prompt_tokens": 283,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

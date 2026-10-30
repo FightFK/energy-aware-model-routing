@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T082333_2875d984",
+  "query_id": "mbpp_8e6aee9efac8086e",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to repeat the given tuple n times.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 157,
+      "prompt_word_count": 26,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:23:33.358275+00:00",
+  "request_end": "2026-10-27T08:23:33.799583+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.4429847419996804,
+    "cpu_package_energy_j": 3.92,
+    "cpu_core_energy_j": 3.12,
+    "cpu_package_avg_power_w": 8.84906324832928,
+    "cpu_core_avg_power_w": 7.0431319731600395,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 30.47292040215801,
+    "gpu_avg_power_w": 68.78999999999999,
+    "gpu_peak_power_w": 70.05,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000119093,
+    "preflight_health_model_residency_s": 0.005225795,
+    "measurement_setup_s": 0.00074751,
+    "switch_unload_s": 0.000915121,
+    "request_wall_s": 0.44131025,
+    "ollama_load_s": 0.000466959,
+    "ollama_total_s": 0.440358692,
+    "ollama_after_load_s": 0.439891733,
+    "http_minus_ollama_s": 0.000951558000000019,
+    "measurement_finalize_s": 0.035980113,
+    "postflight_residency_s": 0.003425507,
+    "observed_decision_to_response_s": 0.448486494,
+    "minimal_hot_route_path_s": 0.44142934300000003,
+    "minimal_route_path_with_unload_s": 0.442344464
+  },
+  "model_was_loaded_before": true,
+  "response": "def repeat_tuple(t, n):\n    return t * n",
+  "latency_s": 0.44127440452575684,
+  "ollama_load_duration_s": 0.000466959,
+  "ollama_total_duration_s": 0.440358692,
+  "prompt_tokens": 44,
+  "output_tokens": 14,
+  "attempt": 1,
+  "error": null
+}

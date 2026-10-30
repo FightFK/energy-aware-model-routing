@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064949_044b4aaa",
+  "query_id": "mbpp_67e9c3acebb154a2",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the first even number in a given list of numbers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:49.315774+00:00",
+  "request_end": "2026-10-30T06:49:50.593145+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.2787562730081845,
+    "cpu_package_energy_j": 23.11,
+    "cpu_core_energy_j": 20.67,
+    "cpu_package_avg_power_w": 18.072247611059883,
+    "cpu_core_avg_power_w": 16.164143579429155,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 94.54730419153898,
+    "gpu_avg_power_w": 73.93692307692308,
+    "gpu_peak_power_w": 79.46,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.731e-06,
+    "preflight_health_model_residency_s": 0.005222897,
+    "measurement_setup_s": 0.0006293,
+    "switch_unload_s": 0.000724732,
+    "request_wall_s": 1.277391216,
+    "ollama_load_s": 0.000476159,
+    "ollama_total_s": 1.275692341,
+    "ollama_after_load_s": 1.275216182,
+    "http_minus_ollama_s": 0.0016988749999999886,
+    "measurement_finalize_s": 0.115375047,
+    "postflight_residency_s": 0.001168509,
+    "observed_decision_to_response_s": 1.284161038,
+    "minimal_hot_route_path_s": 1.2773949470000001,
+    "minimal_route_path_with_unload_s": 1.278119679
+  },
+  "model_was_loaded_before": true,
+  "response": "def first_even_number(numbers):\n    \"\"\"\n    Find the first even number in a list of numbers.\n    \n    Parameters:\n        numbers (list[int]): A list of integers.\n        \n    Returns:\n        int or None: The first even number found, or None if no even number exists.\n    \"\"\"\n    for num in numbers:\n        if num % 2 == 0:\n            return num\n    return None",
+  "latency_s": 1.2773008346557617,
+  "ollama_load_duration_s": 0.000476159,
+  "ollama_total_duration_s": 1.275692341,
+  "prompt_tokens": 50,
+  "output_tokens": 94,
+  "attempt": 1,
+  "error": null
+}

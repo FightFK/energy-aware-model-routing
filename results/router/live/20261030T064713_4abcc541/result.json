@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064713_4abcc541",
+  "query_id": "mbpp_d83c7ee736be931d",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the sum of even factors of a number.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:47:13.573243+00:00",
+  "request_end": "2026-10-30T06:47:15.658025+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.0859905979887117,
+    "cpu_package_energy_j": 30.8,
+    "cpu_core_energy_j": 27.0,
+    "cpu_package_avg_power_w": 14.765167220646637,
+    "cpu_core_avg_power_w": 12.943490745372051,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 162.62581367691232,
+    "gpu_avg_power_w": 77.96095238095238,
+    "gpu_peak_power_w": 81.29,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.931e-06,
+    "preflight_health_model_residency_s": 0.003755867,
+    "measurement_setup_s": 0.000600921,
+    "switch_unload_s": 0.000595433,
+    "request_wall_s": 2.08478542,
+    "ollama_load_s": 0.000399227,
+    "ollama_total_s": 2.084007934,
+    "ollama_after_load_s": 2.0836087070000002,
+    "http_minus_ollama_s": 0.0007774859999996053,
+    "measurement_finalize_s": 0.118146582,
+    "postflight_residency_s": 0.00348456,
+    "observed_decision_to_response_s": 2.089908421,
+    "minimal_hot_route_path_s": 2.084789351,
+    "minimal_route_path_with_unload_s": 2.085384784
+  },
+  "model_was_loaded_before": true,
+  "response": "def sum_of_even_factors(n):\n    \"\"\"\n    Calculate the sum of all even factors of n.\n    \n    Parameters:\n        n (int): The number to factorize\n    \n    Returns:\n        int: Sum of even factors\n    \"\"\"\n    if n <= 0:\n        return 0\n\n    result = 0\n    # Iterate from 1 up to sqrt(n)\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            # Check if the factor is even\n            if i % 2 == 0:\n                result += i\n            # If it's an odd factor, we don't add it (it won't be even)\n    \n    return result",
+  "latency_s": 2.0847575664520264,
+  "ollama_load_duration_s": 0.000399227,
+  "ollama_total_duration_s": 2.084007934,
+  "prompt_tokens": 48,
+  "output_tokens": 167,
+  "attempt": 1,
+  "error": null
+}

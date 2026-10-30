@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084252_49612b68",
+  "query_id": "mbpp_25fc0e7096fc6537",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to determine whether all the numbers are different from each other are not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 205,
+      "prompt_word_count": 33,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:42:52.395879+00:00",
+  "request_end": "2026-10-27T08:42:54.577267+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.183210885000335,
+    "cpu_package_energy_j": 24.7,
+    "cpu_core_energy_j": 20.75,
+    "cpu_package_avg_power_w": 11.31361160284624,
+    "cpu_core_avg_power_w": 9.504349828302004,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 177.0593951421113,
+    "gpu_avg_power_w": 81.10045454545455,
+    "gpu_peak_power_w": 87.21,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000114134,
+    "preflight_health_model_residency_s": 0.005170928,
+    "measurement_setup_s": 0.001015641,
+    "switch_unload_s": 0.000777142,
+    "request_wall_s": 2.18140732,
+    "ollama_load_s": 0.000730785,
+    "ollama_total_s": 2.179851543,
+    "ollama_after_load_s": 2.179120758,
+    "http_minus_ollama_s": 0.0015557770000000914,
+    "measurement_finalize_s": 0.065103725,
+    "postflight_residency_s": 0.001022101,
+    "observed_decision_to_response_s": 2.188653444,
+    "minimal_hot_route_path_s": 2.181521454,
+    "minimal_route_path_with_unload_s": 2.182298596
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef are_all_numbers_different(numbers):\n    \"\"\"\n    Check if all numbers in the list are unique (different from each other).\n\n    Parameters:\n        numbers (list of int or float): The list of numbers to check.\n\n    Returns:\n        bool: True if all numbers are different, False otherwise.\n    \"\"\"\n    return len(numbers) == len(set(numbers))\n```",
+  "latency_s": 2.1813337802886963,
+  "ollama_load_duration_s": 0.000730785,
+  "ollama_total_duration_s": 2.179851543,
+  "prompt_tokens": 51,
+  "output_tokens": 86,
+  "attempt": 1,
+  "error": null
+}

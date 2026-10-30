@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063432_87f1dea1",
+  "query_id": "squad_v2_1e438daa35b361f8",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nGenghis Khan united the Mongol and Turkic tribes of the steppes and became Great Khan in 1206. He and his successors expanded the Mongol empire across Asia. Under the reign of Genghis' third son, Ögedei Khan, the Mongols destroyed the weakened Jin dynasty in 1234, conquering most of northern China. Ögedei offered his nephew Kublai a position in Xingzhou, Hebei. Kublai was unable to read Chinese but had several Han Chinese teachers attached to him since his early years by his mother Sorghaghtani. He sought the counsel of Chinese Buddhist and Confucian advisers. Möngke Khan succeeded Ögedei's son, Güyük, as Great Khan in 1251. He granted his brother Kublai control over Mongol held territories in China. Kublai built schools for Confucian scholars, issued paper money, revived Chinese rituals, and endorsed policies that stimulated agricultural and commercial growth. He adopted as his capital city Kaiping in Inner Mongolia, later renamed Shangdu.\n\nQuestion:  Who was Genghis's 4th son?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:32.413709+00:00",
+  "request_end": "2026-10-30T06:34:32.646704+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.23409581600571983,
+    "cpu_package_energy_j": 8.04,
+    "cpu_core_energy_j": 7.6,
+    "cpu_package_avg_power_w": 34.34491114443306,
+    "cpu_core_avg_power_w": 32.465338892747674,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 16.336376519959156,
+    "gpu_avg_power_w": 69.785,
+    "gpu_peak_power_w": 69.86,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.739e-06,
+    "preflight_health_model_residency_s": 0.004305625,
+    "measurement_setup_s": 0.000529131,
+    "switch_unload_s": 0.000561498,
+    "request_wall_s": 0.232997148,
+    "ollama_load_s": 0.000434244,
+    "ollama_total_s": 0.232272374,
+    "ollama_after_load_s": 0.23183813,
+    "http_minus_ollama_s": 0.0007247739999999836,
+    "measurement_finalize_s": 0.035953805,
+    "postflight_residency_s": 0.003689285,
+    "observed_decision_to_response_s": 0.23857296,
+    "minimal_hot_route_path_s": 0.233000887,
+    "minimal_route_path_with_unload_s": 0.23356238499999998
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.2329702377319336,
+  "ollama_load_duration_s": 0.000434244,
+  "ollama_total_duration_s": 0.232272374,
+  "prompt_tokens": 276,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064451_9461f60c",
+  "query_id": "squad_v2_bcbae11997f4dea9",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nPacket switching contrasts with another principal networking paradigm, circuit switching, a method which pre-allocates dedicated network bandwidth specifically for each communication session, each having a constant bit rate and latency between nodes. In cases of billable services, such as cellular communication services, circuit switching is characterized by a fee per unit of connection time, even when no data is transferred, while packet switching may be characterized by a fee per unit of information transmitted, such as characters, packets, or messages.\n\nQuestion: How is packet switching charecterized\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:44:51.393808+00:00",
+  "request_end": "2026-10-30T06:44:51.782522+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.389928192977095,
+    "cpu_package_energy_j": 10.9,
+    "cpu_core_energy_j": 10.1,
+    "cpu_package_avg_power_w": 27.953864830287568,
+    "cpu_core_avg_power_w": 25.902205026229762,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 29.06719714547755,
+    "gpu_avg_power_w": 74.545,
+    "gpu_peak_power_w": 74.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.739e-06,
+    "preflight_health_model_residency_s": 0.004143551,
+    "measurement_setup_s": 0.000523254,
+    "switch_unload_s": 0.000679954,
+    "request_wall_s": 0.388715622,
+    "ollama_load_s": 0.000460889,
+    "ollama_total_s": 0.388018908,
+    "ollama_after_load_s": 0.387558019,
+    "http_minus_ollama_s": 0.0006967139999999872,
+    "measurement_finalize_s": 0.11809889,
+    "postflight_residency_s": 0.003546632,
+    "observed_decision_to_response_s": 0.394246025,
+    "minimal_hot_route_path_s": 0.38872036099999996,
+    "minimal_route_path_with_unload_s": 0.389400315
+  },
+  "model_was_loaded_before": true,
+  "response": "Packet switching is characterized by a fee per unit of information transmitted, such as characters, packets, or messages.",
+  "latency_s": 0.3886892795562744,
+  "ollama_load_duration_s": 0.000460889,
+  "ollama_total_duration_s": 0.388018908,
+  "prompt_tokens": 146,
+  "output_tokens": 23,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062727_10a89573",
+  "query_id": "squad_v2_a968f1e068b1426b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nToday, the Treaty of Lisbon prohibits anti-competitive agreements in Article 101(1), including price fixing. According to Article 101(2) any such agreements are automatically void. Article 101(3) establishes exemptions, if the collusion is for distributional or technological innovation, gives consumers a \"fair share\" of the benefit and does not include unreasonable restraints that risk eliminating competition anywhere (or compliant with the general principle of European Union law of proportionality). Article 102 prohibits the abuse of dominant position, such as price discrimination and exclusive dealing. Article 102 allows the European Council to regulations to govern mergers between firms (the current regulation is the Regulation 139/2004/EC). The general test is whether a concentration (i.e. merger or acquisition) with a community dimension (i.e. affects a number of EU member states) might significantly impede effective competition. Articles 106 and 107 provide that member state's right to deliver public services may not be obstructed, but that otherwise public enterprises must adhere to the same competition principles as companies. Article 107 lays down a general rule that the state may not aid or subsidise private parties in distortion of free competition and provides exemptions for charities, regional development objectives and in the event of a natural disaster.\n\nQuestion: What does Article 102 of the Treaty of Lisbon prohibit?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:27.456527+00:00",
+  "request_end": "2026-10-30T06:27:27.885276+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.4298681050131563,
+    "cpu_package_energy_j": 12.75,
+    "cpu_core_energy_j": 11.96,
+    "cpu_package_avg_power_w": 29.66026055738604,
+    "cpu_core_avg_power_w": 27.822487550300945,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 31.148242889253304,
+    "gpu_avg_power_w": 72.46,
+    "gpu_peak_power_w": 72.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.06e-06,
+    "preflight_health_model_residency_s": 0.005226319,
+    "measurement_setup_s": 0.000538673,
+    "switch_unload_s": 0.000569465,
+    "request_wall_s": 0.428752028,
+    "ollama_load_s": 0.000462361,
+    "ollama_total_s": 0.428002052,
+    "ollama_after_load_s": 0.427539691,
+    "http_minus_ollama_s": 0.0007499759999999855,
+    "measurement_finalize_s": 0.035926924,
+    "postflight_residency_s": 0.003372197,
+    "observed_decision_to_response_s": 0.43526683,
+    "minimal_hot_route_path_s": 0.428756088,
+    "minimal_route_path_with_unload_s": 0.429325553
+  },
+  "model_was_loaded_before": true,
+  "response": "Article 102 prohibits the abuse of dominant position, such as price discrimination and exclusive dealing.",
+  "latency_s": 0.4287264347076416,
+  "ollama_load_duration_s": 0.000462361,
+  "ollama_total_duration_s": 0.428002052,
+  "prompt_tokens": 335,
+  "output_tokens": 21,
+  "attempt": 1,
+  "error": null
+}

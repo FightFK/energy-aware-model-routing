@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064151_27d79a3e",
+  "query_id": "gsm8k_455ae2dfc77dd775",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTim gets a promotion that offers him a 5% raise on his $20000 a month salary.  It also gives him a bonus worth half a month's salary. How much money will he make in a year?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:51.827476+00:00",
+  "request_end": "2026-10-30T06:41:55.404495+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.5786060969985556,
+    "cpu_package_energy_j": 52.52,
+    "cpu_core_energy_j": 46.16,
+    "cpu_package_avg_power_w": 14.676105326051257,
+    "cpu_core_avg_power_w": 12.898877034473076,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 277.5348196237263,
+    "gpu_avg_power_w": 77.55388888888889,
+    "gpu_peak_power_w": 82.8,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.919e-06,
+    "preflight_health_model_residency_s": 0.005083452,
+    "measurement_setup_s": 0.000630264,
+    "switch_unload_s": 0.000943468,
+    "request_wall_s": 3.577022806,
+    "ollama_load_s": 0.0004672,
+    "ollama_total_s": 3.576152658,
+    "ollama_after_load_s": 3.5756854579999997,
+    "http_minus_ollama_s": 0.0008701480000001816,
+    "measurement_finalize_s": 0.069139502,
+    "postflight_residency_s": 0.004383787,
+    "observed_decision_to_response_s": 3.583876752,
+    "minimal_hot_route_path_s": 3.577027725,
+    "minimal_route_path_with_unload_s": 3.577971193
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount Tim will make in a year, we need to calculate the monthly income and then multiply it by 12 months.\n\n**Step 1: Calculate the base salary.**\nTim's original salary is $20,000 per month.\n\n**Step 2: Calculate the raise percentage.**\nThe raise is 5% of the salary.\n$$ \\text{Raise} = 20,000 \\times 0.05 = 1,000 $$\n\n**Step 3: Calculate the new monthly salary.**\n$$ \\text{New Monthly Salary} = 20,000 + 1,000 = 21,000 $$\n\n**Step 4: Calculate the bonus amount.**\nThe bonus is worth half a month's salary.\n$$ \\text{Bonus} = 21,000 \\times 0.5 = 10,500 $$\n\n**Step 5: Calculate the total annual income.**\nTo find the total money in a year, multiply the monthly salary by 12 months.\n$$ \\text{Total Annual Income} = 21,000 \\times 12 $$\n$$ \\text{Total Annual Income} = 252,000 $$\n\nFinal Answer: <252000>",
+  "latency_s": 3.5769855976104736,
+  "ollama_load_duration_s": 0.0004672,
+  "ollama_total_duration_s": 3.576152658,
+  "prompt_tokens": 84,
+  "output_tokens": 292,
+  "attempt": 1,
+  "error": null
+}

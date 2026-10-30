@@ -1,0 +1,4 @@
+dataset,queries,successful_inference,valid_energy_measurements,mean_latency_s,mean_gpu_process_energy_j
+squad_v2,3,3,0,0.19054714838663736,
+mbpp,3,3,0,3.0669137636820474,
+gsm8k,3,3,0,5.96901806195577,

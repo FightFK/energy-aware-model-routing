@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063542_55823e67",
+  "query_id": "squad_v2_daa98ac6c0263759",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nBut bounding the computation time above by some concrete function f(n) often yields complexity classes that depend on the chosen machine model. For instance, the language {xx | x is any binary string} can be solved in linear time on a multi-tape Turing machine, but necessarily requires quadratic time in the model of single-tape Turing machines. If we allow polynomial variations in running time, Cobham-Edmonds thesis states that \"the time complexities in any two reasonable and general models of computation are polynomially related\" (Goldreich 2008, Chapter 1.2). This forms the basis for the complexity class P, which is the set of decision problems solvable by a deterministic Turing machine within polynomial time. The corresponding set of function problems is FP.\n\nQuestion: What can not be solved in linear time on multi-tape Turing machine?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:42.292025+00:00",
+  "request_end": "2026-10-30T06:35:42.484070+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19394540900248103,
+    "cpu_package_energy_j": 6.96,
+    "cpu_core_energy_j": 6.55,
+    "cpu_package_avg_power_w": 35.88638697764155,
+    "cpu_core_avg_power_w": 33.77239004361382,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.071709150175012,
+    "gpu_avg_power_w": 72.555,
+    "gpu_peak_power_w": 72.61,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.068e-06,
+    "preflight_health_model_residency_s": 0.004619687,
+    "measurement_setup_s": 0.000849408,
+    "switch_unload_s": 0.001040077,
+    "request_wall_s": 0.192045226,
+    "ollama_load_s": 0.000498936,
+    "ollama_total_s": 0.191041616,
+    "ollama_after_load_s": 0.19054268,
+    "http_minus_ollama_s": 0.0010036100000000159,
+    "measurement_finalize_s": 0.068003181,
+    "postflight_residency_s": 0.003491875,
+    "observed_decision_to_response_s": 0.198803837,
+    "minimal_hot_route_path_s": 0.192049294,
+    "minimal_route_path_with_unload_s": 0.193089371
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.1920156478881836,
+  "ollama_load_duration_s": 0.000498936,
+  "ollama_total_duration_s": 0.191041616,
+  "prompt_tokens": 212,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

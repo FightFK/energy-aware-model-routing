@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061933_dd5c6586",
+  "query_id": "mbpp_9197e4844abed2fe",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether one root of the quadratic equation is twice of the other or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:33.279829+00:00",
+  "request_end": "2026-10-30T06:19:39.218081+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.939602086000377,
+    "cpu_package_energy_j": 90.56,
+    "cpu_core_energy_j": 79.96,
+    "cpu_package_avg_power_w": 15.246812612826307,
+    "cpu_core_avg_power_w": 13.46218127784443,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 480.9678359677332,
+    "gpu_avg_power_w": 80.9764406779661,
+    "gpu_peak_power_w": 83.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.616e-06,
+    "preflight_health_model_residency_s": 0.003997702,
+    "measurement_setup_s": 0.000633472,
+    "switch_unload_s": 0.000696833,
+    "request_wall_s": 5.938262518,
+    "ollama_load_s": 0.000524764,
+    "ollama_total_s": 5.937053357,
+    "ollama_after_load_s": 5.936528593,
+    "http_minus_ollama_s": 0.0012091610000002362,
+    "measurement_finalize_s": 0.065348557,
+    "postflight_residency_s": 0.001250265,
+    "observed_decision_to_response_s": 5.943765793,
+    "minimal_hot_route_path_s": 5.938266134,
+    "minimal_route_path_with_unload_s": 5.938962967
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_twice_of_root(a, b):\n    \"\"\"\n    Check if one root of the quadratic equation ax^2 + bx + c = 0 is twice the other.\n    \n    Args:\n        a (float): Coefficient of x^2\n        b (float): Coefficient of x\n        c (float): Constant term\n    \n    Returns:\n        bool: True if one root is twice the other, False otherwise\n    \"\"\"\n    # Discriminant D = b^2 - 4ac\n    D = b**2 - 4*a*c\n    \n    # If discriminant is zero, there's only one real root (double root)\n    if D == 0:\n        return True\n    \n    # Calculate roots using quadratic formula: x = (-b +/- sqrt(D)) / (2a)\n    sqrt_D = math.sqrt(D)\n    \n    # Two distinct roots\n    root1 = (-b + sqrt_D) / (2*a)\n    root2 = (-b - sqrt_D) / (2*a)\n    \n    # Check if one is twice the other: |root1 - 2*root2| == 0 or vice versa\n    return abs(root1 - 2*root2) < 1e-9 or abs(root2 - 2*root1) < 1e-9\n\n# Example usage:\nif __name__ == \"__main__\":\n    # Test cases\n    test_cases = [\n        (0, 0, 0),      # Double root: 0x^2 + 0x + 0 = 0 -> True\n        (1, 0, 0),       # One double root: x^2 = 0 -> True\n        (-1, 0, 0),     # One double root: -x^2 = 0 -> True\n        (1, 4, 0),      # No solution: 4x^2 = 0 -> False\n        (1, 0, 5),       # No solution: x^2 + 5 = 0 -> False\n    ]\n    \n    for a, b, c in test_cases:\n        result = is_twice_of_root(a, b, c)\n        print(f\"a={a}, b={b}, c={c}: {result}\")",
+  "latency_s": 5.938207387924194,
+  "ollama_load_duration_s": 0.000524764,
+  "ollama_total_duration_s": 5.937053357,
+  "prompt_tokens": 54,
+  "output_tokens": 500,
+  "attempt": 1,
+  "error": null
+}

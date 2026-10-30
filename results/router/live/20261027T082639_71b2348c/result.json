@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T082639_71b2348c",
+  "query_id": "gsm8k_9f1f9dce319c4700",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJamal's phone can hold 6 times more photographs than can Brittany's phone.  The maximum number of photographs that Brittany's phone can hold is 50 times more than the number of birds in Jamal's photograph of the ducks at the zoo.  If Jamal's phone can hold 1800 photographs, how many ducks can be seen in Jamal's photograph of ducks at the zoo?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 449,
+      "prompt_word_count": 84,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.015590200445434299,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 67,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:26:39.598895+00:00",
+  "request_end": "2026-10-27T08:27:12.131277+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 32.53448998799922,
+    "cpu_package_energy_j": 2709.59,
+    "cpu_core_energy_j": 2633.84,
+    "cpu_package_avg_power_w": 83.2836168939322,
+    "cpu_core_avg_power_w": 80.95531852417318,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1285.478869613797,
+    "gpu_avg_power_w": 39.51126543209877,
+    "gpu_peak_power_w": 66.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000194836,
+    "preflight_health_model_residency_s": 0.004522513,
+    "measurement_setup_s": 0.001069116,
+    "switch_unload_s": 0.001025697,
+    "request_wall_s": 32.532384236,
+    "ollama_load_s": 0.00032954,
+    "ollama_total_s": 32.531286915,
+    "ollama_after_load_s": 32.530957375,
+    "http_minus_ollama_s": 0.0010973209999960432,
+    "measurement_finalize_s": 0.033320425,
+    "postflight_residency_s": 0.001224204,
+    "observed_decision_to_response_s": 32.539449143,
+    "minimal_hot_route_path_s": 32.532579072,
+    "minimal_route_path_with_unload_s": 32.533604769
+  },
+  "model_was_loaded_before": true,
+  "response": "Let $J$ be the maximum number of photographs Jamal's phone can hold.\nLet $B$ be the maximum number of photographs Brittany's phone can hold.\nLet $D$ be the number of birds (ducks) in Jamal's photograph.\n\nFrom the problem statement, we have the following relationships:\n1. \"Jamal's phone can hold 6 times more photographs than can Brittany's phone.\"\n   $$J = 6B$$\n\n2. \"The maximum number of photographs that Brittany's phone can hold is 50 times more than the number of birds in Jamal's photograph...\"\n   $$B = 50D$$\n\n3. \"Jamal's phone can hold 1800 photographs.\"\n   $$J = 1800$$\n\nNow, we substitute the known value of $J$ into the first equation to find $B$:\n$$1800 = 6B$$\n$$B = \\frac{1800}{6}$$\n$$B = 300$$\n\nSo, Brittany's phone can hold 300 photographs.\n\nNext, we substitute the value of $B$ into the second equation to find $D$:\n$$300 = 50D$$\n$$D = \\frac{300}{50}$$\n$$D = 6$$\n\nTherefore, there are 6 ducks in Jamal's photograph.\n\nFINAL ANSWER: 6",
+  "latency_s": 32.532346963882446,
+  "ollama_load_duration_s": 0.00032954,
+  "ollama_total_duration_s": 32.531286915,
+  "prompt_tokens": 117,
+  "output_tokens": 307,
+  "attempt": 1,
+  "error": null
+}

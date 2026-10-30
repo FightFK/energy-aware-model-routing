@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062438_3bec4882",
+  "query_id": "squad_v2_3720d94bef4a4648",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAnother cause is the rate at which income is taxed coupled with the progressivity of the tax system. A progressive tax is a tax by which the tax rate increases as the taxable base amount increases. In a progressive tax system, the level of the top tax rate will often have a direct impact on the level of inequality within a society, either increasing it or decreasing it, provided that income does not change as a result of the change in tax regime. Additionally, steeper tax progressivity applied to social spending can result in a more equal distribution of income across the board. The difference between the Gini index for an income distribution before taxation and the Gini index after taxation is an indicator for the effects of such taxation.\n\nQuestion: What can't work to even the distribution of wealth?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:38.661639+00:00",
+  "request_end": "2026-10-30T06:24:38.875656+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2153472070058342,
+    "cpu_package_energy_j": 5.94,
+    "cpu_core_energy_j": 5.43,
+    "cpu_package_avg_power_w": 27.583362155419426,
+    "cpu_core_avg_power_w": 25.215093687529876,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.341477298034784,
+    "gpu_avg_power_w": 61.95333333333334,
+    "gpu_peak_power_w": 64.84,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.92e-06,
+    "preflight_health_model_residency_s": 0.004806032,
+    "measurement_setup_s": 0.000598653,
+    "switch_unload_s": 0.000691153,
+    "request_wall_s": 0.214044931,
+    "ollama_load_s": 0.000417871,
+    "ollama_total_s": 0.212121881,
+    "ollama_after_load_s": 0.21170401000000003,
+    "http_minus_ollama_s": 0.0019230499999999817,
+    "measurement_finalize_s": 0.115760292,
+    "postflight_residency_s": 0.001240758,
+    "observed_decision_to_response_s": 0.220318488,
+    "minimal_hot_route_path_s": 0.21404885099999998,
+    "minimal_route_path_with_unload_s": 0.21474000399999998
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.21394133567810059,
+  "ollama_load_duration_s": 0.000417871,
+  "ollama_total_duration_s": 0.212121881,
+  "prompt_tokens": 197,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

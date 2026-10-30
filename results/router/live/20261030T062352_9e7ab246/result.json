@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062352_9e7ab246",
+  "query_id": "gsm8k_fbe697429f16141b",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIf Martin eats Cheerios every day for breakfast, he'll lose 1.25 pounds/week. If he eats donuts every day for breakfast, he'll gain 1.75 pounds/week. What will be the difference in his weight at the end of 5 weeks between the two breakfast options?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:52.815134+00:00",
+  "request_end": "2026-10-30T06:23:59.050953+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.237060825980734,
+    "cpu_package_energy_j": 90.82,
+    "cpu_core_energy_j": 79.83,
+    "cpu_package_avg_power_w": 14.561345886140076,
+    "cpu_core_avg_power_w": 12.799297975011697,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 502.69301888831114,
+    "gpu_avg_power_w": 80.59774193548388,
+    "gpu_peak_power_w": 83.08,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.292e-06,
+    "preflight_health_model_residency_s": 0.005520053,
+    "measurement_setup_s": 0.000607782,
+    "switch_unload_s": 0.000623083,
+    "request_wall_s": 6.235821608,
+    "ollama_load_s": 0.000484256,
+    "ollama_total_s": 6.2350059,
+    "ollama_after_load_s": 6.234521644,
+    "http_minus_ollama_s": 0.0008157080000001926,
+    "measurement_finalize_s": 0.019939749,
+    "postflight_residency_s": 0.003743666,
+    "observed_decision_to_response_s": 6.24276113,
+    "minimal_hot_route_path_s": 6.2358259,
+    "minimal_route_path_with_unload_s": 6.236448983
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total weight change over a specific time period based on the given rates and durations.\n\n**1. Identify the given information:**\n*   **Weight loss rate (Cheerios):** $-1.25$ pounds per week.\n*   **Weight gain rate (Donuts):** $+1.75$ pounds per week.\n*   **Duration:** 5 weeks.\n\n**2. Calculate the total weight change for each option:**\n\n*   **Option A: Eating Cheerios**\n    $$ \\text{Total Change} = (\\text{Rate}) \\times (\\text{Time}) $$\n    $$ \\text{Total Change} = -1.25 \\, \\text{lbs/week} \\times 5 \\, \\text{weeks} $$\n    $$ \\text{Total Change} = -6.25 \\, \\text{pounds} $$\n\n*   **Option B: Eating Donuts**\n    $$ \\text{Total Change} = (\\text{Rate}) \\times (\\text{Time}) $$\n    $$ \\text{Total Change} = 1.75 \\, \\text{lbs/week} \\times 5 \\, \\text{weeks} $$\n    $$ \\text{Total Change} = 8.75 \\, \\text{pounds} $$\n\n**3. Calculate the difference in weight:**\nThe question asks for the \"difference in his weight.\" This implies finding the absolute difference between the two final weights (or simply the magnitude of the change).\n$$ \\text{Difference} = |\\text{Change}_A - \\text{Change}_B| $$\n$$ \\text{Difference} = |-6.25 - 8.75| $$\n$$ \\text{Difference} = |-15.00| $$\n$$ \\text{Difference} = 15.00 \\, \\text{pounds} $$\n\nAlternatively, if we simply subtract the final weight of Option A from Option B:\nFinal Weight (Donuts) - Final Weight (Cheerios)\n$$(8.75) - (-6.25)$$\n$$= 8.75 + 6.25$$\n$$= 15.00 \\, \\text{pounds}$$\n\nThe difference is 15 pounds.\n\nFINAL ANSWER:",
+  "latency_s": 6.235792875289917,
+  "ollama_load_duration_s": 0.000484256,
+  "ollama_total_duration_s": 6.2350059,
+  "prompt_tokens": 101,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

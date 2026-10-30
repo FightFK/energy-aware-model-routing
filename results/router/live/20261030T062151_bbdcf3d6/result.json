@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062151_bbdcf3d6",
+  "query_id": "squad_v2_420067dc5ec5b49b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Islamic Republic has also maintained its hold on power in Iran in spite of US economic sanctions, and has created or assisted like-minded Shia terrorist groups in Iraq, Egypt, Syria, Jordan (SCIRI) and Lebanon (Hezbollah) (two Muslim countries that also have large Shiite populations). During the 2006 Israel-Lebanon conflict, the Iranian government enjoyed something of a resurgence in popularity amongst the predominantly Sunni \"Arab street,\" due to its support for Hezbollah and to President Mahmoud Ahmadinejad's vehement opposition to the United States and his call that Israel shall vanish.\n\nQuestion: Who stated he wanted Israel to vanish?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:51.170140+00:00",
+  "request_end": "2026-10-30T06:21:51.381799+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.21303605401772074,
+    "cpu_package_energy_j": 7.55,
+    "cpu_core_energy_j": 7.1,
+    "cpu_package_avg_power_w": 35.44001054099498,
+    "cpu_core_avg_power_w": 33.327692031929054,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.66773659273327,
+    "gpu_avg_power_w": 73.54499999999999,
+    "gpu_peak_power_w": 74.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.886e-06,
+    "preflight_health_model_residency_s": 0.004887327,
+    "measurement_setup_s": 0.00065064,
+    "switch_unload_s": 0.000716034,
+    "request_wall_s": 0.211661563,
+    "ollama_load_s": 0.000412749,
+    "ollama_total_s": 0.210876815,
+    "ollama_after_load_s": 0.210464066,
+    "http_minus_ollama_s": 0.0007847480000000018,
+    "measurement_finalize_s": 0.067984822,
+    "postflight_residency_s": 0.003422442,
+    "observed_decision_to_response_s": 0.218117365,
+    "minimal_hot_route_path_s": 0.211665449,
+    "minimal_route_path_with_unload_s": 0.212381483
+  },
+  "model_was_loaded_before": true,
+  "response": "Mahmoud Ahmadinejad",
+  "latency_s": 0.21163630485534668,
+  "ollama_load_duration_s": 0.000412749,
+  "ollama_total_duration_s": 0.210876815,
+  "prompt_tokens": 168,
+  "output_tokens": 7,
+  "attempt": 1,
+  "error": null
+}

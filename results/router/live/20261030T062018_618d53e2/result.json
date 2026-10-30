@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062018_618d53e2",
+  "query_id": "mbpp_983bd614bb5afece",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the count of all binary sequences of length 2n such that sum of first n bits is same as sum of last n bits.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:18.841399+00:00",
+  "request_end": "2026-10-30T06:20:23.093361+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.25318017200334,
+    "cpu_package_energy_j": 60.54,
+    "cpu_core_energy_j": 53.02,
+    "cpu_package_avg_power_w": 14.234054884038535,
+    "cpu_core_avg_power_w": 12.465966137293082,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 332.91869062550717,
+    "gpu_avg_power_w": 78.2752380952381,
+    "gpu_peak_power_w": 82.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.64e-06,
+    "preflight_health_model_residency_s": 0.004450726,
+    "measurement_setup_s": 0.000555789,
+    "switch_unload_s": 0.000640946,
+    "request_wall_s": 4.251974465,
+    "ollama_load_s": 0.000336825,
+    "ollama_total_s": 4.250768021,
+    "ollama_after_load_s": 4.250431196,
+    "http_minus_ollama_s": 0.0012064440000001397,
+    "measurement_finalize_s": 0.018804712,
+    "postflight_residency_s": 0.001611567,
+    "observed_decision_to_response_s": 4.257801459,
+    "minimal_hot_route_path_s": 4.251978105,
+    "minimal_route_path_with_unload_s": 4.252619051
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_binary_sequences(n):\n    \"\"\"\n    Find the number of binary sequences of length 2n such that:\n      - The sum of the first n bits equals the sum of the last n bits.\n    \n    Returns the count as an integer.\n    \"\"\"\n    # Total number of possible binary sequences of length 2n is 2^(2n)\n    total_sequences = (1 << (2 * n))\n\n    # We need to count sequences where:\n    # sum(first_n_bits) == sum(last_n_bits)\n    \n    # Let the first n bits be a sequence x_0, x_1, ..., x_{n-1}\n    # Let the last n bits be y_0, y_1, ..., y_{n-1}, where y_i = x_{i % n}\n    # Then sum(first_n_bits) == sum(last_n_bits) is equivalent to:\n    # sum(x_0, ..., x_{n-1}) == sum(y_0, ..., y_{n-1})\n    # Since y_i = x_{i % n}, this means the sequence of first n bits must be a cyclic shift of itself.\n    \n    # The number of such sequences is equal to the number of distinct cyclic shifts of length n.\n    # For a fixed starting bit, there are n possible shifts.\n    # Since all n-bit sequences are equally likely and we require them to be cyclic shifts of each other,\n    # the total count is n * 2^n (each shift can be represented by a unique starting position).\n    \n    return n * (1 << n)",
+  "latency_s": 4.251920700073242,
+  "ollama_load_duration_s": 0.000336825,
+  "ollama_total_duration_s": 4.250768021,
+  "prompt_tokens": 65,
+  "output_tokens": 348,
+  "attempt": 1,
+  "error": null
+}

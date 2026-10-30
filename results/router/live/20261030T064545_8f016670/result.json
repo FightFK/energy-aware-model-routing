@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064545_8f016670",
+  "query_id": "gsm8k_bdd2d3af3a5a1213",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA company pays each of its employees $600 in a month. The company has a policy of increasing the salaries of each of its employees by 10% of the initial salary every year for those who've stayed in the company for five years. If Sylvie just clocked 5 years in the company last December, what's her annual salary after three more years of service?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:45.887596+00:00",
+  "request_end": "2026-10-30T06:45:52.186457+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.300643396010855,
+    "cpu_package_energy_j": 95.95,
+    "cpu_core_energy_j": 84.62,
+    "cpu_package_avg_power_w": 15.228603488454704,
+    "cpu_core_avg_power_w": 13.430374436613207,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 501.98326048357467,
+    "gpu_avg_power_w": 79.67174603174603,
+    "gpu_peak_power_w": 83.59,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.789e-06,
+    "preflight_health_model_residency_s": 0.00481335,
+    "measurement_setup_s": 0.000759347,
+    "switch_unload_s": 0.000991341,
+    "request_wall_s": 6.298878045,
+    "ollama_load_s": 0.000931704,
+    "ollama_total_s": 6.297016661,
+    "ollama_after_load_s": 6.296084957,
+    "http_minus_ollama_s": 0.0018613840000005766,
+    "measurement_finalize_s": 0.115617318,
+    "postflight_residency_s": 0.001165172,
+    "observed_decision_to_response_s": 6.305705848,
+    "minimal_hot_route_path_s": 6.298881834,
+    "minimal_route_path_with_unload_s": 6.299873175
+  },
+  "model_was_loaded_before": true,
+  "response": "To find Sylvie's annual salary after three more years of service, we will break down the problem into steps: calculating the initial salary, determining the growth rate and time period for each year, and applying the formula for compound interest.\n\n**Step 1: Calculate the initial salary.**\nThe company pays an initial salary of $600 per month.\n$$ \\text{Initial Salary} = \\$600 \\times 12 \\text{ months/year} = \\$7,200 $$\n\n**Step 2: Determine the growth rate and time period for each year.**\n*   **Growth Rate:** The policy increases salaries by $10\\%$ of the initial salary every year.\n    $$ \\text{Annual Growth Factor} = 1 + 0.10 = 1.10 $$\n*   **Time Period:** Sylvie has been in the company for five years, and she needs to calculate her salary after three more years. This means we need to find the value at the end of the 5th year (which is $5 \\times 12$ months), but we only care about the growth over the next 3 years.\n    *   Year 1: Starts at Month 1, ends at Month 12.\n    *   Year 2: Starts at Month 12, ends at Month 24.\n    *   Year 3: Starts at Month 24, ends at Month 36.\n    *   The question asks for the salary \"after three more years of service.\" This implies we need to calculate the value at the end of the 5th year (Month 36), but only considering the growth that occurred during Years 1, 2, and 3.\n\n**Step 3: Calculate the salary for each year.**\n*   **Year 1:**\n    $$ \\text{Salary}_{\\text{start}} = \\$7,200 $$\n    $$ \\text{Salary}_{\\text{end}} = \\$7,200 \\times 1.10 = \\$7,920 $$\n\n*   **Year 2:**\n    $$ \\text{Salary}_{\\text{start}} = \\$7,920 $$\n    $$ \\text{Salary}_{\\text{end}} = \\$7,920 \\times 1.10 = \\$8,71",
+  "latency_s": 6.298787832260132,
+  "ollama_load_duration_s": 0.000931704,
+  "ollama_total_duration_s": 6.297016661,
+  "prompt_tokens": 115,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

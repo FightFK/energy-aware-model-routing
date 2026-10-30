@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085518_9331b626",
+  "query_id": "squad_v2_8ba0f69300dafec2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe official record high temperature for Fresno is 115 °F (46.1 °C), set on July 8, 1905, while the official record low is 17 °F (−8 °C), set on January 6, 1913. The average windows for 100 °F (37.8 °C)+, 90 °F (32.2 °C)+, and freezing temperatures are June 1 thru September 13, April 26 thru October 9, and December 10 thru January 28, respectively, and no freeze occurred between in the 1983/1984 season. Annual rainfall has ranged from 23.57 inches (598.7 mm) in the “rain year” from July 1982 to June 1983 down to 4.43 inches (112.5 mm) from July 1933 to June 1934. The most rainfall in one month was 9.54 inches (242.3 mm) in November 1885 and the most rainfall in 24 hours 3.55 inches (90.2 mm) on November 18, 1885. Measurable precipitation falls on an average of 48 days annually. Snow is a rarity; the heaviest snowfall at the airport was 2.2 inches (0.06 m) on January 21, 1962.\n\nQuestion: What is the hottest temperature record for Fresno?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1061,
+      "prompt_word_count": 202,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 41,
+      "numeric_character_ratio": 0.11027332704995288,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:55:18.917984+00:00",
+  "request_end": "2026-10-27T08:55:21.827580+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.9116841049999493,
+    "cpu_package_energy_j": 187.51,
+    "cpu_core_energy_j": 181.53,
+    "cpu_package_avg_power_w": 64.39915637757801,
+    "cpu_core_avg_power_w": 62.345362152534456,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 169.7943565685712,
+    "gpu_avg_power_w": 58.3148275862069,
+    "gpu_peak_power_w": 85.3,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000192909,
+    "preflight_health_model_residency_s": 0.005123186,
+    "measurement_setup_s": 0.001172108,
+    "switch_unload_s": 0.000904435,
+    "request_wall_s": 2.909595643,
+    "ollama_load_s": 0.000392007,
+    "ollama_total_s": 2.908723904,
+    "ollama_after_load_s": 2.908331897,
+    "http_minus_ollama_s": 0.000871738999999927,
+    "measurement_finalize_s": 0.032844839,
+    "postflight_residency_s": 0.000955091,
+    "observed_decision_to_response_s": 2.917226505,
+    "minimal_hot_route_path_s": 2.9097885519999998,
+    "minimal_route_path_with_unload_s": 2.910692987
+  },
+  "model_was_loaded_before": true,
+  "response": "115 °F (46.1 °C)",
+  "latency_s": 2.9095678329467773,
+  "ollama_load_duration_s": 0.000392007,
+  "ollama_total_duration_s": 2.908723904,
+  "prompt_tokens": 386,
+  "output_tokens": 14,
+  "attempt": 1,
+  "error": null
+}

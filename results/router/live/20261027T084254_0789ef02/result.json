@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084254_0789ef02",
+  "query_id": "squad_v2_6a312e832ff76f67",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nWealth concentration is a theoretical[according to whom?] process by which, under certain conditions, newly created wealth concentrates in the possession of already-wealthy individuals or entities. According to this theory, those who already hold wealth have the means to invest in new sources of creating wealth or to otherwise leverage the accumulation of wealth, thus are the beneficiaries of the new wealth. Over time, wealth condensation can significantly contribute to the persistence of inequality within society. Thomas Piketty in his book Capital in the Twenty-First Century argues that the fundamental force for divergence is the usually greater return of capital (r) than economic growth (g), and that larger fortunes generate higher returns [pp. 384 Table 12.2, U.S. university endowment size vs. real annual rate of return]\n\nQuestion: According to the wealth concentration theory, what advantage do the wealthy have in accumulating new wealth?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1067,
+      "prompt_word_count": 163,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.005623242736644799,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:42:54.869304+00:00",
+  "request_end": "2026-10-27T08:43:06.173207+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 11.421045097000388,
+    "cpu_package_energy_j": 579.54,
+    "cpu_core_energy_j": 556.36,
+    "cpu_package_avg_power_w": 50.74316711630968,
+    "cpu_core_avg_power_w": 48.71358052391562,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 497.6139330302458,
+    "gpu_avg_power_w": 43.56991228070176,
+    "gpu_peak_power_w": 79.14,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000171388,
+    "preflight_health_model_residency_s": 0.004987974,
+    "measurement_setup_s": 0.001256514,
+    "switch_unload_s": 0.115870042,
+    "request_wall_s": 11.303904676,
+    "ollama_load_s": 5.603084327,
+    "ollama_total_s": 11.302922801,
+    "ollama_after_load_s": 5.699838473999999,
+    "http_minus_ollama_s": 0.000981875000000798,
+    "measurement_finalize_s": 0.115490012,
+    "postflight_residency_s": 0.001240617,
+    "observed_decision_to_response_s": 11.426436315,
+    "minimal_hot_route_path_s": 11.304076064,
+    "minimal_route_path_with_unload_s": 11.419946106
+  },
+  "model_was_loaded_before": false,
+  "response": "According to the provided context, those who already hold wealth have the means to invest in new sources of creating wealth or to otherwise leverage the accumulation of wealth.",
+  "latency_s": 11.303866147994995,
+  "ollama_load_duration_s": 5.603084327,
+  "ollama_total_duration_s": 11.302922801,
+  "prompt_tokens": 223,
+  "output_tokens": 32,
+  "attempt": 1,
+  "error": null
+}

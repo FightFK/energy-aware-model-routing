@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063157_6d204192",
+  "query_id": "mbpp_058d5d43bf485bf7",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the triangle is valid or not if sides are given.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:57.443941+00:00",
+  "request_end": "2026-10-30T06:32:02.175596+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.7328102409956045,
+    "cpu_package_energy_j": 72.22,
+    "cpu_core_energy_j": 63.84,
+    "cpu_package_avg_power_w": 15.25943283642144,
+    "cpu_core_avg_power_w": 13.488814625825876,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 381.3215141361135,
+    "gpu_avg_power_w": 80.56978723404255,
+    "gpu_peak_power_w": 82.66,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.597e-06,
+    "preflight_health_model_residency_s": 0.004290661,
+    "measurement_setup_s": 0.000504536,
+    "switch_unload_s": 0.000640303,
+    "request_wall_s": 4.731657185,
+    "ollama_load_s": 0.00035374,
+    "ollama_total_s": 4.730869738,
+    "ollama_after_load_s": 4.7305159979999996,
+    "http_minus_ollama_s": 0.0007874470000004408,
+    "measurement_finalize_s": 0.036059534,
+    "postflight_residency_s": 0.003302327,
+    "observed_decision_to_response_s": 4.737270272,
+    "minimal_hot_route_path_s": 4.7316607820000005,
+    "minimal_route_path_with_unload_s": 4.7323010850000005
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_valid_triangle(sides):\n    \"\"\"\n    Check if a list of three numbers represents a valid triangle.\n    \n    A triangle is valid if:\n    1. All sides are positive (length > 0)\n    2. The sum of any two sides is greater than the third side\n    \n    This ensures that the sides can form a closed polygon without overlapping or crossing lines.\n    \n    Args:\n        sides (list): A list of three numbers representing the lengths of the triangle's sides.\n        \n    Returns:\n        bool: True if the sides form a valid triangle, False otherwise.\n    \"\"\"\n    # Check if all sides are positive\n    if not all(side > 0 for side in sides):\n        return False\n    \n    # Check if the sum of any two sides is greater than the third\n    if (sides[0] + sides[1] <= sides[2]) or \\\n       (sides[0] + sides[2] <= sides[1]) or \\\n       (sides[1] + sides[2] <= sides[0]):\n        return False\n    \n    return True\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_cases = [\n        (3, 4, 5),      # Valid triangle\n        (1, 1, 1),       # Equilateral triangle\n        (2, 2, 2),       # Isosceles equilateral\n        (1, 1, 0),       # Invalid: side length must be positive\n        (3, 4, -1),      # Invalid: negative side\n    ]\n    \n    for sides in test_cases:\n        result = is_valid_triangle(sides)\n        print(f\"Triangle with sides {sides}: {'Valid' if result else 'Invalid'}\")",
+  "latency_s": 4.731630802154541,
+  "ollama_load_duration_s": 0.00035374,
+  "ollama_total_duration_s": 4.730869738,
+  "prompt_tokens": 51,
+  "output_tokens": 395,
+  "attempt": 1,
+  "error": null
+}

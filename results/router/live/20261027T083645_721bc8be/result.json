@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T083645_721bc8be",
+  "query_id": "gsm8k_2d86377d4cc3e6c8",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nVerna loves to eat fruit. She bought three apples at $1.50 each, five oranges at $0.80 each, and six peaches at $0.75 each.  If she gave $20, how much change did she receive?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 279,
+      "prompt_word_count": 53,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.03942652329749104,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 36,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:36:45.928972+00:00",
+  "request_end": "2026-10-27T08:37:21.159879+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 35.34439304300031,
+    "cpu_package_energy_j": 2488.35,
+    "cpu_core_energy_j": 2409.44,
+    "cpu_package_avg_power_w": 70.402963122684,
+    "cpu_core_avg_power_w": 68.17036006442814,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1374.0973609374942,
+    "gpu_avg_power_w": 38.87737891737891,
+    "gpu_peak_power_w": 76.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000177477,
+    "preflight_health_model_residency_s": 0.004208547,
+    "measurement_setup_s": 0.000937598,
+    "switch_unload_s": 0.112534615,
+    "request_wall_s": 35.230908296,
+    "ollama_load_s": 5.604448805,
+    "ollama_total_s": 35.229911285,
+    "ollama_after_load_s": 29.62546248,
+    "http_minus_ollama_s": 0.0009970110000026011,
+    "measurement_finalize_s": 0.065464503,
+    "postflight_residency_s": 0.001191456,
+    "observed_decision_to_response_s": 35.348932411,
+    "minimal_hot_route_path_s": 35.231085773000004,
+    "minimal_route_path_with_unload_s": 35.343620388000005
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the amount of change Verna received, we first need to calculate the total cost of the fruit she bought.\n\n1.  **Calculate the cost of the apples:**\n    She bought 3 apples at \\$1.50 each.\n    $3 \\times 1.50 = 4.50$\n\n2.  **Calculate the cost of the oranges:**\n    She bought 5 oranges at \\$0.80 each.\n    $5 \\times 0.80 = 4.00$\n\n3.  **Calculate the cost of the peaches:**\n    She bought 6 peaches at \\$0.75 each.\n    $6 \\times 0.75 = 4.50$\n\n4.  **Calculate the total cost:**\n    Add the costs of all fruits together.\n    $4.50 + 4.00 + 4.50 = 13.00$\n\n5.  **Calculate the change:**\n    Subtract the total cost from the amount she gave (\\$20).\n    $20.00 - 13.00 = 7.00$\n\nFINAL ANSWER: 7",
+  "latency_s": 35.23086977005005,
+  "ollama_load_duration_s": 5.604448805,
+  "ollama_total_duration_s": 35.229911285,
+  "prompt_tokens": 92,
+  "output_tokens": 263,
+  "attempt": 1,
+  "error": null
+}

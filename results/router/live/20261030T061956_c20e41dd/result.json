@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061956_c20e41dd",
+  "query_id": "mbpp_98f1f17f9a73ccfe",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the median of a trapezium.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:56.614561+00:00",
+  "request_end": "2026-10-30T06:20:02.416859+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.803625534987077,
+    "cpu_package_energy_j": 86.47,
+    "cpu_core_energy_j": 76.1,
+    "cpu_package_avg_power_w": 14.899307248325515,
+    "cpu_core_avg_power_w": 13.112493137476253,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 465.4077410269973,
+    "gpu_avg_power_w": 80.19258620689655,
+    "gpu_peak_power_w": 83.07,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.904e-06,
+    "preflight_health_model_residency_s": 0.003815595,
+    "measurement_setup_s": 0.000637268,
+    "switch_unload_s": 0.000678956,
+    "request_wall_s": 5.802300737,
+    "ollama_load_s": 0.000454182,
+    "ollama_total_s": 5.801561837,
+    "ollama_after_load_s": 5.801107655,
+    "http_minus_ollama_s": 0.0007388999999999868,
+    "measurement_finalize_s": 0.118505809,
+    "postflight_residency_s": 0.003416024,
+    "observed_decision_to_response_s": 5.807605156,
+    "minimal_hot_route_path_s": 5.802304641,
+    "minimal_route_path_with_unload_s": 5.802983597000001
+  },
+  "model_was_loaded_before": true,
+  "response": "import math\nfrom typing import List, Union\n\ndef find_median_of_trapezium(data: List[Union[int, float]]) -> Union[int, float]:\n    \"\"\"\n    Find the median of a list of numbers representing the heights of the four sides of a trapezium.\n    \n    Parameters:\n    data (List[Union[int, float]]): A list of 4 numbers representing the side lengths of the trapezium.\n    \n    Returns:\n    Union[int, float]: The median value of the 4 numbers.\n    \n    Raises:\n    ValueError: If the input is not a list or contains non-numeric values.\n    \"\"\"\n    if not isinstance(data, list):\n        raise ValueError(\"Input must be a list.\")\n    \n    for i in range(len(data)):\n        if not isinstance(data[i], (int, float)):\n            raise ValueError(f\"Element at index {i} must be numeric.\")\n    \n    # Sort the data to handle trapezium sides correctly\n    sorted_data = sorted(data)\n    \n    # Calculate median\n    n = len(sorted_data)\n    if n % 2 == 1:\n        return sorted_data[n // 2]\n    else:\n        return (sorted_data[n // 2 - 1] + sorted_data[n // 2]) / 2.0\n\n# Example usage:\nif __name__ == \"__main__\":\n    # Test cases\n    test_cases = [\n        [5, 3, 7, 9],      # Even numbers -> average of middle two\n        [1, 2, 4, 6],       # Odd numbers -> middle element\n        [10, 20, 30, 40],   # All even -> average of first and last\n        [5, 5, 5, 5],       # All same -> single value\n    ]\n\n    for i, data in enumerate(test_cases):\n        try:\n            median = find_median_of_trapezium(data)\n            print(f\"Test {i+1}: Median of {data} is {median}\")\n        except Exception as e:\n            print(f\"Test {i+1}: Error - {e}\")",
+  "latency_s": 5.802275657653809,
+  "ollama_load_duration_s": 0.000454182,
+  "ollama_total_duration_s": 5.801561837,
+  "prompt_tokens": 47,
+  "output_tokens": 483,
+  "attempt": 1,
+  "error": null
+}

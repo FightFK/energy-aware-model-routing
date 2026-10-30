@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062115_3177094b",
+  "query_id": "squad_v2_81eb54706d7711f9",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIt is uncertain how ctenophores control their buoyancy, but experiments have shown that some species rely on osmotic pressure to adapt to water of different densities. Their body fluids are normally as concentrated as seawater. If they enter less dense brackish water, the ciliary rosettes in the body cavity may pump this into the mesoglea to increase its bulk and decrease its density, to avoid sinking. Conversely if they move from brackish to full-strength seawater, the rosettes may pump water out of the mesoglea to reduce its volume and increase its density.\n\nQuestion: Why do do ciliary rosettes need to decrease density in seawater?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:15.251262+00:00",
+  "request_end": "2026-10-30T06:21:15.823389+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.5734929429891054,
+    "cpu_package_energy_j": 10.41,
+    "cpu_core_energy_j": 9.28,
+    "cpu_package_avg_power_w": 18.15192344955805,
+    "cpu_core_avg_power_w": 16.181541749461932,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 41.80094479290424,
+    "gpu_avg_power_w": 72.88833333333334,
+    "gpu_peak_power_w": 73.22,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.135e-06,
+    "preflight_health_model_residency_s": 0.004018072,
+    "measurement_setup_s": 0.000665467,
+    "switch_unload_s": 0.000686891,
+    "request_wall_s": 0.572132351,
+    "ollama_load_s": 0.000549789,
+    "ollama_total_s": 0.571225972,
+    "ollama_after_load_s": 0.570676183,
+    "http_minus_ollama_s": 0.0009063790000000127,
+    "measurement_finalize_s": 0.119020347,
+    "postflight_residency_s": 0.004487731,
+    "observed_decision_to_response_s": 0.577688219,
+    "minimal_hot_route_path_s": 0.572136486,
+    "minimal_route_path_with_unload_s": 0.5728233770000001
+  },
+  "model_was_loaded_before": true,
+  "response": "The ciliary rosettes pump water out of the mesoglea to reduce its volume, thereby increasing its density so that it can avoid sinking into full-strength seawater.",
+  "latency_s": 0.572091817855835,
+  "ollama_load_duration_s": 0.000549789,
+  "ollama_total_duration_s": 0.571225972,
+  "prompt_tokens": 181,
+  "output_tokens": 37,
+  "attempt": 1,
+  "error": null
+}

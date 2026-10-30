@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062420_a6f7d712",
+  "query_id": "gsm8k_6cc6eefb674286f7",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJane has saved $4 of her allowance every week for the past 8 weeks. If she continues to save the same amount each week, how many more weeks will it take for her to have saved a total of $60?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:20.181936+00:00",
+  "request_end": "2026-10-30T06:24:23.819231+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.6390507520118263,
+    "cpu_package_energy_j": 57.29,
+    "cpu_core_energy_j": 50.8,
+    "cpu_package_avg_power_w": 15.74311651694541,
+    "cpu_core_avg_power_w": 13.95968439624414,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 288.0227802422871,
+    "gpu_avg_power_w": 79.14777777777778,
+    "gpu_peak_power_w": 83.0,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.894e-06,
+    "preflight_health_model_residency_s": 0.004494967,
+    "measurement_setup_s": 0.000775751,
+    "switch_unload_s": 0.000962531,
+    "request_wall_s": 3.637301045,
+    "ollama_load_s": 0.000528706,
+    "ollama_total_s": 3.636230317,
+    "ollama_after_load_s": 3.635701611,
+    "http_minus_ollama_s": 0.0010707280000001873,
+    "measurement_finalize_s": 0.065047671,
+    "postflight_residency_s": 0.000818632,
+    "observed_decision_to_response_s": 3.643789063,
+    "minimal_hot_route_path_s": 3.637304939,
+    "minimal_route_path_with_unload_s": 3.63826747
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the weekly savings rate and then calculate how many additional weeks are required to reach a total of $60.\n\n**Step 1: Calculate the weekly savings rate.**\nJane saves $4 every week for 8 weeks.\n$$ \\text{Weekly Savings} = \\$4 $$\n$$ \\text{Total Weeks Saved} = 8 $$\n$$ \\text{Average Weekly Savings} = \\frac{\\$4}{8} = \\$0.50 $$\n\n**Step 2: Determine the remaining amount needed.**\nThe target total is $60, and she currently has $4 saved.\n$$ \\text{Remaining Amount} = \\$60 - \\$4 = \\$56 $$\n\n**Step 3: Calculate the number of additional weeks.**\nSince she saves the same amount ($0.50) each week, we divide the remaining amount by the weekly savings rate.\n$$ \\text{Additional Weeks} = \\frac{\\$56}{\\$0.50} $$\n$$ \\text{Additional Weeks} = 112 $$\n\n**Step 4: Calculate the total number of weeks.**\nThe total number of weeks is the sum of the initial 8 weeks and the additional 112 weeks.\n$$ \\text{Total Weeks} = 8 + 112 = 120 $$\n\nFinal Answer: 120",
+  "latency_s": 3.637256383895874,
+  "ollama_load_duration_s": 0.000528706,
+  "ollama_total_duration_s": 3.636230317,
+  "prompt_tokens": 83,
+  "output_tokens": 299,
+  "attempt": 1,
+  "error": null
+}

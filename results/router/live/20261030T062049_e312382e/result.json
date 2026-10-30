@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062049_e312382e",
+  "query_id": "squad_v2_e5b2d55e60a3f709",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn anglophone academic works, theories regarding imperialism are often based on the British experience. The term \"Imperialism\" was originally introduced into English in its present sense in the late 1870s by opponents of the allegedly aggressive and ostentatious imperial policies of British prime Minister Benjamin Disraeli. It was shortly appropriated by supporters of \"imperialism\" such as Joseph Chamberlain. For some, imperialism designated a policy of idealism and philanthropy; others alleged that it was characterized by political self-interest, and a growing number associated it with capitalist greed. Liberal John A. Hobson and Marxist Vladimir Lenin added a more theoretical macroeconomic connotation to the term. Lenin in particular exerted substantial influence over later Marxist conceptions of imperialism with his work Imperialism, the Highest Stage of Capitalism. In his writings Lenin portrayed Imperialism as a natural extension of capitalism that arose from need for capitalist economies to constantly expand investment, material resources and manpower in such a way that necessitated colonial expansion. This conception of imperialism as a structural feature of capitalism is echoed by later Marxist theoreticians. Many theoreticians on the left have followed in emphasizing the structural or systemic character of \"imperialism\". Such writers have expanded the time period associated with the term so that it now designates neither a policy, nor a short space of decades in the late 19th century, but a world system extending over a period of centuries, often going back to Christopher Columbus and, in some accounts, to the Crusades. As the application of the term has expanded, its meaning has shifted along five distinct but often parallel axes: the moral, the economic, the systemic, the cultural, and the temporal. Those changes reflect - among other shifts in sensibility - a growing unease, even squeamishness, with the fact of power, specifically, Western power.\n\nQuestion:  According to Lenin why must capitalistic countries not have an imperialistic policy?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:49.941131+00:00",
+  "request_end": "2026-10-30T06:20:51.198605+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.2592391500074882,
+    "cpu_package_energy_j": 21.43,
+    "cpu_core_energy_j": 19.12,
+    "cpu_package_avg_power_w": 17.018212942214006,
+    "cpu_core_avg_power_w": 15.183771883113943,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 96.27077030907249,
+    "gpu_avg_power_w": 76.45153846153846,
+    "gpu_peak_power_w": 85.51,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.98e-06,
+    "preflight_health_model_residency_s": 0.005506714,
+    "measurement_setup_s": 0.00074669,
+    "switch_unload_s": 0.000996704,
+    "request_wall_s": 1.257482368,
+    "ollama_load_s": 0.000484048,
+    "ollama_total_s": 1.256112494,
+    "ollama_after_load_s": 1.255628446,
+    "http_minus_ollama_s": 0.0013698740000001042,
+    "measurement_finalize_s": 0.115604335,
+    "postflight_residency_s": 0.001290728,
+    "observed_decision_to_response_s": 1.264995523,
+    "minimal_hot_route_path_s": 1.257486348,
+    "minimal_route_path_with_unload_s": 1.258483052
+  },
+  "model_was_loaded_before": true,
+  "response": "According to the text, Lenin portrayed imperialism as a natural extension of capitalism that arose from the need for economies to constantly expand investment, material resources, and manpower. This conception is echoed by later Marxist theoreticians who emphasize its structural or systemic character. The text does not state that capitalistic countries *must* not have an imperialistic policy; rather, it explains how Lenin's view linked imperialism to the structural necessity of capitalism itself.",
+  "latency_s": 1.2574222087860107,
+  "ollama_load_duration_s": 0.000484048,
+  "ollama_total_duration_s": 1.256112494,
+  "prompt_tokens": 437,
+  "output_tokens": 87,
+  "attempt": 1,
+  "error": null
+}

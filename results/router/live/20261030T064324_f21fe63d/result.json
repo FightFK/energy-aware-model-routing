@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064324_f21fe63d",
+  "query_id": "squad_v2_9f8dd3e885c2cad2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn business, notable alumni include Microsoft CEO Satya Nadella, Oracle Corporation founder and the third richest man in America Larry Ellison, Goldman Sachs and MF Global CEO as well as former Governor of New Jersey Jon Corzine, McKinsey & Company founder and author of the first management accounting textbook James O. McKinsey, Arley D. Cathey, Bloomberg L.P. CEO Daniel Doctoroff, Credit Suisse CEO Brady Dougan, Morningstar, Inc. founder and CEO Joe Mansueto, Chicago Cubs owner and chairman Thomas S. Ricketts, and NBA commissioner Adam Silver.\n\nQuestion: Who founded McKinsey & Company?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:24.554590+00:00",
+  "request_end": "2026-10-30T06:43:24.752827+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20005947499885224,
+    "cpu_package_energy_j": 8.26,
+    "cpu_core_energy_j": 7.82,
+    "cpu_package_avg_power_w": 41.28772206388819,
+    "cpu_core_avg_power_w": 39.08837609438326,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.741382415290428,
+    "gpu_avg_power_w": 73.685,
+    "gpu_peak_power_w": 74.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.435e-06,
+    "preflight_health_model_residency_s": 0.004852247,
+    "measurement_setup_s": 0.00079004,
+    "switch_unload_s": 0.00100752,
+    "request_wall_s": 0.198248204,
+    "ollama_load_s": 0.000488865,
+    "ollama_total_s": 0.196933072,
+    "ollama_after_load_s": 0.19644420699999998,
+    "http_minus_ollama_s": 0.0013151320000000244,
+    "measurement_finalize_s": 0.06546359,
+    "postflight_residency_s": 0.001233227,
+    "observed_decision_to_response_s": 0.205076424,
+    "minimal_hot_route_path_s": 0.198252639,
+    "minimal_route_path_with_unload_s": 0.19926015900000002
+  },
+  "model_was_loaded_before": true,
+  "response": "James O. McKinsey",
+  "latency_s": 0.19818902015686035,
+  "ollama_load_duration_s": 0.000488865,
+  "ollama_total_duration_s": 0.196933072,
+  "prompt_tokens": 167,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064103_2d098633",
+  "query_id": "squad_v2_769a6eeaa543dae2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe hydrography of the current delta is characterized by the delta's main arms, disconnected arms (Hollandse IJssel, Linge, Vecht, etc.) and smaller rivers and streams. Many rivers have been closed (\"dammed\") and now serve as drainage channels for the numerous polders. The construction of Delta Works changed the Delta in the second half of the 20th Century fundamentally. Currently Rhine water runs into the sea, or into former marine bays now separated from the sea, in five places, namely at the mouths of the Nieuwe Merwede, Nieuwe Waterway (Nieuwe Maas), Dordtse Kil, Spui and IJssel.\n\nQuestion: When was the construction that changed the Rhine's Delta?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:03.780350+00:00",
+  "request_end": "2026-10-30T06:41:05.104241+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3251690449833404,
+    "cpu_package_energy_j": 22.43,
+    "cpu_core_energy_j": 20.01,
+    "cpu_package_avg_power_w": 16.926142430592304,
+    "cpu_core_avg_power_w": 15.099960322610434,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 98.65475795579435,
+    "gpu_avg_power_w": 74.44692307692307,
+    "gpu_peak_power_w": 81.21,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.243e-06,
+    "preflight_health_model_residency_s": 0.004071168,
+    "measurement_setup_s": 0.000621019,
+    "switch_unload_s": 0.00063529,
+    "request_wall_s": 1.323903042,
+    "ollama_load_s": 0.000533764,
+    "ollama_total_s": 1.3227832,
+    "ollama_after_load_s": 1.322249436,
+    "http_minus_ollama_s": 0.0011198420000000375,
+    "measurement_finalize_s": 0.06537411,
+    "postflight_residency_s": 0.001277279,
+    "observed_decision_to_response_s": 1.329413019,
+    "minimal_hot_route_path_s": 1.323907285,
+    "minimal_route_path_with_unload_s": 1.324542575
+  },
+  "model_was_loaded_before": true,
+  "response": "The text does not explicitly state the year of the construction of the Delta Works. However, it mentions that this change occurred \"in the second half of the 20th Century.\" Given the context of historical events in the Netherlands during that period, the most likely answer is **1954**, as this is the commonly cited year for the opening of the first major delta works (the Nieuwe Maas) and the subsequent expansion of the Delta Works project.",
+  "latency_s": 1.323845386505127,
+  "ollama_load_duration_s": 0.000533764,
+  "ollama_total_duration_s": 1.3227832,
+  "prompt_tokens": 199,
+  "output_tokens": 96,
+  "attempt": 1,
+  "error": null
+}

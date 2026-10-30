@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085925_39cfd918",
+  "query_id": "gsm8k_aaf57ee8c549ef3d",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nCraig and his brother take turns spelling out the longest letter words they know and counting the number of the letters in those words. After ten rounds, Craig has spelled out 20 words with 15 letters each. If Craig's brother has spelled words with a total count of letters 50 more than Craig, calculate the total number of letters in the words they've spelled after the ten rounds.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 487,
+      "prompt_word_count": 87,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.012320328542094456,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 70,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:59:25.048363+00:00",
+  "request_end": "2026-10-27T08:59:47.540258+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 22.493619051001588,
+    "cpu_package_energy_j": 1753.62,
+    "cpu_core_energy_j": 1701.47,
+    "cpu_package_avg_power_w": 77.96077616607077,
+    "cpu_core_avg_power_w": 75.64234088530266,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 923.6673284084567,
+    "gpu_avg_power_w": 41.06352678571428,
+    "gpu_peak_power_w": 80.41,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000214429,
+    "preflight_health_model_residency_s": 0.004158949,
+    "measurement_setup_s": 0.000985652,
+    "switch_unload_s": 0.000727539,
+    "request_wall_s": 22.491897797,
+    "ollama_load_s": 0.000340899,
+    "ollama_total_s": 22.491150641,
+    "ollama_after_load_s": 22.490809742,
+    "http_minus_ollama_s": 0.0007471559999991939,
+    "measurement_finalize_s": 0.016699934,
+    "postflight_residency_s": 0.000927929,
+    "observed_decision_to_response_s": 22.498153636,
+    "minimal_hot_route_path_s": 22.492112226,
+    "minimal_route_path_with_unload_s": 22.492839765
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of letters in the words spelled by both Craig and his brother after ten rounds, let's break down the information given:\n\n1.  **Craig's contribution:**\n    *   Number of words: 20\n    *   Letters per word: 15\n    *   Total letters for Craig = $20 \\times 15 = 300$ letters.\n\n2.  **Brother's contribution:**\n    *   The problem states the brother's total count is 50 more than Craig's.\n    *   Total letters for Brother = Craig's total + 50\n    *   Total letters for Brother = $300 + 50 = 350$ letters.\n\n3.  **Combined total:**\n    *   Total letters = Craig's total + Brother's total\n    *   Total letters = $300 + 350 = 650$.\n\nFINAL ANSWER: 650",
+  "latency_s": 22.49184513092041,
+  "ollama_load_duration_s": 0.000340899,
+  "ollama_total_duration_s": 22.491150641,
+  "prompt_tokens": 117,
+  "output_tokens": 211,
+  "attempt": 1,
+  "error": null
+}

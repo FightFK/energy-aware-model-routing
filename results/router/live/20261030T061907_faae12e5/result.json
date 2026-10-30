@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061907_faae12e5",
+  "query_id": "gsm8k_8920a14a7f6469b9",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTom bought a CD for $4, and a headphone set. In total, he paid $48. How many more CDs would Tom have been able to buy if he had decided not to buy the headphone set?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:07.759831+00:00",
+  "request_end": "2026-10-30T06:19:11.514494+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.7559882269997615,
+    "cpu_package_energy_j": 58.17,
+    "cpu_core_energy_j": 51.43,
+    "cpu_package_avg_power_w": 15.487268991379533,
+    "cpu_core_avg_power_w": 13.69280117288378,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 295.5705745980649,
+    "gpu_avg_power_w": 78.69315789473684,
+    "gpu_peak_power_w": 82.41,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.857e-06,
+    "preflight_health_model_residency_s": 0.004346902,
+    "measurement_setup_s": 0.000615096,
+    "switch_unload_s": 0.000695733,
+    "request_wall_s": 3.754669578,
+    "ollama_load_s": 0.000434266,
+    "ollama_total_s": 3.753787282,
+    "ollama_after_load_s": 3.7533530159999997,
+    "http_minus_ollama_s": 0.0008822960000003377,
+    "measurement_finalize_s": 0.118398862,
+    "postflight_residency_s": 0.003514105,
+    "observed_decision_to_response_s": 3.760499795,
+    "minimal_hot_route_path_s": 3.754673435,
+    "minimal_route_path_with_unload_s": 3.755369168
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the knowns:**\n    *   Cost of one CD = $4\n    *   Cost of one headphone set = $48\n    *   Total cost of both items = $48\n\n2.  **Calculate the number of headphones Tom bought:**\n    Since the total amount paid is $48 and each headphone set costs $48, he bought exactly one headphone set.\n    $$ \\text{Number of headphones} = \\frac{\\text{Total Cost}}{\\text{Cost per headphone set}} = \\frac{48}{48} = 1 $$\n\n3.  **Calculate the cost of the headphones:**\n    $$ \\text{Cost of headphones} = 1 \\times \\$48 = \\$48 $$\n\n4.  **Determine the remaining amount for CDs:**\n    Subtract the cost of the headphones from the total budget:\n    $$ \\text{Remaining Amount} = \\text{Total Cost} - \\text{Cost of Headphones} $$\n    $$ \\text{Remaining Amount} = \\$48 - \\$48 = \\$0 $$\n\n5.  **Calculate how many more CDs he could buy:**\n    Since the remaining amount is $0, he has no money left to buy any additional CDs.\n    Therefore, he would be able to buy 0 more CDs.\n\n**Final Answer:**\n0",
+  "latency_s": 3.754631519317627,
+  "ollama_load_duration_s": 0.000434266,
+  "ollama_total_duration_s": 3.753787282,
+  "prompt_tokens": 80,
+  "output_tokens": 309,
+  "attempt": 1,
+  "error": null
+}

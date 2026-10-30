@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080306_802f469e",
+  "query_id": "squad_v2_4a96d427abdf1b43",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFrench Huguenots made two attempts to establish a haven in North America. In 1562, naval officer Jean Ribault led an expedition that explored Florida and the present-day Southeastern U.S., and founded the outpost of Charlesfort on Parris Island, South Carolina. The Wars of Religion precluded a return voyage, and the outpost was abandoned. In 1564, Ribault's former lieutenant René Goulaine de Laudonnière launched a second voyage to build a colony; he established Fort Caroline in what is now Jacksonville, Florida. War at home again precluded a resupply mission, and the colony struggled. In 1565 the Spanish decided to enforce their claim to La Florida, and sent Pedro Menéndez de Avilés, who established the settlement of St. Augustine near Fort Caroline. Menéndez' forces routed the French and executed most of the Protestant captives.\n\nQuestion: Which Spanish officer established the settlement at St. Augustine?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1030,
+      "prompt_word_count": 161,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.011650485436893204,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:03:06.426223+00:00",
+  "request_end": "2026-10-27T08:03:08.285739+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.8617541000003257,
+    "cpu_package_energy_j": 130.65,
+    "cpu_core_energy_j": 126.53,
+    "cpu_package_avg_power_w": 70.17575521921889,
+    "cpu_core_avg_power_w": 67.96278842623624,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 104.10145030738664,
+    "gpu_avg_power_w": 55.915789473684214,
+    "gpu_peak_power_w": 73.0,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000180787,
+    "preflight_health_model_residency_s": 0.004944858,
+    "measurement_setup_s": 0.001247176,
+    "switch_unload_s": 0.00097743,
+    "request_wall_s": 1.859518232,
+    "ollama_load_s": 0.00055892,
+    "ollama_total_s": 1.858371506,
+    "ollama_after_load_s": 1.8578125859999999,
+    "http_minus_ollama_s": 0.0011467260000002089,
+    "measurement_finalize_s": 0.11526822,
+    "postflight_residency_s": 0.001298,
+    "observed_decision_to_response_s": 1.867103909,
+    "minimal_hot_route_path_s": 1.859699019,
+    "minimal_route_path_with_unload_s": 1.860676449
+  },
+  "model_was_loaded_before": true,
+  "response": "Pedro Menéndez de Avilés",
+  "latency_s": 1.8594799041748047,
+  "ollama_load_duration_s": 0.00055892,
+  "ollama_total_duration_s": 1.858371506,
+  "prompt_tokens": 240,
+  "output_tokens": 10,
+  "attempt": 1,
+  "error": null
+}

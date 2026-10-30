@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064603_422670a9",
+  "query_id": "squad_v2_6244522b9c57893b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nHarvard's athletic rivalry with Yale is intense in every sport in which they meet, coming to a climax each fall in the annual football meeting, which dates back to 1875 and is usually called simply \"The Game\". While Harvard's football team is no longer one of the country's best as it often was a century ago during football's early days (it won the Rose Bowl in 1920), both it and Yale have influenced the way the game is played. In 1903, Harvard Stadium introduced a new era into football with the first-ever permanent reinforced concrete stadium of its kind in the country. The stadium's structure actually played a role in the evolution of the college game. Seeking to reduce the alarming number of deaths and serious injuries in the sport, Walter Camp (former captain of the Yale football team), suggested widening the field to open up the game. But the stadium was too narrow to accommodate a wider playing surface. So, other steps had to be taken. Camp would instead support revolutionary new rules for the 1906 season. These included legalizing the forward pass, perhaps the most significant rule change in the sport's history.\n\nQuestion: What school was Walter Camp a captain for the football team?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:03.693284+00:00",
+  "request_end": "2026-10-30T06:46:04.024936+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.33282467498793267,
+    "cpu_package_energy_j": 10.9,
+    "cpu_core_energy_j": 10.28,
+    "cpu_package_avg_power_w": 32.74997564527091,
+    "cpu_core_avg_power_w": 30.887132993888525,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 25.106074649923055,
+    "gpu_avg_power_w": 75.43333333333334,
+    "gpu_peak_power_w": 76.19,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.569e-06,
+    "preflight_health_model_residency_s": 0.004496286,
+    "measurement_setup_s": 0.000535439,
+    "switch_unload_s": 0.000626032,
+    "request_wall_s": 0.331655899,
+    "ollama_load_s": 0.000367229,
+    "ollama_total_s": 0.330951433,
+    "ollama_after_load_s": 0.330584204,
+    "http_minus_ollama_s": 0.0007044659999999592,
+    "measurement_finalize_s": 0.035745261,
+    "postflight_residency_s": 0.003084042,
+    "observed_decision_to_response_s": 0.337487561,
+    "minimal_hot_route_path_s": 0.33165946799999996,
+    "minimal_route_path_with_unload_s": 0.33228549999999996
+  },
+  "model_was_loaded_before": true,
+  "response": "Walter Camp was a captain for the Yale football team.",
+  "latency_s": 0.33162927627563477,
+  "ollama_load_duration_s": 0.000367229,
+  "ollama_total_duration_s": 0.330951433,
+  "prompt_tokens": 293,
+  "output_tokens": 13,
+  "attempt": 1,
+  "error": null
+}

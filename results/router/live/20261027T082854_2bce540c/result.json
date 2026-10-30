@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T082854_2bce540c",
+  "query_id": "mbpp_dcb5d6e69e4ded78",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the surface area of a cone.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 158,
+      "prompt_word_count": 27,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:28:54.240663+00:00",
+  "request_end": "2026-10-27T08:28:58.657980+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.41894129999946,
+    "cpu_package_energy_j": 41.51,
+    "cpu_core_energy_j": 33.7,
+    "cpu_package_avg_power_w": 9.393652728540447,
+    "cpu_core_avg_power_w": 7.626261068460927,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 371.09766884975016,
+    "gpu_avg_power_w": 83.97886363636364,
+    "gpu_peak_power_w": 87.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000111644,
+    "preflight_health_model_residency_s": 0.004206979,
+    "measurement_setup_s": 0.000872619,
+    "switch_unload_s": 0.000740976,
+    "request_wall_s": 4.417319665,
+    "ollama_load_s": 0.000500332,
+    "ollama_total_s": 4.416510036,
+    "ollama_after_load_s": 4.416009704,
+    "http_minus_ollama_s": 0.0008096289999999229,
+    "measurement_finalize_s": 0.035847432,
+    "postflight_residency_s": 0.003439108,
+    "observed_decision_to_response_s": 4.423405383,
+    "minimal_hot_route_path_s": 4.417431309,
+    "minimal_route_path_with_unload_s": 4.418172285
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\nimport math\n\ndef surface_area_of_cone(radius, height):\n    \"\"\"\n    Calculate the total surface area of a right circular cone.\n    \n    Parameters:\n    radius (float): Radius of the base of the cone\n    height (float): Height of the cone\n    \n    Returns:\n    float: Total surface area of the cone\n    \n    Note: This function assumes the input values are non-negative.\n    \"\"\"\n    if radius < 0 or height < 0:\n        raise ValueError(\"Radius and height must be non-negative.\")\n    \n    base_area = math.pi * radius ** 2\n    slant_height = math.sqrt(radius**2 + height**2)\n    lateral_area = math.pi * radius * slant_height\n    \n    total_surface_area = base_area + lateral_area\n    return total_surface_area\n```",
+  "latency_s": 4.417291164398193,
+  "ollama_load_duration_s": 0.000500332,
+  "ollama_total_duration_s": 4.416510036,
+  "prompt_tokens": 45,
+  "output_tokens": 179,
+  "attempt": 1,
+  "error": null
+}

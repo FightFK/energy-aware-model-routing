@@ -1,0 +1,57 @@
+{
+  "run_id": "20261027T064140_d0b5f8fc",
+  "query_id": "gsm8k_a0d177b4967a6d99",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 200,
+      "prompt_word_count": 39,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.01,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 22,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "request_start": "2026-10-27T06:41:40.075058+00:00",
+  "request_end": "2026-10-27T06:41:49.475739+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 9.401465815000051,
+    "cpu_package_energy_j": 213.29,
+    "cpu_core_energy_j": 196.65,
+    "cpu_package_avg_power_w": 22.686887789316376,
+    "cpu_core_avg_power_w": 20.91695102334411,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 456.88875684292316,
+    "gpu_avg_power_w": 48.59760869565218,
+    "gpu_peak_power_w": 84.92,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how old Ann's brother will be in 3 years, we first need to determine his current age.\n\n1.  **Find Ann's current age:** The problem states Ann is 9 years old.\n2.  **Calculate the brother's current age:** His age is twice Ann's age.\n    $$9 \\times 2 = 18$$\n    So, the brother is currently 18 years old.\n3.  **Calculate the brother's age in 3 years:** Add 3 to his current age.\n    $$18 + 3 = 21$$\n\nFINAL ANSWER: 21",
+  "latency_s": 9.400643348693848,
+  "ollama_load_duration_s": 4.322314055,
+  "ollama_total_duration_s": 9.399591912,
+  "prompt_tokens": 62,
+  "output_tokens": 137,
+  "attempt": 1,
+  "error": null
+}

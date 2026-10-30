@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064532_30d96991",
+  "query_id": "gsm8k_d48ff4b2f68a10fd",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nWhile at the dollar store, Sloane counts 100 customers entering the store. The next day, she counts 50 more customers than the first day. If the total number of customers by the third day was 500, how many customers did she count on the third day?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:32.331809+00:00",
+  "request_end": "2026-10-30T06:45:34.882514+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.552488325018203,
+    "cpu_package_energy_j": 33.34,
+    "cpu_core_energy_j": 28.81,
+    "cpu_package_avg_power_w": 13.061763955281654,
+    "cpu_core_avg_power_w": 11.287025181513629,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 196.91018034053423,
+    "gpu_avg_power_w": 77.14439999999999,
+    "gpu_peak_power_w": 81.89,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.237e-06,
+    "preflight_health_model_residency_s": 0.006305087,
+    "measurement_setup_s": 0.00074943,
+    "switch_unload_s": 0.001008543,
+    "request_wall_s": 2.550717794,
+    "ollama_load_s": 0.000448083,
+    "ollama_total_s": 2.549429129,
+    "ollama_after_load_s": 2.5489810459999998,
+    "http_minus_ollama_s": 0.0012886650000001332,
+    "measurement_finalize_s": 0.036702337,
+    "postflight_residency_s": 0.004432133,
+    "observed_decision_to_response_s": 2.559032421,
+    "minimal_hot_route_path_s": 2.5507220310000003,
+    "minimal_route_path_with_unload_s": 2.551730574
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we can break it down into steps:\n\n1.  **Calculate the number of customers on the first day.**\n    *   The problem states that Sloane counts 100 customers on the first day.\n    *   On the second day, she counts 50 more than the first day.\n    *   Calculation: $100 + 50 = 150$.\n\n2.  **Calculate the number of customers on the third day.**\n    *   The problem states that the total number of customers by the third day was 500.\n    *   We know the number of customers on the second day is 150.\n    *   Therefore, the number of customers on the third day is the total minus the second day's count.\n    *   Calculation: $500 - 150 = 350$.\n\n**Final Answer:**\n350",
+  "latency_s": 2.550650119781494,
+  "ollama_load_duration_s": 0.000448083,
+  "ollama_total_duration_s": 2.549429129,
+  "prompt_tokens": 97,
+  "output_tokens": 202,
+  "attempt": 1,
+  "error": null
+}

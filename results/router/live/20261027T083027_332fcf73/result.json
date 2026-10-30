@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083027_332fcf73",
+  "query_id": "squad_v2_184272dd6f988205",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nHuguenot immigrants did not disperse or settle in different parts of the country, but rather, formed three societies or congregations; one in the city of New York, another 21 miles north of New York in a town which they named New Rochelle, and a third further upstate in New Paltz. The \"Huguenot Street Historic District\" in New Paltz has been designated a National Historic Landmark site and contains the oldest street in the United States of America. A small group of Huguenots also settled on the south shore of Staten Island along the New York Harbor, for which the current neighborhood of Huguenot was named.\n\nQuestion: What is located within this district?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 773,
+      "prompt_word_count": 128,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.00258732212160414,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:30:27.556208+00:00",
+  "request_end": "2026-10-27T08:30:36.748418+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 9.30423957900075,
+    "cpu_package_energy_j": 411.6,
+    "cpu_core_energy_j": 393.42,
+    "cpu_package_avg_power_w": 44.23789784271707,
+    "cpu_core_avg_power_w": 42.28394987677781,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 397.4316049474061,
+    "gpu_avg_power_w": 42.71510869565218,
+    "gpu_peak_power_w": 76.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000143088,
+    "preflight_health_model_residency_s": 0.004692981,
+    "measurement_setup_s": 0.001095073,
+    "switch_unload_s": 0.110919387,
+    "request_wall_s": 9.192210261,
+    "ollama_load_s": 5.605669427,
+    "ollama_total_s": 9.1912273,
+    "ollama_after_load_s": 3.585557873,
+    "http_minus_ollama_s": 0.00098296100000006,
+    "measurement_finalize_s": 0.115410225,
+    "postflight_residency_s": 0.001171642,
+    "observed_decision_to_response_s": 9.309288237,
+    "minimal_hot_route_path_s": 9.192353349,
+    "minimal_route_path_with_unload_s": 9.303272736
+  },
+  "model_was_loaded_before": false,
+  "response": "The oldest street in the United States of America.",
+  "latency_s": 9.192171812057495,
+  "ollama_load_duration_s": 5.605669427,
+  "ollama_total_duration_s": 9.1912273,
+  "prompt_tokens": 186,
+  "output_tokens": 11,
+  "attempt": 1,
+  "error": null
+}

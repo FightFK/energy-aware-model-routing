@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062714_d9b2bcbe",
+  "query_id": "squad_v2_26439c97ded8c275",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSome theories of civil disobedience hold that civil disobedience is only justified against governmental entities. Brownlee argues that disobedience in opposition to the decisions of non-governmental agencies such as trade unions, banks, and private universities can be justified if it reflects \"a larger challenge to the legal system that permits those decisions to be taken\". The same principle, she argues, applies to breaches of law in protest against international organizations and foreign governments.\n\nQuestion: Who claims that public companies can also be part of civil disobedience?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:14.330461+00:00",
+  "request_end": "2026-10-30T06:27:14.506503+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.17754733600304462,
+    "cpu_package_energy_j": 3.46,
+    "cpu_core_energy_j": 3.1,
+    "cpu_package_avg_power_w": 19.487760717179487,
+    "cpu_core_avg_power_w": 17.46013243446717,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.345345510668848,
+    "gpu_avg_power_w": 75.16499999999999,
+    "gpu_peak_power_w": 75.47,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.421e-06,
+    "preflight_health_model_residency_s": 0.004950947,
+    "measurement_setup_s": 0.00061736,
+    "switch_unload_s": 0.000855788,
+    "request_wall_s": 0.176060268,
+    "ollama_load_s": 0.000461462,
+    "ollama_total_s": 0.174200355,
+    "ollama_after_load_s": 0.173738893,
+    "http_minus_ollama_s": 0.0018599129999999908,
+    "measurement_finalize_s": 0.065045209,
+    "postflight_residency_s": 0.001055941,
+    "observed_decision_to_response_s": 0.182677273,
+    "minimal_hot_route_path_s": 0.176064689,
+    "minimal_route_path_with_unload_s": 0.176920477
+  },
+  "model_was_loaded_before": true,
+  "response": "Brownlee",
+  "latency_s": 0.1759779453277588,
+  "ollama_load_duration_s": 0.000461462,
+  "ollama_total_duration_s": 0.174200355,
+  "prompt_tokens": 143,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

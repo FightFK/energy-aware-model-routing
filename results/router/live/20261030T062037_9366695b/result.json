@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062037_9366695b",
+  "query_id": "gsm8k_88b54564b232405a",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nFinley took part in a 100-meter race.  She started off in first, but then fell back 5 spots.  She then moved ahead 2 spots, before falling behind 3.  Lastly, she jumped ahead 1 spot to finish the race.  What place did she finish in?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:37.801177+00:00",
+  "request_end": "2026-10-30T06:20:40.320298+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.5202176829916425,
+    "cpu_package_energy_j": 41.03,
+    "cpu_core_energy_j": 36.58,
+    "cpu_package_avg_power_w": 16.280339701170195,
+    "cpu_core_avg_power_w": 14.514619212010864,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 197.20602560702284,
+    "gpu_avg_power_w": 78.2496,
+    "gpu_peak_power_w": 82.29,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.485e-06,
+    "preflight_health_model_residency_s": 0.003869473,
+    "measurement_setup_s": 0.000522261,
+    "switch_unload_s": 0.000562534,
+    "request_wall_s": 2.519124915,
+    "ollama_load_s": 0.000435882,
+    "ollama_total_s": 2.518356144,
+    "ollama_after_load_s": 2.517920262,
+    "http_minus_ollama_s": 0.0007687709999997239,
+    "measurement_finalize_s": 0.01690508,
+    "postflight_residency_s": 0.001400675,
+    "observed_decision_to_response_s": 2.524254787,
+    "minimal_hot_route_path_s": 2.5191284,
+    "minimal_route_path_with_unload_s": 2.5196909339999998
+  },
+  "model_was_loaded_before": true,
+  "response": "Finley's starting position is **1st**.\n\nLet's break down her movements step-by-step:\n1.  **Start**: She starts at **1st**.\n2.  **Fell back 5 spots**: $1 - 5 = -4$. This places her in the **-4th** position (or 4th behind).\n3.  **Moved ahead 2 spots**: $-4 + 2 = -2$. This places her in the **-2nd** position.\n4.  **Fell behind 3 spots**: $-2 - 3 = -5$. This places her in the **-5th** position.\n5.  **Jumped ahead 1 spot**: $-5 + 1 = -4$.\n\nThe final calculated position is **-4**. Since she started at 1st, this corresponds to the **4th** place (she was 4 spots behind the finish line).\n\nFINAL ANSWER: 4",
+  "latency_s": 2.519094228744507,
+  "ollama_load_duration_s": 0.000435882,
+  "ollama_total_duration_s": 2.518356144,
+  "prompt_tokens": 101,
+  "output_tokens": 205,
+  "attempt": 1,
+  "error": null
+}

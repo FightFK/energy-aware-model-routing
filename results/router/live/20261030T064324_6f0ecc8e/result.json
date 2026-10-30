@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064324_6f0ecc8e",
+  "query_id": "squad_v2_41a761f302675ed1",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThere are also several smaller freight operators and numerous tourist railways operating over lines which were once parts of a state-owned system. Victorian lines mainly use the 1,600 mm (5 ft 3 in) broad gauge. However, the interstate trunk routes, as well as a number of branch lines in the west of the state have been converted to 1,435 mm (4 ft 8 1⁄2 in) standard gauge. Two tourist railways operate over 760 mm (2 ft 6 in) narrow gauge lines, which are the remnants of five formerly government-owned lines which were built in mountainous areas.\n\nQuestion: What gauge of rail lines are used in small fright operators?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:24.936095+00:00",
+  "request_end": "2026-10-30T06:43:25.750428+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.8157565240107942,
+    "cpu_package_energy_j": 12.5,
+    "cpu_core_energy_j": 11.07,
+    "cpu_package_avg_power_w": 15.323199547999689,
+    "cpu_core_avg_power_w": 13.570225519708526,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 55.05642750114351,
+    "gpu_avg_power_w": 67.49125,
+    "gpu_peak_power_w": 73.92,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.156e-06,
+    "preflight_health_model_residency_s": 0.005459057,
+    "measurement_setup_s": 0.000587259,
+    "switch_unload_s": 0.000822063,
+    "request_wall_s": 0.814334691,
+    "ollama_load_s": 0.000487767,
+    "ollama_total_s": 0.81329134,
+    "ollama_after_load_s": 0.8128035730000001,
+    "http_minus_ollama_s": 0.0010433509999999702,
+    "measurement_finalize_s": 0.0364318,
+    "postflight_residency_s": 0.00451416,
+    "observed_decision_to_response_s": 0.821438006,
+    "minimal_hot_route_path_s": 0.814338847,
+    "minimal_route_path_with_unload_s": 0.81516091
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text does not mention \"small fright operators\" or any specific gauge for them. It only states that there are several smaller freight operators and tourist railways operating over lines, but it does not specify the gauge used by these operators. Therefore, the answer is UNANSWERABLE.",
+  "latency_s": 0.8142955303192139,
+  "ollama_load_duration_s": 0.000487767,
+  "ollama_total_duration_s": 0.81329134,
+  "prompt_tokens": 186,
+  "output_tokens": 58,
+  "attempt": 1,
+  "error": null
+}

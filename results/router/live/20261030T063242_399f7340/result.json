@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063242_399f7340",
+  "query_id": "squad_v2_ab13aa1f7ea349a0",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nA Turing machine is a mathematical model of a general computing machine. It is a theoretical device that manipulates symbols contained on a strip of tape. Turing machines are not intended as a practical computing technology, but rather as a thought experiment representing a computing machine—anything from an advanced supercomputer to a mathematician with a pencil and paper. It is believed that if a problem can be solved by an algorithm, there exists a Turing machine that solves the problem. Indeed, this is the statement of the Church–Turing thesis. Furthermore, it is known that everything that can be computed on other models of computation known to us today, such as a RAM machine, Conway's Game of Life, cellular automata or any programming language can be computed on a Turing machine. Since Turing machines are easy to analyze mathematically, and are believed to be as powerful as any other model of computation, the Turing machine is the most commonly used model in complexity theory.\n\nQuestion: What is a scientific experiment that can solve a problem by algorithms?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:42.023335+00:00",
+  "request_end": "2026-10-30T06:32:42.218067+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19589384199935012,
+    "cpu_package_energy_j": 6.29,
+    "cpu_core_energy_j": 5.87,
+    "cpu_package_avg_power_w": 32.109227813403486,
+    "cpu_core_avg_power_w": 29.965209422047447,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.895729682223902,
+    "gpu_avg_power_w": 70.935,
+    "gpu_peak_power_w": 71.47,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.623e-06,
+    "preflight_health_model_residency_s": 0.004524157,
+    "measurement_setup_s": 0.000526722,
+    "switch_unload_s": 0.000622129,
+    "request_wall_s": 0.194735884,
+    "ollama_load_s": 0.000306889,
+    "ollama_total_s": 0.193891339,
+    "ollama_after_load_s": 0.19358445,
+    "http_minus_ollama_s": 0.0008445450000000021,
+    "measurement_finalize_s": 0.068278287,
+    "postflight_residency_s": 0.004450202,
+    "observed_decision_to_response_s": 0.200590034,
+    "minimal_hot_route_path_s": 0.194739507,
+    "minimal_route_path_with_unload_s": 0.195361636
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.19469928741455078,
+  "ollama_load_duration_s": 0.000306889,
+  "ollama_total_duration_s": 0.193891339,
+  "prompt_tokens": 246,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

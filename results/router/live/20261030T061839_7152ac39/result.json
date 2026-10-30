@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061839_7152ac39",
+  "query_id": "squad_v2_f968dca312b5741b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nConcentrated O\n2 will allow combustion to proceed rapidly and energetically. Steel pipes and storage vessels used to store and transmit both gaseous and liquid oxygen will act as a fuel; and therefore the design and manufacture of O\n2 systems requires special training to ensure that ignition sources are minimized. The fire that killed the Apollo 1 crew in a launch pad test spread so rapidly because the capsule was pressurized with pure O\n2 but at slightly more than atmospheric pressure, instead of the 1⁄3 normal pressure that would be used in a mission.[k]\n\nQuestion: To ensure safety of future space missions Oxygen was used at _____ of the normal pressure.\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:39.573394+00:00",
+  "request_end": "2026-10-30T06:18:39.766344+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.19420680499752052,
+    "cpu_package_energy_j": 4.87,
+    "cpu_core_energy_j": 4.48,
+    "cpu_package_avg_power_w": 25.07636125346986,
+    "cpu_core_avg_power_w": 23.068192693130385,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.956506995409582,
+    "gpu_avg_power_w": 66.715,
+    "gpu_peak_power_w": 68.3,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.209e-06,
+    "preflight_health_model_residency_s": 0.004664921,
+    "measurement_setup_s": 0.00056539,
+    "switch_unload_s": 0.000671671,
+    "request_wall_s": 0.192960211,
+    "ollama_load_s": 0.000384712,
+    "ollama_total_s": 0.191905031,
+    "ollama_after_load_s": 0.191520319,
+    "http_minus_ollama_s": 0.001055179999999989,
+    "measurement_finalize_s": 0.065353203,
+    "postflight_residency_s": 0.001236954,
+    "observed_decision_to_response_s": 0.199050908,
+    "minimal_hot_route_path_s": 0.19296442,
+    "minimal_route_path_with_unload_s": 0.19363609099999998
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.19291090965270996,
+  "ollama_load_duration_s": 0.000384712,
+  "ollama_total_duration_s": 0.191905031,
+  "prompt_tokens": 177,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

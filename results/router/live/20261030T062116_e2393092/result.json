@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062116_e2393092",
+  "query_id": "squad_v2_2f30dcc32d2f9f7b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThis combination of cancellations and σ and π overlaps results in dioxygen's double bond character and reactivity, and a triplet electronic ground state. An electron configuration with two unpaired electrons as found in dioxygen (see the filled π* orbitals in the diagram), orbitals that are of equal energy—i.e., degenerate—is a configuration termed a spin triplet state. Hence, the ground state of the O\n2 molecule is referred to as triplet oxygen.[b] The highest energy, partially filled orbitals are antibonding, and so their filling weakens the bond order from three to two. Because of its unpaired electrons, triplet oxygen reacts only slowly with most organic molecules, which have paired electron spins; this prevents spontaneous combustion.\n\nQuestion: What causes triplet oxygen to react slowly?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:16.061663+00:00",
+  "request_end": "2026-10-30T06:21:16.434642+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.3742668560007587,
+    "cpu_package_energy_j": 13.31,
+    "cpu_core_energy_j": 12.47,
+    "cpu_package_avg_power_w": 35.56286052744414,
+    "cpu_core_avg_power_w": 33.318472635404085,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 25.516578574991726,
+    "gpu_avg_power_w": 68.1775,
+    "gpu_peak_power_w": 73.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.469e-06,
+    "preflight_health_model_residency_s": 0.004177013,
+    "measurement_setup_s": 0.000545332,
+    "switch_unload_s": 0.000725172,
+    "request_wall_s": 0.372987172,
+    "ollama_load_s": 0.000459379,
+    "ollama_total_s": 0.371973885,
+    "ollama_after_load_s": 0.371514506,
+    "http_minus_ollama_s": 0.0010132869999999738,
+    "measurement_finalize_s": 0.114950157,
+    "postflight_residency_s": 0.00081737,
+    "observed_decision_to_response_s": 0.378615064,
+    "minimal_hot_route_path_s": 0.37299064099999996,
+    "minimal_route_path_with_unload_s": 0.37371581299999995
+  },
+  "model_was_loaded_before": true,
+  "response": "Because it has unpaired electrons, preventing the formation of a stable bond between the two atoms.",
+  "latency_s": 0.37294435501098633,
+  "ollama_load_duration_s": 0.000459379,
+  "ollama_total_duration_s": 0.371973885,
+  "prompt_tokens": 201,
+  "output_tokens": 20,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064538_0a92795b",
+  "query_id": "squad_v2_0edfd9634be4f274",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe zeta function is closely related to prime numbers. For example, the aforementioned fact that there are infinitely many primes can also be seen using the zeta function: if there were only finitely many primes then ζ(1) would have a finite value. However, the harmonic series 1 + 1/2 + 1/3 + 1/4 + ... diverges (i.e., exceeds any given number), so there must be infinitely many primes. Another example of the richness of the zeta function and a glimpse of modern algebraic number theory is the following identity (Basel problem), due to Euler,\n\nQuestion: What does it mean when a harmonic series diverges?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:38.965500+00:00",
+  "request_end": "2026-10-30T06:45:39.933395+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.9696081000147387,
+    "cpu_package_energy_j": 12.75,
+    "cpu_core_energy_j": 10.95,
+    "cpu_package_avg_power_w": 13.149642623453941,
+    "cpu_core_avg_power_w": 11.29322248837809,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 72.37736623370019,
+    "gpu_avg_power_w": 74.646,
+    "gpu_peak_power_w": 76.13,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.976e-06,
+    "preflight_health_model_residency_s": 0.004875411,
+    "measurement_setup_s": 0.000734319,
+    "switch_unload_s": 0.000968459,
+    "request_wall_s": 0.967894416,
+    "ollama_load_s": 0.000467097,
+    "ollama_total_s": 0.966875869,
+    "ollama_after_load_s": 0.966408772,
+    "http_minus_ollama_s": 0.0010185470000000363,
+    "measurement_finalize_s": 0.118198073,
+    "postflight_residency_s": 0.003416339,
+    "observed_decision_to_response_s": 0.974721217,
+    "minimal_hot_route_path_s": 0.967898392,
+    "minimal_route_path_with_unload_s": 0.968866851
+  },
+  "model_was_loaded_before": true,
+  "response": "The harmonic series diverges because its sum grows without bound as the terms approach infinity. This means that no matter how large a number you choose, you can always find an integer greater than that number which is not divisible by any prime number (a prime factor). Therefore, there must be infinitely many primes in the set of all integers.",
+  "latency_s": 0.9678657054901123,
+  "ollama_load_duration_s": 0.000467097,
+  "ollama_total_duration_s": 0.966875869,
+  "prompt_tokens": 181,
+  "output_tokens": 68,
+  "attempt": 1,
+  "error": null
+}

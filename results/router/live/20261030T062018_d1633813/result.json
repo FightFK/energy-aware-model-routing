@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062018_d1633813",
+  "query_id": "squad_v2_6deb7a44dd566924",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\ncan have infinitely many primes only when a and q are coprime, i.e., their greatest common divisor is one. If this necessary condition is satisfied, Dirichlet's theorem on arithmetic progressions asserts that the progression contains infinitely many primes. The picture below illustrates this with q = 9: the numbers are \"wrapped around\" as soon as a multiple of 9 is passed. Primes are highlighted in red. The rows (=progressions) starting with a = 3, 6, or 9 contain at most one prime number. In all other rows (a = 1, 2, 4, 5, 7, and 8) there are infinitely many prime numbers. What is more, the primes are distributed equally among those rows in the long run—the density of all primes congruent a modulo 9 is 1/6.\n\nQuestion: If a and q are coprime, which theorem holds that an arithmetic progression has an infinite number of wraps?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:18.326528+00:00",
+  "request_end": "2026-10-30T06:20:18.597401+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.27242931799264625,
+    "cpu_package_energy_j": 3.9,
+    "cpu_core_energy_j": 3.36,
+    "cpu_package_avg_power_w": 14.315639846462023,
+    "cpu_core_avg_power_w": 12.33347432925959,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 20.31959473134484,
+    "gpu_avg_power_w": 74.58666666666666,
+    "gpu_peak_power_w": 76.17,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.173e-06,
+    "preflight_health_model_residency_s": 0.004983667,
+    "measurement_setup_s": 0.000624954,
+    "switch_unload_s": 0.000920933,
+    "request_wall_s": 0.270871926,
+    "ollama_load_s": 0.00050232,
+    "ollama_total_s": 0.269985578,
+    "ollama_after_load_s": 0.269483258,
+    "http_minus_ollama_s": 0.0008863479999999813,
+    "measurement_finalize_s": 0.118342229,
+    "postflight_residency_s": 0.003633203,
+    "observed_decision_to_response_s": 0.277587198,
+    "minimal_hot_route_path_s": 0.270876099,
+    "minimal_route_path_with_unload_s": 0.271797032
+  },
+  "model_was_loaded_before": true,
+  "response": "Dirichlet's theorem on arithmetic progressions",
+  "latency_s": 0.2708432674407959,
+  "ollama_load_duration_s": 0.00050232,
+  "ollama_total_duration_s": 0.269985578,
+  "prompt_tokens": 241,
+  "output_tokens": 10,
+  "attempt": 1,
+  "error": null
+}

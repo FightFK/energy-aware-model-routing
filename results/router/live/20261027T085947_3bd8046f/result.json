@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085947_3bd8046f",
+  "query_id": "squad_v2_ba3e34c483039d2b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe exodus of Huguenots from France created a brain drain, as many Huguenots had occupied important places in society. The kingdom did not fully recover for years. The French crown's refusal to allow non-Catholics to settle in New France may help to explain that colony's slow rate of population growth compared to that of the neighbouring British colonies, which opened settlement to religious dissenters. By the time of the French and Indian War (the North American front of the Seven Years' War), a sizeable population of Huguenot descent lived in the British colonies, and many participated in the British defeat of New France in 1759-60.\n\nQuestion: In what year did the French and Indian War begin?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 814,
+      "prompt_word_count": 136,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.007371007371007371,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:59:47.676575+00:00",
+  "request_end": "2026-10-27T08:59:49.046273+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.371325109999816,
+    "cpu_package_energy_j": 89.43,
+    "cpu_core_energy_j": 86.55,
+    "cpu_package_avg_power_w": 65.21429480716795,
+    "cpu_core_avg_power_w": 63.114136369902546,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 64.45717775966992,
+    "gpu_avg_power_w": 47.003571428571426,
+    "gpu_peak_power_w": 65.22,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000166094,
+    "preflight_health_model_residency_s": 0.004355402,
+    "measurement_setup_s": 0.000973307,
+    "switch_unload_s": 0.000639911,
+    "request_wall_s": 1.369702808,
+    "ollama_load_s": 0.000437289,
+    "ollama_total_s": 1.368759836,
+    "ollama_after_load_s": 1.368322547,
+    "http_minus_ollama_s": 0.0009429720000000419,
+    "measurement_finalize_s": 0.065147471,
+    "postflight_residency_s": 0.001263852,
+    "observed_decision_to_response_s": 1.376032839,
+    "minimal_hot_route_path_s": 1.3698689019999999,
+    "minimal_route_path_with_unload_s": 1.370508813
+  },
+  "model_was_loaded_before": true,
+  "response": "1754",
+  "latency_s": 1.3696646690368652,
+  "ollama_load_duration_s": 0.000437289,
+  "ollama_total_duration_s": 1.368759836,
+  "prompt_tokens": 189,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

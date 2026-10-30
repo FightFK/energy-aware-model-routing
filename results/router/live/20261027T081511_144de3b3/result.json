@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081511_144de3b3",
+  "query_id": "mbpp_d18b29d80a8bd366",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to convert the given binary tuple to integer.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 168,
+      "prompt_word_count": 27,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:15:11.984200+00:00",
+  "request_end": "2026-10-27T08:15:12.798238+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.8161546720002661,
+    "cpu_package_energy_j": 9.7,
+    "cpu_core_energy_j": 8.18,
+    "cpu_package_avg_power_w": 11.885002111458643,
+    "cpu_core_avg_power_w": 10.022610028013577,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 60.05674153913958,
+    "gpu_avg_power_w": 73.585,
+    "gpu_peak_power_w": 76.05,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000122133,
+    "preflight_health_model_residency_s": 0.00631528,
+    "measurement_setup_s": 0.001064649,
+    "switch_unload_s": 0.001010971,
+    "request_wall_s": 0.814063697,
+    "ollama_load_s": 0.000500875,
+    "ollama_total_s": 0.811937352,
+    "ollama_after_load_s": 0.811436477,
+    "http_minus_ollama_s": 0.002126345000000085,
+    "measurement_finalize_s": 0.065147157,
+    "postflight_residency_s": 0.001167759,
+    "observed_decision_to_response_s": 0.822845044,
+    "minimal_hot_route_path_s": 0.81418583,
+    "minimal_route_path_with_unload_s": 0.815196801
+  },
+  "model_was_loaded_before": true,
+  "response": "def binary_to_int(binary_tuple):\n    \"\"\"Convert a binary tuple to an integer.\"\"\"\n    return int(binary_tuple, 2)",
+  "latency_s": 0.8139553070068359,
+  "ollama_load_duration_s": 0.000500875,
+  "ollama_total_duration_s": 0.811937352,
+  "prompt_tokens": 45,
+  "output_tokens": 29,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063552_d9efb7e6",
+  "query_id": "squad_v2_6c1c099a4e9f6a98",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nCultural imperialism is when a country's influence is felt in social and cultural circles, i.e. its soft power, such that it changes the moral, cultural and societal worldview of another. This is more than just \"foreign\" music, television or film becoming popular with young people, but that popular culture changing their own expectations of life and their desire for their own country to become more like the foreign country depicted. For example, depictions of opulent American lifestyles in the soap opera Dallas during the Cold War changed the expectations of Romanians; a more recent example is the influence of smuggled South Korean drama series in North Korea. The importance of soft power is not lost on authoritarian regimes, fighting such influence with bans on foreign popular culture, control of the internet and unauthorised satellite dishes etc. Nor is such a usage of culture recent, as part of Roman imperialism local elites would be exposed to the benefits and luxuries of Roman culture and lifestyle, with the aim that they would then become willing participants.\n\nQuestion:  Which historic empire used cultural imperialism to sway non-local elites?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:52.875032+00:00",
+  "request_end": "2026-10-30T06:35:53.059617+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18598188800388016,
+    "cpu_package_energy_j": 7.64,
+    "cpu_core_energy_j": 7.2,
+    "cpu_package_avg_power_w": 41.07926896537692,
+    "cpu_core_avg_power_w": 38.71344719250181,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.034193268772798,
+    "gpu_avg_power_w": 75.46000000000001,
+    "gpu_peak_power_w": 75.59,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.486e-06,
+    "preflight_health_model_residency_s": 0.004122039,
+    "measurement_setup_s": 0.000683235,
+    "switch_unload_s": 0.000702226,
+    "request_wall_s": 0.184588719,
+    "ollama_load_s": 0.000390095,
+    "ollama_total_s": 0.183888999,
+    "ollama_after_load_s": 0.183498904,
+    "http_minus_ollama_s": 0.0006997200000000148,
+    "measurement_finalize_s": 0.118127681,
+    "postflight_residency_s": 0.003365899,
+    "observed_decision_to_response_s": 0.19026885,
+    "minimal_hot_route_path_s": 0.184592205,
+    "minimal_route_path_with_unload_s": 0.185294431
+  },
+  "model_was_loaded_before": true,
+  "response": "Roman Empire",
+  "latency_s": 0.18456244468688965,
+  "ollama_load_duration_s": 0.000390095,
+  "ollama_total_duration_s": 0.183888999,
+  "prompt_tokens": 258,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

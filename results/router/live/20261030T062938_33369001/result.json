@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062938_33369001",
+  "query_id": "mbpp_25dac95b8f595046",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the hexadecimal number is even or odd.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:38.319866+00:00",
+  "request_end": "2026-10-30T06:29:39.786717+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.4681906469922978,
+    "cpu_package_energy_j": 24.75,
+    "cpu_core_energy_j": 22.02,
+    "cpu_package_avg_power_w": 16.857483767998584,
+    "cpu_core_avg_power_w": 14.998052225104194,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 112.78934188324229,
+    "gpu_avg_power_w": 76.82199999999999,
+    "gpu_peak_power_w": 82.86,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.576e-06,
+    "preflight_health_model_residency_s": 0.004611399,
+    "measurement_setup_s": 0.000609827,
+    "switch_unload_s": 0.000720185,
+    "request_wall_s": 1.466851187,
+    "ollama_load_s": 0.000440889,
+    "ollama_total_s": 1.466133451,
+    "ollama_after_load_s": 1.4656925619999999,
+    "http_minus_ollama_s": 0.0007177360000001354,
+    "measurement_finalize_s": 0.118602024,
+    "postflight_residency_s": 0.003373807,
+    "observed_decision_to_response_s": 1.472969572,
+    "minimal_hot_route_path_s": 1.466854763,
+    "minimal_route_path_with_unload_s": 1.467574948
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_even_or_odd(hex_str):\n    \"\"\"\n    Check if a given hexadecimal string represents an even or odd number.\n    \n    Parameters:\n        hex_str (str): A hexadecimal string representing a number.\n        \n    Returns:\n        bool: True if the number is even, False otherwise.\n    \"\"\"\n    # Convert hex string to integer\n    try:\n        num = int(hex_str, 16)\n    except ValueError:\n        return False\n    \n    # Check parity (even/odd)\n    return num % 2 == 0",
+  "latency_s": 1.4668235778808594,
+  "ollama_load_duration_s": 0.000440889,
+  "ollama_total_duration_s": 1.466133451,
+  "prompt_tokens": 48,
+  "output_tokens": 121,
+  "attempt": 1,
+  "error": null
+}

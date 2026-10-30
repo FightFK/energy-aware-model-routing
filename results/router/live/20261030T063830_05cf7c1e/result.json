@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063830_05cf7c1e",
+  "query_id": "squad_v2_ef97e9bd9b6fb508",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFresno is marked by a semi-arid climate (Köppen BSh), with mild, moist winters and hot and dry summers, thus displaying Mediterranean characteristics. December and January are the coldest months, and average around 46.5 °F (8.1 °C), and there are 14 nights with freezing lows annually, with the coldest night of the year typically bottoming out below 30 °F (−1.1 °C). July is the warmest month, averaging 83.0 °F (28.3 °C); normally, there are 32 days of 100 °F (37.8 °C)+ highs and 106 days of 90 °F (32.2 °C)+ highs, and in July and August, there are only three or four days where the high does not reach 90 °F (32.2 °C). Summers provide considerable sunshine, with July peaking at 97 percent of the total possible sunlight hours; conversely, January is the lowest with only 46 percent of the daylight time in sunlight because of thick tule fog. However, the year averages 81% of possible sunshine, for a total of 3550 hours. Average annual precipitation is around 11.5 inches (292.1 mm), which, by definition, would classify the area as a semidesert. Most of the wind rose direction occurrences derive from the northwest, as winds are driven downward along the axis of the California Central Valley; in December, January and February there is an increased presence of southeastern wind directions in the wind rose statistics. Fresno meteorology was selected in a national U.S. Environmental Protection Agency study for analysis of equilibrium temperature for use of ten-year meteorological data to represent a warm, dry western United States locale.\n\nQuestion: What month is the warmest in Fresno?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:30.088456+00:00",
+  "request_end": "2026-10-30T06:38:30.322169+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.23503046602127142,
+    "cpu_package_energy_j": 10.03,
+    "cpu_core_energy_j": 9.58,
+    "cpu_package_avg_power_w": 42.67531852271541,
+    "cpu_core_avg_power_w": 40.76067312538521,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 18.105571949948644,
+    "gpu_avg_power_w": 77.035,
+    "gpu_peak_power_w": 77.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.568e-06,
+    "preflight_health_model_residency_s": 0.005241866,
+    "measurement_setup_s": 0.000678135,
+    "switch_unload_s": 0.000618439,
+    "request_wall_s": 0.233724537,
+    "ollama_load_s": 0.000487018,
+    "ollama_total_s": 0.232655493,
+    "ollama_after_load_s": 0.23216847499999999,
+    "http_minus_ollama_s": 0.001069044000000019,
+    "measurement_finalize_s": 0.032781892,
+    "postflight_residency_s": 0.001219001,
+    "observed_decision_to_response_s": 0.240446828,
+    "minimal_hot_route_path_s": 0.23372810500000002,
+    "minimal_route_path_with_unload_s": 0.23434654400000002
+  },
+  "model_was_loaded_before": true,
+  "response": "July",
+  "latency_s": 0.2336733341217041,
+  "ollama_load_duration_s": 0.000487018,
+  "ollama_total_duration_s": 0.232655493,
+  "prompt_tokens": 440,
+  "output_tokens": 2,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062612_ce319dfb",
+  "query_id": "mbpp_8722616204217edd",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the given number can be represented as difference of two squares or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:12.093709+00:00",
+  "request_end": "2026-10-30T06:26:18.277426+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.185525940003572,
+    "cpu_package_energy_j": 93.49,
+    "cpu_core_energy_j": 82.47,
+    "cpu_package_avg_power_w": 15.114317021188663,
+    "cpu_core_avg_power_w": 13.332738525376287,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 495.69807217714435,
+    "gpu_avg_power_w": 80.1383870967742,
+    "gpu_peak_power_w": 82.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.14e-06,
+    "preflight_health_model_residency_s": 0.004885525,
+    "measurement_setup_s": 0.000701605,
+    "switch_unload_s": 0.001093354,
+    "request_wall_s": 6.183719167,
+    "ollama_load_s": 0.000574512,
+    "ollama_total_s": 6.182615835,
+    "ollama_after_load_s": 6.182041323,
+    "http_minus_ollama_s": 0.0011033319999995683,
+    "measurement_finalize_s": 0.119042847,
+    "postflight_residency_s": 0.004267215,
+    "observed_decision_to_response_s": 6.19065375,
+    "minimal_hot_route_path_s": 6.183723306999999,
+    "minimal_route_path_with_unload_s": 6.184816660999999
+  },
+  "model_was_loaded_before": true,
+  "response": "def isDifferenceOfTwoSquares(n):\n    \"\"\"\n    Check if n can be represented as the difference of two squares.\n    \n    A number n can be written as |a² - b²| where a, b are integers if and only if:\n      1. n = (a + b)(a - b) for some integer a, b\n      2. This is equivalent to saying that the prime factorization of n has at most two distinct odd prime factors.\n    \n    Returns True if such representation exists, False otherwise.\n    \"\"\"\n    # Handle negative numbers: |n| = difference of squares\n    n = abs(n)\n    \n    # If n is 0 or 1, it can be represented as difference of squares (e.g., 0 = 1² - 0², 1 = 1² - 0²)\n    if n <= 1:\n        return True\n    \n    # Check for small primes to quickly eliminate cases where no representation exists\n    # A number can be written as difference of squares iff its prime factorization has at most two distinct odd prime factors.\n    # This is equivalent to saying that the number is not divisible by any prime p such that p ≡ 1 (mod 4) and p > 2.\n    \n    def count_distinct_odd_primes(n):\n        \"\"\"Count distinct odd prime factors of n.\"\"\"\n        count = 0\n        d = 3\n        while d * d <= n:\n            if n % d == 0:\n                while n // d == d:\n                    count += 1\n                    d += 2\n            else:\n                d += 1\n        return count\n    \n    # Check for primes p ≡ 1 (mod 4) > 2\n    is_prime_4_mod = lambda p: p % 4 == 1 and p > 2\n    \n    # If n has any prime factor of form 4k+1 greater than 2, it cannot be written as difference of squares.\n    if count_distinct_odd_primes(n) >= 2:\n        return False\n    \n    # If no such primes exist, then n can be written as difference of squares.\n    return True\n\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_cases = [0, 1, 2, 3,",
+  "latency_s": 6.18367862701416,
+  "ollama_load_duration_s": 0.000574512,
+  "ollama_total_duration_s": 6.182615835,
+  "prompt_tokens": 54,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

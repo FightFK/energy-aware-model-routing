@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064203_fe5cc388",
+  "query_id": "gsm8k_6ad4a6b1e5ea5569",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nBrook Hills High School currently enrolls 3000 students. Half of these students are over 16 years old, and one-fourth of the students over 16 years old are male. The remaining half of the students are under 16 years old, and one-half of the students under 16 are male. In total, how many female students are enrolled at this school?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:03.193894+00:00",
+  "request_end": "2026-10-30T06:42:09.397258+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.204489885014482,
+    "cpu_package_energy_j": 85.98,
+    "cpu_core_energy_j": 74.93,
+    "cpu_package_avg_power_w": 13.857706530824544,
+    "cpu_core_avg_power_w": 12.076738199054235,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 493.36502406955157,
+    "gpu_avg_power_w": 79.51741935483871,
+    "gpu_peak_power_w": 82.01,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.182e-06,
+    "preflight_health_model_residency_s": 0.004767982,
+    "measurement_setup_s": 0.00047677,
+    "switch_unload_s": 0.00063776,
+    "request_wall_s": 6.203367139,
+    "ollama_load_s": 0.000460542,
+    "ollama_total_s": 6.202667419,
+    "ollama_after_load_s": 6.202206877,
+    "http_minus_ollama_s": 0.0006997200000000703,
+    "measurement_finalize_s": 0.118473454,
+    "postflight_residency_s": 0.003424167,
+    "observed_decision_to_response_s": 6.209435008,
+    "minimal_hot_route_path_s": 6.203371321,
+    "minimal_route_path_with_unload_s": 6.204009081
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the number of female students, let's break down the problem step by step based on the given information:\n\n**1. Total Number of Students:**\nBrook Hills High School has 3000 students in total.\n\n**2. Analyze the \"Over 16\" Group:**\n*   **Total Over 16:** Half of the students are over 16.\n    $$ \\text{Total Over 16} = \\frac{1}{2} \\times 3000 = 1500 $$\n*   **Male Students in Over 16 Group:** One-fourth of these students are male.\n    $$ \\text{Male Over 16} = \\frac{1}{4} \\times 1500 = 375 $$\n*   **Female Students in Over 16 Group:** The rest of the students in this group are female.\n    $$ \\text{Female Over 16} = 1500 - 375 = 1125 $$\n\n**3. Analyze the \"Under 16\" Group:**\n*   **Total Under 16:** The remaining half of the students are under 16.\n    $$ \\text{Total Under 16} = \\frac{1}{2} \\times 3000 = 1500 $$\n*   **Male Students in Under 16 Group:** One-half of these students are male.\n    $$ \\text{Male Under 16} = \\frac{1}{2} \\times 1500 = 750 $$\n*   **Female Students in Under 16 Group:** The rest of the students in this group are female.\n    $$ \\text{Female Under 16} = 1500 - 750 = 750 $$\n\n**4. Calculate Total Female Students:**\nNow, sum the number of female students from both groups:\n$$ \\text{Total Females} = (\\text{Female Over 16}) + (\\text{Female Under 16}) $$\n$$ \\text{Total Females} = 1125 + 750 $$\n$$ \\text{Total Females} = 1875 $$\n\n**Final Answer:**\n1875",
+  "latency_s": 6.203340530395508,
+  "ollama_load_duration_s": 0.000460542,
+  "ollama_total_duration_s": 6.202667419,
+  "prompt_tokens": 119,
+  "output_tokens": 504,
+  "attempt": 1,
+  "error": null
+}

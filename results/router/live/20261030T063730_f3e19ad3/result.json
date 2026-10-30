@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063730_f3e19ad3",
+  "query_id": "gsm8k_0e12831a7047f759",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMichael is racing his horse and notices that for every mile the horse runs, he eats 1/2 a bail of hay. A bail of hay costs $3. If his horse runs for 30 minutes at 32MPH, and Michael has six 5 dollar bills, how much change does he have after he buys the hay?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:30.360871+00:00",
+  "request_end": "2026-10-30T06:37:34.413695+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.054667317017447,
+    "cpu_package_energy_j": 57.86,
+    "cpu_core_energy_j": 50.56,
+    "cpu_package_avg_power_w": 14.269974692414705,
+    "cpu_core_avg_power_w": 12.469580374152912,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 319.89742822070775,
+    "gpu_avg_power_w": 78.89609756097562,
+    "gpu_peak_power_w": 82.26,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.376e-06,
+    "preflight_health_model_residency_s": 0.005382281,
+    "measurement_setup_s": 0.00088581,
+    "switch_unload_s": 0.000947094,
+    "request_wall_s": 4.052822546,
+    "ollama_load_s": 0.000441125,
+    "ollama_total_s": 4.051862526,
+    "ollama_after_load_s": 4.051421401,
+    "http_minus_ollama_s": 0.0009600199999999504,
+    "measurement_finalize_s": 0.118387441,
+    "postflight_residency_s": 0.003627814,
+    "observed_decision_to_response_s": 4.060287662,
+    "minimal_hot_route_path_s": 4.0528269219999995,
+    "minimal_route_path_with_unload_s": 4.053774016
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total cost of the hay and compare it to the total amount of money Michael has.\n\n**Step 1: Calculate the distance Michael runs.**\n*   Speed = $32 \\text{ mph}$\n*   Time = $30 \\text{ minutes} = \\frac{30}{60} \\text{ hours} = 0.5 \\text{ hours}$\n*   Distance = $\\text{Speed} \\times \\text{Time} = 32 \\times 0.5 = 16 \\text{ miles}$\n\n**Step 2: Calculate the cost of the hay.**\n*   The horse eats $1/2$ a bail for every mile run.\n*   Cost per mile = $\\frac{1}{2} \\times \\$3 = \\$1.50$\n*   Total cost = Distance $\\times$ Cost per mile\n*   Total cost = $16 \\times 1.50 = 24 \\text{ dollars}$\n\n**Step 3: Calculate the total amount of money Michael has.**\n*   Number of bills = $6$\n*   Value of each bill = $\\$5$\n*   Total money = $6 \\times 5 = \\$30$\n\n**Step 4: Calculate the change.**\n*   Change = Total Money - Total Cost\n*   Change = $30 - 24 = \\$6$\n\nMichael has $6 in change.\n\nFINAL ANSWER: 6",
+  "latency_s": 4.052793025970459,
+  "ollama_load_duration_s": 0.000441125,
+  "ollama_total_duration_s": 4.051862526,
+  "prompt_tokens": 107,
+  "output_tokens": 326,
+  "attempt": 1,
+  "error": null
+}

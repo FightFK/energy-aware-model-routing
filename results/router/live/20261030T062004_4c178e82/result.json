@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062004_4c178e82",
+  "query_id": "gsm8k_34e2ad7b31cd9ee8",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIf 6 potatoes makes 36 hash browns, how many hash browns can you make out of 96 potatoes?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:04.745121+00:00",
+  "request_end": "2026-10-30T06:20:08.499161+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.7554088290198706,
+    "cpu_package_energy_j": 57.06,
+    "cpu_core_energy_j": 50.31,
+    "cpu_package_avg_power_w": 15.194084744933662,
+    "cpu_core_avg_power_w": 13.396677243561383,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 299.9790924656633,
+    "gpu_avg_power_w": 79.87921052631579,
+    "gpu_peak_power_w": 82.84,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.636e-06,
+    "preflight_health_model_residency_s": 0.004008373,
+    "measurement_setup_s": 0.000694487,
+    "switch_unload_s": 0.000663622,
+    "request_wall_s": 3.754042459,
+    "ollama_load_s": 0.000486137,
+    "ollama_total_s": 3.7533392,
+    "ollama_after_load_s": 3.752853063,
+    "http_minus_ollama_s": 0.0007032589999997896,
+    "measurement_finalize_s": 0.118579219,
+    "postflight_residency_s": 0.003483299,
+    "observed_decision_to_response_s": 3.759580495,
+    "minimal_hot_route_path_s": 3.754046095,
+    "minimal_route_path_with_unload_s": 3.754709717
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the ratio between the number of potatoes and the number of hash browns based on the given information.\n\n**Step 1: Determine the conversion factor.**\nWe are told that 6 potatoes make 36 hash browns. We can set up a proportion or calculate the rate directly.\n$$ \\text{Rate} = \\frac{\\text{Hash Browns}}{\\text{Potatoes}} = \\frac{36}{6} $$\n$$ \\text{Rate} = 6 $$\nThis means that for every 1 potato, you can make 6 hash browns.\n\n**Step 2: Apply the rate to the new quantity.**\nWe have 96 potatoes to work with. Using our calculated rate of 6 hash browns per potato:\n$$ \\text{Number of Hash Browns} = 96 \\times 6 $$\n\n**Step 3: Perform the multiplication.**\n$$ 96 \\times 6 = 576 $$\n\nAlternatively, we can think of it as finding how many times 6 fits into 96. Since $96 \\div 6 = 16$, multiplying by 6 again gives $16 \\times 6 = 96$.\n$$ 96 \\times 6 = 576 $$\n\n**Conclusion:**\nYou can make 576 hash browns out of 96 potatoes.\n\nFINAL ANSWER: 576",
+  "latency_s": 3.7540156841278076,
+  "ollama_load_duration_s": 0.000486137,
+  "ollama_total_duration_s": 3.7533392,
+  "prompt_tokens": 63,
+  "output_tokens": 311,
+  "attempt": 1,
+  "error": null
+}

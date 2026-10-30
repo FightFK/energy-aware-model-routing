@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081050_50958c65",
+  "query_id": "gsm8k_13671077b66a2987",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nBrian's friend Bobby has 5 fewer than 3 times as many video games as Brian does.  If Brian has 20 video games but lost 5 right before the comparison was made, how many does Bobby have?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 289,
+      "prompt_word_count": 54,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.01730103806228374,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 37,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:10:51.050680+00:00",
+  "request_end": "2026-10-27T08:11:19.475451+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 28.538487574999635,
+    "cpu_package_energy_j": 1928.07,
+    "cpu_core_energy_j": 1865.09,
+    "cpu_package_avg_power_w": 67.56034267523809,
+    "cpu_core_avg_power_w": 65.35349832742577,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1117.7749094242806,
+    "gpu_avg_power_w": 39.16727915194346,
+    "gpu_peak_power_w": 75.01,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000194432,
+    "preflight_health_model_residency_s": 0.00573646,
+    "measurement_setup_s": 0.001000139,
+    "switch_unload_s": 0.112700812,
+    "request_wall_s": 28.424774569,
+    "ollama_load_s": 5.583921914,
+    "ollama_total_s": 28.423766402,
+    "ollama_after_load_s": 22.839844487999997,
+    "http_minus_ollama_s": 0.0010081670000019471,
+    "measurement_finalize_s": 0.017166049,
+    "postflight_residency_s": 0.001262928,
+    "observed_decision_to_response_s": 28.544582113,
+    "minimal_hot_route_path_s": 28.424969001,
+    "minimal_route_path_with_unload_s": 28.537669813
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how many video games Bobby has, let's break down the information step by step:\n\n1.  **Determine Brian's current number of video games:**\n    The problem states that Brian originally had 20 video games but lost 5 right before the comparison was made.\n    $$ \\text{Brian's current games} = 20 - 5 = 15 $$\n\n2.  **Calculate 3 times as many as Brian currently has:**\n    We need to find 3 times the number of games Brian currently possesses.\n    $$ 3 \\times 15 = 45 $$\n\n3.  **Determine Bobby's number of video games:**\n    The problem states that Bobby has \"5 fewer than\" the result calculated in the previous step.\n    $$ \\text{Bobby's games} = 45 - 5 = 40 $$\n\nFINAL ANSWER: 40",
+  "latency_s": 28.42473602294922,
+  "ollama_load_duration_s": 5.583921914,
+  "ollama_total_duration_s": 28.423766402,
+  "prompt_tokens": 82,
+  "output_tokens": 198,
+  "attempt": 1,
+  "error": null
+}

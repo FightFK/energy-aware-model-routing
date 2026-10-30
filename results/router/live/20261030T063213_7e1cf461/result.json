@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063213_7e1cf461",
+  "query_id": "squad_v2_3873145b0b774fd0",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe study also found that there were two previously unknown but related clades (genetic branches) of the Y. pestis genome associated with medieval mass graves. These clades (which are thought to be extinct) were found to be ancestral to modern isolates of the modern Y. pestis strains Y. p. orientalis and Y. p. medievalis, suggesting the plague may have entered Europe in two waves. Surveys of plague pit remains in France and England indicate the first variant entered Europe through the port of Marseille around November 1347 and spread through France over the next two years, eventually reaching England in the spring of 1349, where it spread through the country in three epidemics. Surveys of plague pit remains from the Dutch town of Bergen op Zoom showed the Y. pestis genotype responsible for the pandemic that spread through the Low Countries from 1350 differed from that found in Britain and France, implying Bergen op Zoom (and possibly other parts of the southern Netherlands) was not directly infected from England or France in 1349 and suggesting a second wave of plague, different from those in Britain and France, may have been carried to the Low Countries from Norway, the Hanseatic cities or another site.\n\nQuestion: What strains of y. pestis were found in the mass graves?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:13.689023+00:00",
+  "request_end": "2026-10-30T06:32:14.226743+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.5389361419947818,
+    "cpu_package_energy_j": 13.42,
+    "cpu_core_energy_j": 12.47,
+    "cpu_package_avg_power_w": 24.900909317991033,
+    "cpu_core_avg_power_w": 23.13817728728377,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 41.11328252821392,
+    "gpu_avg_power_w": 76.286,
+    "gpu_peak_power_w": 76.91,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.493e-06,
+    "preflight_health_model_residency_s": 0.004824752,
+    "measurement_setup_s": 0.000584494,
+    "switch_unload_s": 0.000621503,
+    "request_wall_s": 0.537721267,
+    "ollama_load_s": 0.000372192,
+    "ollama_total_s": 0.536925192,
+    "ollama_after_load_s": 0.536553,
+    "http_minus_ollama_s": 0.0007960750000000072,
+    "measurement_finalize_s": 0.01919681,
+    "postflight_residency_s": 0.002526323,
+    "observed_decision_to_response_s": 0.543935212,
+    "minimal_hot_route_path_s": 0.53772476,
+    "minimal_route_path_with_unload_s": 0.538346263
+  },
+  "model_was_loaded_before": true,
+  "response": "The study found two previously unknown but related clades (genetic branches) of the Y. pestis genome associated with medieval mass graves.",
+  "latency_s": 0.5376949310302734,
+  "ollama_load_duration_s": 0.000372192,
+  "ollama_total_duration_s": 0.536925192,
+  "prompt_tokens": 313,
+  "output_tokens": 29,
+  "attempt": 1,
+  "error": null
+}

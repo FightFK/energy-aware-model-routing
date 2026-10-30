@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062208_e6d9b31e",
+  "query_id": "mbpp_fc72c98a6c2916c1",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find a pair with highest product from a given array of integers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:08.080123+00:00",
+  "request_end": "2026-10-30T06:22:10.589969+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.5111074049782474,
+    "cpu_package_energy_j": 36.78,
+    "cpu_core_energy_j": 32.33,
+    "cpu_package_avg_power_w": 14.646924272169318,
+    "cpu_core_avg_power_w": 12.8747977628938,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 194.2532421913453,
+    "gpu_avg_power_w": 77.3576,
+    "gpu_peak_power_w": 82.77,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.949e-06,
+    "preflight_health_model_residency_s": 0.004151521,
+    "measurement_setup_s": 0.000656927,
+    "switch_unload_s": 0.000593448,
+    "request_wall_s": 2.509848206,
+    "ollama_load_s": 0.000428908,
+    "ollama_total_s": 2.509122816,
+    "ollama_after_load_s": 2.508693908,
+    "http_minus_ollama_s": 0.0007253899999999369,
+    "measurement_finalize_s": 0.035876227,
+    "postflight_residency_s": 0.003671113,
+    "observed_decision_to_response_s": 2.515424968,
+    "minimal_hot_route_path_s": 2.509852155,
+    "minimal_route_path_with_unload_s": 2.510445603
+  },
+  "model_was_loaded_before": true,
+  "response": "def max_product_pair(nums):\n    \"\"\"\n    Find a pair in the list that has the highest product.\n    \n    Parameters:\n        nums (list[int]): List of integers\n        \n    Returns:\n        tuple: (a, b) where a * b is maximized, or (-1, -1) if no such pair exists\n    \"\"\"\n    n = len(nums)\n    # Handle edge case with single element\n    if n == 0:\n        return (-1, -1)\n    \n    max_product = -float('inf')\n    best_pair = None\n    \n    for i in range(n):\n        for j in range(i + 1, n):\n            product = nums[i] * nums[j]\n            if product > max_product:\n                max_product = product\n                best_pair = (nums[i], nums[j])\n    \n    return best_pair if max_product != -float('inf') else (-1, -1)",
+  "latency_s": 2.5098204612731934,
+  "ollama_load_duration_s": 0.000428908,
+  "ollama_total_duration_s": 2.509122816,
+  "prompt_tokens": 51,
+  "output_tokens": 205,
+  "attempt": 1,
+  "error": null
+}

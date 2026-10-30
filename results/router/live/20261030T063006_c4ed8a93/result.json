@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063006_c4ed8a93",
+  "query_id": "mbpp_9ae2bdd7beedc2e7",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find whether the given number is present in the infinite sequence or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:06.221723+00:00",
+  "request_end": "2026-10-30T06:30:07.613852+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.394008945004316,
+    "cpu_package_energy_j": 19.54,
+    "cpu_core_energy_j": 17.03,
+    "cpu_package_avg_power_w": 14.01712669780573,
+    "cpu_core_avg_power_w": 12.216564363543071,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 98.99853239150652,
+    "gpu_avg_power_w": 71.01714285714286,
+    "gpu_peak_power_w": 80.93,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.221e-06,
+    "preflight_health_model_residency_s": 0.004844635,
+    "measurement_setup_s": 0.000876164,
+    "switch_unload_s": 0.00098942,
+    "request_wall_s": 1.392134614,
+    "ollama_load_s": 0.000477533,
+    "ollama_total_s": 1.391218693,
+    "ollama_after_load_s": 1.39074116,
+    "http_minus_ollama_s": 0.0009159210000000417,
+    "measurement_finalize_s": 0.068472693,
+    "postflight_residency_s": 0.004478848,
+    "observed_decision_to_response_s": 1.399095419,
+    "minimal_hot_route_path_s": 1.392138835,
+    "minimal_route_path_with_unload_s": 1.393128255
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_infinite_sequence(n):\n    \"\"\"\n    Check if n is present in the infinite sequence 1, 2, 3, ... (i.e., all positive integers).\n    \n    Parameters:\n        n (int): The number to check.\n    \n    Returns:\n        bool: True if n is in the sequence, False otherwise.\n    \"\"\"\n    return n > 0 and n <= 10**9 + 7  # Return True for all positive integers up to a large limit",
+  "latency_s": 1.3920960426330566,
+  "ollama_load_duration_s": 0.000477533,
+  "ollama_total_duration_s": 1.391218693,
+  "prompt_tokens": 52,
+  "output_tokens": 110,
+  "attempt": 1,
+  "error": null
+}

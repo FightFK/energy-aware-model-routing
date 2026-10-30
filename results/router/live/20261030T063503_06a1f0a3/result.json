@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063503_06a1f0a3",
+  "query_id": "gsm8k_aea92132c4cbeb26",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJohn runs 60 miles a week. He runs 3 days a week.  He runs 3 hours the first day and half as much the other two days he runs.  How fast does he run?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:03.792400+00:00",
+  "request_end": "2026-10-30T06:35:08.042678+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.251741429005051,
+    "cpu_package_energy_j": 127.96,
+    "cpu_core_energy_j": 120.27,
+    "cpu_package_avg_power_w": 30.09590355779088,
+    "cpu_core_avg_power_w": 28.287232892275,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 346.00572871535456,
+    "gpu_avg_power_w": 81.37976744186047,
+    "gpu_peak_power_w": 85.17,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.421e-06,
+    "preflight_health_model_residency_s": 0.005207466,
+    "measurement_setup_s": 0.000633698,
+    "switch_unload_s": 0.000818148,
+    "request_wall_s": 4.250280094,
+    "ollama_load_s": 0.000573187,
+    "ollama_total_s": 4.249450114,
+    "ollama_after_load_s": 4.248876927,
+    "http_minus_ollama_s": 0.0008299799999997859,
+    "measurement_finalize_s": 0.114930785,
+    "postflight_residency_s": 0.000963691,
+    "observed_decision_to_response_s": 4.257124548,
+    "minimal_hot_route_path_s": 4.250284515,
+    "minimal_route_path_with_unload_s": 4.251102663
+  },
+  "model_was_loaded_before": true,
+  "response": "To find John's running speed, we need to calculate the total distance he runs in one week and divide it by the number of days he runs.\n\n**Step 1: Calculate the total distance per day.**\nJohn runs for 3 days a week.\n- **First day:** He runs 60 miles.\n- **Other two days:** He runs half as much as the first day.\n  - Distance = $60 \\div 2 = 30$ miles.\n  - Since there are two such days, the total distance for these days is $30 \\times 2 = 60$ miles.\n\nTotal distance per week = (Distance on Day 1) + (Distance on Days 2 & 3)\nTotal distance per week = $60 + 60 = 120$ miles.\n\n**Step 2: Calculate the total time for one week.**\n- **First day:** He runs for 3 hours.\n- **Other two days:** He runs for half as much as the first day.\n  - Time per other day = $3 \\div 2 = 1.5$ hours.\n  - Total time for these days = $1.5 \\times 2 = 3$ hours.\n\nTotal time per week = (Time on Day 1) + (Time on Days 2 & 3)\nTotal time per week = $3 + 3 = 6$ hours.\n\n**Step 3: Calculate the speed.**\nSpeed = Total Distance / Total Time\nSpeed = $120 \\text{ miles} / 6 \\text{ hours}$\nSpeed = $20$ miles per hour.\n\nFINAL ANSWER: 20",
+  "latency_s": 4.250248670578003,
+  "ollama_load_duration_s": 0.000573187,
+  "ollama_total_duration_s": 4.249450114,
+  "prompt_tokens": 80,
+  "output_tokens": 367,
+  "attempt": 1,
+  "error": null
+}

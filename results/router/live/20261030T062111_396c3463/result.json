@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062111_396c3463",
+  "query_id": "gsm8k_3bad45f2cc9f047e",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA tower is made out of 4 blue blocks, twice as many yellow blocks, and an unknown number of red blocks. If there are 32 blocks in the tower in total, how many red blocks are there?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:11.939112+00:00",
+  "request_end": "2026-10-30T06:21:15.007184+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.069437166006537,
+    "cpu_package_energy_j": 45.59,
+    "cpu_core_energy_j": 40.1,
+    "cpu_package_avg_power_w": 14.8528858987247,
+    "cpu_core_avg_power_w": 13.064284372425103,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 238.44081004253687,
+    "gpu_avg_power_w": 77.68225806451613,
+    "gpu_peak_power_w": 82.6,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.336e-06,
+    "preflight_health_model_residency_s": 0.005060497,
+    "measurement_setup_s": 0.000583099,
+    "switch_unload_s": 0.000771932,
+    "request_wall_s": 3.068073994,
+    "ollama_load_s": 0.000778621,
+    "ollama_total_s": 3.067324792,
+    "ollama_after_load_s": 3.066546171,
+    "http_minus_ollama_s": 0.0007492020000001709,
+    "measurement_finalize_s": 0.118332052,
+    "postflight_residency_s": 0.003584986,
+    "observed_decision_to_response_s": 3.07467035,
+    "minimal_hot_route_path_s": 3.06807833,
+    "minimal_route_path_with_unload_s": 3.068850262
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the information given:\n\n1.  **Number of blue blocks**: The problem states there are **4** blue blocks.\n2.  **Number of yellow blocks**: The problem states there are **twice as many** yellow blocks as blue blocks.\n    *   Calculation: $4 \\times 2 = 8$ yellow blocks.\n3.  **Total number of blocks**: There are **32** blocks in total.\n4.  **Unknown variable**: Let $r$ be the number of red blocks.\n\nNow, we can set up an equation based on the total count:\n$$ \\text{Blue} + \\text{Yellow} + \\text{Red} = \\text{Total Blocks} $$\n\nSubstitute the known values into the equation:\n$$ 4 + 8 + r = 32 $$\n\nCombine the known numbers:\n$$ 12 + r = 32 $$\n\nSolve for $r$:\n$$ r = 32 - 12 $$\n$$ r = 20 $$\n\nSo, there are 20 red blocks.\n\nFINAL ANSWER: 20",
+  "latency_s": 3.0680463314056396,
+  "ollama_load_duration_s": 0.000778621,
+  "ollama_total_duration_s": 3.067324792,
+  "prompt_tokens": 81,
+  "output_tokens": 250,
+  "attempt": 1,
+  "error": null
+}

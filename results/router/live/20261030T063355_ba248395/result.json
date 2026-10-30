@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063355_ba248395",
+  "query_id": "gsm8k_68519a9eca55c68c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThere are four birds at the Caboose. Sally Two is three years older than Granny Red. Granny Red is two times as old as Sally Four. If Sally Four is the same age as Sally Thirtytwo, and Sally Thirtytwo is 8 years old, what's the total age of the four birds?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:55.409616+00:00",
+  "request_end": "2026-10-30T06:34:01.518393+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.110589652002091,
+    "cpu_package_energy_j": 90.61,
+    "cpu_core_energy_j": 79.77,
+    "cpu_package_avg_power_w": 14.828356207868136,
+    "cpu_core_avg_power_w": 13.054386653809086,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 490.56314594277046,
+    "gpu_avg_power_w": 80.28081967213114,
+    "gpu_peak_power_w": 83.32,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.154e-06,
+    "preflight_health_model_residency_s": 0.004777241,
+    "measurement_setup_s": 0.000869946,
+    "switch_unload_s": 0.00093152,
+    "request_wall_s": 6.108775781,
+    "ollama_load_s": 0.00047948,
+    "ollama_total_s": 6.107857669,
+    "ollama_after_load_s": 6.107378189,
+    "http_minus_ollama_s": 0.0009181119999999154,
+    "measurement_finalize_s": 0.068082335,
+    "postflight_residency_s": 0.003858664,
+    "observed_decision_to_response_s": 6.115600824,
+    "minimal_hot_route_path_s": 6.108779935,
+    "minimal_route_path_with_unload_s": 6.109711455
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the information given about the birds and their ages step by step.\n\n**1. Identify the birds:**\nThe problem states there are **four birds**. Let's assign variables to their ages:\n*   Bird 1 ($B_1$)\n*   Bird 2 ($B_2$)\n*   Bird 3 ($B_3$)\n*   Bird 4 ($B_4$)\n\n**2. Analyze the relationships between the birds:**\nThe problem states: \"There are four birds at the Caboose.\" This implies that all four birds share the same age. Let's denote this common age as $x$. So, $B_1 = B_2 = B_3 = B_4 = x$.\n\n**3. Analyze the relationships between the people:**\n*   **Sally Two ($S_2$):** \"Three years older than Granny Red.\"\n    *   $S_2 = \\text{Granny Red} + 3$\n*   **Granny Red ($G_R$):** \"Two times as old as Sally Four.\"\n    *   $G_R = 2 \\times S_4$\n*   **Sally Four ($S_4$):** \"Same age as Sally Thirty-two.\"\n    *   $S_4 = S_{32}$\n*   **Sally Thirty-two ($S_{32}$):** \"8 years old.\"\n    *   $S_{32} = 8$\n\n**4. Calculate the ages of the people:**\n*   Since $S_{32} = 8$, then:\n    *   $S_4 = 8$\n*   Now find Granny Red:\n    *   $G_R = 2 \\times S_4 = 2 \\times 8 = 16$\n*   Now find Sally Two:\n    *   $S_2 = G_R + 3 = 16 + 3 = 19$\n\n**5. Calculate the age of Bird 1:**\n*   We know $B_1 = B_2 = B_3 = B_4 = x$.\n*   From the relationship between Sally Two and Granny Red:\n    *   $S_2 = G_R + 3$\n    *   Substitute known values: $19 = 16 +",
+  "latency_s": 6.108746528625488,
+  "ollama_load_duration_s": 0.00047948,
+  "ollama_total_duration_s": 6.107857669,
+  "prompt_tokens": 98,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

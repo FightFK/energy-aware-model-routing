@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081121_2d9fd9f6",
+  "query_id": "squad_v2_3cbfb3b05b0dc37d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSayyid Abul Ala Maududi was an important early twentieth-century figure in the Islamic revival in India, and then after independence from Britain, in Pakistan. Trained as a lawyer he chose the profession of journalism, and wrote about contemporary issues and most importantly about Islam and Islamic law. Maududi founded the Jamaat-e-Islami party in 1941 and remained its leader until 1972. However, Maududi had much more impact through his writing than through his political organising. His extremely influential books (translated into many languages) placed Islam in a modern context, and influenced not only conservative ulema but liberal modernizer Islamists such as al-Faruqi, whose \"Islamization of Knowledge\" carried forward some of Maududi's key principles.\n\nQuestion: When did Maududi leave the Jamaat-e-Islami party?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 937,
+      "prompt_word_count": 143,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.008537886872998933,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:11:21.179410+00:00",
+  "request_end": "2026-10-27T08:11:22.459541+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.2819507149997662,
+    "cpu_package_energy_j": 86.96,
+    "cpu_core_energy_j": 84.15,
+    "cpu_package_avg_power_w": 67.83412106448714,
+    "cpu_core_avg_power_w": 65.64214912116599,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 89.75627236867594,
+    "gpu_avg_power_w": 70.01538461538462,
+    "gpu_peak_power_w": 78.32,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000165325,
+    "preflight_health_model_residency_s": 0.005295187,
+    "measurement_setup_s": 0.000975044,
+    "switch_unload_s": 0.000829243,
+    "request_wall_s": 1.280135046,
+    "ollama_load_s": 0.000443447,
+    "ollama_total_s": 1.279094205,
+    "ollama_after_load_s": 1.278650758,
+    "http_minus_ollama_s": 0.0010408410000000146,
+    "measurement_finalize_s": 0.115430188,
+    "postflight_residency_s": 0.001233321,
+    "observed_decision_to_response_s": 1.287598404,
+    "minimal_hot_route_path_s": 1.280300371,
+    "minimal_route_path_with_unload_s": 1.2811296140000001
+  },
+  "model_was_loaded_before": true,
+  "response": "1972",
+  "latency_s": 1.2800939083099365,
+  "ollama_load_duration_s": 0.000443447,
+  "ollama_total_duration_s": 1.279094205,
+  "prompt_tokens": 217,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080112_0fe008a5",
+  "query_id": "mbpp_a0d177b4967a6d99",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function that matches a string that has an a followed by two to three 'b'.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 188,
+      "prompt_word_count": 33,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:01:12.764668+00:00",
+  "request_end": "2026-10-27T08:01:18.974960+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.21180551299949,
+    "cpu_package_energy_j": 54.39,
+    "cpu_core_energy_j": 44.37,
+    "cpu_package_avg_power_w": 8.755908388660536,
+    "cpu_core_avg_power_w": 7.142850803546019,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 516.3763713503826,
+    "gpu_avg_power_w": 83.12822580645161,
+    "gpu_peak_power_w": 85.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000133755,
+    "preflight_health_model_residency_s": 0.004776032,
+    "measurement_setup_s": 0.000859669,
+    "switch_unload_s": 0.000617235,
+    "request_wall_s": 6.210317877,
+    "ollama_load_s": 0.000483046,
+    "ollama_total_s": 6.208648443,
+    "ollama_after_load_s": 6.208165397,
+    "http_minus_ollama_s": 0.0016694339999991925,
+    "measurement_finalize_s": 0.065271386,
+    "postflight_residency_s": 0.000873817,
+    "observed_decision_to_response_s": 6.216868292,
+    "minimal_hot_route_path_s": 6.210451632,
+    "minimal_route_path_with_unload_s": 6.211068867
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\nimport re\n\ndef match_abbb():\n    \"\"\"\n    Matches a string that has an 'a' followed by two or three 'b's.\n    \n    Returns:\n        bool: True if the pattern is found, False otherwise.\n    \"\"\"\n    return bool(re.search(r'a{1,3}b', input_string))\n\ndef match_abbb(input_string):\n    \"\"\"\n    Matches a string that has an 'a' followed by two or three 'b's.\n    \n    Args:\n        input_string (str): The string to check.\n        \n    Returns:\n        bool: True if the pattern is found, False otherwise.\n    \"\"\"\n    return bool(re.search(r'a{1,3}b', input_string))\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_cases = [\n        \"abbb\",\n        \"aabb\",\n        \"aab\",\n        \"aaabbb\",\n        \"abc\",\n        \"a\"\n    ]\n    \n    for case in test_cases:\n        print(f\"'{case}': {match_abbb(case)}\")\n```",
+  "latency_s": 6.210228681564331,
+  "ollama_load_duration_s": 0.000483046,
+  "ollama_total_duration_s": 6.208648443,
+  "prompt_tokens": 52,
+  "output_tokens": 248,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T083313_ddc81cb4",
+  "query_id": "gsm8k_353767b239099863",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nWhile playing with her friends in their school playground, Katelyn saw 50 fairies flying above the nearby forest. After about twenty minutes, one of her friends saw half as many fairies as Katelyn saw come from the east and join the fairies that were there. Ten minutes later, 30 fairies flew away. How many fairies are remaining?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 435,
+      "prompt_word_count": 74,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.009195402298850575,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 57,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:33:13.322462+00:00",
+  "request_end": "2026-10-27T08:33:34.009723+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 20.689474483000595,
+    "cpu_package_energy_j": 1648.82,
+    "cpu_core_energy_j": 1600.79,
+    "cpu_package_avg_power_w": 79.69366265705516,
+    "cpu_core_avg_power_w": 77.37219238290858,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 855.6232606787047,
+    "gpu_avg_power_w": 41.355485436893204,
+    "gpu_peak_power_w": 62.18,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000201922,
+    "preflight_health_model_residency_s": 0.004704837,
+    "measurement_setup_s": 0.001204217,
+    "switch_unload_s": 0.000997905,
+    "request_wall_s": 20.68726072,
+    "ollama_load_s": 0.00048674,
+    "ollama_total_s": 20.686328672,
+    "ollama_after_load_s": 20.685841932,
+    "http_minus_ollama_s": 0.0009320480000027942,
+    "measurement_finalize_s": 0.032904414,
+    "postflight_residency_s": 0.001002073,
+    "observed_decision_to_response_s": 20.694607534,
+    "minimal_hot_route_path_s": 20.687462642,
+    "minimal_route_path_with_unload_s": 20.688460547000002
+  },
+  "model_was_loaded_before": true,
+  "response": "Let's break down the problem step by step:\n\n1.  **Initial count**: Katelyn saw 50 fairies.\n    *   Current total = 50\n\n2.  **Fairies joining**: One friend saw half as many fairies as Katelyn saw come from the east.\n    *   Half of 50 is $50 / 2 = 25$.\n    *   These 25 fairies join the existing group.\n    *   Current total = $50 + 25 = 75$\n\n3.  **Fairies leaving**: Ten minutes later, 30 fairies flew away.\n    *   Subtract 30 from the current total.\n    *   Current total = $75 - 30 = 45$\n\nThe number of remaining fairies is 45.\n\nFINAL ANSWER: 45",
+  "latency_s": 20.68723201751709,
+  "ollama_load_duration_s": 0.00048674,
+  "ollama_total_duration_s": 20.686328672,
+  "prompt_tokens": 113,
+  "output_tokens": 194,
+  "attempt": 1,
+  "error": null
+}

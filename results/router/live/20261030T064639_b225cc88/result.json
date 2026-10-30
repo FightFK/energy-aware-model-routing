@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064639_b225cc88",
+  "query_id": "mbpp_c837649cce43f272",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the largest number that can be formed with the given digits.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:39.766432+00:00",
+  "request_end": "2026-10-30T06:46:41.739778+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.9749841750017367,
+    "cpu_package_energy_j": 35.9,
+    "cpu_core_energy_j": 32.27,
+    "cpu_package_avg_power_w": 18.17736083883732,
+    "cpu_core_avg_power_w": 16.339371428113658,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 155.7640394061245,
+    "gpu_avg_power_w": 78.86850000000001,
+    "gpu_peak_power_w": 83.01,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.699e-06,
+    "preflight_health_model_residency_s": 0.003737341,
+    "measurement_setup_s": 0.000752015,
+    "switch_unload_s": 0.000865094,
+    "request_wall_s": 1.973356796,
+    "ollama_load_s": 0.00040265,
+    "ollama_total_s": 1.972224241,
+    "ollama_after_load_s": 1.9718215909999999,
+    "http_minus_ollama_s": 0.0011325550000000906,
+    "measurement_finalize_s": 0.115385903,
+    "postflight_residency_s": 0.00120073,
+    "observed_decision_to_response_s": 1.978885363,
+    "minimal_hot_route_path_s": 1.973360495,
+    "minimal_route_path_with_unload_s": 1.974225589
+  },
+  "model_was_loaded_before": true,
+  "response": "def max_number(digits):\n    \"\"\"\n    Find the largest number that can be formed using the given digits.\n    \n    Parameters:\n        digits (list of int): List of digits provided as input.\n        \n    Returns:\n        int: The largest number that can be formed by rearranging the digits.\n             If all digits are 0, returns 0.\n    \"\"\"\n    # Handle edge case: if no digits are available\n    if not digits:\n        return 0\n\n    # Sort digits in descending order to form the largest possible number\n    sorted_digits = sorted(digits, reverse=True)\n\n    # Convert to string and join back to integer\n    result_str = \"\".join(str(d) for d in sorted_digits)\n    return int(result_str)",
+  "latency_s": 1.9732980728149414,
+  "ollama_load_duration_s": 0.00040265,
+  "ollama_total_duration_s": 1.972224241,
+  "prompt_tokens": 51,
+  "output_tokens": 164,
+  "attempt": 1,
+  "error": null
+}

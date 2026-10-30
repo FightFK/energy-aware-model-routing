@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062322_ed6b4cee",
+  "query_id": "gsm8k_f6543e952ecb93fb",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nOn Easter Sunday Cindy went to the city park to participate in the Easter Egg Hunt, and ended up with a basket full of eggs. She had 5 green ones, twice as many blue ones as green ones, one fewer pink eggs than blue eggs, and one-third as many yellow eggs as pink eggs. How many eggs did Cindy have altogether?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:22.290161+00:00",
+  "request_end": "2026-10-30T06:23:25.617721+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.329052289016545,
+    "cpu_package_energy_j": 53.42,
+    "cpu_core_energy_j": 47.46,
+    "cpu_package_avg_power_w": 16.046608873115996,
+    "cpu_core_avg_power_w": 14.256309567916231,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 266.969817504648,
+    "gpu_avg_power_w": 80.1939393939394,
+    "gpu_peak_power_w": 82.67,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.755e-06,
+    "preflight_health_model_residency_s": 0.00385166,
+    "measurement_setup_s": 0.000614595,
+    "switch_unload_s": 0.000843286,
+    "request_wall_s": 3.327579468,
+    "ollama_load_s": 0.00037681,
+    "ollama_total_s": 3.325732767,
+    "ollama_after_load_s": 3.3253559569999998,
+    "http_minus_ollama_s": 0.0018467010000002837,
+    "measurement_finalize_s": 0.065342953,
+    "postflight_residency_s": 0.001114733,
+    "observed_decision_to_response_s": 3.33306504,
+    "minimal_hot_route_path_s": 3.327583223,
+    "minimal_route_path_with_unload_s": 3.3284265090000003
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of eggs Cindy has, let's break down the information step by step based on the relationships given:\n\n1.  **Green Eggs**: The problem states she had **5** green ones.\n    *   $G = 5$\n\n2.  **Blue Eggs**: She had twice as many blue ones as green ones.\n    *   $B = 2 \\times G$\n    *   $B = 2 \\times 5 = 10$\n\n3.  **Pink Eggs**: One fewer pink eggs than blue eggs.\n    *   $P = B - 1$\n    *   $P = 10 - 1 = 9$\n\n4.  **Yellow Eggs**: One-third as many yellow eggs as pink eggs.\n    *   $Y = \\frac{1}{3} \\times P$\n    *   $Y = \\frac{1}{3} \\times 9 = 3$\n\n5.  **Total Eggs**: Sum all the egg types found.\n    *   Total = Green + Blue + Pink + Yellow\n    *   Total = $5 + 10 + 9 + 3$\n    *   Total = $27$\n\nFinal Answer: 27",
+  "latency_s": 3.3274874687194824,
+  "ollama_load_duration_s": 0.00037681,
+  "ollama_total_duration_s": 3.325732767,
+  "prompt_tokens": 106,
+  "output_tokens": 272,
+  "attempt": 1,
+  "error": null
+}

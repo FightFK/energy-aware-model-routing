@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T084913_779c05d0",
+  "query_id": "squad_v2_31e7553517d2265e",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAlthough most are non-aligned, some of the best known independent schools also belong to the large, long-established religious foundations, such as the Anglican Church, Uniting Church and Presbyterian Church, but in most cases, they do not insist on their students’ religious allegiance. These schools are typically viewed as 'elite schools'. Many of the 'grammar schools' also fall in this category. They are usually expensive schools that tend to be up-market and traditional in style, some Catholic schools fall into this category as well, e.g. St Joseph's College, Gregory Terrace, Saint Ignatius' College, Riverview, St Gregory's College, Campbelltown, St Aloysius' College (Sydney) and St Joseph's College, Hunters Hill, as well as Loreto Kirribilli, Monte Sant Angelo Mercy College, St Ursula's College and Loreto Normanhurst for girls.\n\nQuestion: What do all grammar schools insist their students have in order to attend?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1040,
+      "prompt_word_count": 163,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:49:14.105886+00:00",
+  "request_end": "2026-10-27T08:49:22.629287+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.638475899999321,
+    "cpu_package_energy_j": 365.93,
+    "cpu_core_energy_j": 349.39,
+    "cpu_package_avg_power_w": 42.36048166784013,
+    "cpu_core_avg_power_w": 40.44579206385555,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 372.86304341731187,
+    "gpu_avg_power_w": 43.16305882352941,
+    "gpu_peak_power_w": 76.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00016554,
+    "preflight_health_model_residency_s": 0.00493463,
+    "measurement_setup_s": 0.000910685,
+    "switch_unload_s": 0.114149033,
+    "request_wall_s": 8.523404026,
+    "ollama_load_s": 5.565310764,
+    "ollama_total_s": 8.522436738,
+    "ollama_after_load_s": 2.9571259739999993,
+    "http_minus_ollama_s": 0.0009672880000000106,
+    "measurement_finalize_s": 0.033136292,
+    "postflight_residency_s": 0.001147312,
+    "observed_decision_to_response_s": 8.643731745,
+    "minimal_hot_route_path_s": 8.523569565999999,
+    "minimal_route_path_with_unload_s": 8.637718599
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.5233633518219,
+  "ollama_load_duration_s": 5.565310764,
+  "ollama_total_duration_s": 8.522436738,
+  "prompt_tokens": 236,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064904_436aaff9",
+  "query_id": "squad_v2_1b065cb950e21a10",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOne computer model of future climate change caused by greenhouse gas emissions shows that the Amazon rainforest could become unsustainable under conditions of severely reduced rainfall and increased temperatures, leading to an almost complete loss of rainforest cover in the basin by 2100. However, simulations of Amazon basin climate change across many different models are not consistent in their estimation of any rainfall response, ranging from weak increases to strong decreases. The result indicates that the rainforest could be threatened though the 21st century by climate change in addition to deforestation.\n\nQuestion: What are the main threats facing the Amazon rainforest in the current century?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:04.939460+00:00",
+  "request_end": "2026-10-30T06:49:05.543173+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.6051260679960251,
+    "cpu_package_energy_j": 15.17,
+    "cpu_core_energy_j": 14.02,
+    "cpu_package_avg_power_w": 25.069156333386793,
+    "cpu_core_avg_power_w": 23.168725892820227,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 45.240233386829495,
+    "gpu_avg_power_w": 74.76166666666667,
+    "gpu_peak_power_w": 75.0,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.872e-06,
+    "preflight_health_model_residency_s": 0.004839787,
+    "measurement_setup_s": 0.000671015,
+    "switch_unload_s": 0.000703865,
+    "request_wall_s": 0.603718501,
+    "ollama_load_s": 0.000456748,
+    "ollama_total_s": 0.602846162,
+    "ollama_after_load_s": 0.602389414,
+    "http_minus_ollama_s": 0.0008723390000000553,
+    "measurement_finalize_s": 0.068599962,
+    "postflight_residency_s": 0.004080873,
+    "observed_decision_to_response_s": 0.610165064,
+    "minimal_hot_route_path_s": 0.603722373,
+    "minimal_route_path_with_unload_s": 0.6044262380000001
+  },
+  "model_was_loaded_before": true,
+  "response": "The text states that the rainforest could be threatened by climate change (specifically reduced rainfall and increased temperatures) in addition to deforestation. Therefore, the main threats are climate change and deforestation.",
+  "latency_s": 0.6036813259124756,
+  "ollama_load_duration_s": 0.000456748,
+  "ollama_total_duration_s": 0.602846162,
+  "prompt_tokens": 165,
+  "output_tokens": 41,
+  "attempt": 1,
+  "error": null
+}

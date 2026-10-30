@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063944_9ab39f38",
+  "query_id": "gsm8k_9869a8a3a11a3328",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTom decides to give his wife an anniversary getaway.  The plane tickets cost $5000 each.  The hotel is 20% more expensive than normal because it is a busy weekend.  The normal price is $1500 per day.  If they are there for 3 days how much did the trip cost?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:44.717452+00:00",
+  "request_end": "2026-10-30T06:39:48.378899+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.662987511983374,
+    "cpu_package_energy_j": 57.16,
+    "cpu_core_energy_j": 50.55,
+    "cpu_package_avg_power_w": 15.604748804903771,
+    "cpu_core_avg_power_w": 13.800210848283514,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 293.12513066503277,
+    "gpu_avg_power_w": 80.0235135135135,
+    "gpu_peak_power_w": 82.31,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.204e-06,
+    "preflight_health_model_residency_s": 0.005754522,
+    "measurement_setup_s": 0.000618731,
+    "switch_unload_s": 0.000898424,
+    "request_wall_s": 3.661460104,
+    "ollama_load_s": 0.000461881,
+    "ollama_total_s": 3.659850465,
+    "ollama_after_load_s": 3.6593885839999998,
+    "http_minus_ollama_s": 0.001609639000000218,
+    "measurement_finalize_s": 0.115669464,
+    "postflight_residency_s": 0.001271497,
+    "observed_decision_to_response_s": 3.66892305,
+    "minimal_hot_route_path_s": 3.6614643080000002,
+    "minimal_route_path_with_unload_s": 3.662362732
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total cost of the trip based on the given information.\n\n**Step 1: Determine the normal price per day.**\nThe problem states that the normal price is $1500 per day.\n\n**Step 2: Calculate the extra cost due to the weekend.**\nThe hotel is 20% more expensive than normal. We need to find the additional amount and then add it to the normal price.\n*   Calculation for 20% of the normal price: $1500 \\times 0.20 = 300$.\n*   Total extra cost: $300 + 1500 = 1800$.\n\n**Step 3: Calculate the total trip cost.**\nThe trip consists of 3 days. We multiply the total extra cost by the number of days.\n*   Calculation: $1800 \\times 3 = 5400$.\n\nAlternatively, we can calculate the total price for one day first and then multiply by 3:\n*   Total daily cost (normal + weekend): $1500 + 1800 = 3300$.\n*   Total trip cost: $3300 \\times 3 = 9900$.\n\nBoth methods yield the same result.\n\n**Final Answer:**\n<number>9900",
+  "latency_s": 3.661384344100952,
+  "ollama_load_duration_s": 0.000461881,
+  "ollama_total_duration_s": 3.659850465,
+  "prompt_tokens": 106,
+  "output_tokens": 299,
+  "attempt": 1,
+  "error": null
+}

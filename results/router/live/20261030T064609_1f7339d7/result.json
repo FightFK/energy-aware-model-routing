@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064609_1f7339d7",
+  "query_id": "gsm8k_ce7d916f3b5c6edb",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nZeke's baseball team has 7 more players than Carlton's. If Carlton's team has 13 players, how many players are there in both teams combined?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:09.743882+00:00",
+  "request_end": "2026-10-30T06:46:12.509834+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.76733344499371,
+    "cpu_package_energy_j": 46.08,
+    "cpu_core_energy_j": 41.02,
+    "cpu_package_avg_power_w": 16.65140862708893,
+    "cpu_core_avg_power_w": 14.822933634617796,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 216.04176871716612,
+    "gpu_avg_power_w": 78.06857142857143,
+    "gpu_peak_power_w": 82.47,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.435e-06,
+    "preflight_health_model_residency_s": 0.004847927,
+    "measurement_setup_s": 0.000582344,
+    "switch_unload_s": 0.000780709,
+    "request_wall_s": 2.765961202,
+    "ollama_load_s": 0.000508185,
+    "ollama_total_s": 2.76488847,
+    "ollama_after_load_s": 2.7643802849999997,
+    "http_minus_ollama_s": 0.0010727320000003537,
+    "measurement_finalize_s": 0.115015603,
+    "postflight_residency_s": 0.000952733,
+    "observed_decision_to_response_s": 2.772343957,
+    "minimal_hot_route_path_s": 2.765964637,
+    "minimal_route_path_with_unload_s": 2.766745346
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the number of players in each team and then find the total number of players combined.\n\n**Step 1: Determine the number of players in Carlton's team.**\nThe problem states that Carlton's team has 13 players.\n$$Carlton\\_players = 13$$\n\n**Step 2: Determine the number of players in Zeke's team.**\nThe problem states that Zeke's team has 7 more players than Carlton's team.\n$$Zeke\\_players = Carlton\\_players + 7$$\n$$Zeke\\_players = 13 + 7$$\n$$Zeke\\_players = 20$$\n\n**Step 3: Calculate the total number of players in both teams combined.**\nTo find the total, we add the number of players from both teams together.\n$$Total\\_players = Carlton\\_players + Zeke\\_players$$\n$$Total\\_players = 13 + 20$$\n$$Total\\_players = 33$$\n\n**Final Answer:**\n33",
+  "latency_s": 2.7659146785736084,
+  "ollama_load_duration_s": 0.000508185,
+  "ollama_total_duration_s": 2.76488847,
+  "prompt_tokens": 70,
+  "output_tokens": 226,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064239_f55ada55",
+  "query_id": "gsm8k_6711597a2bc4e587",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThree of the women at the cocktail party are wearing 4 inch heels and three are wearing 2 inch heels. What is the average height of heels at this party?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:39.167367+00:00",
+  "request_end": "2026-10-30T06:42:43.117205+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.9512190270179417,
+    "cpu_package_energy_j": 60.5,
+    "cpu_core_energy_j": 53.53,
+    "cpu_package_avg_power_w": 15.311730275215968,
+    "cpu_core_avg_power_w": 13.547717712930757,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 314.8260401412026,
+    "gpu_avg_power_w": 79.67820512820512,
+    "gpu_peak_power_w": 83.11,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.314e-06,
+    "preflight_health_model_residency_s": 0.003899094,
+    "measurement_setup_s": 0.000604019,
+    "switch_unload_s": 0.000754798,
+    "request_wall_s": 3.94984818,
+    "ollama_load_s": 0.000448086,
+    "ollama_total_s": 3.948666474,
+    "ollama_after_load_s": 3.948218388,
+    "http_minus_ollama_s": 0.0011817060000001156,
+    "measurement_finalize_s": 0.019662785,
+    "postflight_residency_s": 0.003396771,
+    "observed_decision_to_response_s": 3.955291568,
+    "minimal_hot_route_path_s": 3.949852494,
+    "minimal_route_path_with_unload_s": 3.950607292
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the average height of the heels, we need to determine the total length of all the heels and divide it by the number of women.\n\n**Step 1: Identify the given information.**\n*   Number of women with 4-inch heels = 3\n*   Number of women with 2-inch heels = 3\n*   Height of one heel = 4 inches (for those wearing 4-inch heels)\n*   Height of one heel = 2 inches (for those wearing 2-inch heels)\n\n**Step 2: Calculate the total length of all heels.**\nWe multiply the number of women by their respective height and sum the results.\n*   Heels with 4-inch heels: $3 \\text{ women} \\times 4 \\text{ inches/woman} = 12 \\text{ inches}$\n*   Heels with 2-inch heels: $3 \\text{ women} \\times 2 \\text{ inches/woman} = 6 \\text{ inches}$\n\nTotal length of heels = $12 + 6 = 18 \\text{ inches}$\n\n**Step 3: Calculate the average height.**\nDivide the total length by the number of women.\n*   Average height = $\\frac{\\text{Total length}}{\\text{Number of women}}$\n*   Average height = $\\frac{18}{3}$\n*   Average height = $6 \\text{ inches}$\n\nThe average height of the heels at this party is 6 inches.\n\nFINAL ANSWER: 6",
+  "latency_s": 3.9497907161712646,
+  "ollama_load_duration_s": 0.000448086,
+  "ollama_total_duration_s": 3.948666474,
+  "prompt_tokens": 70,
+  "output_tokens": 329,
+  "attempt": 1,
+  "error": null
+}

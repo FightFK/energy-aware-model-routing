@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064648_12aac2a6",
+  "query_id": "mbpp_48b361d46638bfa4",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to toggle all odd bits of a given number.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:48.482426+00:00",
+  "request_end": "2026-10-30T06:46:50.257270+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.7764712310163304,
+    "cpu_package_energy_j": 24.46,
+    "cpu_core_energy_j": 21.28,
+    "cpu_package_avg_power_w": 13.768869190190195,
+    "cpu_core_avg_power_w": 11.978803612724748,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 130.1995503781102,
+    "gpu_avg_power_w": 73.2911111111111,
+    "gpu_peak_power_w": 81.26,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.162e-06,
+    "preflight_health_model_residency_s": 0.005625346,
+    "measurement_setup_s": 0.000729707,
+    "switch_unload_s": 0.000884625,
+    "request_wall_s": 1.774845601,
+    "ollama_load_s": 0.00043491,
+    "ollama_total_s": 1.773832286,
+    "ollama_after_load_s": 1.773397376,
+    "http_minus_ollama_s": 0.0010133150000000146,
+    "measurement_finalize_s": 0.068670495,
+    "postflight_residency_s": 0.003627504,
+    "observed_decision_to_response_s": 1.782335567,
+    "minimal_hot_route_path_s": 1.774849763,
+    "minimal_route_path_with_unload_s": 1.775734388
+  },
+  "model_was_loaded_before": true,
+  "response": "def toggle_odd_bits(n):\n    \"\"\"\n    Returns a new integer where all odd bits are toggled (0 -> 1, 1 -> 0).\n    \n    Parameters:\n        n (int): The input integer.\n        \n    Returns:\n        int: The modified integer with all odd bits flipped.\n    \"\"\"\n    result = 0\n    while n > 0:\n        # Extract the least significant bit\n        if n & 1:\n            # Toggle the bit: 0 -> 1, 1 -> 0\n            result |= (1 << (n & 1))\n        n >>= 1\n    \n    return result",
+  "latency_s": 1.774806261062622,
+  "ollama_load_duration_s": 0.00043491,
+  "ollama_total_duration_s": 1.773832286,
+  "prompt_tokens": 47,
+  "output_tokens": 142,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081806_be92e5f2",
+  "query_id": "squad_v2_f2cd300d3d0f7fd7",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFollowing the treaty, King George III issued the Royal Proclamation of 1763 on October 7, 1763, which outlined the division and administration of the newly conquered territory, and to some extent continues to govern relations between the government of modern Canada and the First Nations. Included in its provisions was the reservation of lands west of the Appalachian Mountains to its Indian population, a demarcation that was at best a temporary impediment to a rising tide of westward-bound settlers. The proclamation also contained provisions that prevented civic participation by the Roman Catholic Canadians. When accommodations were made in the Quebec Act in 1774 to address this and other issues, religious concerns were raised in the largely Protestant Thirteen Colonies over the advance of \"popery\"; the Act maintained French Civil law, including the seigneurial system, a medieval code soon to be removed from France within a generation by the French Revolution.\n\nQuestion: What was the objective of Royal Proclamation of 1763?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1149,
+      "prompt_word_count": 177,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.014795474325500435,
+      "contains_code_cue": true,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:18:06.107091+00:00",
+  "request_end": "2026-10-27T08:18:13.306693+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 7.201265949000117,
+    "cpu_package_energy_j": 558.31,
+    "cpu_core_energy_j": 541.64,
+    "cpu_package_avg_power_w": 77.52942384769449,
+    "cpu_core_avg_power_w": 75.2145530849622,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 367.37258238824097,
+    "gpu_avg_power_w": 51.015,
+    "gpu_peak_power_w": 79.3,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000176585,
+    "preflight_health_model_residency_s": 0.005570855,
+    "measurement_setup_s": 0.001029516,
+    "switch_unload_s": 0.000620193,
+    "request_wall_s": 7.199606752,
+    "ollama_load_s": 0.000306381,
+    "ollama_total_s": 7.198679535,
+    "ollama_after_load_s": 7.198373154,
+    "http_minus_ollama_s": 0.0009272170000000912,
+    "measurement_finalize_s": 0.115193246,
+    "postflight_residency_s": 0.001259984,
+    "observed_decision_to_response_s": 7.207181321,
+    "minimal_hot_route_path_s": 7.199783337,
+    "minimal_route_path_with_unload_s": 7.20040353
+  },
+  "model_was_loaded_before": true,
+  "response": "The objective of the Royal Proclamation of 1763 was to outline the division and administration of the newly conquered territory following the treaty, and to some extent continues to govern relations between the government of modern Canada and the First Nations. It also reserved lands west of the Appalachian Mountains for the Indian population.",
+  "latency_s": 7.199568033218384,
+  "ollama_load_duration_s": 0.000306381,
+  "ollama_total_duration_s": 7.198679535,
+  "prompt_tokens": 245,
+  "output_tokens": 63,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062950_387b0f22",
+  "query_id": "gsm8k_be6b5b7140b02bff",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nGeorge needs to pay for dental work. He needs 2 implants. Each implant has a base price of $2000. For one of the implants, he wants a crown made of porcelain. That feature costs an extra $500. He’s already put down a deposit of $600. He makes $15 per hour at work. How many hours does he need to work before he has enough to pay for the dental work?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:50.955806+00:00",
+  "request_end": "2026-10-30T06:29:55.062840+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.108278925996274,
+    "cpu_package_energy_j": 64.96,
+    "cpu_core_energy_j": 57.62,
+    "cpu_package_avg_power_w": 15.811974106467696,
+    "cpu_core_avg_power_w": 14.02533786968394,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 331.16736220530936,
+    "gpu_avg_power_w": 80.60975609756098,
+    "gpu_peak_power_w": 82.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.731e-06,
+    "preflight_health_model_residency_s": 0.004864734,
+    "measurement_setup_s": 0.000639964,
+    "switch_unload_s": 0.000587052,
+    "request_wall_s": 4.107042355,
+    "ollama_load_s": 0.000397158,
+    "ollama_total_s": 4.106058129,
+    "ollama_after_load_s": 4.105660971,
+    "http_minus_ollama_s": 0.0009842259999999214,
+    "measurement_finalize_s": 0.06496148,
+    "postflight_residency_s": 0.000788556,
+    "observed_decision_to_response_s": 4.113312976,
+    "minimal_hot_route_path_s": 4.1070460859999995,
+    "minimal_route_path_with_unload_s": 4.107633138
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total cost of the dental work and compare it to George's hourly earnings.\n\n**Step 1: Calculate the total cost of the implants.**\nGeorge needs 2 implants. The base price per implant is $2000.\n$$ \\text{Cost of Implants} = 2 \\times \\$2000 = \\$4000 $$\n\n**Step 2: Calculate the additional cost for the porcelain crown.**\nThe problem states that one implant requires a porcelain crown, which costs an extra $500.\n$$ \\text{Cost of Crown} = \\$500 $$\n\n**Step 3: Calculate the total amount George needs to pay.**\n$$ \\text{Total Cost} = \\text{Cost of Implants} + \\text{Cost of Crown} $$\n$$ \\text{Total Cost} = \\$4000 + \\$500 = \\$4500 $$\n\n**Step 4: Calculate the number of hours needed.**\nGeorge earns $15 per hour. We need to find how many hours ($h$) he needs to work such that his earnings equal or exceed the total cost.\n$$ \\text{Hours} = \\frac{\\text{Total Cost}}{\\text{Hourly Earnings}} $$\n$$ h = \\frac{4500}{15} $$\n\nPerforming the division:\n$$ 4500 \\div 15 = 300 $$\n\nGeorge needs to work for 300 hours.\n\nFINAL ANSWER: 300",
+  "latency_s": 4.106998682022095,
+  "ollama_load_duration_s": 0.000397158,
+  "ollama_total_duration_s": 4.106058129,
+  "prompt_tokens": 129,
+  "output_tokens": 338,
+  "attempt": 1,
+  "error": null
+}

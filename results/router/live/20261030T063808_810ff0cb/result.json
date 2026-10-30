@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063808_810ff0cb",
+  "query_id": "squad_v2_324ef7e6bbf4aa65",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFrom the mid-2000s, the university began a number of multimillion-dollar expansion projects. In 2008, the University of Chicago announced plans to establish the Milton Friedman Institute which attracted both support and controversy from faculty members and students. The institute will cost around $200 million and occupy the buildings of the Chicago Theological Seminary. During the same year, investor David G. Booth donated $300 million to the university's Booth School of Business, which is the largest gift in the university's history and the largest gift ever to any business school. In 2009, planning or construction on several new buildings, half of which cost $100 million or more, was underway. Since 2011, major construction projects have included the Jules and Gwen Knapp Center for Biomedical Discovery, a ten-story medical research center, and further additions to the medical campus of the University of Chicago Medical Center. In 2014 the University launched the public phase of a $4.5 billion fundraising campaign. In September 2015, the University received $100 million from The Pearson Family Foundation to establish The Pearson Institute for the Study and Resolution of Global Conflicts and The Pearson Global Forum at the Harris School of Public Policy Studies.\n\nQuestion: What institute did the university announced to everyone in 2008?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:08.957985+00:00",
+  "request_end": "2026-10-30T06:38:09.212727+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2565802500175778,
+    "cpu_package_energy_j": 3.55,
+    "cpu_core_energy_j": 3.04,
+    "cpu_package_avg_power_w": 13.83582719151921,
+    "cpu_core_avg_power_w": 11.848144975272788,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 19.78661361385554,
+    "gpu_avg_power_w": 77.11666666666666,
+    "gpu_peak_power_w": 77.63,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.816e-06,
+    "preflight_health_model_residency_s": 0.00471057,
+    "measurement_setup_s": 0.000785013,
+    "switch_unload_s": 0.001039432,
+    "request_wall_s": 0.254744159,
+    "ollama_load_s": 0.000381296,
+    "ollama_total_s": 0.253764253,
+    "ollama_after_load_s": 0.253382957,
+    "http_minus_ollama_s": 0.0009799060000000304,
+    "measurement_finalize_s": 0.119287143,
+    "postflight_residency_s": 0.004226699,
+    "observed_decision_to_response_s": 0.261524148,
+    "minimal_hot_route_path_s": 0.254747975,
+    "minimal_route_path_with_unload_s": 0.255787407
+  },
+  "model_was_loaded_before": true,
+  "response": "The Milton Friedman Institute.",
+  "latency_s": 0.25470662117004395,
+  "ollama_load_duration_s": 0.000381296,
+  "ollama_total_duration_s": 0.253764253,
+  "prompt_tokens": 324,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

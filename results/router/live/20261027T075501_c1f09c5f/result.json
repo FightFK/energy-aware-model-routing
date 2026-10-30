@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T075501_c1f09c5f",
+  "query_id": "gsm8k_d4ee9f58e5860574",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJordan plays video games for 2 hours every day. He also has a part-time job where he earns $10 an hour. How much money would Jordan earn in one week if he spent his video game time working instead?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 302,
+      "prompt_word_count": 57,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.009933774834437087,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 40,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T07:55:01.579170+00:00",
+  "request_end": "2026-10-27T07:55:27.046086+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 25.580616711000403,
+    "cpu_package_energy_j": 1623.13,
+    "cpu_core_energy_j": 1567.13,
+    "cpu_package_avg_power_w": 63.45155858975079,
+    "cpu_core_avg_power_w": 61.26240104782497,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1010.0123806198739,
+    "gpu_avg_power_w": 39.483503937007875,
+    "gpu_peak_power_w": 69.09,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00030078,
+    "preflight_health_model_residency_s": 0.003963036,
+    "measurement_setup_s": 0.000872187,
+    "switch_unload_s": 0.112816421,
+    "request_wall_s": 25.466915882,
+    "ollama_load_s": 5.569792928,
+    "ollama_total_s": 25.466091181,
+    "ollama_after_load_s": 19.896298252999998,
+    "http_minus_ollama_s": 0.0008247009999990951,
+    "measurement_finalize_s": 0.032648931,
+    "postflight_residency_s": 0.001025491,
+    "observed_decision_to_response_s": 25.585043832,
+    "minimal_hot_route_path_s": 25.467216662,
+    "minimal_route_path_with_unload_s": 25.580033083
+  },
+  "model_was_loaded_before": false,
+  "response": "To find out how much money Jordan would earn, we need to calculate the total number of hours he spends playing video games in a week and then multiply that by his hourly wage.\n\n1.  **Calculate daily gaming hours**: Jordan plays for 2 hours every day.\n2.  **Calculate weekly gaming hours**: There are 7 days in a week.\n    $$2 \\text{ hours/day} \\times 7 \\text{ days/week} = 14 \\text{ hours/week}$$\n3.  **Calculate total earnings**: If he worked these 14 hours at a rate of $10 per hour:\n    $$14 \\text{ hours} \\times \\$10/\\text{hour} = \\$140$$\n\nFINAL ANSWER: 140",
+  "latency_s": 25.466886520385742,
+  "ollama_load_duration_s": 5.569792928,
+  "ollama_total_duration_s": 25.466091181,
+  "prompt_tokens": 82,
+  "output_tokens": 170,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064413_fde234fd",
+  "query_id": "squad_v2_30cde1bb31e25f09",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn front of the Presiding Officers' desk is the parliamentary mace, which is made from silver and inlaid with gold panned from Scottish rivers and inscribed with the words: Wisdom, Compassion, Justice and Integrity. The words There shall be a Scottish Parliament, which are the first words of the Scotland Act, are inscribed around the head of the mace, which has a formal ceremonial role in the meetings of Parliament, reinforcing the authority of the Parliament in its ability to make laws. Presented to the Scottish Parliament by the Queen upon its official opening in July 1999, the mace is displayed in a glass case suspended from the lid. At the beginning of each sitting in the chamber, the lid of the case is rotated so that the mace is above the glass, to symbolise that a full meeting of the Parliament is taking place.\n\nQuestion: The words Wisdom, Compassion, Justice, and Integration are inscribed on what?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:44:13.176003+00:00",
+  "request_end": "2026-10-30T06:44:13.579449+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.4046765039965976,
+    "cpu_package_energy_j": 5.83,
+    "cpu_core_energy_j": 5.09,
+    "cpu_package_avg_power_w": 14.406569055585734,
+    "cpu_core_avg_power_w": 12.577947940468507,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 30.27283757272548,
+    "gpu_avg_power_w": 74.8075,
+    "gpu_peak_power_w": 76.28,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.042e-06,
+    "preflight_health_model_residency_s": 0.004201226,
+    "measurement_setup_s": 0.000625102,
+    "switch_unload_s": 0.000595834,
+    "request_wall_s": 0.403447648,
+    "ollama_load_s": 0.000426242,
+    "ollama_total_s": 0.402538456,
+    "ollama_after_load_s": 0.40211221399999997,
+    "http_minus_ollama_s": 0.0009091920000000031,
+    "measurement_finalize_s": 0.068611978,
+    "postflight_residency_s": 0.0042883,
+    "observed_decision_to_response_s": 0.409070751,
+    "minimal_hot_route_path_s": 0.40345169,
+    "minimal_route_path_with_unload_s": 0.404047524
+  },
+  "model_was_loaded_before": true,
+  "response": "The words \"Wisdom, Compassion, Justice and Integrity\" are inscribed on the mace.",
+  "latency_s": 0.4034237861633301,
+  "ollama_load_duration_s": 0.000426242,
+  "ollama_total_duration_s": 0.402538456,
+  "prompt_tokens": 236,
+  "output_tokens": 22,
+  "attempt": 1,
+  "error": null
+}

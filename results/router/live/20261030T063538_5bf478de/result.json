@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063538_5bf478de",
+  "query_id": "gsm8k_87acb1e183a2b0f7",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nAshley has an internet connection speed of 20kb per second. Knowing that 1 Mb has 1000 kb, she wants to know her internet connection speed in Mb per hour. What is Ashley’s internet connection speed in Mb per hour?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:38.686796+00:00",
+  "request_end": "2026-10-30T06:35:42.047698+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.3620660929882433,
+    "cpu_package_energy_j": 51.72,
+    "cpu_core_energy_j": 45.65,
+    "cpu_package_avg_power_w": 15.383397758855676,
+    "cpu_core_avg_power_w": 13.577960318866234,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 265.0751792008784,
+    "gpu_avg_power_w": 78.84294117647059,
+    "gpu_peak_power_w": 82.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.881e-06,
+    "preflight_health_model_residency_s": 0.004490787,
+    "measurement_setup_s": 0.000521467,
+    "switch_unload_s": 0.00063182,
+    "request_wall_s": 3.360904681,
+    "ollama_load_s": 0.000424126,
+    "ollama_total_s": 3.360179069,
+    "ollama_after_load_s": 3.359754943,
+    "http_minus_ollama_s": 0.0007256120000000976,
+    "measurement_finalize_s": 0.118293133,
+    "postflight_residency_s": 0.003207815,
+    "observed_decision_to_response_s": 3.366735034,
+    "minimal_hot_route_path_s": 3.360908562,
+    "minimal_route_path_with_unload_s": 3.3615403820000003
+  },
+  "model_was_loaded_before": true,
+  "response": "To find Ashley's internet connection speed in **Mb per hour**, we need to convert the given speed from kilobits (kb) to megabits (Mb) and then multiply by the number of hours in a day.\n\n**Step 1: Convert kb to Mb**\n*   We know that $1 \\text{ Mb} = 1000 \\text{ kb}$.\n*   Therefore, to convert from kilobits to megabits, we divide by 1000.\n    $$20 \\text{ kb} / 1000 = 0.02 \\text{ Mb}$$\n\n**Step 2: Convert the speed per second to the total speed per hour**\n*   Ashley's speed is $0.02 \\text{ Mb}$ every second.\n*   There are 60 seconds in an hour.\n*   To find the total speed in Mb per hour, multiply by 60:\n    $$0.02 \\text{ Mb/second} \\times 60 \\text{ seconds/hour} = 1.2 \\text{ Mb/hour}$$\n\n**Conclusion:**\nAshley's internet connection speed is $1.2$ Mb per hour.\n\nFINAL ANSWER: 1.2",
+  "latency_s": 3.36087965965271,
+  "ollama_load_duration_s": 0.000424126,
+  "ollama_total_duration_s": 3.360179069,
+  "prompt_tokens": 89,
+  "output_tokens": 275,
+  "attempt": 1,
+  "error": null
+}

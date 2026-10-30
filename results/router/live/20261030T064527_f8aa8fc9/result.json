@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064527_f8aa8fc9",
+  "query_id": "mbpp_3a8f6d79cd434dc1",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the tuple intersection of elements in the given tuple list irrespective of their order.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:27.812086+00:00",
+  "request_end": "2026-10-30T06:45:29.961392+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.1505399779998697,
+    "cpu_package_energy_j": 31.14,
+    "cpu_core_energy_j": 27.35,
+    "cpu_package_avg_power_w": 14.480084220039497,
+    "cpu_core_avg_power_w": 12.717736140593457,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 165.86910036981757,
+    "gpu_avg_power_w": 77.12904761904763,
+    "gpu_peak_power_w": 82.03,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.898e-06,
+    "preflight_health_model_residency_s": 0.00505616,
+    "measurement_setup_s": 0.000598979,
+    "switch_unload_s": 0.000617246,
+    "request_wall_s": 2.149314623,
+    "ollama_load_s": 0.000431081,
+    "ollama_total_s": 2.148368857,
+    "ollama_after_load_s": 2.147937776,
+    "http_minus_ollama_s": 0.00094576600000007,
+    "measurement_finalize_s": 0.019575835,
+    "postflight_residency_s": 0.003152474,
+    "observed_decision_to_response_s": 2.155776387,
+    "minimal_hot_route_path_s": 2.149318521,
+    "minimal_route_path_with_unload_s": 2.149935767
+  },
+  "model_was_loaded_before": true,
+  "response": "from typing import Tuple, List\n\ndef tuple_intersection(lst1: List[Tuple], lst2: List[Tuple]) -> List[Tuple]:\n    \"\"\"\n    Find the intersection of two tuples (lists) regardless of order.\n    \n    Parameters:\n        lst1 (List[Tuple]): First list of tuples to intersect.\n        lst2 (List[Tuple]): Second list of tuples to intersect.\n    \n    Returns:\n        List[Tuple]: The common elements between both lists.\n    \"\"\"\n    # Convert each tuple in the first list to a set for O(1) lookup\n    set1 = {tuple(item) for item in lst1}\n    set2 = {tuple(item) for item in lst2}\n    \n    # Find intersection using set operations\n    return list(set1 & set2)",
+  "latency_s": 2.1492669582366943,
+  "ollama_load_duration_s": 0.000431081,
+  "ollama_total_duration_s": 2.148368857,
+  "prompt_tokens": 53,
+  "output_tokens": 174,
+  "attempt": 1,
+  "error": null
+}

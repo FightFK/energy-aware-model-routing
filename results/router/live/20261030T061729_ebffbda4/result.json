@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061729_ebffbda4",
+  "query_id": "squad_v2_3bdf8b50ee102f18",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nMichael Oppenheimer, a long-time participant in the IPCC and coordinating lead author of the Fifth Assessment Report conceded in Science Magazine's State of the Planet 2008-2009 some limitations of the IPCC consensus approach and asks for concurring, smaller assessments of special problems instead of the large scale approach as in the previous IPCC assessment reports. It has become more important to provide a broader exploration of uncertainties. Others see as well mixed blessings of the drive for consensus within the IPCC process and ask to include dissenting or minority positions or to improve statements about uncertainties.\n\nQuestion: What reports did Michael Oppenheimer suggest needed to contain a broad exploration of certainties? \nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:17:29.111331+00:00",
+  "request_end": "2026-10-30T06:17:30.048542+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.9390940629818942,
+    "cpu_package_energy_j": 21.43,
+    "cpu_core_energy_j": 19.59,
+    "cpu_package_avg_power_w": 22.819865277343546,
+    "cpu_core_avg_power_w": 20.8605301345385,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 67.26261226107817,
+    "gpu_avg_power_w": 71.625,
+    "gpu_peak_power_w": 72.06,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 6.233e-06,
+    "preflight_health_model_residency_s": 0.006214392,
+    "measurement_setup_s": 0.000740838,
+    "switch_unload_s": 0.001127878,
+    "request_wall_s": 0.937212091,
+    "ollama_load_s": 0.000524198,
+    "ollama_total_s": 0.936128567,
+    "ollama_after_load_s": 0.935604369,
+    "http_minus_ollama_s": 0.0010835240000000024,
+    "measurement_finalize_s": 0.117956711,
+    "postflight_residency_s": 0.00417953,
+    "observed_decision_to_response_s": 0.945596607,
+    "minimal_hot_route_path_s": 0.937218324,
+    "minimal_route_path_with_unload_s": 0.9383462020000001
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text does not mention any specific reports that Michael Oppenheimer suggested needed to contain a \"broad exploration of certainties.\" It only discusses his general views on the limitations of the IPCC consensus approach and calls for smaller assessments, but it does not name particular reports. Therefore, the answer is UNANSWERABLE.",
+  "latency_s": 0.9371693134307861,
+  "ollama_load_duration_s": 0.000524198,
+  "ollama_total_duration_s": 0.936128567,
+  "prompt_tokens": 176,
+  "output_tokens": 66,
+  "attempt": 1,
+  "error": null
+}

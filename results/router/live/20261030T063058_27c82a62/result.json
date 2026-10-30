@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063058_27c82a62",
+  "query_id": "squad_v2_9c6be4a60ecdb37a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe FSO Car Factory was established in 1951. A number of vehicles have been assembled there over the decades, including the Warszawa, Syrena, Fiat 125p (under license from Fiat, later renamed FSO 125p when the license expired) and the Polonez. The last two models listed were also sent abroad and assembled in a number of other countries, including Egypt and Colombia. In 1995 the factory was purchased by the South Korean car manufacturer Daewoo, which assembled the Tico, Espero, Nubia, Tacuma, Leganza, Lanos and Matiz there for the European market. In 2005 the factory was sold to AvtoZAZ, a Ukrainian car manufacturer which assembled there the Chevrolet Aveo. The license for the production of the Aveo expired in February 2011 and has since not been renewed. Currently the company is defunct.\n\nQuestion: What South Korean car manufacturer purchased the factor in 1995?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:58.741407+00:00",
+  "request_end": "2026-10-30T06:30:58.990466+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2503730480093509,
+    "cpu_package_energy_j": 6.85,
+    "cpu_core_energy_j": 6.4,
+    "cpu_package_avg_power_w": 27.35917485712826,
+    "cpu_core_avg_power_w": 25.561856800820568,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 18.160809037358266,
+    "gpu_avg_power_w": 72.535,
+    "gpu_peak_power_w": 73.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.561e-06,
+    "preflight_health_model_residency_s": 0.005550507,
+    "measurement_setup_s": 0.000606111,
+    "switch_unload_s": 0.000696411,
+    "request_wall_s": 0.249062085,
+    "ollama_load_s": 0.000520728,
+    "ollama_total_s": 0.248307528,
+    "ollama_after_load_s": 0.2477868,
+    "http_minus_ollama_s": 0.000754556999999989,
+    "measurement_finalize_s": 0.019190977,
+    "postflight_residency_s": 0.002407389,
+    "observed_decision_to_response_s": 0.256086181,
+    "minimal_hot_route_path_s": 0.249065646,
+    "minimal_route_path_with_unload_s": 0.24976205699999998
+  },
+  "model_was_loaded_before": true,
+  "response": "South Korean car manufacturer Daewoo.",
+  "latency_s": 0.2490367889404297,
+  "ollama_load_duration_s": 0.000520728,
+  "ollama_total_duration_s": 0.248307528,
+  "prompt_tokens": 253,
+  "output_tokens": 9,
+  "attempt": 1,
+  "error": null
+}

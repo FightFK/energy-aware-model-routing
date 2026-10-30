@@ -1,0 +1,47 @@
+{
+  "batch_start": "2026-10-21T09:09:19.222634+00:00",
+  "batch_end": "2026-10-21T09:12:03.989111+00:00",
+  "pre_monitor_error": null,
+  "components": {
+    "cpu": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_CPU_PID_16194\n*****************************\nAverage Power : 4.51 Watts\nTotal Energy : 97.34 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_014/cpu/ECOFLOC_CPU_PID_16194.csv"
+      ],
+      "sample_count": 216,
+      "energy_j": 97.35,
+      "first_sample": "2026-10-21 16:09:18",
+      "last_sample": "2026-10-21 16:10:26",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    },
+    "ram": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_RAM_PID_16194\n*****************************\nAverage Power : 0.28 Watts\nTotal Energy : 24.81 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_014/ram/ECOFLOC_RAM_PID_16194.csv"
+      ],
+      "sample_count": 900,
+      "energy_j": 24.68,
+      "first_sample": "2026-10-21 16:09:18",
+      "last_sample": "2026-10-21 16:11:13",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    },
+    "gpu": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_GPU_PID_16194\n*****************************\nAverage Power : 7.60 Watts\nTotal Energy : 576.19 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_014/gpu/ECOFLOC_GPU_PID_16194.csv"
+      ],
+      "sample_count": 758,
+      "energy_j": 576.22,
+      "first_sample": "2026-10-21 16:09:18",
+      "last_sample": "2026-10-21 16:12:03",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    }
+  },
+  "warning": "Do not allocate or divide batch energy into per-query values."
+}

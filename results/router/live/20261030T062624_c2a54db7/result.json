@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062624_c2a54db7",
+  "query_id": "mbpp_f57e5cb1f4532c00",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to calculate the nth pell number.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:24.692585+00:00",
+  "request_end": "2026-10-30T06:26:27.075149+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.38371352001559,
+    "cpu_package_energy_j": 40.05,
+    "cpu_core_energy_j": 35.65,
+    "cpu_package_avg_power_w": 16.80151564510909,
+    "cpu_core_avg_power_w": 14.955656248392987,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 188.37395413319868,
+    "gpu_avg_power_w": 79.02541666666667,
+    "gpu_peak_power_w": 83.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.651e-06,
+    "preflight_health_model_residency_s": 0.00455538,
+    "measurement_setup_s": 0.000536033,
+    "switch_unload_s": 0.000591362,
+    "request_wall_s": 2.382576949,
+    "ollama_load_s": 0.000652732,
+    "ollama_total_s": 2.38132937,
+    "ollama_after_load_s": 2.380676638,
+    "http_minus_ollama_s": 0.0012475790000001652,
+    "measurement_finalize_s": 0.115516253,
+    "postflight_residency_s": 0.001260331,
+    "observed_decision_to_response_s": 2.388432807,
+    "minimal_hot_route_path_s": 2.3825806000000003,
+    "minimal_route_path_with_unload_s": 2.383171962
+  },
+  "model_was_loaded_before": true,
+  "response": "def pell(n):\n    \"\"\"\n    Calculate the nth Pell number.\n    \n    The Pell numbers (P_n) are defined as:\n        P_0 = 1\n        P_1 = 2\n        P_n = 2*P_{n-1} + P_{n-2} for n > 1\n    \n    Parameters:\n        n (int): The index of the Pell number to calculate.\n    \n    Returns:\n        int: The nth Pell number.\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"Input must be a non-negative integer.\")\n    if n == 0:\n        return 1\n    elif n == 1:\n        return 2\n    \n    a, b = 1, 2\n    for _ in range(2, n + 1):\n        a, b = b, 2 * a + b\n    return b",
+  "latency_s": 2.382518768310547,
+  "ollama_load_duration_s": 0.000652732,
+  "ollama_total_duration_s": 2.38132937,
+  "prompt_tokens": 43,
+  "output_tokens": 198,
+  "attempt": 1,
+  "error": null
+}

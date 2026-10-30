@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062901_5ee7b69f",
+  "query_id": "squad_v2_5751a1e165007dc1",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nWarsaw (Polish: Warszawa [varˈʂava] ( listen); see also other names) is the capital and largest city of Poland. It stands on the Vistula River in east-central Poland, roughly 260 kilometres (160 mi) from the Baltic Sea and 300 kilometres (190 mi) from the Carpathian Mountains. Its population is estimated at 1.740 million residents within a greater metropolitan area of 2.666 million residents, which makes Warsaw the 9th most-populous capital city in the European Union. The city limits cover 516.9 square kilometres (199.6 sq mi), while the metropolitan area covers 6,100.43 square kilometres (2,355.39 sq mi).\n\nQuestion: On what river does Warsaw stand?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:29:01.541571+00:00",
+  "request_end": "2026-10-30T06:29:01.732019+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1917985969921574,
+    "cpu_package_energy_j": 7.65,
+    "cpu_core_energy_j": 7.18,
+    "cpu_package_avg_power_w": 39.88558894574608,
+    "cpu_core_avg_power_w": 37.43510178175906,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.28301183469186,
+    "gpu_avg_power_w": 69.255,
+    "gpu_peak_power_w": 69.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.895e-06,
+    "preflight_health_model_residency_s": 0.004032546,
+    "measurement_setup_s": 0.000591402,
+    "switch_unload_s": 0.000747882,
+    "request_wall_s": 0.190451562,
+    "ollama_load_s": 0.000377361,
+    "ollama_total_s": 0.18971792,
+    "ollama_after_load_s": 0.18934055900000002,
+    "http_minus_ollama_s": 0.0007336419999999788,
+    "measurement_finalize_s": 0.118264146,
+    "postflight_residency_s": 0.003310832,
+    "observed_decision_to_response_s": 0.195994183,
+    "minimal_hot_route_path_s": 0.190455457,
+    "minimal_route_path_with_unload_s": 0.191203339
+  },
+  "model_was_loaded_before": true,
+  "response": "Vistula River",
+  "latency_s": 0.19042515754699707,
+  "ollama_load_duration_s": 0.000377361,
+  "ollama_total_duration_s": 0.18971792,
+  "prompt_tokens": 223,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

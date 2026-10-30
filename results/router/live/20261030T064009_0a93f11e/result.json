@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064009_0a93f11e",
+  "query_id": "gsm8k_e754478c35f2708c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nValerie earns $5000 per month, 1/2 of what her brother earns. If their mother earns twice their combined salary, what's the total amount of money they all have together?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:09.171009+00:00",
+  "request_end": "2026-10-30T06:40:12.708648+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.538954713003477,
+    "cpu_package_energy_j": 52.09,
+    "cpu_core_energy_j": 45.85,
+    "cpu_package_avg_power_w": 14.719035484856972,
+    "cpu_core_avg_power_w": 12.955802975248458,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 280.08905406578316,
+    "gpu_avg_power_w": 79.14457142857142,
+    "gpu_peak_power_w": 83.16,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.653e-06,
+    "preflight_health_model_residency_s": 0.004735176,
+    "measurement_setup_s": 0.000568851,
+    "switch_unload_s": 0.000718745,
+    "request_wall_s": 3.53765649,
+    "ollama_load_s": 0.000477212,
+    "ollama_total_s": 3.536157656,
+    "ollama_after_load_s": 3.535680444,
+    "http_minus_ollama_s": 0.001498833999999949,
+    "measurement_finalize_s": 0.035963531,
+    "postflight_residency_s": 0.00330518,
+    "observed_decision_to_response_s": 3.543864835,
+    "minimal_hot_route_path_s": 3.537661143,
+    "minimal_route_path_with_unload_s": 3.5383798879999997
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n**1. Determine Valerie's Salary:**\n*   The problem states that Valerie earns $5000 per month.\n*   Her brother earns half of what she does.\n*   Calculation: $5000 / 2 = \\$2500$.\n*   So, Valerie's salary is **$5000** and her brother's salary is **$2500**.\n\n**2. Determine the Mother's Salary:**\n*   The problem states that their mother earns twice their combined salary.\n*   First, find the combined salary of Valerie and her brother:\n    $$5000 + 2500 = \\$7500$$\n*   Next, multiply this sum by 2 to get the mother's salary:\n    $$7500 \\times 2 = \\$15000$$\n\n**3. Calculate the Total Amount:**\n*   Add all three salaries together:\n    *   Valerie: $5000\n    *   Brother: $2500\n    *   Mother: $15000\n*   Calculation: $$5000 + 2500 + 15000 = 22500$$\n\n**Final Answer:**\n22500",
+  "latency_s": 3.5375802516937256,
+  "ollama_load_duration_s": 0.000477212,
+  "ollama_total_duration_s": 3.536157656,
+  "prompt_tokens": 78,
+  "output_tokens": 293,
+  "attempt": 1,
+  "error": null
+}

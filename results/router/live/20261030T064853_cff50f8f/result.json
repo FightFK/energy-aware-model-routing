@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064853_cff50f8f",
+  "query_id": "squad_v2_ebb094635aa94582",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSouthern California's economy is diverse and one of the largest in the United States. It is dominated and heavily dependent upon abundance of petroleum, as opposed to other regions where automobiles not nearly as dominant, the vast majority of transport runs on this fuel. Southern California is famous for tourism and Hollywood (film, television, and music). Other industries include software, automotive, ports, finance, tourism, biomedical, and regional logistics. The region was a leader in the housing bubble 2001–2007, and has been heavily impacted by the housing crash.\n\nQuestion: The region was a leader in what event between 2001 - 2007?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:53.910285+00:00",
+  "request_end": "2026-10-30T06:48:54.177888+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2692204170161858,
+    "cpu_package_energy_j": 6.4,
+    "cpu_core_energy_j": 5.78,
+    "cpu_package_avg_power_w": 23.77234264374245,
+    "cpu_core_avg_power_w": 21.4693969501299,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 20.18524946648356,
+    "gpu_avg_power_w": 74.97666666666667,
+    "gpu_peak_power_w": 75.69,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.006e-06,
+    "preflight_health_model_residency_s": 0.004987755,
+    "measurement_setup_s": 0.000665257,
+    "switch_unload_s": 0.000919801,
+    "request_wall_s": 0.267623872,
+    "ollama_load_s": 0.000557778,
+    "ollama_total_s": 0.265839915,
+    "ollama_after_load_s": 0.265282137,
+    "http_minus_ollama_s": 0.0017839570000000027,
+    "measurement_finalize_s": 0.115099294,
+    "postflight_residency_s": 0.000987172,
+    "observed_decision_to_response_s": 0.274380698,
+    "minimal_hot_route_path_s": 0.267627878,
+    "minimal_route_path_with_unload_s": 0.268547679
+  },
+  "model_was_loaded_before": true,
+  "response": "The region was a leader in the housing bubble.",
+  "latency_s": 0.2675437927246094,
+  "ollama_load_duration_s": 0.000557778,
+  "ollama_total_duration_s": 0.265839915,
+  "prompt_tokens": 177,
+  "output_tokens": 11,
+  "attempt": 1,
+  "error": null
+}

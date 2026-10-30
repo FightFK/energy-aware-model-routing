@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081637_fe393181",
+  "query_id": "gsm8k_6e2d4d3a3d4c4bb2",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMark was unwell for 3 months, during which he lost 10 pounds per month. If his final weight was 70 pounds, what was his initial weight?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 240,
+      "prompt_word_count": 43,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.020833333333333332,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 26,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:16:37.449708+00:00",
+  "request_end": "2026-10-27T08:16:44.429246+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.981663032000142,
+    "cpu_package_energy_j": 81.83,
+    "cpu_core_energy_j": 69.39,
+    "cpu_package_avg_power_w": 11.720703165554658,
+    "cpu_core_avg_power_w": 9.938892736867135,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 578.0318300279547,
+    "gpu_avg_power_w": 82.79285714285714,
+    "gpu_peak_power_w": 86.75,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000171314,
+    "preflight_health_model_residency_s": 0.00543375,
+    "measurement_setup_s": 0.001083739,
+    "switch_unload_s": 0.001027529,
+    "request_wall_s": 6.979539787,
+    "ollama_load_s": 0.000496382,
+    "ollama_total_s": 6.978539878,
+    "ollama_after_load_s": 6.978043496000001,
+    "http_minus_ollama_s": 0.00099990899999991,
+    "measurement_finalize_s": 0.118472309,
+    "postflight_residency_s": 0.00348713,
+    "observed_decision_to_response_s": 6.987488174,
+    "minimal_hot_route_path_s": 6.979711101,
+    "minimal_route_path_with_unload_s": 6.98073863
+  },
+  "model_was_loaded_before": true,
+  "response": "To find Mark's initial weight, we can set up a simple algebraic equation based on the information provided:\n\n1.  **Identify the variables:**\n    *   Let $W$ be the initial weight.\n    *   The loss per month is $10$ pounds.\n    *   The duration of illness is $3$ months.\n    *   The final weight is $70$ pounds.\n\n2.  **Determine the total weight lost:**\n    Since Mark lost weight every month for 3 months, we multiply the monthly loss by the number of months:\n    $$ \\text{Total Loss} = 10 \\text{ lbs/month} \\times 3 \\text{ months} = 30 \\text{ lbs} $$\n\n3.  **Set up the equation:**\n    The initial weight minus the total loss equals the final weight.\n    $$ W - 30 = 70 $$\n\n4.  **Solve for $W$:**\n    Add $30$ to both sides of the equation:\n    $$ W = 70 + 30 $$\n    $$ W = 100 $$\n\nMark's initial weight was 100 pounds.\n\nFINAL ANSWER: 100",
+  "latency_s": 6.9795074462890625,
+  "ollama_load_duration_s": 0.000496382,
+  "ollama_total_duration_s": 6.978539878,
+  "prompt_tokens": 72,
+  "output_tokens": 270,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081218_fe931693",
+  "query_id": "gsm8k_fc4fb94d36f45aa9",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nManolo bought five lollipops and four candies that cost $3.20. If each lollipop costs $0.40, how much will 10 lollipops and 10 candies cost him?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 249,
+      "prompt_word_count": 44,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.040160642570281124,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 27,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:12:18.530033+00:00",
+  "request_end": "2026-10-27T08:12:59.666719+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 41.138890049999645,
+    "cpu_package_energy_j": 3334.58,
+    "cpu_core_energy_j": 3238.81,
+    "cpu_package_avg_power_w": 81.05663511940155,
+    "cpu_core_avg_power_w": 78.7286675956399,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1618.5393918878824,
+    "gpu_avg_power_w": 39.34329268292683,
+    "gpu_peak_power_w": 66.37,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000189452,
+    "preflight_health_model_residency_s": 0.005747763,
+    "measurement_setup_s": 0.001234928,
+    "switch_unload_s": 0.000955561,
+    "request_wall_s": 41.136690355,
+    "ollama_load_s": 0.000486358,
+    "ollama_total_s": 41.135738871,
+    "ollama_after_load_s": 41.135252513,
+    "http_minus_ollama_s": 0.000951483999998004,
+    "measurement_finalize_s": 0.065483144,
+    "postflight_residency_s": 0.001266164,
+    "observed_decision_to_response_s": 41.145059286,
+    "minimal_hot_route_path_s": 41.136879807,
+    "minimal_route_path_with_unload_s": 41.137835368
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total cost of 10 lollipops and 10 candies, we first need to determine the individual price of a candy.\n\n**Step 1: Calculate the cost of the candies.**\nManolo bought 5 lollipops and 4 candies for a total of $3.20.\nThe cost of one lollipop is given as $0.40.\nCost of 5 lollipops = $5 \\times \\$0.40 = \\$2.00$.\n\nLet $C$ be the cost of one candy.\nTotal cost equation:\n$$5(\\text{lollipops}) + 4(\\text{candies}) = \\$3.20$$\n$$\\$2.00 + 4C = \\$3.20$$\n\nSubtract $2.00 from both sides:\n$$4C = \\$1.20$$\n\nDivide by 4 to find the cost of one candy:\n$$C = \\frac{1.20}{4} = \\$0.30$$\n\nSo, each candy costs $0.30.\n\n**Step 2: Calculate the cost of 10 lollipops and 10 candies.**\nWe need to find the cost for 10 lollipops and 10 candies.\nCost of 10 lollipops = $10 \\times \\$0.40 = \\$4.00$.\nCost of 10 candies = $10 \\times \\$0.30 = \\$3.00$.\n\nTotal cost = Cost of 10 lollipops + Cost of 10 candies\nTotal cost = $\\$4.00 + \\$3.00 = \\$7.00$.\n\nFINAL ANSWER: 7",
+  "latency_s": 41.13665294647217,
+  "ollama_load_duration_s": 0.000486358,
+  "ollama_total_duration_s": 41.135738871,
+  "prompt_tokens": 84,
+  "output_tokens": 390,
+  "attempt": 1,
+  "error": null
+}

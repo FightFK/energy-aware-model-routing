@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063952_8d13c1a3",
+  "query_id": "squad_v2_c080ada266d6133f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nBoth before and after the 1708 passage of the Foreign Protestants Naturalization Act, an estimated 50,000 Protestant Walloons and Huguenots fled to England, with many moving on to Ireland and elsewhere. In relative terms, this was one of the largest waves of immigration ever of a single ethnic community to Britain. Andrew Lortie (born André Lortie), a leading Huguenot theologian and writer who led the exiled community in London, became known for articulating their criticism of the Pope and the doctrine of transubstantiation during Mass.\n\nQuestion: What Catholic Church liturgical belief did Lortie criticize openly?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:52.187153+00:00",
+  "request_end": "2026-10-30T06:39:52.892368+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.7066113140026573,
+    "cpu_package_energy_j": 15.28,
+    "cpu_core_energy_j": 13.96,
+    "cpu_package_avg_power_w": 21.624335327218574,
+    "cpu_core_avg_power_w": 19.756264474343673,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 51.376699196398924,
+    "gpu_avg_power_w": 72.70857142857143,
+    "gpu_peak_power_w": 73.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.66e-06,
+    "preflight_health_model_residency_s": 0.004026579,
+    "measurement_setup_s": 0.000638668,
+    "switch_unload_s": 0.000746672,
+    "request_wall_s": 0.70521787,
+    "ollama_load_s": 0.000462452,
+    "ollama_total_s": 0.70443644,
+    "ollama_after_load_s": 0.7039739880000001,
+    "http_minus_ollama_s": 0.0007814299999999719,
+    "measurement_finalize_s": 0.068059698,
+    "postflight_residency_s": 0.003316543,
+    "observed_decision_to_response_s": 0.710805987,
+    "minimal_hot_route_path_s": 0.70522253,
+    "minimal_route_path_with_unload_s": 0.705969202
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text mentions that Andrew Lortie led an exiled community in London, but it does not specify which Catholic Church liturgical belief he criticized openly. Therefore, the answer is not available in the context.\n\nUNANSWERABLE",
+  "latency_s": 0.7051918506622314,
+  "ollama_load_duration_s": 0.000462452,
+  "ollama_total_duration_s": 0.70443644,
+  "prompt_tokens": 177,
+  "output_tokens": 49,
+  "attempt": 1,
+  "error": null
+}

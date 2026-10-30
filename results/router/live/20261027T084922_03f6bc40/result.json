@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084922_03f6bc40",
+  "query_id": "gsm8k_ed0b853bd9c28435",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nAlisa biked 12 miles per hour for 4.5 hours. Stanley biked at 10 miles per hour for 2.5 hours. How many miles did Alisa and Stanley bike in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 251,
+      "prompt_word_count": 48,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.03187250996015936,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 31,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:49:22.780530+00:00",
+  "request_end": "2026-10-27T08:49:45.228263+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 22.45001844700164,
+    "cpu_package_energy_j": 1768.87,
+    "cpu_core_energy_j": 1716.6,
+    "cpu_package_avg_power_w": 78.79147200595041,
+    "cpu_core_avg_power_w": 76.46318884113273,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 906.6740619711529,
+    "gpu_avg_power_w": 40.38633928571429,
+    "gpu_peak_power_w": 59.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00019038,
+    "preflight_health_model_residency_s": 0.005334322,
+    "measurement_setup_s": 0.001172533,
+    "switch_unload_s": 0.001098813,
+    "request_wall_s": 22.447735395,
+    "ollama_load_s": 0.000500565,
+    "ollama_total_s": 22.446611126,
+    "ollama_after_load_s": 22.446110561,
+    "http_minus_ollama_s": 0.0011242689999981792,
+    "measurement_finalize_s": 0.115457963,
+    "postflight_residency_s": 0.001265113,
+    "observed_decision_to_response_s": 22.455776603,
+    "minimal_hot_route_path_s": 22.447925774999998,
+    "minimal_route_path_with_unload_s": 22.449024588
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total distance biked by Alisa and Stanley, we calculate the distance each person traveled separately using the formula: $\\text{Distance} = \\text{Speed} \\times \\text{Time}$.\n\n1.  **Calculate Alisa's distance:**\n    *   Speed: $12$ miles per hour\n    *   Time: $4.5$ hours\n    *   Distance = $12 \\times 4.5 = 54$ miles\n\n2.  **Calculate Stanley's distance:**\n    *   Speed: $10$ miles per hour\n    *   Time: $2.5$ hours\n    *   Distance = $10 \\times 2.5 = 25$ miles\n\n3.  **Calculate the total distance:**\n    *   Total Distance = Alisa's Distance + Stanley's Distance\n    *   Total Distance = $54 + 25 = 79$ miles\n\nFINAL ANSWER: 79",
+  "latency_s": 22.447695016860962,
+  "ollama_load_duration_s": 0.000500565,
+  "ollama_total_duration_s": 22.446611126,
+  "prompt_tokens": 82,
+  "output_tokens": 211,
+  "attempt": 1,
+  "error": null
+}

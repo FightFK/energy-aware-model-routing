@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063247_2abe2717",
+  "query_id": "gsm8k_5316ca1c5ddca8e6",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nCharlie had 10 stickers. He bought 21 stickers from a store in the mall and got 23 stickers for his birthday. Then Charlie gave 9 of the stickers to his sister and used 28 to decorate a greeting card. How many stickers does Charlie have left?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:47.958240+00:00",
+  "request_end": "2026-10-30T06:32:51.131364+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.1744496589817572,
+    "cpu_package_energy_j": 49.35,
+    "cpu_core_energy_j": 43.56,
+    "cpu_package_avg_power_w": 15.546001764548254,
+    "cpu_core_avg_power_w": 13.722063563601255,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 248.1417697650118,
+    "gpu_avg_power_w": 78.1684375,
+    "gpu_peak_power_w": 82.57,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.733e-06,
+    "preflight_health_model_residency_s": 0.00413921,
+    "measurement_setup_s": 0.000627457,
+    "switch_unload_s": 0.000674809,
+    "request_wall_s": 3.173137726,
+    "ollama_load_s": 0.0003728,
+    "ollama_total_s": 3.171944236,
+    "ollama_after_load_s": 3.171571436,
+    "http_minus_ollama_s": 0.0011934900000003523,
+    "measurement_finalize_s": 0.115385139,
+    "postflight_residency_s": 0.001193316,
+    "observed_decision_to_response_s": 3.17875486,
+    "minimal_hot_route_path_s": 3.173141459,
+    "minimal_route_path_with_unload_s": 3.1738162680000004
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the sequence of events step by step:\n\n1.  **Initial Stickers**: Charlie starts with 10 stickers.\n2.  **Bought Stickers**: He buys 21 more stickers.\n    *   Current total = $10 + 21 = 31$ stickers.\n3.  **Birthday Gift**: He receives 23 stickers.\n    *   Current total = $31 + 23 = 54$ stickers.\n4.  **Gave to Sister**: He gives away 9 stickers.\n    *   Current total = $54 - 9 = 45$ stickers.\n5.  **Decorated Card**: He uses 28 stickers for the card.\n    *   Final Total = $45 - 28 = 17$ stickers.\n\nThe calculation is:\n$$10 + 21 + 23 - 9 - 28 = 31 + 23 - 9 - 28 = 54 - 9 - 28 = 45 - 28 = 17$$\n\nFINAL ANSWER: 17",
+  "latency_s": 3.1730778217315674,
+  "ollama_load_duration_s": 0.0003728,
+  "ollama_total_duration_s": 3.171944236,
+  "prompt_tokens": 95,
+  "output_tokens": 258,
+  "attempt": 1,
+  "error": null
+}

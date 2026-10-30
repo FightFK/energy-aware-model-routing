@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064215_c20b5acd",
+  "query_id": "mbpp_349c41201b62db85",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find number of integers with odd number of set bits.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:15.918519+00:00",
+  "request_end": "2026-10-30T06:42:18.196233+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.2789408279932104,
+    "cpu_package_energy_j": 93.2,
+    "cpu_core_energy_j": 89.04,
+    "cpu_package_avg_power_w": 40.89619127235965,
+    "cpu_core_avg_power_w": 39.07078187651184,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 183.5637294756618,
+    "gpu_avg_power_w": 80.54782608695652,
+    "gpu_peak_power_w": 86.0,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.973e-06,
+    "preflight_health_model_residency_s": 0.004551168,
+    "measurement_setup_s": 0.000597761,
+    "switch_unload_s": 0.000617697,
+    "request_wall_s": 2.277716906,
+    "ollama_load_s": 0.000449815,
+    "ollama_total_s": 2.276917948,
+    "ollama_after_load_s": 2.276468133,
+    "http_minus_ollama_s": 0.0007989580000002938,
+    "measurement_finalize_s": 0.064905523,
+    "postflight_residency_s": 0.000981357,
+    "observed_decision_to_response_s": 2.283687983,
+    "minimal_hot_route_path_s": 2.2777208790000003,
+    "minimal_route_path_with_unload_s": 2.2783385760000003
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_odd_bit_count(n):\n    \"\"\"\n    Count the number of integers in the range [1, n] that have an odd number of set bits (population count).\n    \n    Parameters:\n        n (int): The upper bound of the range to consider.\n        \n    Returns:\n        int: The count of integers with an odd number of set bits.\n    \"\"\"\n    if n < 0:\n        return 0\n    \n    # Initialize result to 1 because we're counting from 1 to n\n    result = 1\n    \n    # Iterate through each number in the range [1, n]\n    for i in range(1, n + 1):\n        # Count set bits using bit manipulation\n        count = bin(i).count('1')\n        \n        # Check if the count is odd\n        if count % 2 == 1:\n            result += 1\n    \n    return result",
+  "latency_s": 2.27768874168396,
+  "ollama_load_duration_s": 0.000449815,
+  "ollama_total_duration_s": 2.276917948,
+  "prompt_tokens": 49,
+  "output_tokens": 198,
+  "attempt": 1,
+  "error": null
+}

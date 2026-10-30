@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063916_976924f6",
+  "query_id": "squad_v2_ce4242297afb09d8",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nRenewed religious warfare in the 1620s caused the political and military privileges of the Huguenots to be abolished following their defeat. They retained the religious provisions of the Edict of Nantes until the rule of Louis XIV, who progressively increased persecution of them until he issued the Edict of Fontainebleau (1685), which abolished all legal recognition of Protestantism in France, and forced the Huguenots to convert. While nearly three-quarters eventually were killed  or submitted, roughly 500,000 Huguenots had fled France by the early 18th century[citation needed].\n\nQuestion: How many Huguenots fled France by the 1700s?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:16.948060+00:00",
+  "request_end": "2026-10-30T06:39:17.134232+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1875438829883933,
+    "cpu_package_energy_j": 6.88,
+    "cpu_core_energy_j": 6.42,
+    "cpu_package_avg_power_w": 36.68474753946408,
+    "cpu_core_avg_power_w": 34.23198825630223,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.612481643040663,
+    "gpu_avg_power_w": 77.91499999999999,
+    "gpu_peak_power_w": 78.45,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.951e-06,
+    "preflight_health_model_residency_s": 0.004526217,
+    "measurement_setup_s": 0.000608751,
+    "switch_unload_s": 0.000751793,
+    "request_wall_s": 0.186174359,
+    "ollama_load_s": 0.000433531,
+    "ollama_total_s": 0.18544895,
+    "ollama_after_load_s": 0.18501541900000001,
+    "http_minus_ollama_s": 0.0007254090000000102,
+    "measurement_finalize_s": 0.118280419,
+    "postflight_residency_s": 0.00348186,
+    "observed_decision_to_response_s": 0.192246815,
+    "minimal_hot_route_path_s": 0.18617831,
+    "minimal_route_path_with_unload_s": 0.18693010300000001
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.18614792823791504,
+  "ollama_load_duration_s": 0.000433531,
+  "ollama_total_duration_s": 0.18544895,
+  "prompt_tokens": 187,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

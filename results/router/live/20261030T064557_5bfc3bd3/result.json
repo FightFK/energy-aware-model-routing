@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064557_5bfc3bd3",
+  "query_id": "mbpp_d6061bbee6cf13bd",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the given number can be represented by product of two squares or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:57.385361+00:00",
+  "request_end": "2026-10-30T06:46:03.499714+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.1161885089823045,
+    "cpu_package_energy_j": 91.53,
+    "cpu_core_energy_j": 80.67,
+    "cpu_package_avg_power_w": 14.96520257110748,
+    "cpu_core_avg_power_w": 13.189586926813508,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 487.02607504713734,
+    "gpu_avg_power_w": 79.62901639344263,
+    "gpu_peak_power_w": 83.31,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.029e-06,
+    "preflight_health_model_residency_s": 0.005217958,
+    "measurement_setup_s": 0.000852446,
+    "switch_unload_s": 0.000968307,
+    "request_wall_s": 6.114356132,
+    "ollama_load_s": 0.000491159,
+    "ollama_total_s": 6.113275761,
+    "ollama_after_load_s": 6.112784602,
+    "http_minus_ollama_s": 0.0010803710000004685,
+    "measurement_finalize_s": 0.068755055,
+    "postflight_residency_s": 0.004273261,
+    "observed_decision_to_response_s": 6.121646632,
+    "minimal_hot_route_path_s": 6.1143601610000005,
+    "minimal_route_path_with_unload_s": 6.115328468
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_product_of_two_squares(n):\n    \"\"\"\n    Check if n can be represented as the product of two squares.\n    \n    A number n = a * b, where both a and b are perfect squares (i.e., a = x^2, b = y^2).\n    This is equivalent to checking if n has exactly one prime factor with an even exponent.\n    \n    Parameters:\n        n (int): The number to check.\n    \n    Returns:\n        bool: True if n can be represented as product of two squares, False otherwise.\n    \"\"\"\n    # Handle edge cases\n    if n < 0:\n        return False\n    if n == 0 or n == 1:\n        return True\n    \n    # Check for small primes that cannot form a square with another number\n    # A prime p can be written as x^2 * y only if p = 4k + 3 (odd) and y is not divisible by p.\n    # Since we're dealing with positive integers, we just check divisibility by small primes.\n    \n    def has_square_factor(n):\n        \"\"\"Check if n can be written as x^2 * y where y > 1.\"\"\"\n        if n == 0:\n            return False\n        if n == 1:\n            return True\n        \n        # Check for prime factors\n        p = 2\n        while p * p <= n:\n            if n % p == 0:\n                count = 0\n                temp = n\n                while temp % p == 0:\n                    count += 1\n                    temp //= p\n                if count % 2 != 0:\n                    return False\n                # If count is even, we can write n = (p^count)^2 * y where y > 1\n                # But we need to ensure the remaining part isn't a square.\n                # Actually, simpler logic: if n has exactly one prime factor with even exponent, it's a product of two squares.\n                pass\n            p += 1\n        \n        # If no small prime factors found, then n is either 1 or a large prime.\n        # For n to be a product of two squares, it must have exactly one prime factor with an even exponent.\n        # Since we only checked up to sqrt(n), if n has any other prime factor, it's not a product",
+  "latency_s": 6.114315986633301,
+  "ollama_load_duration_s": 0.000491159,
+  "ollama_total_duration_s": 6.113275761,
+  "prompt_tokens": 54,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

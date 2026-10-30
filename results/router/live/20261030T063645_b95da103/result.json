@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063645_b95da103",
+  "query_id": "mbpp_210e3b160c355818",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to toggle all even bits of a given number.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:45.934851+00:00",
+  "request_end": "2026-10-30T06:36:47.642722+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.7091550010081846,
+    "cpu_package_energy_j": 27.67,
+    "cpu_core_energy_j": 24.63,
+    "cpu_package_avg_power_w": 16.1892865092272,
+    "cpu_core_avg_power_w": 14.410629805647483,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 126.28242532743177,
+    "gpu_avg_power_w": 73.88588235294117,
+    "gpu_peak_power_w": 83.14,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.952e-06,
+    "preflight_health_model_residency_s": 0.004339884,
+    "measurement_setup_s": 0.000643516,
+    "switch_unload_s": 0.000628782,
+    "request_wall_s": 1.707874373,
+    "ollama_load_s": 0.000323052,
+    "ollama_total_s": 1.707098808,
+    "ollama_after_load_s": 1.706775756,
+    "http_minus_ollama_s": 0.0007755649999998671,
+    "measurement_finalize_s": 0.035813081,
+    "postflight_residency_s": 0.003295939,
+    "observed_decision_to_response_s": 1.713688465,
+    "minimal_hot_route_path_s": 1.7078783249999998,
+    "minimal_route_path_with_unload_s": 1.708507107
+  },
+  "model_was_loaded_before": true,
+  "response": "def toggle_even_bits(n):\n    \"\"\"\n    Returns a new integer where all even bits are toggled (0 -> 1, 1 -> 0).\n    \n    Parameters:\n        n (int): The input integer.\n        \n    Returns:\n        int: The modified integer with even bits toggled.\n    \"\"\"\n    result = 0\n    while n > 0:\n        # Extract the least significant bit\n        if n & 1:\n            # Toggle the LSB\n            result |= 1\n            n >>= 1\n        else:\n            # No change for even bits\n            n >>= 1\n    \n    return result",
+  "latency_s": 1.707841396331787,
+  "ollama_load_duration_s": 0.000323052,
+  "ollama_total_duration_s": 1.707098808,
+  "prompt_tokens": 47,
+  "output_tokens": 141,
+  "attempt": 1,
+  "error": null
+}

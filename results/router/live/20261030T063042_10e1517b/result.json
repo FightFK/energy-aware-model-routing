@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063042_10e1517b",
+  "query_id": "gsm8k_a68b412c4282555f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nSophia is thinking of taking a road trip in her car, and would like to know how far she can drive on a single tank of gas. She has traveled 100 miles since last filling her tank, and she needed to put in 4 gallons of gas to fill it up again. The owner's manual for her car says that her tank holds 12 gallons of gas. How many miles can Sophia drive on a single tank of gas?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:42.628814+00:00",
+  "request_end": "2026-10-30T06:30:46.830283+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.203322527988348,
+    "cpu_package_energy_j": 57.81,
+    "cpu_core_energy_j": 50.37,
+    "cpu_package_avg_power_w": 13.75340569634257,
+    "cpu_core_avg_power_w": 11.983377355557433,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 336.6400981022744,
+    "gpu_avg_power_w": 80.08904761904762,
+    "gpu_peak_power_w": 83.51,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.341e-06,
+    "preflight_health_model_residency_s": 0.005670823,
+    "measurement_setup_s": 0.000813092,
+    "switch_unload_s": 0.001026323,
+    "request_wall_s": 4.201470755,
+    "ollama_load_s": 0.000486182,
+    "ollama_total_s": 4.20044521,
+    "ollama_after_load_s": 4.199959027999999,
+    "http_minus_ollama_s": 0.001025545000000072,
+    "measurement_finalize_s": 0.068169524,
+    "postflight_residency_s": 0.003646749,
+    "observed_decision_to_response_s": 4.20923885,
+    "minimal_hot_route_path_s": 4.201475096,
+    "minimal_route_path_with_unload_s": 4.202501419
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the distance Sophia can drive, we need to determine how much fuel she has left in her tank after traveling 100 miles.\n\n**Step 1: Calculate the total amount of gas in the tank.**\nThe owner's manual states that the tank holds 12 gallons.\n$$ \\text{Total Gas} = 12 \\text{ gallons} $$\n\n**Step 2: Determine how much gas is currently in the tank.**\nSophia has traveled 100 miles since last filling the tank. The problem implies she filled it up at a rate of 4 gallons per mile (implied by \"needed to put in 4 gallons... to fill it up again\").\n$$ \\text{Gas Used} = 100 \\text{ miles} \\times 4 \\text{ gallons/mile} $$\n$$ \\text{Gas Used} = 400 \\text{ gallons} $$\n\n**Step 3: Calculate the remaining gas in the tank.**\n$$ \\text{Remaining Gas} = \\text{Total Gas} - \\text{Gas Used} $$\n$$ \\text{Remaining Gas} = 12 - 400 = -388 \\text{ gallons} $$\n\n**Step 4: Determine the distance she can drive with the remaining gas.**\nSince the remaining amount of gas is negative ($-388$ gallons), it means she has not enough fuel to travel even a single mile. Therefore, the maximum distance she can drive on a single tank is 0 miles.\n\n$$ \\text{Distance} = 0 \\text{ miles} $$\n\nFINAL ANSWER: 0",
+  "latency_s": 4.201430797576904,
+  "ollama_load_duration_s": 0.000486182,
+  "ollama_total_duration_s": 4.20044521,
+  "prompt_tokens": 129,
+  "output_tokens": 348,
+  "attempt": 1,
+  "error": null
+}

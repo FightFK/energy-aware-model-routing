@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063314_72b96812",
+  "query_id": "squad_v2_78966a76ab65ed83",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nA further type of committee is normally set up to scrutinise private bills submitted to the Scottish Parliament by an outside party or promoter who is not a member of the Scottish Parliament or Scottish Government. Private bills normally relate to large-scale development projects such as infrastructure projects that require the use of land or property. Private Bill Committees have been set up to consider legislation on issues such as the development of the Edinburgh Tram Network, the Glasgow Airport Rail Link, the Airdrie-Bathgate Rail Link and extensions to the National Gallery of Scotland.\n\nQuestion: What topic do private bills typically have?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:14.909877+00:00",
+  "request_end": "2026-10-30T06:33:15.195251+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2872082039830275,
+    "cpu_package_energy_j": 3.53,
+    "cpu_core_energy_j": 2.94,
+    "cpu_package_avg_power_w": 12.290735261199588,
+    "cpu_core_avg_power_w": 10.236476393180393,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 21.21319794618641,
+    "gpu_avg_power_w": 73.86,
+    "gpu_peak_power_w": 74.4,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.346e-06,
+    "preflight_health_model_residency_s": 0.004779757,
+    "measurement_setup_s": 0.000719357,
+    "switch_unload_s": 0.001100724,
+    "request_wall_s": 0.285375997,
+    "ollama_load_s": 0.000401185,
+    "ollama_total_s": 0.284273199,
+    "ollama_after_load_s": 0.28387201399999995,
+    "http_minus_ollama_s": 0.001102798000000016,
+    "measurement_finalize_s": 0.118971551,
+    "postflight_residency_s": 0.004532624,
+    "observed_decision_to_response_s": 0.292229743,
+    "minimal_hot_route_path_s": 0.285380343,
+    "minimal_route_path_with_unload_s": 0.286481067
+  },
+  "model_was_loaded_before": true,
+  "response": "Infrastructure projects that require the use of land or property.",
+  "latency_s": 0.2853379249572754,
+  "ollama_load_duration_s": 0.000401185,
+  "ollama_total_duration_s": 0.284273199,
+  "prompt_tokens": 156,
+  "output_tokens": 12,
+  "attempt": 1,
+  "error": null
+}

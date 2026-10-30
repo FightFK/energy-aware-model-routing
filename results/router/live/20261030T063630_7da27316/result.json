@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063630_7da27316",
+  "query_id": "squad_v2_a0e971f09ff39bb0",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFollowing the death of Braddock, William Shirley assumed command of British forces in North America. At a meeting in Albany in December 1755, he laid out his plans for 1756. In addition to renewing the efforts to capture Niagara, Crown Point and Duquesne, he proposed attacks on Fort Frontenac on the north shore of Lake Ontario and an expedition through the wilderness of the Maine district and down the Chaudière River to attack the city of Quebec. Bogged down by disagreements and disputes with others, including William Johnson and New York's Governor Sir Charles Hardy, Shirley's plan had little support.\n\nQuestion: In what meeting did Shirley lay out plans for 1756?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:30.901292+00:00",
+  "request_end": "2026-10-30T06:36:31.075329+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.17599339300068095,
+    "cpu_package_energy_j": 11.36,
+    "cpu_core_energy_j": 10.87,
+    "cpu_package_avg_power_w": 64.5478776578621,
+    "cpu_core_avg_power_w": 61.76368223071841,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.41069654665189,
+    "gpu_avg_power_w": 76.2,
+    "gpu_peak_power_w": 76.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.111e-06,
+    "preflight_health_model_residency_s": 0.004523453,
+    "measurement_setup_s": 0.000875466,
+    "switch_unload_s": 0.001065483,
+    "request_wall_s": 0.174042505,
+    "ollama_load_s": 0.000571956,
+    "ollama_total_s": 0.173074251,
+    "ollama_after_load_s": 0.172502295,
+    "http_minus_ollama_s": 0.000968253999999974,
+    "measurement_finalize_s": 0.115170298,
+    "postflight_residency_s": 0.001263,
+    "observed_decision_to_response_s": 0.180764203,
+    "minimal_hot_route_path_s": 0.174046616,
+    "minimal_route_path_with_unload_s": 0.175112099
+  },
+  "model_was_loaded_before": true,
+  "response": "Albany",
+  "latency_s": 0.17400002479553223,
+  "ollama_load_duration_s": 0.000571956,
+  "ollama_total_duration_s": 0.173074251,
+  "prompt_tokens": 186,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063032_22df14ea",
+  "query_id": "squad_v2_82ac940f39e5ba8f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe outcome of most votes can be predicted beforehand since political parties normally instruct members which way to vote. Parties entrust some MSPs, known as whips, with the task of ensuring that party members vote according to the party line. MSPs do not tend to vote against such instructions, since those who do are unlikely to reach higher political ranks in their parties. Errant members can be deselected as official party candidates during future elections, and, in serious cases, may be expelled from their parties outright. Thus, as with many Parliaments, the independence of Members of the Scottish Parliament tends to be low, and backbench rebellions by members who are discontent with their party's policies are rare. In some circumstances, however, parties announce \"free votes\", which allows Members to vote as they please. This is typically done on moral issues.\n\nQuestion: What can often be predicted beforehand?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:32.468503+00:00",
+  "request_end": "2026-10-30T06:30:32.884984+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.41773446401930414,
+    "cpu_package_energy_j": 9.4,
+    "cpu_core_energy_j": 8.64,
+    "cpu_package_avg_power_w": 22.50233296423829,
+    "cpu_core_avg_power_w": 20.682995405427533,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 28.618988129962524,
+    "gpu_avg_power_w": 68.50999999999999,
+    "gpu_peak_power_w": 69.16,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.603e-06,
+    "preflight_health_model_residency_s": 0.003949293,
+    "measurement_setup_s": 0.000608017,
+    "switch_unload_s": 0.000635393,
+    "request_wall_s": 0.416481961,
+    "ollama_load_s": 0.000448804,
+    "ollama_total_s": 0.415771675,
+    "ollama_after_load_s": 0.415322871,
+    "http_minus_ollama_s": 0.0007102860000000044,
+    "measurement_finalize_s": 0.035696124,
+    "postflight_residency_s": 0.003498805,
+    "observed_decision_to_response_s": 0.421846467,
+    "minimal_hot_route_path_s": 0.41648556400000003,
+    "minimal_route_path_with_unload_s": 0.417120957
+  },
+  "model_was_loaded_before": true,
+  "response": "The outcome of most votes can be predicted beforehand since political parties normally instruct members which way to vote.",
+  "latency_s": 0.4164552688598633,
+  "ollama_load_duration_s": 0.000448804,
+  "ollama_total_duration_s": 0.415771675,
+  "prompt_tokens": 220,
+  "output_tokens": 21,
+  "attempt": 1,
+  "error": null
+}

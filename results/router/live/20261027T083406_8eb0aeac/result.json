@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083406_8eb0aeac",
+  "query_id": "squad_v2_4bd1a5d40dda7ae8",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAlong the same lines, co-NP is the class containing the complement problems (i.e. problems with the yes/no answers reversed) of NP problems. It is believed that NP is not equal to co-NP; however, it has not yet been proven. It has been shown that if these two complexity classes are not equal then P is not equal to NP.\n\nQuestion: What implication can be derived for P and NP if P and co-NP are established to be unequal?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 532,
+      "prompt_word_count": 99,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:34:06.719642+00:00",
+  "request_end": "2026-10-27T08:34:12.261707+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.730849495000257,
+    "cpu_package_energy_j": 209.09,
+    "cpu_core_energy_j": 198.58,
+    "cpu_package_avg_power_w": 36.48499235277695,
+    "cpu_core_avg_power_w": 34.65105830701825,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 211.79912697671213,
+    "gpu_avg_power_w": 36.957719298245614,
+    "gpu_peak_power_w": 59.78,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000147434,
+    "preflight_health_model_residency_s": 0.005028596,
+    "measurement_setup_s": 0.000815623,
+    "switch_unload_s": 0.187952587,
+    "request_wall_s": 5.542064321,
+    "ollama_load_s": 3.004109436,
+    "ollama_total_s": 5.540824124,
+    "ollama_after_load_s": 2.5367146880000004,
+    "http_minus_ollama_s": 0.0012401969999995544,
+    "measurement_finalize_s": 0.118761803,
+    "postflight_residency_s": 0.004523684,
+    "observed_decision_to_response_s": 5.736193296,
+    "minimal_hot_route_path_s": 5.542211754999999,
+    "minimal_route_path_with_unload_s": 5.730164342
+  },
+  "model_was_loaded_before": false,
+  "response": "If the class of complement problems (co-NP) is distinct from the class of problems in NP, then it follows that **P is not equal to NP**. This is because the relationship between these classes is a necessary condition for P and NP to be equal; if they were equal, their complements would also have to be equal.",
+  "latency_s": 5.5420167446136475,
+  "ollama_load_duration_s": 3.004109436,
+  "ollama_total_duration_s": 5.540824124,
+  "prompt_tokens": 137,
+  "output_tokens": 69,
+  "attempt": 1,
+  "error": null
+}

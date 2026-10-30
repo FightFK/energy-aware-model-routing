@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083503_8ae3569d",
+  "query_id": "mbpp_f8809aff4d69bece",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the inversions of tuple elements in the given tuple list.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 188,
+      "prompt_word_count": 31,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:35:03.364337+00:00",
+  "request_end": "2026-10-27T08:35:19.504778+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 16.32805763200031,
+    "cpu_package_energy_j": 293.41,
+    "cpu_core_energy_j": 264.05,
+    "cpu_package_avg_power_w": 17.969681796380033,
+    "cpu_core_avg_power_w": 16.171549975577342,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1108.5269512083826,
+    "gpu_avg_power_w": 67.89092592592593,
+    "gpu_peak_power_w": 86.8,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000124405,
+    "preflight_health_model_residency_s": 0.00531946,
+    "measurement_setup_s": 0.000969654,
+    "switch_unload_s": 0.186613226,
+    "request_wall_s": 16.140458959,
+    "ollama_load_s": 3.498273601,
+    "ollama_total_s": 16.138640086,
+    "ollama_after_load_s": 12.640366484999998,
+    "http_minus_ollama_s": 0.0018188730000012754,
+    "measurement_finalize_s": 0.036147683,
+    "postflight_residency_s": 0.002923128,
+    "observed_decision_to_response_s": 16.333654668,
+    "minimal_hot_route_path_s": 16.140583364,
+    "minimal_route_path_with_unload_s": 16.32719659
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef count_inversions(t):\n    \"\"\"\n    Count the number of inversions in a list of integers.\n    \n    An inversion is a pair (i, j) such that i < j and t[i] > t[j].\n    \n    Args:\n        t: A list of comparable elements (e.g., integers).\n        \n    Returns:\n        The total number of inversions in the list.\n    \"\"\"\n    n = len(t)\n    if n == 0:\n        return 0\n    \n    # Merge sort based inversion counting\n    def merge_and_count(arr, temp, left, right):\n        i = left\n        j = right + 1\n        count = 0\n        \n        while i <= right and j <= right:\n            if arr[i] <= arr[j]:\n                i += 1\n            else:\n                # All elements from i to right are greater than arr[j]\n                count += (right - i + 1)\n                j += 1\n            \n            temp[i] = arr[i]\n            temp[j] = arr[j]\n        \n        while i <= right:\n            temp[i] = arr[i]\n            i += 1\n        \n        while j <= right:\n            temp[j] = arr[j]\n            j += 1\n        \n        for k in range(left, right + 1):\n            arr[k] = temp[k]\n            \n        return count\n\n    def merge_sort_and_count(arr, temp, left, right):\n        if left >= right:\n            return 0\n        \n        mid = (left + right) // 2\n        inv_left = merge_sort_and_count(arr, temp, left, mid)\n        inv_right = merge_sort_and_count(arr, temp, mid + 1, right)\n        inv_cross = merge_and_count(arr, temp, left, right)\n        \n        return inv_left + inv_right + inv_cross\n\n    n = len(t)\n    if n == 0:\n        return 0\n    \n    temp = [0] * n\n    return merge_sort_and_count(t, temp, 0, n - 1)\n```",
+  "latency_s": 16.140373706817627,
+  "ollama_load_duration_s": 3.498273601,
+  "ollama_total_duration_s": 16.138640086,
+  "prompt_tokens": 50,
+  "output_tokens": 462,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,45 @@
+{
+  "run_id": "batch_pilot_gpu_20261021",
+  "mode": "batch",
+  "monitored_pids": [
+    16194
+  ],
+  "process_tree": [
+    {
+      "pid": 4109,
+      "ppid": 1,
+      "comm": "ollama",
+      "args": "/usr/local/bin/ollama serve"
+    },
+    {
+      "pid": 16194,
+      "ppid": 4109,
+      "comm": "llama-server",
+      "args": "/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-046339b357d632c0deacb62baf9b764ec1b243cec451119c29451182494dd6cc --port 43697 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --mmproj /usr/share/ollama/.ollama/models/blobs/sha256-bb2e70b442a0c4907cd20e695dd81e56d626618a82696d357ace4b8344f6aa74 --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+    }
+  ],
+  "started": "2026-10-21T07:46:08.065026+00:00",
+  "config": {
+    "experiment_id": "pilot_qwen35_08b_gpu_only",
+    "model": "qwen3.5:0.8b-bf16",
+    "ollama_url": "http://127.0.0.1:11434",
+    "temperature": 0,
+    "think": false,
+    "num_ctx": 4096,
+    "num_predict": 512,
+    "keep_alive": -1,
+    "concurrent_requests": 1,
+    "repetitions": 1,
+    "seed": 42,
+    "timeout_s": 180,
+    "measurement": {
+      "mode": "process",
+      "interval_ms": 100,
+      "monitor_startup_s": 0.2,
+      "components": [
+        "gpu"
+      ]
+    }
+  },
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303"
+}

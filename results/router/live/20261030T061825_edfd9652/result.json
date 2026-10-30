@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061825_edfd9652",
+  "query_id": "squad_v2_80b1cae41711881b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFor the next three hundred years, Scotland was directly governed by the Parliament of Great Britain and the subsequent Parliament of the United Kingdom, both seated at Westminster, and the lack of a Parliament of Scotland remained an important element in Scottish national identity. Suggestions for a 'devolved' Parliament were made before 1914, but were shelved due to the outbreak of the First World War. A sharp rise in nationalism in Scotland during the late 1960s fuelled demands for some form of home rule or complete independence, and in 1969 prompted the incumbent Labour government of Harold Wilson to set up the Kilbrandon Commission to consider the British constitution. One of the principal objectives of the commission was to examine ways of enabling more self-government for Scotland, within the unitary state of the United Kingdom. Kilbrandon published his report in 1973 recommending the establishment of a directly elected Scottish Assembly to legislate for the majority of domestic Scottish affairs.\n\nQuestion: Why were the initial suggestions for a devolved parliament before 1914 shelved?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:18:25.596664+00:00",
+  "request_end": "2026-10-30T06:18:26.207474+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.6121703300159425,
+    "cpu_package_energy_j": 13.4,
+    "cpu_core_energy_j": 12.26,
+    "cpu_package_avg_power_w": 21.88933266277546,
+    "cpu_core_avg_power_w": 20.027105854151277,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 43.95995139844483,
+    "gpu_avg_power_w": 71.81,
+    "gpu_peak_power_w": 72.11,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.166e-06,
+    "preflight_health_model_residency_s": 0.004480865,
+    "measurement_setup_s": 0.000627993,
+    "switch_unload_s": 0.000716652,
+    "request_wall_s": 0.610816922,
+    "ollama_load_s": 0.000407619,
+    "ollama_total_s": 0.609821227,
+    "ollama_after_load_s": 0.609413608,
+    "http_minus_ollama_s": 0.0009956950000000742,
+    "measurement_finalize_s": 0.068088416,
+    "postflight_residency_s": 0.003317322,
+    "observed_decision_to_response_s": 0.616818276,
+    "minimal_hot_route_path_s": 0.610821088,
+    "minimal_route_path_with_unload_s": 0.61153774
+  },
+  "model_was_loaded_before": true,
+  "response": "The context states that suggestions for a 'devolved' Parliament were made before 1914, but they were **shelved due to the outbreak of the First World War**.",
+  "latency_s": 0.6107728481292725,
+  "ollama_load_duration_s": 0.000407619,
+  "ollama_total_duration_s": 0.609821227,
+  "prompt_tokens": 260,
+  "output_tokens": 39,
+  "attempt": 1,
+  "error": null
+}

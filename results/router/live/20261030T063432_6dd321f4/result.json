@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063432_6dd321f4",
+  "query_id": "squad_v2_3ddf7d30603629b3",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAs of the census of 2000, there were 427,652 people, 140,079 households, and 97,915 families residing in the city. The population density was 4,097.9 people per square mile (1,582.2/km²). There were 149,025 housing units at an average density of 1,427.9 square miles (3,698 km2). The racial makeup of the city was 50.2% White, 8.4% Black or African American, 1.6% Native American, 11.2% Asian (about a third of which is Hmong), 0.1% Pacific Islander, 23.4% from other races, and 5.2% from two or more races. Hispanic or Latino of any race were 39.9% of the population.\n\nQuestion: What percentage of the population is Hmong?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:32.013073+00:00",
+  "request_end": "2026-10-30T06:34:32.226371+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.21497028099838644,
+    "cpu_package_energy_j": 2.73,
+    "cpu_core_energy_j": 2.34,
+    "cpu_package_avg_power_w": 12.699429834305754,
+    "cpu_core_avg_power_w": 10.885225572262074,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 16.443076793566583,
+    "gpu_avg_power_w": 76.49000000000001,
+    "gpu_peak_power_w": 76.58,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.948e-06,
+    "preflight_health_model_residency_s": 0.005067493,
+    "measurement_setup_s": 0.000697583,
+    "switch_unload_s": 0.000961135,
+    "request_wall_s": 0.213298997,
+    "ollama_load_s": 0.000489127,
+    "ollama_total_s": 0.212285005,
+    "ollama_after_load_s": 0.211795878,
+    "http_minus_ollama_s": 0.0010139919999999913,
+    "measurement_finalize_s": 0.068675806,
+    "postflight_residency_s": 0.004178702,
+    "observed_decision_to_response_s": 0.220277946,
+    "minimal_hot_route_path_s": 0.213302945,
+    "minimal_route_path_with_unload_s": 0.21426408
+  },
+  "model_was_loaded_before": true,
+  "response": "11.2%",
+  "latency_s": 0.21326184272766113,
+  "ollama_load_duration_s": 0.000489127,
+  "ollama_total_duration_s": 0.212285005,
+  "prompt_tokens": 260,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

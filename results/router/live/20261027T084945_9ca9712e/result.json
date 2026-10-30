@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084945_9ca9712e",
+  "query_id": "gsm8k_5d85be4cc5af40a7",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIn one year, the number of students on campus doubles at the end of every month. If there are 10 students on campus at the beginning of the year, how many additional students would have joined by the end of May, above and beyond the number of students already on campus at the beginning of the year?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 404,
+      "prompt_word_count": 74,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.0049504950495049506,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 57,
+      "question_numeric_literal_count": 1
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:49:45.464826+00:00",
+  "request_end": "2026-10-27T08:50:37.293297+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 51.83015198699832,
+    "cpu_package_energy_j": 4233.28,
+    "cpu_core_energy_j": 4112.5,
+    "cpu_package_avg_power_w": 81.6760097686367,
+    "cpu_core_avg_power_w": 79.34570597114258,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1985.3103623530453,
+    "gpu_avg_power_w": 38.3041586073501,
+    "gpu_peak_power_w": 59.29,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00019256,
+    "preflight_health_model_residency_s": 0.004896265,
+    "measurement_setup_s": 0.000935266,
+    "switch_unload_s": 0.000731928,
+    "request_wall_s": 51.828476771,
+    "ollama_load_s": 0.000334787,
+    "ollama_total_s": 51.827547786,
+    "ollama_after_load_s": 51.827212999,
+    "http_minus_ollama_s": 0.0009289850000016031,
+    "measurement_finalize_s": 0.115558686,
+    "postflight_residency_s": 0.001264281,
+    "observed_decision_to_response_s": 51.835402059,
+    "minimal_hot_route_path_s": 51.828669331,
+    "minimal_route_path_with_unload_s": 51.829401259
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the growth month by month.\n\n**1. Initial State:**\n*   Beginning of Year (January 1st): $10$ students.\n\n**2. Growth Rule:**\n*   The number of students doubles at the end of every month.\n*   We need to find the total additional students joined by the end of May, excluding the initial 10.\n\n**3. Month-by-Month Calculation:**\n\n*   **End of January:**\n    *   Current count: $10 \\times 2 = 20$\n    *   New students added this month: $20 - 10 = 10$\n\n*   **End of February:**\n    *   Current count: $20 \\times 2 = 40$\n    *   New students added this month: $40 - 20 = 20$\n\n*   **End of March:**\n    *   Current count: $40 \\times 2 = 80$\n    *   New students added this month: $80 - 40 = 40$\n\n*   **End of April:**\n    *   Current count: $80 \\times 2 = 160$\n    *   New students added this month: $160 - 80 = 80$\n\n*   **End of May:**\n    *   Current count: $160 \\times 2 = 320$\n    *   New students added this month: $320 - 160 = 160$\n\n**4. Total Additional Students:**\nThe question asks for the number of *additional* students joined by the end of May, above and beyond the initial 10. This is equivalent to the final total minus the initial amount.\n\n*   Final count at end of May: $320$\n*   Initial count: $10$\n*   Additional students: $320 - 10 = 310$\n\nAlternatively, summing the new students added each month:\n$10 + 20 + 40 + 80 + 160 = 310$.\n\nFINAL ANSWER: 310",
+  "latency_s": 51.82843995094299,
+  "ollama_load_duration_s": 0.000334787,
+  "ollama_total_duration_s": 51.827547786,
+  "prompt_tokens": 100,
+  "output_tokens": 491,
+  "attempt": 1,
+  "error": null
+}

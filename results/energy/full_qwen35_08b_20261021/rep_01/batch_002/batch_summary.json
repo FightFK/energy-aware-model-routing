@@ -1,0 +1,47 @@
+{
+  "batch_start": "2026-10-21T08:36:15.000154+00:00",
+  "batch_end": "2026-10-21T08:38:59.737223+00:00",
+  "pre_monitor_error": null,
+  "components": {
+    "cpu": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_CPU_PID_16194\n*****************************\nAverage Power : 3.75 Watts\nTotal Energy : 87.66 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_002/cpu/ECOFLOC_CPU_PID_16194.csv"
+      ],
+      "sample_count": 234,
+      "energy_j": 87.7,
+      "first_sample": "2026-10-21 15:36:14",
+      "last_sample": "2026-10-21 15:37:27",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    },
+    "ram": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_RAM_PID_16194\n*****************************\nAverage Power : 0.35 Watts\nTotal Energy : 31.95 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_002/ram/ECOFLOC_RAM_PID_16194.csv"
+      ],
+      "sample_count": 900,
+      "energy_j": 31.900000000000002,
+      "first_sample": "2026-10-21 15:36:14",
+      "last_sample": "2026-10-21 15:38:09",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    },
+    "gpu": {
+      "returncode": 0,
+      "stdout": "*****************************\n/ECOFLOC_GPU_PID_16194\n*****************************\nAverage Power : 8.91 Watts\nTotal Energy : 675.50 Joules\n*****************************\n",
+      "stderr": "",
+      "files": [
+        "results/energy/full_qwen35_08b_20261021/rep_01/batch_002/gpu/ECOFLOC_GPU_PID_16194.csv"
+      ],
+      "sample_count": 758,
+      "energy_j": 675.49,
+      "first_sample": "2026-10-21 15:36:14",
+      "last_sample": "2026-10-21 15:38:59",
+      "scope": "EcoFloc PID load-based estimate; batch aggregate only"
+    }
+  },
+  "warning": "Do not allocate or divide batch energy into per-query values."
+}

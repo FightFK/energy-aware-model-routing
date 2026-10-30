@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T080437_8522939b",
+  "query_id": "gsm8k_b6602f58690ca414",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nEve had 20 pieces of pomelos. After giving her friend some pomelos, Eve is left with 1/4 of the pomelos she originally had. How many pomelos did Eve give away?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 264,
+      "prompt_word_count": 48,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.015151515151515152,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 31,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:04:37.004217+00:00",
+  "request_end": "2026-10-27T08:04:42.105365+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.102713723000306,
+    "cpu_package_energy_j": 55.43,
+    "cpu_core_energy_j": 46.34,
+    "cpu_package_avg_power_w": 10.862847302240606,
+    "cpu_core_avg_power_w": 9.08144225123272,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 415.92619769016517,
+    "gpu_avg_power_w": 81.5107843137255,
+    "gpu_peak_power_w": 86.79,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000191078,
+    "preflight_health_model_residency_s": 0.004871682,
+    "measurement_setup_s": 0.000982028,
+    "switch_unload_s": 0.000573623,
+    "request_wall_s": 5.101150082,
+    "ollama_load_s": 0.000460996,
+    "ollama_total_s": 5.10041113,
+    "ollama_after_load_s": 5.099950134,
+    "http_minus_ollama_s": 0.0007389519999998484,
+    "measurement_finalize_s": 0.0650658,
+    "postflight_residency_s": 0.000989153,
+    "observed_decision_to_response_s": 5.107938771,
+    "minimal_hot_route_path_s": 5.1013411600000005,
+    "minimal_route_path_with_unload_s": 5.101914783
+  },
+  "model_was_loaded_before": true,
+  "response": "To find out how many pomelos Eve gave away, we can follow these steps:\n\n1.  **Identify the original amount**: Eve started with 20 pieces of pomelos.\n2.  **Determine the remaining amount**: After giving some away, she is left with $\\frac{1}{4}$ of her original amount.\n    $$ \\text{Remaining} = \\frac{1}{4} \\times 20 = 5 \\text{ pomelos} $$\n3.  **Calculate the amount given away**: The number of pomelos given away is the difference between the original amount and the remaining amount.\n    $$ \\text{Given away} = \\text{Original} - \\text{Remaining} $$\n    $$ \\text{Given away} = 20 - 5 = 15 $$\n\nEve gave away 15 pomelos.\n\nFINAL ANSWER: 15",
+  "latency_s": 5.101123094558716,
+  "ollama_load_duration_s": 0.000460996,
+  "ollama_total_duration_s": 5.10041113,
+  "prompt_tokens": 80,
+  "output_tokens": 195,
+  "attempt": 1,
+  "error": null
+}

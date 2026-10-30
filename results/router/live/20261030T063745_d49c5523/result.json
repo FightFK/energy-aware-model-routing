@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063745_d49c5523",
+  "query_id": "squad_v2_fe14e8809af195c3",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nA rich cultural diversity developed during the Yuan dynasty. The major cultural achievements were the development of drama and the novel and the increased use of the written vernacular. The political unity of China and much of central Asia promoted trade between East and West. The Mongols' extensive West Asian and European contacts produced a fair amount of cultural exchange. The other cultures and peoples in the Mongol World Empire also very much influenced China. It had significantly eased trade and commerce across Asia until its decline; the communications between Yuan dynasty and its ally and subordinate in Persia, the Ilkhanate, encouraged this development. Buddhism had a great influence in the Yuan government, and the Tibetan-rite Tantric Buddhism had significantly influenced China during this period. The Muslims of the Yuan dynasty introduced Middle Eastern cartography, astronomy, medicine, clothing, and diet in East Asia. Eastern crops such as carrots, turnips, new varieties of lemons, eggplants, and melons, high-quality granulated sugar, and cotton were all either introduced or successfully popularized during the Yuan dynasty.\n\nQuestion: What crops were introduced or popularized in the Yuan?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:45.332934+00:00",
+  "request_end": "2026-10-30T06:37:45.856482+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.5251705840055365,
+    "cpu_package_energy_j": 6.64,
+    "cpu_core_energy_j": 5.66,
+    "cpu_package_avg_power_w": 12.643510893843207,
+    "cpu_core_avg_power_w": 10.777450551077191,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 36.224516316088554,
+    "gpu_avg_power_w": 68.97666666666666,
+    "gpu_peak_power_w": 71.46,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.863e-06,
+    "preflight_health_model_residency_s": 0.005392121,
+    "measurement_setup_s": 0.000707552,
+    "switch_unload_s": 0.000900488,
+    "request_wall_s": 0.523552498,
+    "ollama_load_s": 0.00051923,
+    "ollama_total_s": 0.522469942,
+    "ollama_after_load_s": 0.521950712,
+    "http_minus_ollama_s": 0.0010825560000000678,
+    "measurement_finalize_s": 0.11908678,
+    "postflight_residency_s": 0.004698325,
+    "observed_decision_to_response_s": 0.530804587,
+    "minimal_hot_route_path_s": 0.523556361,
+    "minimal_route_path_with_unload_s": 0.524456849
+  },
+  "model_was_loaded_before": true,
+  "response": "carrots, turnips, new varieties of lemons, eggplants, and melons, high-quality granulated sugar, and cotton",
+  "latency_s": 0.5235157012939453,
+  "ollama_load_duration_s": 0.00051923,
+  "ollama_total_duration_s": 0.522469942,
+  "prompt_tokens": 267,
+  "output_tokens": 28,
+  "attempt": 1,
+  "error": null
+}

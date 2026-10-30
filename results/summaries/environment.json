@@ -1,0 +1,34 @@
+{
+  "platform": "Linux-5.15.0-127-generic-x86_64-with-glibc2.35",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:09:02) [GCC 11.2.0]",
+  "lscpu": "Architecture:                         x86_64\nCPU op-mode(s):                       32-bit, 64-bit\nAddress sizes:                        39 bits physical, 48 bits virtual\nByte Order:                           Little Endian\nCPU(s):                               20\nOn-line CPU(s) list:                  0-19\nVendor ID:                            GenuineIntel\nModel name:                           12th Gen Intel(R) Core(TM) i7-12700F\nCPU family:                           6\nModel:                                151\nThread(s) per core:                   2\nCore(s) per socket:                   12\nSocket(s):                            1\nStepping:                             2\nCPU max MHz:                          4900.0000\nCPU min MHz:                          800.0000\nBogoMIPS:                             4224.00\nFlags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize arch_lbr flush_l1d arch_capabilities\nVirtualization:                       VT-x\nL1d cache:                            512 KiB (12 instances)\nL1i cache:                            512 KiB (12 instances)\nL2 cache:                             12 MiB (9 instances)\nL3 cache:                             25 MiB (1 instance)\nNUMA node(s):                         1\nNUMA node0 CPU(s):                    0-19\nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Not affected\nVulnerability Reg file data sampling: Mitigation; Clear Register File\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl and seccomp\nVulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:             Mitigation; Enhanced / Automatic IBRS; IBPB conditional; RSB filling; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected",
+  "memory": "total        used        free      shared  buff/cache   available\nMem:            62Gi       4.5Gi        49Gi       112Mi       8.6Gi        57Gi\nSwap:          2.0Gi          0B       2.0Gi",
+  "nvidia_smi": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.",
+  "ollama_version": "Warning: could not connect to a running Ollama instance\nWarning: client version is 0.40.7",
+  "ecofloc_path": "/usr/local/bin/ecofloc",
+  "ecofloc_capabilities": [
+    {
+      "component": "cpu",
+      "supported": true,
+      "scope": "process",
+      "method": "EcoFloc load-based PID estimate",
+      "reason": null
+    },
+    {
+      "component": "ram",
+      "supported": true,
+      "scope": "process",
+      "method": "EcoFloc load-based PID estimate",
+      "reason": null
+    },
+    {
+      "component": "gpu",
+      "supported": true,
+      "scope": "process",
+      "method": "EcoFloc GPU estimate using nvidia-smi",
+      "reason": "requires a functioning nvidia-smi"
+    }
+  ],
+  "ollama_process_tree": [],
+  "ollama_api_error": "HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/version (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f13c3fe5550>: Failed to establish a new connection: [Errno 1] Operation not permitted'))"
+}

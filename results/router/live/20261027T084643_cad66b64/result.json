@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084643_cad66b64",
+  "query_id": "gsm8k_058d5d43bf485bf7",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nNick, Richard, Jason and DJ each have paintball guns. DJ has 8 guns, Nick has 10 guns, RJ has 1 gun and Richard has 5 guns. If they were to share their guns equally, how many guns would each of them have?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 309,
+      "prompt_word_count": 59,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.016181229773462782,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 42,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:46:43.108896+00:00",
+  "request_end": "2026-10-27T08:47:11.563378+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 28.456173280999792,
+    "cpu_package_energy_j": 2292.43,
+    "cpu_core_energy_j": 2226.17,
+    "cpu_package_avg_power_w": 80.56002391335791,
+    "cpu_core_avg_power_w": 78.23153092360509,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1134.9724673568119,
+    "gpu_avg_power_w": 39.88492957746479,
+    "gpu_peak_power_w": 61.58,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000198451,
+    "preflight_health_model_residency_s": 0.005133783,
+    "measurement_setup_s": 0.000988184,
+    "switch_unload_s": 0.000690746,
+    "request_wall_s": 28.454484566,
+    "ollama_load_s": 0.000439646,
+    "ollama_total_s": 28.45356736,
+    "ollama_after_load_s": 28.453127714,
+    "http_minus_ollama_s": 0.0009172060000004478,
+    "measurement_finalize_s": 0.114762204,
+    "postflight_residency_s": 0.001080735,
+    "observed_decision_to_response_s": 28.461672289,
+    "minimal_hot_route_path_s": 28.454683017,
+    "minimal_route_path_with_unload_s": 28.455373763
+  },
+  "model_was_loaded_before": true,
+  "response": "To find out how many guns each person would have if they shared them equally, we first need to calculate the total number of paintball guns owned by all four individuals.\n\n1.  **Count the guns for each person:**\n    *   DJ: 8 guns\n    *   Nick: 10 guns\n    *   RJ (Richard): 1 gun\n    *   Richard: 5 guns\n\n    *Note: The problem lists \"RJ\" and \"Richard\". Given the context of four distinct people (Nick, Richard, Jason, DJ), it is highly likely that \"RJ\" refers to Jason. Let's assume the four people are Nick, Richard, Jason (listed as RJ), and DJ.*\n\n2.  **Sum the total number of guns:**\n    $$Total = 8 + 10 + 1 + 5$$\n    $$Total = 24$$\n\n3.  **Divide the total by the number of people:**\n    There are 4 people sharing the guns equally.\n    $$Average = \\frac{Total}{Number of People}$$\n    $$Average = \\frac{24}{4}$$\n    $$Average = 6$$\n\nEach person would have 6 guns.\n\nFINAL ANSWER: 6",
+  "latency_s": 28.454455137252808,
+  "ollama_load_duration_s": 0.000439646,
+  "ollama_total_duration_s": 28.45356736,
+  "prompt_tokens": 92,
+  "output_tokens": 268,
+  "attempt": 1,
+  "error": null
+}

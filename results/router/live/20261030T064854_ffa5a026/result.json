@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064854_ffa5a026",
+  "query_id": "gsm8k_73401dfc9377b9ed",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJess is trying to guess the number of blue jellybeans in a jar. She can see that there are 17 green jelly beans and twice as many red jelly beans. The rest of the jellybeans are blue jelly beans. If there are a total of 60 jelly beans in total, how many blue jellybeans are there?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:54.411684+00:00",
+  "request_end": "2026-10-30T06:48:57.445845+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.035947894997662,
+    "cpu_package_energy_j": 46.27,
+    "cpu_core_energy_j": 40.91,
+    "cpu_package_avg_power_w": 15.240709524771221,
+    "cpu_core_avg_power_w": 13.475198328471807,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 233.35813494899526,
+    "gpu_avg_power_w": 76.865,
+    "gpu_peak_power_w": 82.38,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.905e-06,
+    "preflight_health_model_residency_s": 0.00600754,
+    "measurement_setup_s": 0.000877585,
+    "switch_unload_s": 0.000886071,
+    "request_wall_s": 3.034171341,
+    "ollama_load_s": 0.000479969,
+    "ollama_total_s": 3.032707413,
+    "ollama_after_load_s": 3.0322274439999997,
+    "http_minus_ollama_s": 0.0014639280000001698,
+    "measurement_finalize_s": 0.020001799,
+    "postflight_residency_s": 0.004039721,
+    "observed_decision_to_response_s": 3.042187955,
+    "minimal_hot_route_path_s": 3.0341752459999998,
+    "minimal_route_path_with_unload_s": 3.035061317
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Identify the known quantities:**\n    *   Number of green jelly beans = $17$.\n    *   Number of red jelly beans = Twice as many as green jellybeans. So, $2 \\times 17 = 34$.\n    *   Total number of jelly beans = $60$.\n\n2.  **Calculate the number of blue jelly beans:**\n    The problem states that \"the rest of the jellybeans are blue jelly beans.\" This implies that the total number of jellybeans is the sum of green, red, and blue jellybeans.\n    \n    Formula: $\\text{Blue Jellybeans} = \\text{Total Jellybeans} - (\\text{Green Jellybeans} + \\text{Red Jellybeans})$\n    \n    Substitute the values:\n    $$ \\text{Blue Jellybeans} = 60 - (17 + 34) $$\n    $$ \\text{Blue Jellybeans} = 60 - 51 $$\n    $$ \\text{Blue Jellybeans} = 9 $$\n\n**Final Answer:**\n9",
+  "latency_s": 3.0341074466705322,
+  "ollama_load_duration_s": 0.000479969,
+  "ollama_total_duration_s": 3.032707413,
+  "prompt_tokens": 104,
+  "output_tokens": 247,
+  "attempt": 1,
+  "error": null
+}

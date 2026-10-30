@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063600_189162df",
+  "query_id": "gsm8k_8c144858bb5ea1a9",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJames is putting together 4 tables.  Each table has 4 legs and each leg needs 2 screws.  He has 40 screws.  How many screws will he have left over?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:00.213628+00:00",
+  "request_end": "2026-10-30T06:36:03.203415+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.9916574300150387,
+    "cpu_package_energy_j": 46.52,
+    "cpu_core_energy_j": 41.09,
+    "cpu_package_avg_power_w": 15.549908733957603,
+    "cpu_core_avg_power_w": 13.734861347341313,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 232.83770612064043,
+    "gpu_avg_power_w": 77.829,
+    "gpu_peak_power_w": 82.1,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.08e-06,
+    "preflight_health_model_residency_s": 0.004798122,
+    "measurement_setup_s": 0.00090056,
+    "switch_unload_s": 0.000951527,
+    "request_wall_s": 2.989791918,
+    "ollama_load_s": 0.000470039,
+    "ollama_total_s": 2.988494697,
+    "ollama_after_load_s": 2.988024658,
+    "http_minus_ollama_s": 0.0012972209999997375,
+    "measurement_finalize_s": 0.115533843,
+    "postflight_residency_s": 0.001291309,
+    "observed_decision_to_response_s": 2.996688924,
+    "minimal_hot_route_path_s": 2.989795998,
+    "minimal_route_path_with_unload_s": 2.9907475249999997
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total number of screws James uses for the tables and then subtract that from his total supply of screws.\n\n**Step 1: Calculate the total number of legs.**\nJames has 4 tables, and each table has 4 legs.\n$$ \\text{Total Legs} = 4 \\text{ tables} \\times 4 \\text{ legs/table} = 16 \\text{ legs} $$\n\n**Step 2: Calculate the total number of screws needed.**\nEach leg needs 2 screws.\n$$ \\text{Total Screws Needed} = 16 \\text{ legs} \\times 2 \\text{ screws/leg} = 32 \\text{ screws} $$\n\n**Step 3: Calculate the remaining screws.**\nJames has 40 screws in total.\n$$ \\text{Remaining Screws} = \\text{Total Screws} - \\text{Screws Needed} $$\n$$ \\text{Remaining Screws} = 40 - 32 = 8 $$\n\nThe final result is 8.\n\nFINAL ANSWER: 8",
+  "latency_s": 2.9897351264953613,
+  "ollama_load_duration_s": 0.000470039,
+  "ollama_total_duration_s": 2.988494697,
+  "prompt_tokens": 77,
+  "output_tokens": 241,
+  "attempt": 1,
+  "error": null
+}

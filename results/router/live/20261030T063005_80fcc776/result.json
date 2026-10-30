@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063005_80fcc776",
+  "query_id": "squad_v2_3261bca89b94048a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nHighly concentrated sources of oxygen promote rapid combustion. Fire and explosion hazards exist when concentrated oxidants and fuels are brought into close proximity; an ignition event, such as heat or a spark, is needed to trigger combustion. Oxygen is the oxidant, not the fuel, but nevertheless the source of most of the chemical energy released in combustion. Combustion hazards also apply to compounds of oxygen with a high oxidative potential, such as peroxides, chlorates, nitrates, perchlorates, and dichromates because they can donate oxygen to a fire.\n\nQuestion: What is fuel the source of?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:05.818274+00:00",
+  "request_end": "2026-10-30T06:30:05.979594+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1630831900110934,
+    "cpu_package_energy_j": 5.56,
+    "cpu_core_energy_j": 5.13,
+    "cpu_package_avg_power_w": 34.0930294509311,
+    "cpu_core_avg_power_w": 31.456338324330314,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.289949199235998,
+    "gpu_avg_power_w": 75.36,
+    "gpu_peak_power_w": 76.0,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.446e-06,
+    "preflight_health_model_residency_s": 0.005222193,
+    "measurement_setup_s": 0.000748001,
+    "switch_unload_s": 0.000994964,
+    "request_wall_s": 0.161327945,
+    "ollama_load_s": 0.000464816,
+    "ollama_total_s": 0.160083505,
+    "ollama_after_load_s": 0.15961868899999998,
+    "http_minus_ollama_s": 0.0012444400000000133,
+    "measurement_finalize_s": 0.115604124,
+    "postflight_residency_s": 0.001172567,
+    "observed_decision_to_response_s": 0.16854218,
+    "minimal_hot_route_path_s": 0.161332391,
+    "minimal_route_path_with_unload_s": 0.162327355
+  },
+  "model_was_loaded_before": true,
+  "response": "Oxygen",
+  "latency_s": 0.16127729415893555,
+  "ollama_load_duration_s": 0.000464816,
+  "ollama_total_duration_s": 0.160083505,
+  "prompt_tokens": 163,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

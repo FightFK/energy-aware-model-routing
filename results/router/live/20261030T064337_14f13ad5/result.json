@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064337_14f13ad5",
+  "query_id": "gsm8k_308831041ea4863c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJohn hires a driving service to get him to work each day.  His work is 30 miles away and he has to go there and back each day.  He goes to work 5 days a week for 50 weeks a year.  He gets charged $2 per mile driven and he also gives his driver a $150 bonus per month.  How much does he pay a year for driving?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:43:37.323726+00:00",
+  "request_end": "2026-10-30T06:43:43.604894+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.28248741599964,
+    "cpu_package_energy_j": 102.04,
+    "cpu_core_energy_j": 90.78,
+    "cpu_package_avg_power_w": 16.241974435179014,
+    "cpu_core_avg_power_w": 14.449690701936012,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 502.984917506954,
+    "gpu_avg_power_w": 80.06142857142856,
+    "gpu_peak_power_w": 82.59,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.658e-06,
+    "preflight_health_model_residency_s": 0.004585751,
+    "measurement_setup_s": 0.000643076,
+    "switch_unload_s": 0.000655993,
+    "request_wall_s": 6.281178391,
+    "ollama_load_s": 0.000324854,
+    "ollama_total_s": 6.280075366,
+    "ollama_after_load_s": 6.279750512000001,
+    "http_minus_ollama_s": 0.0011030249999999242,
+    "measurement_finalize_s": 0.115092598,
+    "postflight_residency_s": 0.001163877,
+    "observed_decision_to_response_s": 6.287241229,
+    "minimal_hot_route_path_s": 6.281182049,
+    "minimal_route_path_with_unload_s": 6.281838042
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount John pays for driving, we need to calculate the cost based on the miles driven and the monthly bonus.\n\n**Step 1: Calculate the total distance traveled in one week.**\nJohn drives from work to his destination and back each day.\n*   Distance per trip = $30 \\text{ miles} + 30 \\text{ miles} = 60 \\text{ miles}$.\n*   Number of trips per week = 5.\n*   Total distance per week = $60 \\text{ miles/trip} \\times 5 \\text{ trips} = 300 \\text{ miles}$.\n\n**Step 2: Calculate the total driving cost for one year.**\nFirst, determine how many weeks are in a year. There are typically 52 weeks in a non-leap year (or 53 if considering leap years, but standard math problems usually assume 52 unless specified otherwise). Let's use 52 weeks.\n*   Total driving miles per year = $300 \\text{ miles/week} \\times 52 \\text{ weeks} = 15,600 \\text{ miles}$.\n\nNext, calculate the cost for these miles at the given rate of $\\$2$ per mile.\n*   Total driving cost = $15,600 \\text{ miles} \\times \\$2/\\text{mile} = \\$31,200$.\n\n**Step 3: Calculate the total bonus.**\nJohn receives a $\\$150$ bonus every month.\n*   Number of months in a year = 12.\n*   Total bonus = $150 \\times 12 = \\$1,800$.\n\n**Step 4: Calculate the total annual cost.**\nAdd the driving cost and the monthly bonus together.\n*   Total Cost = $\\$31,200 + \\$1,800 = \\$33,000$.\n\n(Note: If we assume a leap year with 53 weeks, the calculation would be $300 \\times 53 = 15,900$ miles, resulting in $\\$31,800 + \\$1,800 = \\$33,600$. However, without specific instruction to account for leap years, standard convention is 52 weeks. We will",
+  "latency_s": 6.281124830245972,
+  "ollama_load_duration_s": 0.000324854,
+  "ollama_total_duration_s": 6.280075366,
+  "prompt_tokens": 122,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062032_23d379e4",
+  "query_id": "gsm8k_ea80b523f4585374",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIt takes John 5 minutes to get to the first side of the Rubik's cube.  The second and third sides each take twice that long.  The last 2 sides each take half as long as the first, and once you get the 5th side you have all 6 sides.  How long does the Rubik's cube take?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:32.162692+00:00",
+  "request_end": "2026-10-30T06:20:36.924832+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.763519647996873,
+    "cpu_package_energy_j": 71.55,
+    "cpu_core_energy_j": 63.18,
+    "cpu_package_avg_power_w": 15.020406188539138,
+    "cpu_core_avg_power_w": 13.263302068370407,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 381.4565723226772,
+    "gpu_avg_power_w": 80.07872340425531,
+    "gpu_peak_power_w": 83.08,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.746e-06,
+    "preflight_health_model_residency_s": 0.003871339,
+    "measurement_setup_s": 0.000590891,
+    "switch_unload_s": 0.00077769,
+    "request_wall_s": 4.762138737,
+    "ollama_load_s": 0.000475843,
+    "ollama_total_s": 4.761207361,
+    "ollama_after_load_s": 4.760731518,
+    "http_minus_ollama_s": 0.0009313759999995952,
+    "measurement_finalize_s": 0.011055643,
+    "postflight_residency_s": 0.001900676,
+    "observed_decision_to_response_s": 4.767554667,
+    "minimal_hot_route_path_s": 4.762142483,
+    "minimal_route_path_with_unload_s": 4.7629201729999995
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the time taken for each side of the Rubik's cube based on the given information:\n\n1.  **First side**: Takes **5 minutes**.\n2.  **Second and third sides**: Each takes twice as long as the first side.\n    *   Time = $5 \\times 2 = 10$ minutes.\n3.  **Last two sides**: Each takes half as long as the first side.\n    *   Time = $5 / 2 = 2.5$ minutes.\n4.  **Total time calculation**: We need to sum the times for all six sides.\n\nLet's list the times for each side:\n*   Side 1: 5 min\n*   Side 2: 10 min\n*   Side 3: 10 min\n*   Side 4: $5 / 2 = 2.5$ min\n*   Side 5: $5 / 2 = 2.5$ min\n*   Side 6: $5 / 2 = 2.5$ min\n\nNow, add them up:\n$$ \\text{Total Time} = 5 + 10 + 10 + 2.5 + 2.5 + 2.5 $$\n\nGroup the integers and the halves:\n*   Integers: $5 + 10 + 10 = 25$ minutes\n*   Halves: $2.5 + 2.5 + 2.5 = 7.5$ minutes\n\nAdd the two groups together:\n$$ \\text{Total Time} = 25 + 7.5 = 32.5 $$\n\nThe Rubik's cube takes 32.5 minutes to complete.\n\nFINAL ANSWER: 32.5",
+  "latency_s": 4.762109994888306,
+  "ollama_load_duration_s": 0.000475843,
+  "ollama_total_duration_s": 4.761207361,
+  "prompt_tokens": 109,
+  "output_tokens": 393,
+  "attempt": 1,
+  "error": null
+}

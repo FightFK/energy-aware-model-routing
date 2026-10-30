@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063441_f11291e1",
+  "query_id": "mbpp_db55da3fc3098e9c",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the cube sum of first n even natural numbers.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:41.923869+00:00",
+  "request_end": "2026-10-30T06:34:43.458215+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.535685678012669,
+    "cpu_package_energy_j": 24.74,
+    "cpu_core_energy_j": 21.99,
+    "cpu_package_avg_power_w": 16.110067544561616,
+    "cpu_core_avg_power_w": 14.319336511920367,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 116.32102357629563,
+    "gpu_avg_power_w": 75.74533333333333,
+    "gpu_peak_power_w": 83.19,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.164e-06,
+    "preflight_health_model_residency_s": 0.004050584,
+    "measurement_setup_s": 0.000633598,
+    "switch_unload_s": 0.000696762,
+    "request_wall_s": 1.534347679,
+    "ollama_load_s": 0.00047771,
+    "ollama_total_s": 1.533580286,
+    "ollama_after_load_s": 1.533102576,
+    "http_minus_ollama_s": 0.0007673929999998386,
+    "measurement_finalize_s": 0.035798113,
+    "postflight_residency_s": 0.003691413,
+    "observed_decision_to_response_s": 1.539904505,
+    "minimal_hot_route_path_s": 1.5343518429999998,
+    "minimal_route_path_with_unload_s": 1.5350486049999998
+  },
+  "model_was_loaded_before": true,
+  "response": "def cube_sum(n):\n    \"\"\"\n    Calculate the sum of the cubes of the first n even natural numbers.\n    \n    Parameters:\n        n (int): The number of even natural numbers to include.\n        \n    Returns:\n        int: The sum of the cubes of the first n even natural numbers.\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"n must be a non-negative integer.\")\n    \n    total = 0\n    for i in range(2, n + 1, 2):\n        total += i ** 3\n    \n    return total",
+  "latency_s": 1.5343232154846191,
+  "ollama_load_duration_s": 0.00047771,
+  "ollama_total_duration_s": 1.533580286,
+  "prompt_tokens": 49,
+  "output_tokens": 127,
+  "attempt": 1,
+  "error": null
+}

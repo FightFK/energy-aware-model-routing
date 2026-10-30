@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064057_805580da",
+  "query_id": "gsm8k_85e36899399df701",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nColby loves going to the movies and every month his parents give him $150 to spend at the movies. Tickets for Fridays and Saturdays cost $10. Tickets for any other day cost $7. Popcorn costs $8 and boxes of candy cost $2. It is the last day of the month and it's a Friday. He wants to make sure he gets a popcorn and box of candy that night. How many movies can he see if he already saw 5 movies on a Friday or Saturday, 8 movies on other days, had 2 tubs of popcorn, and four boxes of candy that month?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:57.364631+00:00",
+  "request_end": "2026-10-30T06:41:03.537893+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.174978406023001,
+    "cpu_package_energy_j": 90.73,
+    "cpu_core_energy_j": 79.73,
+    "cpu_package_avg_power_w": 14.6931687909229,
+    "cpu_core_avg_power_w": 12.911786043208233,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 498.5846878947008,
+    "gpu_avg_power_w": 80.74274193548388,
+    "gpu_peak_power_w": 83.19,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.869e-06,
+    "preflight_health_model_residency_s": 0.005473246,
+    "measurement_setup_s": 0.000763345,
+    "switch_unload_s": 0.000941427,
+    "request_wall_s": 6.173264813,
+    "ollama_load_s": 0.000404149,
+    "ollama_total_s": 6.172467745,
+    "ollama_after_load_s": 6.172063595999999,
+    "http_minus_ollama_s": 0.000797068000000678,
+    "measurement_finalize_s": 0.118300845,
+    "postflight_residency_s": 0.003610045,
+    "observed_decision_to_response_s": 6.180707664,
+    "minimal_hot_route_path_s": 6.173268682000001,
+    "minimal_route_path_with_unload_s": 6.174210109000001
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total number of tickets Popcorn and Candy can buy given the constraints on his spending.\n\n**1. Analyze the Costs:**\n*   **Friday or Saturday:** Cost = $10 per ticket.\n*   **Other days (Monday through Thursday):** Cost = $7 per ticket.\n*   **Popcorn:** Cost = $8.\n*   **Candy:** Cost = $2.\n\n**2. Analyze the Constraints:**\n*   **Spending Limit:** He has $150 for the month.\n*   **Movie History:**\n    *   5 movies on Friday or Saturday.\n    *   8 movies on other days.\n    *   Total movie tickets seen = $5 + 8 = 13$ tickets.\n*   **Stocks:**\n    *   2 tubs of popcorn.\n    *   4 boxes of candy.\n\n**3. Determine the Maximum Number of Tickets He Can Buy:**\nWe need to find the maximum number of movies he can see such that his total cost does not exceed $150.\n\n*   **Cost per movie:**\n    *   Friday/Saturday: $10\n    *   Other days: $7\n    *   Average cost = $(10 + 7) / 2 = 8.5$ (This is the average ticket price).\n\n*   **Calculate Maximum Possible Tickets:**\n    If he buys tickets at the average price ($8.5), he can buy $\\$150 / \\$8.5 \\approx 17.64$. Since he cannot buy a fraction of a movie, the maximum number of movies he can see is **17**.\n\n*   **Check if this limit fits within his stock:**\n    *   He has 2 tubs of popcorn ($20$ units).\n    *   He has 4 boxes of candy ($8$ units).\n    *   Total available items = $20 + 8 = 28$.\n\n*   **Calculate Cost for 17 Movies:**\n    *   Number of movies = 17.\n    *   Average cost per movie = $8.5$.\n    *   Total cost = $17 \\times 8.5 = 144.5$.\n    *   Since $144.5 \\le 15",
+  "latency_s": 6.173234939575195,
+  "ollama_load_duration_s": 0.000404149,
+  "ollama_total_duration_s": 6.172467745,
+  "prompt_tokens": 164,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T083843_55285989",
+  "query_id": "gsm8k_234666d765f4c0a2",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA class of 50 students has various hobbies. 10 like to bake, 5 like to play basketball, and the rest like to either play video games or play music. How many like to play video games if the number that like to play music is twice the number that prefer playing basketball?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 376,
+      "prompt_word_count": 69,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.013297872340425532,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 52,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:38:43.431051+00:00",
+  "request_end": "2026-10-27T08:39:18.014562+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 34.69982211699971,
+    "cpu_package_energy_j": 2423.47,
+    "cpu_core_energy_j": 2346.0,
+    "cpu_package_avg_power_w": 69.84099203242667,
+    "cpu_core_avg_power_w": 67.6084157460472,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1345.86528904606,
+    "gpu_avg_power_w": 38.78594202898551,
+    "gpu_peak_power_w": 74.51,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000182472,
+    "preflight_health_model_residency_s": 0.005862933,
+    "measurement_setup_s": 0.001146737,
+    "switch_unload_s": 0.115149806,
+    "request_wall_s": 34.583513351,
+    "ollama_load_s": 5.595707904,
+    "ollama_total_s": 34.582525771,
+    "ollama_after_load_s": 28.986817867,
+    "http_minus_ollama_s": 0.000987580000000321,
+    "measurement_finalize_s": 0.115473039,
+    "postflight_residency_s": 0.001226794,
+    "observed_decision_to_response_s": 34.706080643,
+    "minimal_hot_route_path_s": 34.583695823,
+    "minimal_route_path_with_unload_s": 34.698845629
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the number of students who like to play video games, let's break down the information given:\n\n1.  **Total students**: 50\n2.  **Students who like to bake**: 10\n3.  **Students who like to play basketball**: 5\n4.  **Remaining students**: These are the ones who like either video games or music.\n    *   Calculation: $50 - 10 (\\text{bake}) - 5 (\\text{basketball}) = 35$ students.\n5.  **Relationship between music and basketball lovers**: The number of students who like to play music is twice the number that prefer playing basketball.\n    *   Calculation: $2 \\times 5 (\\text{basketball}) = 10$ students like music.\n6.  **Students who like video games**: This is the remainder of the group after subtracting those who like music from the total remaining group.\n    *   Total remaining (games + music) = 35\n    *   Music lovers = 10\n    *   Video game lovers = $35 - 10 = 25$\n\nFINAL ANSWER: 25",
+  "latency_s": 34.583473443984985,
+  "ollama_load_duration_s": 5.595707904,
+  "ollama_total_duration_s": 34.582525771,
+  "prompt_tokens": 98,
+  "output_tokens": 257,
+  "attempt": 1,
+  "error": null
+}

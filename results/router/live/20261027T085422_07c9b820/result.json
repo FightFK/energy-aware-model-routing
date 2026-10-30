@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085422_07c9b820",
+  "query_id": "mbpp_620c9c332101a5ba",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the vertex of a parabola.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 156,
+      "prompt_word_count": 26,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:54:22.049841+00:00",
+  "request_end": "2026-10-27T08:54:25.926292+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.8787920779996057,
+    "cpu_package_energy_j": 38.16,
+    "cpu_core_energy_j": 31.15,
+    "cpu_package_avg_power_w": 9.838114349166172,
+    "cpu_core_avg_power_w": 8.03085068072658,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 324.0402575685148,
+    "gpu_avg_power_w": 83.54153846153847,
+    "gpu_peak_power_w": 85.99,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000123631,
+    "preflight_health_model_residency_s": 0.005776443,
+    "measurement_setup_s": 0.001233316,
+    "switch_unload_s": 0.001066801,
+    "request_wall_s": 3.876475725,
+    "ollama_load_s": 0.000483837,
+    "ollama_total_s": 3.874335216,
+    "ollama_after_load_s": 3.873851379,
+    "http_minus_ollama_s": 0.002140509000000179,
+    "measurement_finalize_s": 0.115823065,
+    "postflight_residency_s": 0.001301435,
+    "observed_decision_to_response_s": 3.884915171,
+    "minimal_hot_route_path_s": 3.8765993560000003,
+    "minimal_route_path_with_unload_s": 3.877666157
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\nimport math\n\ndef find_vertex(a, b, c):\n    \"\"\"\n    Find the vertex of a parabola given in the form ax^2 + bx + c.\n    \n    Parameters:\n    a (float): Coefficient of x^2\n    b (float): Coefficient of x\n    c (float): Constant term\n    \n    Returns:\n    tuple: (x, y) coordinates of the vertex\n    \"\"\"\n    if a == 0:\n        raise ValueError(\"The coefficient 'a' must not be zero for a valid parabola.\")\n    \n    h = -b / (2 * a)\n    k = c - b * h / a\n    \n    return h, k\n```",
+  "latency_s": 3.8763678073883057,
+  "ollama_load_duration_s": 0.000483837,
+  "ollama_total_duration_s": 3.874335216,
+  "prompt_tokens": 45,
+  "output_tokens": 155,
+  "attempt": 1,
+  "error": null
+}

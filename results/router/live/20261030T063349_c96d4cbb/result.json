@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063349_c96d4cbb",
+  "query_id": "gsm8k_274897360371d52c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nSam ran 3 miles on Monday, Wednesday and Friday.  On Tuesday and Thursday, Sam ran 5 miles.  How many miles did Sam run this week?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:49.537779+00:00",
+  "request_end": "2026-10-30T06:33:52.191933+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.6559721600206103,
+    "cpu_package_energy_j": 41.3,
+    "cpu_core_energy_j": 36.61,
+    "cpu_package_avg_power_w": 15.549861787587227,
+    "cpu_core_avg_power_w": 13.784030025268,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 211.0384401964684,
+    "gpu_avg_power_w": 79.45807692307692,
+    "gpu_peak_power_w": 83.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.603e-06,
+    "preflight_health_model_residency_s": 0.004955781,
+    "measurement_setup_s": 0.000813371,
+    "switch_unload_s": 0.000983638,
+    "request_wall_s": 2.654165336,
+    "ollama_load_s": 0.000375949,
+    "ollama_total_s": 2.652891668,
+    "ollama_after_load_s": 2.652515719,
+    "http_minus_ollama_s": 0.001273668000000061,
+    "measurement_finalize_s": 0.011487301,
+    "postflight_residency_s": 0.002478097,
+    "observed_decision_to_response_s": 2.661166399,
+    "minimal_hot_route_path_s": 2.6541689390000003,
+    "minimal_route_path_with_unload_s": 2.655152577
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to count the total number of days in the week and multiply the distance Sam ran by that number.\n\n1.  **Identify the days:** The weeks consist of Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, and Sunday. There are 7 days in a week.\n2.  **Count the miles on each day:**\n    *   Monday: 3 miles\n    *   Wednesday: 3 miles\n    *   Friday: 3 miles\n    *   Tuesday: 5 miles\n    *   Thursday: 5 miles\n    *   Saturday: 0 miles (not mentioned)\n    *   Sunday: 0 miles (not mentioned)\n3.  **Calculate the total:**\n    *   Total miles = $3 + 3 + 3 + 5 + 5 + 0 + 0$\n    *   Total miles = $9 + 10$\n    *   Total miles = $19$\n\nFinal Answer: 19",
+  "latency_s": 2.654107093811035,
+  "ollama_load_duration_s": 0.000375949,
+  "ollama_total_duration_s": 2.652891668,
+  "prompt_tokens": 70,
+  "output_tokens": 218,
+  "attempt": 1,
+  "error": null
+}

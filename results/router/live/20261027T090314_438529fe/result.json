@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T090314_438529fe",
+  "query_id": "gsm8k_6e4001871c0cf27c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nLee used to be able to run the 400-meter hurdles two seconds faster than Gerald would run the 400-meter hurdles.  But Gerald changed his diet, which improved his speed by 10%.  If Lee runs the 400-meter hurdles in 38 seconds, how fast can Gerald, with his improved diet, run the 400-meter hurdles, in seconds?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 414,
+      "prompt_word_count": 75,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 6,
+      "numeric_character_ratio": 0.03864734299516908,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 58,
+      "question_numeric_literal_count": 6
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T09:03:14.063929+00:00",
+  "request_end": "2026-10-27T09:04:08.102698+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 54.040986992999024,
+    "cpu_package_energy_j": 4526.72,
+    "cpu_core_energy_j": 4400.63,
+    "cpu_package_avg_power_w": 83.76456929971383,
+    "cpu_core_avg_power_w": 81.43134026345778,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 2096.221812218436,
+    "gpu_avg_power_w": 38.78948051948052,
+    "gpu_peak_power_w": 66.49,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00020737,
+    "preflight_health_model_residency_s": 0.005657063,
+    "measurement_setup_s": 0.001204814,
+    "switch_unload_s": 0.00100169,
+    "request_wall_s": 54.03876924,
+    "ollama_load_s": 0.000486265,
+    "ollama_total_s": 54.03778861,
+    "ollama_after_load_s": 54.037302345,
+    "http_minus_ollama_s": 0.000980630000000815,
+    "measurement_finalize_s": 0.115202494,
+    "postflight_residency_s": 0.000965679,
+    "observed_decision_to_response_s": 54.047075355,
+    "minimal_hot_route_path_s": 54.03897661,
+    "minimal_route_path_with_unload_s": 54.0399783
+  },
+  "model_was_loaded_before": true,
+  "response": "Let $L$ be Lee's time to run the 400-meter hurdles.\nLet $G_{old}$ be Gerald's original time.\nLet $G_{new}$ be Gerald's new time after the diet improvement.\n\nFrom the problem, we know:\n1. Lee runs in 38 seconds: $L = 38$.\n2. Lee used to run two seconds faster than Gerald. \"Faster\" in terms of time means a smaller time value. So, Lee's original time was 2 seconds less than Gerald's original time:\n   $L = G_{old} - 2$\n   Substituting $L = 38$:\n   $38 = G_{old} - 2$\n   $G_{old} = 40$ seconds.\n\n3. Gerald's diet improved his speed by 10%.\n   Speed ($v$) is inversely proportional to time ($t$) for a fixed distance ($d$), since $v = d/t$.\n   If speed increases by 10%, the new speed $v_{new}$ is $1.10 \\times v_{old}$.\n   Since $t = d/v$, the new time $G_{new}$ will be:\n   $G_{new} = \\frac{d}{v_{new}} = \\frac{d}{1.10 \\times v_{old}} = \\frac{1}{1.10} \\times \\frac{d}{v_{old}} = \\frac{G_{old}}{1.10}$.\n\n   Alternatively, we can think about the time reduction directly. A 10% increase in speed means the time taken decreases by a factor of $1/1.1$.\n   Calculation:\n   $G_{new} = \\frac{40}{1.1}$\n   $G_{new} = \\frac{400}{11}$\n   $G_{new} \\approx 36.3636...$\n\nLet's re-read carefully to ensure \"improved his speed by 10%\" is interpreted correctly.\nOriginal Speed $v$. New Speed $1.1v$.\nNew Time = Distance / (1.1 * Original Speed) = (Distance / Original Speed) / 1.1 = Old Time / 1.1.\nOld Time = 40",
+  "latency_s": 54.038738489151,
+  "ollama_load_duration_s": 0.000486265,
+  "ollama_total_duration_s": 54.03778861,
+  "prompt_tokens": 120,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

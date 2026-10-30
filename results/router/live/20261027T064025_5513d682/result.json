@@ -1,0 +1,52 @@
+{
+  "run_id": "20261027T064025_5513d682",
+  "query_id": "gsm8k_a0d177b4967a6d99",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 200,
+      "prompt_word_count": 39,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.01,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 22,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "request_start": "2026-10-27T06:40:25.564470+00:00",
+  "request_end": "2026-10-27T06:40:37.265389+00:00",
+  "loaded_models_before": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 11.702191045999939,
+    "cpu_package_energy_j": 447.15,
+    "cpu_core_energy_j": 424.21,
+    "cpu_package_avg_power_w": 38.21079302519552,
+    "cpu_core_avg_power_w": 36.25047637083349,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 524.8947177013167,
+    "gpu_avg_power_w": 44.854396551724136,
+    "gpu_peak_power_w": 86.55,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "response": "To find out how old Ann's brother will be in 3 years, we first need to determine his current age.\n\n1.  **Find Ann's current age:** The problem states Ann is 9 years old.\n2.  **Calculate the brother's current age:** His age is twice Ann's age.\n    $$9 \\times 2 = 18$$\n    So, the brother is currently 18 years old.\n3.  **Calculate the brother's age in 3 years:** Add 3 to his current age.\n    $$18 + 3 = 21$$\n\nFINAL ANSWER: 21",
+  "latency_s": 11.700887680053711,
+  "ollama_load_duration_s": 6.320523732,
+  "ollama_total_duration_s": 11.699906902,
+  "prompt_tokens": 62,
+  "output_tokens": 137,
+  "attempt": 1,
+  "error": null
+}

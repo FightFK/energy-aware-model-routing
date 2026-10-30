@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064857_fa558c46",
+  "query_id": "gsm8k_2c69bc9b34fb0800",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nGerald works at a daycare that pays him $30 every day. He worked for an entire week and spent a total of $100. How much does he have left?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:57.609858+00:00",
+  "request_end": "2026-10-30T06:49:00.702839+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.094827063003322,
+    "cpu_package_energy_j": 43.95,
+    "cpu_core_energy_j": 38.36,
+    "cpu_package_avg_power_w": 14.201116606932302,
+    "cpu_core_avg_power_w": 12.394876747256498,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 244.14591534377885,
+    "gpu_avg_power_w": 78.8883870967742,
+    "gpu_peak_power_w": 82.62,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.063e-06,
+    "preflight_health_model_residency_s": 0.005055963,
+    "measurement_setup_s": 0.000859582,
+    "switch_unload_s": 0.000970782,
+    "request_wall_s": 3.092984578,
+    "ollama_load_s": 0.000383264,
+    "ollama_total_s": 3.091884184,
+    "ollama_after_load_s": 3.09150092,
+    "http_minus_ollama_s": 0.001100393999999838,
+    "measurement_finalize_s": 0.117996043,
+    "postflight_residency_s": 0.003367472,
+    "observed_decision_to_response_s": 3.100110259,
+    "minimal_hot_route_path_s": 3.092988641,
+    "minimal_route_path_with_unload_s": 3.093959423
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total number of days in a week and then calculate the remaining amount after spending the full week's salary.\n\n1.  **Identify the weekly pay**: Gerald earns $30 per day.\n2.  **Determine the number of days in a week**: A standard week consists of 7 days.\n3.  **Calculate the total earnings for the week**:\n    $$ \\text{Total Earnings} = \\text{Days} \\times \\text{Daily Pay} $$\n    $$ \\text{Total Earnings} = 7 \\times 30 = 210 \\text{ dollars} $$\n4.  **Identify the total spent**: The problem states he spent a total of $100.\n5.  **Calculate the remaining amount**:\n    $$ \\text{Remaining Amount} = \\text{Total Earnings} - \\text{Spent} $$\n    $$ \\text{Remaining Amount} = 210 - 100 = 110 \\text{ dollars} $$\n\nThe final result is $110.\n\nFINAL ANSWER: 110",
+  "latency_s": 3.092942476272583,
+  "ollama_load_duration_s": 0.000383264,
+  "ollama_total_duration_s": 3.091884184,
+  "prompt_tokens": 74,
+  "output_tokens": 250,
+  "attempt": 1,
+  "error": null
+}

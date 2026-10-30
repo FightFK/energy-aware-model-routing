@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062512_321409c8",
+  "query_id": "squad_v2_097a77f984d0f9b8",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nBritish settlers outnumbered the French 20 to 1 with a population of about 1.5 million ranged along the eastern coast of the continent, from Nova Scotia and Newfoundland in the north, to Georgia in the south. Many of the older colonies had land claims that extended arbitrarily far to the west, as the extent of the continent was unknown at the time their provincial charters were granted. While their population centers were along the coast, the settlements were growing into the interior. Nova Scotia, which had been captured from France in 1713, still had a significant French-speaking population. Britain also claimed Rupert's Land, where the Hudson's Bay Company traded for furs with local tribes.\n\nQuestion: What was the ratio of British settler to French?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:12.009398+00:00",
+  "request_end": "2026-10-30T06:25:12.219277+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.21105721397907473,
+    "cpu_package_energy_j": 7.48,
+    "cpu_core_energy_j": 7.07,
+    "cpu_package_avg_power_w": 35.44062701757072,
+    "cpu_core_avg_power_w": 33.49802580404077,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.587452241712016,
+    "gpu_avg_power_w": 59.64,
+    "gpu_peak_power_w": 60.22,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.768e-06,
+    "preflight_health_model_residency_s": 0.004142942,
+    "measurement_setup_s": 0.00050166,
+    "switch_unload_s": 0.000653423,
+    "request_wall_s": 0.209890334,
+    "ollama_load_s": 0.000446953,
+    "ollama_total_s": 0.208737379,
+    "ollama_after_load_s": 0.208290426,
+    "http_minus_ollama_s": 0.001152955000000011,
+    "measurement_finalize_s": 0.035685078,
+    "postflight_residency_s": 0.002269868,
+    "observed_decision_to_response_s": 0.215368832,
+    "minimal_hot_route_path_s": 0.209894102,
+    "minimal_route_path_with_unload_s": 0.210547525
+  },
+  "model_was_loaded_before": true,
+  "response": "20 to 1",
+  "latency_s": 0.20982956886291504,
+  "ollama_load_duration_s": 0.000446953,
+  "ollama_total_duration_s": 0.208737379,
+  "prompt_tokens": 195,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

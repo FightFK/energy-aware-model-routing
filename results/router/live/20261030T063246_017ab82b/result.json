@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063246_017ab82b",
+  "query_id": "squad_v2_a124ead5576969ab",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn the 1840s and 50s, there were attempts to overcome this problem by means of various patent valve gears with a separate, variable cutoff expansion valve riding on the back of the main slide valve; the latter usually had fixed or limited cutoff. The combined setup gave a fair approximation of the ideal events, at the expense of increased friction and wear, and the mechanism tended to be complicated. The usual compromise solution has been to provide lap by lengthening rubbing surfaces of the valve in such a way as to overlap the port on the admission side, with the effect that the exhaust side remains open for a longer period after cut-off on the admission side has occurred. This expedient has since been generally considered satisfactory for most purposes and makes possible the use of the simpler Stephenson, Joy and Walschaerts motions. Corliss, and later, poppet valve gears had separate admission and exhaust valves driven by trip mechanisms or cams profiled so as to give ideal events; most of these gears never succeeded outside of the stationary marketplace due to various other issues including leakage and more delicate mechanisms.\n\nQuestion: How is lap provided by overlapping the stationary marketplace port?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:46.957879+00:00",
+  "request_end": "2026-10-30T06:32:47.716492+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.7598823229782283,
+    "cpu_package_energy_j": 15.34,
+    "cpu_core_energy_j": 13.87,
+    "cpu_package_avg_power_w": 20.1873362968591,
+    "cpu_core_avg_power_w": 18.25282623451341,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 55.31088443668151,
+    "gpu_avg_power_w": 72.78875,
+    "gpu_peak_power_w": 76.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.852e-06,
+    "preflight_health_model_residency_s": 0.003843242,
+    "measurement_setup_s": 0.000605253,
+    "switch_unload_s": 0.000655099,
+    "request_wall_s": 0.758613964,
+    "ollama_load_s": 0.000362388,
+    "ollama_total_s": 0.757935894,
+    "ollama_after_load_s": 0.7575735060000001,
+    "http_minus_ollama_s": 0.0006780699999999751,
+    "measurement_finalize_s": 0.11827736,
+    "postflight_residency_s": 0.003141624,
+    "observed_decision_to_response_s": 0.763887707,
+    "minimal_hot_route_path_s": 0.758617816,
+    "minimal_route_path_with_unload_s": 0.759272915
+  },
+  "model_was_loaded_before": true,
+  "response": "lap by lengthening rubbing surfaces of the valve in such a way as to overlap the port on the admission side, with the effect that the exhaust side remains open for a longer period after cut-off on the admission side has occurred.",
+  "latency_s": 0.7585887908935547,
+  "ollama_load_duration_s": 0.000362388,
+  "ollama_total_duration_s": 0.757935894,
+  "prompt_tokens": 277,
+  "output_tokens": 47,
+  "attempt": 1,
+  "error": null
+}

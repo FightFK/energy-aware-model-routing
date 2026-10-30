@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080800_51a0f157",
+  "query_id": "squad_v2_584c4d47f5212fca",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAs Fortnow & Homer (2003) point out, the beginning of systematic studies in computational complexity is attributed to the seminal paper \"On the Computational Complexity of Algorithms\" by Juris Hartmanis and Richard Stearns (1965), which laid out the definitions of time and space complexity and proved the hierarchy theorems. Also, in 1965 Edmonds defined a \"good\" algorithm as one with running time bounded by a polynomial of the input size.\n\nQuestion: What seminal paper is commonly considered the beginning of sociology studies?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 642,
+      "prompt_word_count": 97,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.018691588785046728,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:08:00.682308+00:00",
+  "request_end": "2026-10-27T08:08:05.371480+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.8594097229997715,
+    "cpu_package_energy_j": 186.85,
+    "cpu_core_energy_j": 177.95,
+    "cpu_package_avg_power_w": 38.451172189830345,
+    "cpu_core_avg_power_w": 36.61967402290773,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 186.4990832836031,
+    "gpu_avg_power_w": 38.37895833333334,
+    "gpu_peak_power_w": 46.72,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000154468,
+    "preflight_health_model_residency_s": 0.00505725,
+    "measurement_setup_s": 0.001201247,
+    "switch_unload_s": 0.169023924,
+    "request_wall_s": 4.689171015,
+    "ollama_load_s": 2.975921534,
+    "ollama_total_s": 4.688355466,
+    "ollama_after_load_s": 1.7124339320000002,
+    "http_minus_ollama_s": 0.0008155490000003596,
+    "measurement_finalize_s": 0.03563438,
+    "postflight_residency_s": 0.003695647,
+    "observed_decision_to_response_s": 4.864843761,
+    "minimal_hot_route_path_s": 4.689325483,
+    "minimal_route_path_with_unload_s": 4.858349407
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 4.689141273498535,
+  "ollama_load_duration_s": 2.975921534,
+  "ollama_total_duration_s": 4.688355466,
+  "prompt_tokens": 155,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

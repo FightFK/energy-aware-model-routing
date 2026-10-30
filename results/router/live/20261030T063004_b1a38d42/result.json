@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063004_b1a38d42",
+  "query_id": "squad_v2_68af2b6b7aaf215a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe French population numbered about 75,000 and was heavily concentrated along the St. Lawrence River valley, with some also in Acadia (present-day New Brunswick and parts of Nova Scotia, including Île Royale (present-day Cape Breton Island)). Fewer lived in New Orleans, Biloxi, Mississippi, Mobile, Alabama and small settlements in the Illinois Country, hugging the east side of the Mississippi River and its tributaries. French fur traders and trappers traveled throughout the St. Lawrence and Mississippi watersheds, did business with local tribes, and often married Indian women. Traders married daughters of chiefs, creating high-ranking unions.\n\nQuestion: What was French population in North America?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:30:04.628970+00:00",
+  "request_end": "2026-10-30T06:30:05.656217+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.0292205369914882,
+    "cpu_package_energy_j": 14.6,
+    "cpu_core_energy_j": 12.78,
+    "cpu_package_avg_power_w": 14.185492297576204,
+    "cpu_core_avg_power_w": 12.417163805686567,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 76.51431316102124,
+    "gpu_avg_power_w": 74.34200000000001,
+    "gpu_peak_power_w": 76.19,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.32e-06,
+    "preflight_health_model_residency_s": 0.005662702,
+    "measurement_setup_s": 0.000899008,
+    "switch_unload_s": 0.001053934,
+    "request_wall_s": 1.027254582,
+    "ollama_load_s": 0.00057331,
+    "ollama_total_s": 1.025935816,
+    "ollama_after_load_s": 1.025362506,
+    "http_minus_ollama_s": 0.0013187660000000268,
+    "measurement_finalize_s": 0.035746197,
+    "postflight_residency_s": 0.002586309,
+    "observed_decision_to_response_s": 1.035135547,
+    "minimal_hot_route_path_s": 1.027258902,
+    "minimal_route_path_with_unload_s": 1.028312836
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that the French population numbered about 75,000. It does not specify a total for all of North America, only the concentration along the St. Lawrence River valley and some settlements in Acadia (New Brunswick and Nova Scotia). Therefore, based strictly on the context given, the answer is unavailable.\n\nUNANSWERABLE",
+  "latency_s": 1.0271985530853271,
+  "ollama_load_duration_s": 0.00057331,
+  "ollama_total_duration_s": 1.025935816,
+  "prompt_tokens": 182,
+  "output_tokens": 73,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T081259_ce6f1ddf",
+  "query_id": "gsm8k_8b6cd7c429e83373",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA bumper car rink has 12 red cars. They have 2 fewer green cars than they have red cars. They have 3 times the number of blue cars as they have green cars. The rink also has yellow cars.  If the rink has 75 cars in total how many yellow cars do they have?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 360,
+      "prompt_word_count": 71,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.016666666666666666,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 54,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:12:59.854619+00:00",
+  "request_end": "2026-10-27T08:13:31.393267+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 31.54098296400025,
+    "cpu_package_energy_j": 2609.68,
+    "cpu_core_energy_j": 2536.36,
+    "cpu_package_avg_power_w": 82.73933640491151,
+    "cpu_core_avg_power_w": 80.41474176295998,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1226.8859768852178,
+    "gpu_avg_power_w": 38.89815286624204,
+    "gpu_peak_power_w": 61.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00020248,
+    "preflight_health_model_residency_s": 0.004743957,
+    "measurement_setup_s": 0.001276765,
+    "switch_unload_s": 0.001042923,
+    "request_wall_s": 31.538649987,
+    "ollama_load_s": 0.000524363,
+    "ollama_total_s": 31.537580043,
+    "ollama_after_load_s": 31.537055679999998,
+    "http_minus_ollama_s": 0.001069944000001044,
+    "measurement_finalize_s": 0.004869877,
+    "postflight_residency_s": 0.001254508,
+    "observed_decision_to_response_s": 31.546143103,
+    "minimal_hot_route_path_s": 31.538852466999998,
+    "minimal_route_path_with_unload_s": 31.539895389999998
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the number of yellow cars, let's break down the information given for each color:\n\n1.  **Red cars**: The problem states there are **12** red cars.\n2.  **Green cars**: There are 2 fewer green cars than red cars.\n    *   Calculation: $12 - 2 = 10$ green cars.\n3.  **Blue cars**: There are 3 times the number of blue cars as they have green cars.\n    *   Calculation: $3 \\times 10 = 30$ blue cars.\n4.  **Total cars**: The rink has **75** cars in total.\n\nNow, we can set up an equation to find the number of yellow cars ($Y$):\n$$ \\text{Red} + \\text{Green} + \\text{Blue} + \\text{Yellow} = \\text{Total} $$\n$$ 12 + 10 + 30 + Y = 75 $$\n\nFirst, sum the known quantities:\n$$ 12 + 10 + 30 = 52 $$\n\nSubstitute this back into the equation:\n$$ 52 + Y = 75 $$\n\nSolve for $Y$:\n$$ Y = 75 - 52 $$\n$$ Y = 23 $$\n\nFINAL ANSWER: 23",
+  "latency_s": 31.53861093521118,
+  "ollama_load_duration_s": 0.000524363,
+  "ollama_total_duration_s": 31.537580043,
+  "prompt_tokens": 102,
+  "output_tokens": 297,
+  "attempt": 1,
+  "error": null
+}

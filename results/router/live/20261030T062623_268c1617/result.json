@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062623_268c1617",
+  "query_id": "squad_v2_2dfc4a1c9e9e708f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn 1965, at the instigation of Warner Sinback, a data network based on this voice-phone network was designed to connect GE's four computer sales and service centers (Schenectady, Phoenix, Chicago, and Phoenix) to facilitate a computer time-sharing service, apparently the world's first commercial online service. (In addition to selling GE computers, the centers were computer service bureaus, offering batch processing services. They lost money from the beginning, and Sinback, a high-level marketing manager, was given the job of turning the business around. He decided that a time-sharing system, based on Kemney's work at Dartmouth—which used a computer on loan from GE—could be profitable. Warner was right.)\n\nQuestion: What work was completed at Dartmouth? \nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:26:23.304501+00:00",
+  "request_end": "2026-10-30T06:26:24.535149+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.2320890099799726,
+    "cpu_package_energy_j": 21.65,
+    "cpu_core_energy_j": 19.45,
+    "cpu_package_avg_power_w": 17.571782415583687,
+    "cpu_core_avg_power_w": 15.786197135478186,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 93.51042215327166,
+    "gpu_avg_power_w": 75.89583333333333,
+    "gpu_peak_power_w": 79.71,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.514e-06,
+    "preflight_health_model_residency_s": 0.004094804,
+    "measurement_setup_s": 0.000605869,
+    "switch_unload_s": 0.000824212,
+    "request_wall_s": 1.230651406,
+    "ollama_load_s": 0.00061271,
+    "ollama_total_s": 1.22992071,
+    "ollama_after_load_s": 1.229308,
+    "http_minus_ollama_s": 0.0007306959999999751,
+    "measurement_finalize_s": 0.035881008,
+    "postflight_residency_s": 0.003338811,
+    "observed_decision_to_response_s": 1.23634894,
+    "minimal_hot_route_path_s": 1.23065492,
+    "minimal_route_path_with_unload_s": 1.231479132
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text does not mention any work completed at Dartmouth. It only discusses the connection between GE's centers and a data network designed by Warner Sinback in 1965, which utilized a computer on loan from GE to facilitate a time-sharing service. The context mentions that Kemney's work was used for this purpose, but it does not state what specific tasks or projects were carried out at Dartmouth as part of the solution described.",
+  "latency_s": 1.230623483657837,
+  "ollama_load_duration_s": 0.00061271,
+  "ollama_total_duration_s": 1.22992071,
+  "prompt_tokens": 199,
+  "output_tokens": 91,
+  "attempt": 1,
+  "error": null
+}

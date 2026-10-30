@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062416_0b1a3831",
+  "query_id": "squad_v2_59d19ebbf1a8ff35",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Rhine is the longest river in Germany. It is here that the Rhine encounters some more of its main tributaries, such as the Neckar, the Main and, later, the Moselle, which contributes an average discharge of more than 300 m3/s (11,000 cu ft/s). Northeastern France drains to the Rhine via the Moselle; smaller rivers drain the Vosges and Jura Mountains uplands. Most of Luxembourg and a very small part of Belgium also drain to the Rhine via the Moselle. As it approaches the Dutch border, the Rhine has an annual mean discharge of 2,290 m3/s (81,000 cu ft/s) and an average width of 400 m (1,300 ft).\n\nQuestion: How wide is the Moselle?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:16.595259+00:00",
+  "request_end": "2026-10-30T06:24:17.366304+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.7723764130205382,
+    "cpu_package_energy_j": 15.93,
+    "cpu_core_energy_j": 14.43,
+    "cpu_package_avg_power_w": 20.624658821082367,
+    "cpu_core_avg_power_w": 18.682600551677247,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 51.954864892342776,
+    "gpu_avg_power_w": 67.26625,
+    "gpu_peak_power_w": 75.03,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.705e-06,
+    "preflight_health_model_residency_s": 0.004068849,
+    "measurement_setup_s": 0.000605547,
+    "switch_unload_s": 0.00071515,
+    "request_wall_s": 0.771047531,
+    "ollama_load_s": 0.000502232,
+    "ollama_total_s": 0.770276807,
+    "ollama_after_load_s": 0.769774575,
+    "http_minus_ollama_s": 0.0007707240000000004,
+    "measurement_finalize_s": 0.118396176,
+    "postflight_residency_s": 0.003291841,
+    "observed_decision_to_response_s": 0.776607469,
+    "minimal_hot_route_path_s": 0.771051236,
+    "minimal_route_path_with_unload_s": 0.771766386
+  },
+  "model_was_loaded_before": true,
+  "response": "The text states that the Rhine has an \"average width of 400 m\". However, it does not explicitly state the average width of the Moselle itself. Therefore, based on the provided context alone, the answer is UNANSWERABLE.",
+  "latency_s": 0.7710206508636475,
+  "ollama_load_duration_s": 0.000502232,
+  "ollama_total_duration_s": 0.770276807,
+  "prompt_tokens": 218,
+  "output_tokens": 53,
+  "attempt": 1,
+  "error": null
+}

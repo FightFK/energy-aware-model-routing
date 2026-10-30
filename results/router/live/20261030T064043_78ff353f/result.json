@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064043_78ff353f",
+  "query_id": "mbpp_718127812c05853f",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find sum of even index binomial coefficients.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:43.594595+00:00",
+  "request_end": "2026-10-30T06:40:48.375314+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.782494740997208,
+    "cpu_package_energy_j": 74.98,
+    "cpu_core_energy_j": 66.35,
+    "cpu_package_avg_power_w": 15.678009921735066,
+    "cpu_core_avg_power_w": 13.873512380729814,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 378.2634507146059,
+    "gpu_avg_power_w": 79.09333333333333,
+    "gpu_peak_power_w": 82.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.014e-06,
+    "preflight_health_model_residency_s": 0.003882474,
+    "measurement_setup_s": 0.000717529,
+    "switch_unload_s": 0.00102931,
+    "request_wall_s": 4.780734543,
+    "ollama_load_s": 0.000540983,
+    "ollama_total_s": 4.779338542,
+    "ollama_after_load_s": 4.778797559,
+    "http_minus_ollama_s": 0.0013960010000007017,
+    "measurement_finalize_s": 0.115717642,
+    "postflight_residency_s": 0.001253714,
+    "observed_decision_to_response_s": 4.78654754,
+    "minimal_hot_route_path_s": 4.780738557,
+    "minimal_route_path_with_unload_s": 4.781767867
+  },
+  "model_was_loaded_before": true,
+  "response": "def sum_even_index_binomial_coefficients(n):\n    \"\"\"\n    Calculate the sum of even-indexed binomial coefficients C(n, k) for k = 0, 2, 4, ...\n    \n    Args:\n        n (int): Non-negative integer representing the upper limit of the binomial coefficient.\n        \n    Returns:\n        int: The sum of even-indexed binomial coefficients.\n    \"\"\"\n    if n < 0:\n        raise ValueError(\"n must be a non-negative integer\")\n    \n    total = 0\n    \n    # Iterate through even indices starting from 0\n    for k in range(0, n + 1, 2):\n        # Calculate C(n, k) using the formula C(n, k) = n! / (k! * (n-k)!)\n        numerator = math.factorial(k) * math.factorial(n - k)\n        denominator = math.factorial(k) * math.factorial(n - k)\n        \n        # Avoid division by zero if n < 0 or k is negative\n        if k == 0:\n            total += 1\n        else:\n            total += numerator // denominator\n    \n    return total\n\n# Example usage:\nif __name__ == \"__main__\":\n    print(sum_even_index_binomial_coefficients(5))  # Output: 3 (C(5,0)+C(5,2)+C(5,4)) = 1+10+10 = 21? Wait, let's recalculate.\n    # C(5,0)=1, C(5,2)=10, C(5,4)=5, C(5,6)=0. Sum of even indices: 1 + 10 + 5 = 16.\n    print(sum_even_index_binomial_coefficients(5))",
+  "latency_s": 4.780670166015625,
+  "ollama_load_duration_s": 0.000540983,
+  "ollama_total_duration_s": 4.779338542,
+  "prompt_tokens": 47,
+  "output_tokens": 398,
+  "attempt": 1,
+  "error": null
+}

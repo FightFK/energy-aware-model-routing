@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063802_035c9186",
+  "query_id": "gsm8k_fc95ce176603e9e1",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nFarmer Brown has 60 animals on his farm, all either chickens or cows. He has twice as many chickens as cows. How many legs do the animals have, all together?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:02.640245+00:00",
+  "request_end": "2026-10-30T06:38:08.797441+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.158720581006492,
+    "cpu_package_energy_j": 90.79,
+    "cpu_core_energy_j": 79.88,
+    "cpu_package_avg_power_w": 14.741698183222757,
+    "cpu_core_avg_power_w": 12.970226356160742,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 494.1171810931251,
+    "gpu_avg_power_w": 80.2304918032787,
+    "gpu_peak_power_w": 83.17,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.595e-06,
+    "preflight_health_model_residency_s": 0.004968358,
+    "measurement_setup_s": 0.000770393,
+    "switch_unload_s": 0.000731242,
+    "request_wall_s": 6.157209172,
+    "ollama_load_s": 0.000853811,
+    "ollama_total_s": 6.156027749,
+    "ollama_after_load_s": 6.155173938,
+    "http_minus_ollama_s": 0.0011814230000002368,
+    "measurement_finalize_s": 0.02009823,
+    "postflight_residency_s": 0.002981321,
+    "observed_decision_to_response_s": 6.163853093,
+    "minimal_hot_route_path_s": 6.157212767,
+    "minimal_route_path_with_unload_s": 6.157944009
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n1.  **Define variables:**\n    Let $C$ be the number of chickens and $W$ be the number of cows.\n\n2.  **Set up equations based on the given information:**\n    *   Total number of animals: $C + W = 60$\n    *   Number of chickens is twice as many as cows: $C = 2W$\n\n3.  **Solve for the number of each animal type:**\n    Substitute the expression for $C$ into the total equation:\n    $$2W + W = 60$$\n    $$3W = 60$$\n    $$W = 20$$ (Number of cows)\n\n    Now, find $C$:\n    $$C = 2(20) = 40$$ (Number of chickens)\n\n4.  **Calculate the total number of legs:**\n    *   Number of legs for a chicken: 2\n    *   Number of legs for a cow: 4\n    *   Total legs = $(\\text{Number of chickens} \\times 2) + (\\text{Number of cows} \\times 4)$\n    *   Total legs = $(40 \\times 2) + (20 \\times 4)$\n    *   Total legs = $80 + 80$\n    *   Total legs = $160$\n\nAlternatively, using the ratio method:\n*   Ratio of chickens to cows is $2:1$.\n*   Total parts = $2 + 1 = 3$.\n*   Number of animals = $60$.\n*   Legs per animal = $2 + 4 = 6$.\n*   Total legs = $60 \\times \\frac{2}{3} \\times 6 = 20 \\times 6 = 120$? Wait, let's re-calculate.\n    *   Ratio is $C:W = 2:1$.\n    *   Sum of parts = $3$.\n    *   Total animals = 60.\n    *   Legs per animal = $2+4=6$.\n    *   Total legs = $60 \\times \\frac{2}{3} \\times 6$? No, that's wrong logic.\n    *   Correct calculation",
+  "latency_s": 6.1571502685546875,
+  "ollama_load_duration_s": 0.000853811,
+  "ollama_total_duration_s": 6.156027749,
+  "prompt_tokens": 74,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

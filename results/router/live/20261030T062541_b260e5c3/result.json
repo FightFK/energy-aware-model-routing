@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062541_b260e5c3",
+  "query_id": "gsm8k_011af72a910ac4ac",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThere are 4 snails in one aquarium and 32 snails in another aquarium. The difference between the number of snails in the two aquariums is twice the amount of fish in both aquariums. If both aquariums have the same number of fish in them, how many fish are there in each aquarium?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:41.474534+00:00",
+  "request_end": "2026-10-30T06:25:44.303385+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.830309093988035,
+    "cpu_package_energy_j": 40.65,
+    "cpu_core_energy_j": 35.67,
+    "cpu_package_avg_power_w": 14.362388930009864,
+    "cpu_core_avg_power_w": 12.602863791720834,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 217.54261108730248,
+    "gpu_avg_power_w": 76.86178571428572,
+    "gpu_peak_power_w": 83.02,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.056e-06,
+    "preflight_health_model_residency_s": 0.005286212,
+    "measurement_setup_s": 0.00059945,
+    "switch_unload_s": 0.000834168,
+    "request_wall_s": 2.828861691,
+    "ollama_load_s": 0.000505677,
+    "ollama_total_s": 2.827439261,
+    "ollama_after_load_s": 2.826933584,
+    "http_minus_ollama_s": 0.0014224300000003076,
+    "measurement_finalize_s": 0.020090659,
+    "postflight_residency_s": 0.004067041,
+    "observed_decision_to_response_s": 2.835774907,
+    "minimal_hot_route_path_s": 2.828865747,
+    "minimal_route_path_with_unload_s": 2.8296999150000004
+  },
+  "model_was_loaded_before": true,
+  "response": "Let $F$ be the number of fish in one aquarium and $S_1$ be the number of snails in the first aquarium, and $S_2$ be the number of snails in the second aquarium.\n\nWe are given the following information:\n1.  The total number of snails is 4 in the first aquarium and 32 in the second.\n    $$S_1 = 4$$\n    $$S_2 = 32$$\n2.  The difference between the number of snails is twice the amount of fish in both aquariums.\n    $$|S_1 - S_2| = 2F$$\n    Substituting the values:\n    $$|4 - 32| = 2F$$\n    $$28 = 2F$$\n    $$F = 14$$\n\nThe problem states that both aquariums have the same number of fish. Therefore, the number of fish in each aquarium is $F$.\n\nCalculation:\n$$F = 14$$\n\nFINAL ANSWER: 14",
+  "latency_s": 2.8287951946258545,
+  "ollama_load_duration_s": 0.000505677,
+  "ollama_total_duration_s": 2.827439261,
+  "prompt_tokens": 101,
+  "output_tokens": 231,
+  "attempt": 1,
+  "error": null
+}

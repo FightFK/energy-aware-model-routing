@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063154_30e782b4",
+  "query_id": "gsm8k_43f64dc77762f69f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nHarold sleeps for 10 hours a night.  He works 2 hours less than he sleeps and he walks his dog for an hour each day.  How much free time does Harold have left in his day?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:54.165823+00:00",
+  "request_end": "2026-10-30T06:31:57.285558+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.120936163002625,
+    "cpu_package_energy_j": 47.53,
+    "cpu_core_energy_j": 41.96,
+    "cpu_package_avg_power_w": 15.229404741900202,
+    "cpu_core_avg_power_w": 13.444683841155744,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 238.9801495371207,
+    "gpu_avg_power_w": 76.57322580645162,
+    "gpu_peak_power_w": 81.94,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.842e-06,
+    "preflight_health_model_residency_s": 0.003741607,
+    "measurement_setup_s": 0.000537489,
+    "switch_unload_s": 0.000652358,
+    "request_wall_s": 3.119738334,
+    "ollama_load_s": 0.000517543,
+    "ollama_total_s": 3.118920485,
+    "ollama_after_load_s": 3.118402942,
+    "http_minus_ollama_s": 0.0008178490000001482,
+    "measurement_finalize_s": 0.035993639,
+    "postflight_residency_s": 0.003397363,
+    "observed_decision_to_response_s": 3.124844224,
+    "minimal_hot_route_path_s": 3.119742176,
+    "minimal_route_path_with_unload_s": 3.120394534
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total free time Harold has left in his day, we need to calculate the sum of all activities he performs during a single night.\n\n1.  **Sleep**: Harold sleeps for **10 hours**.\n2.  **Work**: He works **2 hours less** than he sleeps.\n    *   Calculation: $10 - 2 = 8$ hours.\n3.  **Walk the dog**: He walks his dog for an hour each day.\n    *   Since this is a daily activity, we assume it happens once per night (or at least once in the total count of days). The problem asks for \"free time... in his day,\" implying the duration of that specific action.\n    *   Calculation: $1$ hour.\n\nNow, add these durations together to find the total free time:\n$$ \\text{Total Free Time} = \\text{Sleep} + \\text{Work} + \\text{Dog Walk} $$\n$$ \\text{Total Free Time} = 10 + 8 + 1 $$\n$$ \\text{Total Free Time} = 19 \\text{ hours} $$\n\nFINAL ANSWER: 19",
+  "latency_s": 3.119708776473999,
+  "ollama_load_duration_s": 0.000517543,
+  "ollama_total_duration_s": 3.118920485,
+  "prompt_tokens": 81,
+  "output_tokens": 251,
+  "attempt": 1,
+  "error": null
+}

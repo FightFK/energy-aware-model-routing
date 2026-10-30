@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T080323_07f18689",
+  "query_id": "gsm8k_5904c93073387f89",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nFor the children's day celebration, children are to perform mass drills in the presence of the President of the country. They stand 8 in a row and there are 7 rows each for 5 different Schools. How many children can there be in the drill?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 343,
+      "prompt_word_count": 63,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.008746355685131196,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 46,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T08:03:23.400809+00:00",
+  "request_end": "2026-10-27T08:03:57.575105+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 34.24002459300027,
+    "cpu_package_energy_j": 2322.6,
+    "cpu_core_energy_j": 2246.63,
+    "cpu_package_avg_power_w": 67.8328952040184,
+    "cpu_core_avg_power_w": 65.61414679764223,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1308.6930152667978,
+    "gpu_avg_power_w": 38.22114705882353,
+    "gpu_peak_power_w": 53.52,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.00018273,
+    "preflight_health_model_residency_s": 0.005289747,
+    "measurement_setup_s": 0.000885403,
+    "switch_unload_s": 0.064829847,
+    "request_wall_s": 34.17429765,
+    "ollama_load_s": 5.862358778,
+    "ollama_total_s": 34.173306595,
+    "ollama_after_load_s": 28.310947817,
+    "http_minus_ollama_s": 0.000991055000000074,
+    "measurement_finalize_s": 0.004715921,
+    "postflight_residency_s": 0.001256689,
+    "observed_decision_to_response_s": 34.245667068,
+    "minimal_hot_route_path_s": 34.17448038,
+    "minimal_route_path_with_unload_s": 34.239310227
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the total number of children, we need to break down the information given:\n\n1.  **Children per row**: There are 8 children standing in a single row.\n2.  **Number of rows per school**: There are 7 rows for each school.\n3.  **Number of schools**: There are 5 different schools participating.\n\nFirst, calculate the number of children in one school:\n$$ \\text{Children per school} = \\text{Children per row} \\times \\text{Rows per school} $$\n$$ \\text{Children per school} = 8 \\times 7 = 56 $$\n\nNext, calculate the total number of children across all 5 schools:\n$$ \\text{Total children} = \\text{Children per school} \\times \\text{Number of schools} $$\n$$ \\text{Total children} = 56 \\times 5 $$\n\nCalculation:\n$$ 50 \\times 5 = 250 $$\n$$ 6 \\times 5 = 30 $$\n$$ 250 + 30 = 280 $$\n\nFINAL ANSWER: 280",
+  "latency_s": 34.17425894737244,
+  "ollama_load_duration_s": 5.862358778,
+  "ollama_total_duration_s": 34.173306595,
+  "prompt_tokens": 89,
+  "output_tokens": 250,
+  "attempt": 1,
+  "error": null
+}

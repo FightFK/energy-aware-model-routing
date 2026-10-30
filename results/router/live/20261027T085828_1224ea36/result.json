@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085828_1224ea36",
+  "query_id": "gsm8k_99a0b871c9047c4f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nCarol spends 4 hours writing a song, half that much time recording it, and 90 minutes editing it. What percentage of her total work time did she spend editing?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 264,
+      "prompt_word_count": 46,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.011363636363636364,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 29,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T08:58:28.953489+00:00",
+  "request_end": "2026-10-27T08:58:45.221021+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 16.341415799999595,
+    "cpu_package_energy_j": 270.13,
+    "cpu_core_energy_j": 240.88,
+    "cpu_package_avg_power_w": 16.53039144870218,
+    "cpu_core_avg_power_w": 14.740460860190948,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1079.6531324010843,
+    "gpu_avg_power_w": 66.06851851851852,
+    "gpu_peak_power_w": 86.73,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000178402,
+    "preflight_health_model_residency_s": 0.004330479,
+    "measurement_setup_s": 0.000880014,
+    "switch_unload_s": 0.0729521,
+    "request_wall_s": 16.26756988,
+    "ollama_load_s": 3.531727364,
+    "ollama_total_s": 16.26574567,
+    "ollama_after_load_s": 12.734018306000001,
+    "http_minus_ollama_s": 0.0018242099999987715,
+    "measurement_finalize_s": 0.035415369,
+    "postflight_residency_s": 0.00134187,
+    "observed_decision_to_response_s": 16.34607173,
+    "minimal_hot_route_path_s": 16.267748282,
+    "minimal_route_path_with_unload_s": 16.340700382
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the percentage of Carol's total work time spent editing, we first need to determine the total amount of time she spent on all tasks.\n\n1.  **Calculate the time spent writing:**\n    Carol spends 4 hours writing.\n    $$ \\text{Time}_{\\text{write}} = 4 \\text{ hours} $$\n\n2.  **Calculate the time spent recording:**\n    She spends half that much time recording.\n    $$ \\text{Time}_{\\text{record}} = \\frac{1}{2} \\times 4 \\text{ hours} = 2 \\text{ hours} $$\n\n3.  **Convert all times to minutes for consistency:**\n    *   Writing: $4 \\text{ hours} \\times 60 \\text{ minutes/hour} = 240 \\text{ minutes}$\n    *   Recording: $2 \\text{ hours} \\times 60 \\text{ minutes/hour} = 120 \\text{ minutes}$\n    *   Editing: $90 \\text{ minutes}$ (already in minutes)\n\n4.  **Calculate the total work time:**\n    $$ \\text{Total Time} = \\text{Time}_{\\text{write}} + \\text{Time}_{\\text{record}} + \\text{Time}_{\\text{edit}} $$\n    $$ \\text{Total Time} = 240 + 120 + 90 = 450 \\text{ minutes} $$\n\n5.  **Calculate the percentage spent editing:**\n    The time spent editing is 90 minutes.\n    $$ \\text{Percentage} = \\left( \\frac{\\text{Time}_{\\text{edit}}}{\\text{Total Time}} \\right) \\times 100 $$\n    $$ \\text{Percentage} = \\left( \\frac{90}{450} \\right) \\times 100 $$\n    $$ \\text{Percentage} = 0.2 \\times 100 = 20\\% $$\n\nFINAL ANSWER: 20",
+  "latency_s": 16.267465353012085,
+  "ollama_load_duration_s": 3.531727364,
+  "ollama_total_duration_s": 16.26574567,
+  "prompt_tokens": 72,
+  "output_tokens": 452,
+  "attempt": 1,
+  "error": null
+}

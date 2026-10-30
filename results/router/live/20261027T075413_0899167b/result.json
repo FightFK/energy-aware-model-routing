@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T075413_0899167b",
+  "query_id": "gsm8k_a4e987d17584557e",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nSome people got on a bus at the terminal. At the first bus stop, 5 more people got in. Then at the second bus stop, 7 people got down and 8 more got in. If there were a total of 20 people heading to the third stop, how many people got on the bus at the terminal?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 367,
+      "prompt_word_count": 74,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.013623978201634877,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 57,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T07:54:13.754750+00:00",
+  "request_end": "2026-10-27T07:54:38.686298+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 24.93372689499938,
+    "cpu_package_energy_j": 1862.72,
+    "cpu_core_energy_j": 1804.7,
+    "cpu_package_avg_power_w": 74.70684217583134,
+    "cpu_core_avg_power_w": 72.37987355841072,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1110.7694952463967,
+    "gpu_avg_power_w": 44.54887550200803,
+    "gpu_peak_power_w": 59.47,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000229972,
+    "preflight_health_model_residency_s": 0.006124187,
+    "measurement_setup_s": 0.001170651,
+    "switch_unload_s": 0.00099534,
+    "request_wall_s": 24.931550327,
+    "ollama_load_s": 0.000518053,
+    "ollama_total_s": 24.930481679,
+    "ollama_after_load_s": 24.929963626,
+    "http_minus_ollama_s": 0.001068648000000394,
+    "measurement_finalize_s": 0.115280206,
+    "postflight_residency_s": 0.00129239,
+    "observed_decision_to_response_s": 24.940306139,
+    "minimal_hot_route_path_s": 24.931780299,
+    "minimal_route_path_with_unload_s": 24.932775639
+  },
+  "model_was_loaded_before": true,
+  "response": "Let $x$ be the number of people who got on the bus at the terminal.\n\n1.  **At the first bus stop:**\n    *   People getting in: 5\n    *   New total: $x + 5$\n\n2.  **At the second bus stop:**\n    *   People getting down: 7\n    *   People getting in: 8\n    *   Net change: $-7 + 8 = +1$\n    *   New total: $(x + 5) + 1 = x + 6$\n\n3.  **Heading to the third stop:**\n    *   The problem states there are a total of 20 people heading to the third stop.\n    *   Equation: $x + 6 = 20$\n\n4.  **Solve for $x$:**\n    *   $x = 20 - 6$\n    *   $x = 14$\n\nSo, 14 people got on the bus at the terminal.\n\nFINAL ANSWER: 14",
+  "latency_s": 24.931511163711548,
+  "ollama_load_duration_s": 0.000518053,
+  "ollama_total_duration_s": 24.930481679,
+  "prompt_tokens": 105,
+  "output_tokens": 232,
+  "attempt": 1,
+  "error": null
+}

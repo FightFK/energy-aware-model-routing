@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085149_ae1ddb0c",
+  "query_id": "gsm8k_cc6bb91d4a9aec9f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA marketing company pays its employees on a commission-based salary system. If you sell goods worth $1000, you earn a 30% commission. Sales over $1000 get you an additional 10% commission. Calculate the amount of money Antonella earned if she sold goods worth $2500.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 371,
+      "prompt_word_count": 62,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.0431266846361186,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 45,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:51:49.925583+00:00",
+  "request_end": "2026-10-27T08:52:16.077936+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 26.154475300998456,
+    "cpu_package_energy_j": 2038.5,
+    "cpu_core_energy_j": 1977.64,
+    "cpu_package_avg_power_w": 77.9407721447266,
+    "cpu_core_avg_power_w": 75.61382812082272,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1059.4165836386428,
+    "gpu_avg_power_w": 40.506130268199236,
+    "gpu_peak_power_w": 66.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000199304,
+    "preflight_health_model_residency_s": 0.005099694,
+    "measurement_setup_s": 0.001135825,
+    "switch_unload_s": 0.000973922,
+    "request_wall_s": 26.152357022,
+    "ollama_load_s": 0.000450059,
+    "ollama_total_s": 26.151615659,
+    "ollama_after_load_s": 26.151165600000002,
+    "http_minus_ollama_s": 0.0007413629999994953,
+    "measurement_finalize_s": 0.115033879,
+    "postflight_residency_s": 0.000946614,
+    "observed_decision_to_response_s": 26.160003874,
+    "minimal_hot_route_path_s": 26.152556326,
+    "minimal_route_path_with_unload_s": 26.153530248
+  },
+  "model_was_loaded_before": true,
+  "response": "To calculate Antonella's earnings, we need to break down the sales into the two tiers defined by the commission structure:\n\n1.  **First Tier (Up to $1000):**\n    *   Sales amount: $1000\n    *   Commission rate: 30%\n    *   Earnings from this tier: $1000 \\times 0.30 = \\$300$\n\n2.  **Second Tier (Over $1000):**\n    *   Total sales: $2500\n    *   Amount in this tier: $\\$2500 - \\$1000 = \\$1500$\n    *   Commission rate: 10%\n    *   Earnings from this tier: $\\$1500 \\times 0.10 = \\$150$\n\n3.  **Total Earnings:**\n    *   Total = Earnings from Tier 1 + Earnings from Tier 2\n    *   Total = $\\$300 + \\$150 = \\$450$\n\nFINAL ANSWER: 450",
+  "latency_s": 26.152328491210938,
+  "ollama_load_duration_s": 0.000450059,
+  "ollama_total_duration_s": 26.151615659,
+  "prompt_tokens": 105,
+  "output_tokens": 246,
+  "attempt": 1,
+  "error": null
+}

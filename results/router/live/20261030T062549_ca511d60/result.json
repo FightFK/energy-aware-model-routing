@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062549_ca511d60",
+  "query_id": "mbpp_2858dcd1057d3eae",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the first and last characters of a given string are equal or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:49.006253+00:00",
+  "request_end": "2026-10-30T06:25:50.423197+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.4184075930097606,
+    "cpu_package_energy_j": 22.25,
+    "cpu_core_energy_j": 19.65,
+    "cpu_package_avg_power_w": 15.686605253421602,
+    "cpu_core_avg_power_w": 13.853563740662223,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 104.21040585842711,
+    "gpu_avg_power_w": 73.47,
+    "gpu_peak_power_w": 80.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.303e-06,
+    "preflight_health_model_residency_s": 0.003857898,
+    "measurement_setup_s": 0.000703323,
+    "switch_unload_s": 0.000723566,
+    "request_wall_s": 1.416968551,
+    "ollama_load_s": 0.000506673,
+    "ollama_total_s": 1.415240543,
+    "ollama_after_load_s": 1.4147338699999998,
+    "http_minus_ollama_s": 0.0017280080000001696,
+    "measurement_finalize_s": 0.065310091,
+    "postflight_residency_s": 0.001209682,
+    "observed_decision_to_response_s": 1.422435358,
+    "minimal_hot_route_path_s": 1.4169728540000002,
+    "minimal_route_path_with_unload_s": 1.4176964200000002
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_first_last_equal(s):\n    \"\"\"Check if the first and last characters of a string are equal.\"\"\"\n    return s[0] == s[-1]\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_strings = [\"hello\", \"world\", \"python\", \"aabbcc\"]\n    for s in test_strings:\n        print(f\"{s} -> First='{s[0]}' Last='{s[-1]}' Equal? {is_first_last_equal(s)}\")",
+  "latency_s": 1.4168782234191895,
+  "ollama_load_duration_s": 0.000506673,
+  "ollama_total_duration_s": 1.415240543,
+  "prompt_tokens": 54,
+  "output_tokens": 110,
+  "attempt": 1,
+  "error": null
+}

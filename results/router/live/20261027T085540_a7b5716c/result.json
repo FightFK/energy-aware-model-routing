@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T085540_a7b5716c",
+  "query_id": "mbpp_814bb6b8dc12188a",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to solve gold mine problem.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 150,
+      "prompt_word_count": 24,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:55:40.981977+00:00",
+  "request_end": "2026-10-27T08:55:57.046887+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 16.234704681999574,
+    "cpu_package_energy_j": 275.39,
+    "cpu_core_energy_j": 246.14,
+    "cpu_package_avg_power_w": 16.963043393412754,
+    "cpu_core_avg_power_w": 15.161347546587077,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1117.2463205163383,
+    "gpu_avg_power_w": 68.8183950617284,
+    "gpu_peak_power_w": 87.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000121244,
+    "preflight_health_model_residency_s": 0.004805481,
+    "measurement_setup_s": 0.000998197,
+    "switch_unload_s": 0.168780823,
+    "request_wall_s": 16.064913164,
+    "ollama_load_s": 3.502045993,
+    "ollama_total_s": 16.063929181,
+    "ollama_after_load_s": 12.561883188,
+    "http_minus_ollama_s": 0.0009839830000011318,
+    "measurement_finalize_s": 0.118716216,
+    "postflight_residency_s": 0.003762191,
+    "observed_decision_to_response_s": 16.23978823,
+    "minimal_hot_route_path_s": 16.065034408,
+    "minimal_route_path_with_unload_s": 16.233815231
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef solve_gold_mine(grid):\n    \"\"\"\n    Solves the Gold Mine problem using dynamic programming with memoization.\n    \n    The goal is to find the maximum number of gold coins that can be collected\n    by visiting each cell at most once, starting from (0, 0).\n    \n    Args:\n        grid: A list of lists representing the grid where each element is either \n              0 (no gold) or a positive integer (gold amount).\n              \n    Returns:\n        int: Maximum number of gold coins that can be collected.\n    \"\"\"\n    if not grid or not grid[0]:\n        return 0\n    \n    rows, cols = len(grid), len(grid[0])\n    \n    # Create a memoization table\n    memo = {}\n\n    def dp(i, j):\n        # Base case: out of bounds\n        if i < 0 or j < 0 or i >= rows or j >= cols:\n            return float('-inf')\n        \n        # If already computed, return the stored value\n        if (i, j) in memo:\n            return memo[(i, j)]\n        \n        # Base case: out of bounds with valid coordinates\n        if i < 0 or j < 0 or i >= rows or j >= cols:\n            return float('-inf')\n\n        # If current cell has no gold and we've already visited it, skip\n        if grid[i][j] == 0:\n            return dp(i + 1, j) + dp(i, j + 1)\n\n        # Include current cell's gold\n        include = grid[i][j] + dp(i + 1, j) + dp(i, j + 1)\n        \n        # Exclude current cell's gold (try other paths)\n        exclude = dp(i + 1, j) + dp(i, j + 1)\n\n        memo[(i, j)] = max(include, exclude)\n        return memo[(i, j)]\n\n    result = dp(0, 0)\n    return result if result != float('-inf') else 0\n```",
+  "latency_s": 16.064873695373535,
+  "ollama_load_duration_s": 3.502045993,
+  "ollama_total_duration_s": 16.063929181,
+  "prompt_tokens": 42,
+  "output_tokens": 455,
+  "attempt": 1,
+  "error": null
+}

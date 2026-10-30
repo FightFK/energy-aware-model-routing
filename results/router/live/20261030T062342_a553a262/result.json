@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062342_a553a262",
+  "query_id": "gsm8k_84f01dd97c687fb2",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\n$18 is shared among 3 boys. The eldest added $5 to his share and added another $10 the following day. He later needed some money and spent $8 from his total so far. After saving some more, he was able to triple the amount he had left after spending the $8. How much does he have now?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:42.526097+00:00",
+  "request_end": "2026-10-30T06:23:48.890093+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.365764877991751,
+    "cpu_package_energy_j": 93.1,
+    "cpu_core_energy_j": 81.71,
+    "cpu_package_avg_power_w": 14.62510818171639,
+    "cpu_core_avg_power_w": 12.835849511579443,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 507.82590918950535,
+    "gpu_avg_power_w": 79.77453125,
+    "gpu_peak_power_w": 82.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.112e-06,
+    "preflight_health_model_residency_s": 0.005677676,
+    "measurement_setup_s": 0.00071129,
+    "switch_unload_s": 0.001044766,
+    "request_wall_s": 6.363996434,
+    "ollama_load_s": 0.000485418,
+    "ollama_total_s": 6.363001363,
+    "ollama_after_load_s": 6.362515945,
+    "http_minus_ollama_s": 0.0009950709999992924,
+    "measurement_finalize_s": 0.115654888,
+    "postflight_residency_s": 0.00151185,
+    "observed_decision_to_response_s": 6.371696492,
+    "minimal_hot_route_path_s": 6.364000546,
+    "minimal_route_path_with_unload_s": 6.3650453119999995
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break it down step by step:\n\n**1. Calculate the initial share:**\nThe total amount is $18 and there are 3 boys.\n$$ \\text{Initial Share} = \\frac{18}{3} = 6 $$\n\n**2. Track the changes day by day:**\n*   **Day 1 (Eldest):** He adds $5 to his share.\n    *   New Total: $6 + 5 = 11$\n*   **Day 2 (Following Day):** He adds another $10 to his share.\n    *   New Total: $11 + 10 = 21$\n*   **Spending:** He spends $8 from his total so far.\n    *   Remaining Amount: $21 - 8 = 13$\n\n**3. Calculate the final amount after saving and tripled:**\nThe problem states he was able to \"triple the amount he had left after spending the $8.\"\n*   Amount left after spending: $13\n*   Tripled amount: $13 \\times 3 = 39$\n\n**4. Final Calculation:**\nThe question asks for the total amount he has now, which includes the money added on Day 2 and the money saved to reach that tripled amount.\n$$ \\text{Total Amount} = (\\text{Day 1 Addition}) + (\\text{Day 2 Addition}) + (\\text{Saved Money}) $$\n$$ \\text{Total Amount} = 5 + 10 + 39 = 54 $$\n\nAlternatively, we can sum the additions directly:\n*   Initial share: $6$\n*   Day 1 addition: $+5$\n*   Day 2 addition: $+10$\n*   Saved amount: $+39$ (to reach the tripled state)\nTotal = $6 + 5 + 10 + 39 = 60$.\n\nWait, let me re-read carefully. \"After saving some more, he was able to triple the amount he had left after spending the $8.\"\nThis implies the final total is the sum of all additions plus the saved money.\nLet's re-verify the sequence:\n1. Start with 6.\n2. Add 5 (Total 11).\n3. Add 10",
+  "latency_s": 6.363955974578857,
+  "ollama_load_duration_s": 0.000485418,
+  "ollama_total_duration_s": 6.363001363,
+  "prompt_tokens": 107,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

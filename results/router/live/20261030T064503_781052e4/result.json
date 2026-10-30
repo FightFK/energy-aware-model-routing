@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064503_781052e4",
+  "query_id": "squad_v2_7a4cff11f24de063",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe internal cavity forms: a mouth that can usually be closed by muscles; a pharynx (\"throat\"); a wider area in the center that acts as a stomach; and a system of internal canals. These branch through the mesoglea to the most active parts of the animal: the mouth and pharynx; the roots of the tentacles, if present; all along the underside of each comb row; and four branches round the sensory complex at the far end from the mouth – two of these four branches terminate in anal pores. The inner surface of the cavity is lined with an epithelium, the gastrodermis. The mouth and pharynx have both cilia and well-developed muscles. In other parts of the canal system, the gastrodermis is different on the sides nearest to and furthest from the organ that it supplies. The nearer side is composed of tall nutritive cells that store nutrients in vacuoles (internal compartments), germ cells that produce eggs or sperm, and photocytes that produce bioluminescence. The side furthest from the organ is covered with ciliated cells that circulate water through the canals, punctuated by ciliary rosettes, pores that are surrounded by double whorls of cilia and connect to the mesoglea.\n\nQuestion: What are the most active parts of ctenophora?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:03.163043+00:00",
+  "request_end": "2026-10-30T06:45:04.340820+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.1790247409953736,
+    "cpu_package_energy_j": 25.12,
+    "cpu_core_energy_j": 22.98,
+    "cpu_package_avg_power_w": 21.30574459259678,
+    "cpu_core_avg_power_w": 19.490685140838934,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 84.11064250199244,
+    "gpu_avg_power_w": 71.33916666666666,
+    "gpu_peak_power_w": 83.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.625e-06,
+    "preflight_health_model_residency_s": 0.005137424,
+    "measurement_setup_s": 0.000642744,
+    "switch_unload_s": 0.000593822,
+    "request_wall_s": 1.177781146,
+    "ollama_load_s": 0.000392319,
+    "ollama_total_s": 1.17705328,
+    "ollama_after_load_s": 1.176660961,
+    "http_minus_ollama_s": 0.000727866000000077,
+    "measurement_finalize_s": 0.06751015,
+    "postflight_residency_s": 0.002189151,
+    "observed_decision_to_response_s": 1.184325596,
+    "minimal_hot_route_path_s": 1.177784771,
+    "minimal_route_path_with_unload_s": 1.1783785930000001
+  },
+  "model_was_loaded_before": true,
+  "response": "The internal cavity forms a mouth, pharynx, stomach area, and canals that branch through the mesoglea to the most active parts of the animal: the mouth and pharynx; the roots of the tentacles, if present; all along the underside of each comb row; and four branches round the sensory complex at the far end from the mouth – two of these four branches terminate in anal pores.",
+  "latency_s": 1.1777524948120117,
+  "ollama_load_duration_s": 0.000392319,
+  "ollama_total_duration_s": 1.17705328,
+  "prompt_tokens": 317,
+  "output_tokens": 85,
+  "attempt": 1,
+  "error": null
+}

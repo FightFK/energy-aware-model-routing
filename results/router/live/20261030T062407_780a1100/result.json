@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062407_780a1100",
+  "query_id": "gsm8k_e888a676e1926d0c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThere are 9,300 pennies in a cup. What is the total dollar amount in a stack that contains two thirds of the pennies in the cup?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:07.566136+00:00",
+  "request_end": "2026-10-30T06:24:10.898748+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.3342583059857134,
+    "cpu_package_energy_j": 55.34,
+    "cpu_core_energy_j": 49.42,
+    "cpu_package_avg_power_w": 16.597394359235082,
+    "cpu_core_avg_power_w": 14.821887047947195,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 262.28589330579916,
+    "gpu_avg_power_w": 78.66393939393939,
+    "gpu_peak_power_w": 82.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.157e-06,
+    "preflight_health_model_residency_s": 0.006044718,
+    "measurement_setup_s": 0.000683612,
+    "switch_unload_s": 0.000949477,
+    "request_wall_s": 3.332613208,
+    "ollama_load_s": 0.000514832,
+    "ollama_total_s": 3.331575104,
+    "ollama_after_load_s": 3.331060272,
+    "http_minus_ollama_s": 0.0010381040000000397,
+    "measurement_finalize_s": 0.036425423,
+    "postflight_residency_s": 0.004380219,
+    "observed_decision_to_response_s": 3.340552817,
+    "minimal_hot_route_path_s": 3.332617365,
+    "minimal_route_path_with_unload_s": 3.333566842
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total dollar amount in the stack, we need to follow these steps:\n\n1.  **Calculate the number of pennies in the stack:**\n    The problem states there are two-thirds ($\\frac{2}{3}$) of the pennies in the cup.\n    $$ \\text{Pennies in stack} = \\frac{2}{3} \\times 9,300 $$\n\n2.  **Perform the multiplication:**\n    $$ \\frac{2}{3} \\times 9,300 = \\frac{2 \\times 9,300}{3} = \\frac{18,600}{3} = 6,200 $$\n    So, there are 6,200 pennies in the stack.\n\n3.  **Convert pennies to dollars:**\n    There are 100 pennies in one dollar.\n    $$ \\text{Dollars} = \\frac{\\text{Number of pennies}}{100} $$\n    $$ \\text{Dollars} = \\frac{6,200}{100} = 62 $$\n\nThe total dollar amount in the stack is $62.\n\nFINAL ANSWER: 62",
+  "latency_s": 3.3325746059417725,
+  "ollama_load_duration_s": 0.000514832,
+  "ollama_total_duration_s": 3.331575104,
+  "prompt_tokens": 71,
+  "output_tokens": 272,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062134_56034291",
+  "query_id": "squad_v2_dcd205ab99652bf3",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nHowever, in 1883–84 Germany began to build a colonial empire in Africa and the South Pacific, before losing interest in imperialism. Historians have debated exactly why Germany made this sudden and short-lived move.[verification needed] Bismarck was aware that public opinion had started to demand colonies for reasons of German prestige. He was influenced by Hamburg merchants and traders, his neighbors at Friedrichsruh. The establishment of the German colonial empire proceeded smoothly, starting with German New Guinea in 1884.\n\nQuestion:  Besides Africa, where did Ireland have imperial interests?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:34.911258+00:00",
+  "request_end": "2026-10-30T06:21:35.099768+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18980363800073974,
+    "cpu_package_energy_j": 7.32,
+    "cpu_core_energy_j": 6.83,
+    "cpu_package_avg_power_w": 38.5661733205107,
+    "cpu_core_avg_power_w": 35.98455789331805,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.726599100213496,
+    "gpu_avg_power_w": 72.32,
+    "gpu_peak_power_w": 72.65,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.701e-06,
+    "preflight_health_model_residency_s": 0.003954202,
+    "measurement_setup_s": 0.000605196,
+    "switch_unload_s": 0.00067873,
+    "request_wall_s": 0.188511975,
+    "ollama_load_s": 0.000715169,
+    "ollama_total_s": 0.187748659,
+    "ollama_after_load_s": 0.18703349000000002,
+    "http_minus_ollama_s": 0.0007633159999999861,
+    "measurement_finalize_s": 0.118208359,
+    "postflight_residency_s": 0.003269721,
+    "observed_decision_to_response_s": 0.193920692,
+    "minimal_hot_route_path_s": 0.188515676,
+    "minimal_route_path_with_unload_s": 0.189194406
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.18848752975463867,
+  "ollama_load_duration_s": 0.000715169,
+  "ollama_total_duration_s": 0.187748659,
+  "prompt_tokens": 160,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

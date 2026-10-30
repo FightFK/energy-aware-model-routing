@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062511_029fba1f",
+  "query_id": "squad_v2_501a599a23e6652c",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe IPCC receives funding through the IPCC Trust Fund, established in 1989 by the United Nations Environment Programme (UNEP) and the World Meteorological Organization (WMO), Costs of the Secretary and of housing the secretariat are provided by the WMO, while UNEP meets the cost of the Depute Secretary. Annual cash contributions to the Trust Fund are made by the WMO, by UNEP, and by IPCC Members; the scale of payments is determined by the IPCC Panel, which is also responsible for considering and adopting by consensus the annual budget. The organisation is required to comply with the Financial Regulations and Rules of the WMO.\n\nQuestion: Who is not required to follow financial rules and regulations?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:11.594885+00:00",
+  "request_end": "2026-10-30T06:25:11.765575+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1721565440238919,
+    "cpu_package_energy_j": 6.9,
+    "cpu_core_energy_j": 6.46,
+    "cpu_package_avg_power_w": 40.07980085289362,
+    "cpu_core_avg_power_w": 37.52398746517286,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 11.488866965434427,
+    "gpu_avg_power_w": 66.735,
+    "gpu_peak_power_w": 68.47,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.651e-06,
+    "preflight_health_model_residency_s": 0.004651808,
+    "measurement_setup_s": 0.000636572,
+    "switch_unload_s": 0.000818346,
+    "request_wall_s": 0.170689282,
+    "ollama_load_s": 0.000525251,
+    "ollama_total_s": 0.169707961,
+    "ollama_after_load_s": 0.16918271,
+    "http_minus_ollama_s": 0.0009813210000000072,
+    "measurement_finalize_s": 0.118374427,
+    "postflight_residency_s": 0.003784178,
+    "observed_decision_to_response_s": 0.176971544,
+    "minimal_hot_route_path_s": 0.170692933,
+    "minimal_route_path_with_unload_s": 0.171511279
+  },
+  "model_was_loaded_before": true,
+  "response": "UNEP",
+  "latency_s": 0.17066049575805664,
+  "ollama_load_duration_s": 0.000525251,
+  "ollama_total_duration_s": 0.169707961,
+  "prompt_tokens": 184,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

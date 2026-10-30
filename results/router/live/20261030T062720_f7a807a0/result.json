@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062720_f7a807a0",
+  "query_id": "squad_v2_e23e559cec5a9929",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe smaller the economic inequality, the more waste and pollution is created, resulting in many cases, in more environmental degradation. This can be explained by the fact that as the poor people in the society become more wealthy, it increases their yearly carbon emissions. This relation is expressed by the Environmental Kuznets Curve (EKC).[not in citation given] It should be noted here however that in certain cases, with great economic inequality, there is nonetheless not more waste and pollution created as the waste/pollution is cleaned up better afterwards (water treatment, filtering, ...).... Also note that the whole of the increase in environmental degradation is the result of the increase of emissions per person being multiplied by a multiplier. If there were fewer people however, this multiplier would be lower, and thus the amount of environmental degradation would be lower as well. As such, the current high level of population has a large impact on this as well. If (as WWF argued), population levels would start to drop to a sustainable level (1/3 of current levels, so about 2 billion people), human inequality can be addressed/corrected, while still not resulting in an increase of environmental damage.\n\nQuestion: When economic inequality is larger, more waste and pollution is?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:27:20.585002+00:00",
+  "request_end": "2026-10-30T06:27:21.198450+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.6152911669923924,
+    "cpu_package_energy_j": 8.58,
+    "cpu_core_energy_j": 7.49,
+    "cpu_package_avg_power_w": 13.944617540895212,
+    "cpu_core_avg_power_w": 12.173098529289643,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 47.326145594498186,
+    "gpu_avg_power_w": 76.91666666666667,
+    "gpu_peak_power_w": 77.67,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.474e-06,
+    "preflight_health_model_residency_s": 0.005321505,
+    "measurement_setup_s": 0.000899866,
+    "switch_unload_s": 0.000930043,
+    "request_wall_s": 0.613449745,
+    "ollama_load_s": 0.000800446,
+    "ollama_total_s": 0.612401406,
+    "ollama_after_load_s": 0.6116009600000001,
+    "http_minus_ollama_s": 0.0010483390000000092,
+    "measurement_finalize_s": 0.068757265,
+    "postflight_residency_s": 0.004543397,
+    "observed_decision_to_response_s": 0.620850291,
+    "minimal_hot_route_path_s": 0.6134542190000001,
+    "minimal_route_path_with_unload_s": 0.6143842620000001
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that \"the smaller the economic inequality, the more waste and pollution is created.\" Therefore, when economic inequality is larger, less waste and pollution is created.",
+  "latency_s": 0.6134114265441895,
+  "ollama_load_duration_s": 0.000800446,
+  "ollama_total_duration_s": 0.612401406,
+  "prompt_tokens": 291,
+  "output_tokens": 36,
+  "attempt": 1,
+  "error": null
+}

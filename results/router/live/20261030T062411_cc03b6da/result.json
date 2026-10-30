@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062411_cc03b6da",
+  "query_id": "gsm8k_4621c1d55fa4e86c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nCarl’s favorite food is cheese. He ate a sandwich every day this week for lunch and used 2 slices of cheese on each sandwich. He ate cheese and egg omelets for breakfast 3 days in the week using one more slice per omelet than he did per sandwich. He made a big dish of macaroni and cheese to last him several dinners for the week and used 8 slices of cheese in it. How many slices of cheese did he use?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:24:11.051656+00:00",
+  "request_end": "2026-10-30T06:24:15.955565+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.905355627008248,
+    "cpu_package_energy_j": 73.77,
+    "cpu_core_energy_j": 64.97,
+    "cpu_package_avg_power_w": 15.03866500398707,
+    "cpu_core_avg_power_w": 13.244707405571914,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 391.8458140433294,
+    "gpu_avg_power_w": 79.88122448979591,
+    "gpu_peak_power_w": 83.1,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.533e-06,
+    "preflight_health_model_residency_s": 0.005265098,
+    "measurement_setup_s": 0.000636986,
+    "switch_unload_s": 0.000799714,
+    "request_wall_s": 4.90391094,
+    "ollama_load_s": 0.0005759,
+    "ollama_total_s": 4.903160191,
+    "ollama_after_load_s": 4.902584290999999,
+    "http_minus_ollama_s": 0.0007507490000007166,
+    "measurement_finalize_s": 0.118208547,
+    "postflight_residency_s": 0.003469492,
+    "observed_decision_to_response_s": 4.910785741,
+    "minimal_hot_route_path_s": 4.903914473,
+    "minimal_route_path_with_unload_s": 4.904714187000001
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the information given about Carl's weekly cheese consumption:\n\n1.  **Cheese per sandwich**: He ate a sandwich every day for the week and used **2 slices** of cheese on each sandwich.\n    *   Number of sandwiches = 7 days (a week).\n    *   Cheese per sandwich = 2 slices.\n    *   Total cheese from sandwiches = $7 \\times 2 = 14$ slices.\n\n2.  **Cheese per omelet**: He ate cheese and egg omelets for breakfast 3 days in the week using **one more slice** per omelet than he did per sandwich.\n    *   Cheese per sandwich = 2 slices.\n    *   Cheese per omelet = $2 + 1 = 3$ slices.\n    *   Number of omelets = 3 days (breakfast).\n    *   Total cheese from omelets = $3 \\times 3 = 9$ slices.\n\n3.  **Cheese in macaroni and cheese**: He made a big dish of macaroni and cheese to last him several dinners for the week and used **8 slices** of cheese in it.\n    *   Total cheese from macaroni and cheese = 8 slices.\n\n4.  **Total Cheese Calculation**: To find the total number of slices, we sum the cheese consumed from all three sources:\n    $$ \\text{Total} = (\\text{Sandwiches}) + (\\text{Omelets}) + (\\text{Macaroni and Cheese}) $$\n    $$ \\text{Total} = 14 + 9 + 8 $$\n    $$ \\text{Total} = 31 $$\n\nThe total number of slices of cheese Carl used is 31.\n\nFINAL ANSWER: 31",
+  "latency_s": 4.90388560295105,
+  "ollama_load_duration_s": 0.0005759,
+  "ollama_total_duration_s": 4.903160191,
+  "prompt_tokens": 132,
+  "output_tokens": 395,
+  "attempt": 1,
+  "error": null
+}

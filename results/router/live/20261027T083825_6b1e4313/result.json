@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083825_6b1e4313",
+  "query_id": "squad_v2_4b68438c7a18d059",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThere were two kinds of X.25 networks. Some such as DATAPAC and TRANSPAC were initially implemented with an X.25 external interface. Some older networks such as TELENET and TYMNET were modified to provide a X.25 host interface in addition to older host connection schemes. DATAPAC was developed by Bell Northern Research which was a joint venture of Bell Canada (a common carrier) and Northern Telecom (a telecommunications equipment supplier). Northern Telecom sold several DATAPAC clones to foreign PTTs including the Deutsche Bundespost. X.75 and X.121 allowed the interconnection of national X.25 networks. A user or host could call a host on a foreign network by including the DNIC of the remote network as part of the destination address.[citation needed]\n\nQuestion: Bell Northern Research developed TRANSPAC as a joint venture between which two companies?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 973,
+      "prompt_word_count": 156,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 6,
+      "numeric_character_ratio": 0.013360739979445015,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:38:25.426202+00:00",
+  "request_end": "2026-10-27T08:38:33.987822+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.675778095999704,
+    "cpu_package_energy_j": 370.76,
+    "cpu_core_energy_j": 354.09,
+    "cpu_package_avg_power_w": 42.73507181689593,
+    "cpu_core_avg_power_w": 40.81363032593775,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 367.5120842252034,
+    "gpu_avg_power_w": 42.36070588235294,
+    "gpu_peak_power_w": 71.46,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000160038,
+    "preflight_health_model_residency_s": 0.004413754,
+    "measurement_setup_s": 0.000834516,
+    "switch_unload_s": 0.113309477,
+    "request_wall_s": 8.561622429,
+    "ollama_load_s": 5.621767393,
+    "ollama_total_s": 8.560640022,
+    "ollama_after_load_s": 2.9388726289999996,
+    "http_minus_ollama_s": 0.000982407000000407,
+    "measurement_finalize_s": 0.065348108,
+    "postflight_residency_s": 0.001251696,
+    "observed_decision_to_response_s": 8.680507368,
+    "minimal_hot_route_path_s": 8.561782467,
+    "minimal_route_path_with_unload_s": 8.675091944
+  },
+  "model_was_loaded_before": false,
+  "response": "UNANSWERABLE",
+  "latency_s": 8.561582088470459,
+  "ollama_load_duration_s": 5.621767393,
+  "ollama_total_duration_s": 8.560640022,
+  "prompt_tokens": 222,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

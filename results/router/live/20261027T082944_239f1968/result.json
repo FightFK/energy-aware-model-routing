@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T082944_239f1968",
+  "query_id": "squad_v2_bff882d9d7cd8f8c",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOxygen is a chemical element with symbol O and atomic number 8. It is a member of the chalcogen group on the periodic table and is a highly reactive nonmetal and oxidizing agent that readily forms compounds (notably oxides) with most elements. By mass, oxygen is the third-most abundant element in the universe, after hydrogen and helium. At standard temperature and pressure, two atoms of the element bind to form dioxygen, a colorless and odorless diatomic gas with the formula O\n2. Diatomic oxygen gas constitutes 20.8% of the Earth's atmosphere. However, monitoring of atmospheric oxygen levels show a global downward trend, because of fossil-fuel burning. Oxygen is the most abundant element by mass in the Earth's crust as part of oxide compounds such as silicon dioxide, making up almost half of the crust's mass.\n\nQuestion: Of what group in the periodic table is oxygen a member?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 998,
+      "prompt_word_count": 169,
+      "prompt_line_count": 8,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.00501002004008016,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:29:44.298319+00:00",
+  "request_end": "2026-10-27T08:29:52.839927+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.656009827999696,
+    "cpu_package_energy_j": 363.03,
+    "cpu_core_energy_j": 346.43,
+    "cpu_package_avg_power_w": 41.9396473910765,
+    "cpu_core_avg_power_w": 40.02190465165587,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 364.5595649783274,
+    "gpu_avg_power_w": 42.116352941176466,
+    "gpu_peak_power_w": 71.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000156529,
+    "preflight_health_model_residency_s": 0.005174912,
+    "measurement_setup_s": 0.001047431,
+    "switch_unload_s": 0.113338996,
+    "request_wall_s": 8.541610007,
+    "ollama_load_s": 5.595137969,
+    "ollama_total_s": 8.540609462,
+    "ollama_after_load_s": 2.945471493000001,
+    "http_minus_ollama_s": 0.001000544999998354,
+    "measurement_finalize_s": 0.06533789,
+    "postflight_residency_s": 0.001166928,
+    "observed_decision_to_response_s": 8.661563005,
+    "minimal_hot_route_path_s": 8.541766535999999,
+    "minimal_route_path_with_unload_s": 8.655105531999999
+  },
+  "model_was_loaded_before": false,
+  "response": "chalcogen group",
+  "latency_s": 8.541566133499146,
+  "ollama_load_duration_s": 5.595137969,
+  "ollama_total_duration_s": 8.540609462,
+  "prompt_tokens": 230,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084840_9535364a",
+  "query_id": "gsm8k_54006483f014c53f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nHenry needs to assemble some toys, specifically 57 cars and 73 motorcycles. Henry knows that to assemble all the toys he will need 4 wheels for each car and 2 wheels for each motorcycle. How many wheels will be left if he has a box with 650 wheels in it?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 359,
+      "prompt_word_count": 67,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.025069637883008356,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 50,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:48:40.727945+00:00",
+  "request_end": "2026-10-27T08:49:04.523431+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 23.79709819100026,
+    "cpu_package_energy_j": 1899.92,
+    "cpu_core_energy_j": 1844.72,
+    "cpu_package_avg_power_w": 79.83830569386498,
+    "cpu_core_avg_power_w": 77.51869514484116,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 935.2962456942159,
+    "gpu_avg_power_w": 39.302953586497885,
+    "gpu_peak_power_w": 59.54,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000189881,
+    "preflight_health_model_residency_s": 0.005300864,
+    "measurement_setup_s": 0.00090866,
+    "switch_unload_s": 0.000692579,
+    "request_wall_s": 23.795488088,
+    "ollama_load_s": 0.000347611,
+    "ollama_total_s": 23.794763754,
+    "ollama_after_load_s": 23.794416143000003,
+    "http_minus_ollama_s": 0.0007243339999973841,
+    "measurement_finalize_s": 0.016785208,
+    "postflight_residency_s": 0.000989652,
+    "observed_decision_to_response_s": 23.802744112,
+    "minimal_hot_route_path_s": 23.795677969,
+    "minimal_route_path_with_unload_s": 23.796370548
+  },
+  "model_was_loaded_before": true,
+  "response": "To find out how many wheels are left, we first calculate the total number of wheels required for all the toys.\n\n1.  **Calculate wheels needed for cars:**\n    Henry needs to assemble 57 cars, and each car requires 4 wheels.\n    $$57 \\times 4 = 228 \\text{ wheels}$$\n\n2.  **Calculate wheels needed for motorcycles:**\n    Henry needs to assemble 73 motorcycles, and each motorcycle requires 2 wheels.\n    $$73 \\times 2 = 146 \\text{ wheels}$$\n\n3.  **Calculate total wheels needed:**\n    Add the wheels for cars and motorcycles together.\n    $$228 + 146 = 374 \\text{ wheels}$$\n\n4.  **Calculate remaining wheels:**\n    Subtract the total wheels needed from the initial number of wheels in the box (650).\n    $$650 - 374 = 276$$\n\nFINAL ANSWER: 276",
+  "latency_s": 23.79546046257019,
+  "ollama_load_duration_s": 0.000347611,
+  "ollama_total_duration_s": 23.794763754,
+  "prompt_tokens": 99,
+  "output_tokens": 223,
+  "attempt": 1,
+  "error": null
+}

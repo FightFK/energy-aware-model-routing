@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064447_cf68663c",
+  "query_id": "gsm8k_01299ac65733b5a3",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMary has 30 sheep. She gets 1 kg of milk from half of them and 2 kg of milk from the other half every day. How much milk does she collect every day?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:44:47.706553+00:00",
+  "request_end": "2026-10-30T06:44:51.201931+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.496776318002958,
+    "cpu_package_energy_j": 51.28,
+    "cpu_core_energy_j": 45.06,
+    "cpu_package_avg_power_w": 14.6649357398092,
+    "cpu_core_avg_power_w": 12.886154532679459,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 267.108752142766,
+    "gpu_avg_power_w": 76.38714285714286,
+    "gpu_peak_power_w": 82.39,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.718e-06,
+    "preflight_health_model_residency_s": 0.003822348,
+    "measurement_setup_s": 0.000669458,
+    "switch_unload_s": 0.000719267,
+    "request_wall_s": 3.495380077,
+    "ollama_load_s": 0.000416752,
+    "ollama_total_s": 3.494574003,
+    "ollama_after_load_s": 3.494157251,
+    "http_minus_ollama_s": 0.000806074000000212,
+    "measurement_finalize_s": 0.067899008,
+    "postflight_residency_s": 0.003468694,
+    "observed_decision_to_response_s": 3.500765467,
+    "minimal_hot_route_path_s": 3.495383795,
+    "minimal_route_path_with_unload_s": 3.496103062
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total amount of milk collected by Mary each day based on the given information.\n\n**1. Identify the number of sheep:**\nMary has 30 sheep.\n\n**2. Determine how many half-sheep are there:**\nSince there are 30 sheep, we divide by 2:\n$$ \\frac{30}{2} = 15 $$\nSo, there are 15 half-sheeps.\n\n**3. Calculate the amount of milk from each group:**\n*   **From the first half (15 sheep):** She gets 1 kg of milk per day.\n    $$ 1 \\text{ kg} \\times 15 = 15 \\text{ kg} $$\n*   **From the second half (15 sheep):** She gets 2 kg of milk per day.\n    $$ 2 \\text{ kg} \\times 15 = 30 \\text{ kg} $$\n\n**4. Calculate the total amount collected:**\nAdd the milk from both groups together:\n$$ 15 \\text{ kg} + 30 \\text{ kg} = 45 \\text{ kg} $$\n\nThe total milk collected every day is 45 kg.\n\nFINAL ANSWER: 45",
+  "latency_s": 3.4953551292419434,
+  "ollama_load_duration_s": 0.000416752,
+  "ollama_total_duration_s": 3.494574003,
+  "prompt_tokens": 76,
+  "output_tokens": 279,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063656_fbbd4ea8",
+  "query_id": "squad_v2_afb85147cdd7e0e6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nAs a member of the Scottish Parliamentary Corporate Body, the Presiding Officer is responsible for ensuring that the Parliament functions effectively and has the staff, property and resources it requires to operate. Convening the Parliamentary Bureau, which allocates time and sets the work agenda in the chamber, is another of the roles of the Presiding Officer. Under the Standing Orders of the Parliament the Bureau consists of the Presiding Officer and one representative from each political parties with five or more seats in the Parliament. Amongst the duties of the Bureau are to agree the timetable of business in the chamber, establish the number, remit and membership of parliamentary committees and regulate the passage of legislation (bills) through the Parliament. The Presiding Officer also represents the Scottish Parliament at home and abroad in an official capacity.\n\nQuestion: Who is not responsible for ensuring Parliament runs smoothly?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:56.379893+00:00",
+  "request_end": "2026-10-30T06:36:56.589117+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.21069310998427682,
+    "cpu_package_energy_j": 7.04,
+    "cpu_core_energy_j": 6.58,
+    "cpu_package_avg_power_w": 33.41352738362146,
+    "cpu_core_avg_power_w": 31.230257128441643,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 16.143306086995292,
+    "gpu_avg_power_w": 76.62,
+    "gpu_peak_power_w": 76.89,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 7.095e-06,
+    "preflight_health_model_residency_s": 0.006395503,
+    "measurement_setup_s": 0.000732725,
+    "switch_unload_s": 0.000720776,
+    "request_wall_s": 0.209229779,
+    "ollama_load_s": 0.000410022,
+    "ollama_total_s": 0.208280775,
+    "ollama_after_load_s": 0.207870753,
+    "http_minus_ollama_s": 0.0009490040000000033,
+    "measurement_finalize_s": 0.064929813,
+    "postflight_residency_s": 0.001300033,
+    "observed_decision_to_response_s": 0.217417374,
+    "minimal_hot_route_path_s": 0.20923687400000002,
+    "minimal_route_path_with_unload_s": 0.20995765
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.20918822288513184,
+  "ollama_load_duration_s": 0.000410022,
+  "ollama_total_duration_s": 0.208280775,
+  "prompt_tokens": 209,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

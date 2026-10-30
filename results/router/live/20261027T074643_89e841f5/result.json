@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T074643_89e841f5",
+  "query_id": null,
+  "prompt": "What is 2 plus 3? Answer with one number.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 41,
+      "prompt_word_count": 9,
+      "prompt_line_count": 1,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.04878048780487805,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 9,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": null,
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T07:46:43.066774+00:00",
+  "request_end": "2026-10-27T07:46:43.392817+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.32760786500057293,
+    "cpu_package_energy_j": 14.72,
+    "cpu_core_energy_j": 14.15,
+    "cpu_package_avg_power_w": 44.93176621377591,
+    "cpu_core_avg_power_w": 43.191881244900074,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 4.751406068724977,
+    "gpu_avg_power_w": 14.503333333333336,
+    "gpu_peak_power_w": 14.58,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000198568,
+    "preflight_health_model_residency_s": 0.003865495,
+    "measurement_setup_s": 0.000922675,
+    "switch_unload_s": 0.000630973,
+    "request_wall_s": 0.326046199,
+    "ollama_load_s": 0.000441843,
+    "ollama_total_s": 0.325295275,
+    "ollama_after_load_s": 0.324853432,
+    "http_minus_ollama_s": 0.0007509239999999862,
+    "measurement_finalize_s": 0.008362219,
+    "postflight_residency_s": 0.000839108,
+    "observed_decision_to_response_s": 0.331850454,
+    "minimal_hot_route_path_s": 0.326244767,
+    "minimal_route_path_with_unload_s": 0.32687573999999997
+  },
+  "model_was_loaded_before": true,
+  "response": "5",
+  "latency_s": 0.3260188102722168,
+  "ollama_load_duration_s": 0.000441843,
+  "ollama_total_duration_s": 0.325295275,
+  "prompt_tokens": 25,
+  "output_tokens": 2,
+  "attempt": 1,
+  "error": null
+}

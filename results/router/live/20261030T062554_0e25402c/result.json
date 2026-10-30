@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062554_0e25402c",
+  "query_id": "mbpp_c17edaae86e4016a",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to remove even characters in a string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:54.511216+00:00",
+  "request_end": "2026-10-30T06:25:55.114079+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.6042054080171511,
+    "cpu_package_energy_j": 9.66,
+    "cpu_core_energy_j": 8.52,
+    "cpu_package_avg_power_w": 15.987940312718601,
+    "cpu_core_avg_power_w": 14.10116474786361,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 44.55914183225153,
+    "gpu_avg_power_w": 73.74833333333333,
+    "gpu_peak_power_w": 75.59,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.878e-06,
+    "preflight_health_model_residency_s": 0.005417103,
+    "measurement_setup_s": 0.000646973,
+    "switch_unload_s": 0.000684322,
+    "request_wall_s": 0.602866349,
+    "ollama_load_s": 0.000413576,
+    "ollama_total_s": 0.60206625,
+    "ollama_after_load_s": 0.601652674,
+    "http_minus_ollama_s": 0.0008000989999999986,
+    "measurement_finalize_s": 0.065317107,
+    "postflight_residency_s": 0.001085637,
+    "observed_decision_to_response_s": 0.609790413,
+    "minimal_hot_route_path_s": 0.602870227,
+    "minimal_route_path_with_unload_s": 0.603554549
+  },
+  "model_was_loaded_before": true,
+  "response": "def remove_even_chars(s):\n    \"\"\"Remove all even-indexed characters from a string.\"\"\"\n    return ''.join(c for i, c in enumerate(s) if i % 2 != 0)",
+  "latency_s": 0.602839469909668,
+  "ollama_load_duration_s": 0.000413576,
+  "ollama_total_duration_s": 0.60206625,
+  "prompt_tokens": 44,
+  "output_tokens": 43,
+  "attempt": 1,
+  "error": null
+}

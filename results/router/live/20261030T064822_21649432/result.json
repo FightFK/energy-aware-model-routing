@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064822_21649432",
+  "query_id": "squad_v2_f5d887ff41909df2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nConnection-oriented transmission requires a setup phase in each involved node before any packet is transferred to establish the parameters of communication. The packets include a connection identifier rather than address information and are negotiated between endpoints so that they are delivered in order and with error checking. Address information is only transferred to each node during the connection set-up phase, when the route to the destination is discovered and an entry is added to the switching table in each network node through which the connection passes. The signaling protocols used allow the application to specify its requirements and discover link parameters. Acceptable values for service parameters may be negotiated. Routing a packet requires the node to look up the connection id in a table. The packet header can be small, as it only needs to contain this code and any information, such as length, timestamp, or sequence number, which is different for different packets.\n\nQuestion: Are link parameters based on size?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:22.145176+00:00",
+  "request_end": "2026-10-30T06:48:22.325471+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.18174640499637462,
+    "cpu_package_energy_j": 6.48,
+    "cpu_core_energy_j": 6.03,
+    "cpu_package_avg_power_w": 35.65407524913222,
+    "cpu_core_avg_power_w": 33.17809780127581,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.484674518706013,
+    "gpu_avg_power_w": 74.195,
+    "gpu_peak_power_w": 75.01,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.945e-06,
+    "preflight_health_model_residency_s": 0.005083437,
+    "measurement_setup_s": 0.000618961,
+    "switch_unload_s": 0.000801347,
+    "request_wall_s": 0.180315504,
+    "ollama_load_s": 0.000462399,
+    "ollama_total_s": 0.178583699,
+    "ollama_after_load_s": 0.1781213,
+    "http_minus_ollama_s": 0.0017318049999999752,
+    "measurement_finalize_s": 0.115140993,
+    "postflight_residency_s": 0.000867881,
+    "observed_decision_to_response_s": 0.187037562,
+    "minimal_hot_route_path_s": 0.180319449,
+    "minimal_route_path_with_unload_s": 0.181120796
+  },
+  "model_was_loaded_before": true,
+  "response": "No.",
+  "latency_s": 0.18023014068603516,
+  "ollama_load_duration_s": 0.000462399,
+  "ollama_total_duration_s": 0.178583699,
+  "prompt_tokens": 219,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

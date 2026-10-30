@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062236_6e0bf562",
+  "query_id": "gsm8k_dd8e8c8c9dae8978",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTimothy's locker is 24 cubic inches. Zack's locker is half as big as Timothy's locker. Peter's locker is 1/4 as big as Zack's locker. How big is Peter's locker in cubic inches?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:36.095106+00:00",
+  "request_end": "2026-10-30T06:22:40.226828+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.1330131239956245,
+    "cpu_package_energy_j": 60.39,
+    "cpu_core_energy_j": 53.13,
+    "cpu_package_avg_power_w": 14.611615832861782,
+    "cpu_core_avg_power_w": 12.855028137107906,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 323.1381190216257,
+    "gpu_avg_power_w": 78.18463414634147,
+    "gpu_peak_power_w": 81.56,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.837e-06,
+    "preflight_health_model_residency_s": 0.004739903,
+    "measurement_setup_s": 0.000580805,
+    "switch_unload_s": 0.000698975,
+    "request_wall_s": 4.131725336,
+    "ollama_load_s": 0.000551545,
+    "ollama_total_s": 4.13097339,
+    "ollama_after_load_s": 4.130421845,
+    "http_minus_ollama_s": 0.0007519459999993927,
+    "measurement_finalize_s": 0.019378248,
+    "postflight_residency_s": 0.003089911,
+    "observed_decision_to_response_s": 4.137922266,
+    "minimal_hot_route_path_s": 4.131729173,
+    "minimal_route_path_with_unload_s": 4.132428148
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the size of Peter's locker, we need to work through the relationships between the sizes of Timothy's, Zack's, and Peter's lockers step by step.\n\n**Step 1: Find the size of Timothy's locker.**\nThe problem states that Timothy's locker is **24 cubic inches**.\n$$ \\text{Timothy's Locker} = 24 \\text{ in}^3 $$\n\n**Step 2: Find the size of Zack's locker.**\nZack's locker is half as big as Timothy's locker.\nTo find half of 24, we divide by 2:\n$$ \\frac{24}{2} = 12 \\text{ in}^3 $$\nSo, Zack's locker is **12 cubic inches**.\n\n**Step 3: Find the size of Peter's locker.**\nPeter's locker is 1/4 as big as Zack's locker.\nTo find 1/4 of 12, we multiply by $\\frac{1}{4}$ (or divide by 4):\n$$ \\frac{12}{4} = 3 \\text{ in}^3 $$\n\nAlternatively, you can calculate the size of Peter's locker directly from Timothy's:\n- Half of Timothy's is Zack's ($\\frac{1}{2} \\times 24 = 12$).\n- 1/4 of Zack's is Peter's ($\\frac{1}{4} \\times 12 = 3$).\n\nBoth methods yield the same result.\n\n**Final Answer:**\n3",
+  "latency_s": 4.131696939468384,
+  "ollama_load_duration_s": 0.000551545,
+  "ollama_total_duration_s": 4.13097339,
+  "prompt_tokens": 84,
+  "output_tokens": 335,
+  "attempt": 1,
+  "error": null
+}

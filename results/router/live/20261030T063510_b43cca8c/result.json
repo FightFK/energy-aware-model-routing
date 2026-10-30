@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063510_b43cca8c",
+  "query_id": "squad_v2_6452ee75c7ad8a5c",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFourth, national courts have a duty to interpret domestic law \"as far as possible in the light of the wording and purpose of the directive\". Textbooks (though not the Court itself) often called this \"indirect effect\". In Marleasing SA v La Comercial SA the Court of Justice held that a Spanish Court had to interpret its general Civil Code provisions, on contracts lacking cause or defrauding creditors, to conform with the First Company Law Directive article 11, that required incorporations would only be nullified for a fixed list of reasons. The Court of Justice quickly acknowledged that the duty of interpretation cannot contradict plain words in a national statute. But, fifth, if a member state has failed to implement a Directive, a citizen may not be able to bring claims against other non-state parties, but can sue the member state itself for failure to implement the law. So, in Francovich v Italy, the Italian government had failed to set up an insurance fund for employees to claim unpaid wages if their employers had gone insolvent, as the Insolvency Protection Directive required. Francovich, the former employee of a bankrupt Venetian firm, was therefore allowed to claim 6 million Lira from the Italian government in damages for his loss. The Court of Justice held that if a Directive would confer identifiable rights on individuals, and there is a causal link between a member state's violation of EU and a claimant's loss, damages must be paid. The fact that the incompatible law is an Act of Parliament is no defence.\n\nQuestion: What did the Italian government not fail to do in Francovich v Italy?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:35:10.448100+00:00",
+  "request_end": "2026-10-30T06:35:11.046021+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.5991902950045187,
+    "cpu_package_energy_j": 17.27,
+    "cpu_core_energy_j": 16.13,
+    "cpu_package_avg_power_w": 28.82222917156854,
+    "cpu_core_avg_power_w": 26.91966164084543,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 40.858786216358126,
+    "gpu_avg_power_w": 68.19,
+    "gpu_peak_power_w": 73.54,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.938e-06,
+    "preflight_health_model_residency_s": 0.004789987,
+    "measurement_setup_s": 0.000611695,
+    "switch_unload_s": 0.00064021,
+    "request_wall_s": 0.59792992,
+    "ollama_load_s": 0.00035957,
+    "ollama_total_s": 0.596880796,
+    "ollama_after_load_s": 0.596521226,
+    "http_minus_ollama_s": 0.0010491240000000124,
+    "measurement_finalize_s": 0.064898124,
+    "postflight_residency_s": 0.001207526,
+    "observed_decision_to_response_s": 0.604146985,
+    "minimal_hot_route_path_s": 0.597933858,
+    "minimal_route_path_with_unload_s": 0.598574068
+  },
+  "model_was_loaded_before": true,
+  "response": "The Italian government failed to set up an insurance fund for employees to claim unpaid wages if their employers had gone insolvent, as required by the Insolvency Protection Directive.",
+  "latency_s": 0.5978856086730957,
+  "ollama_load_duration_s": 0.00035957,
+  "ollama_total_duration_s": 0.596880796,
+  "prompt_tokens": 363,
+  "output_tokens": 34,
+  "attempt": 1,
+  "error": null
+}

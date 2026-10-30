@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062014_166b0be6",
+  "query_id": "gsm8k_7611f1a57f80b0a8",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe caretaker of the docks needs to buy some new line. He wants 3 feet of line for every foot of dock. Right now, there is 200 feet of dock, and he has 6 feet of new line. How many feet of line does he need to buy in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:20:14.237661+00:00",
+  "request_end": "2026-10-30T06:20:18.138053+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.902219718991546,
+    "cpu_package_energy_j": 56.69,
+    "cpu_core_energy_j": 49.74,
+    "cpu_package_avg_power_w": 14.527628909284084,
+    "cpu_core_avg_power_w": 12.746591320299707,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 310.41357409250776,
+    "gpu_avg_power_w": 79.54794871794871,
+    "gpu_peak_power_w": 82.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.806e-06,
+    "preflight_health_model_residency_s": 0.005988777,
+    "measurement_setup_s": 0.000781659,
+    "switch_unload_s": 0.001023171,
+    "request_wall_s": 3.900402483,
+    "ollama_load_s": 0.000378994,
+    "ollama_total_s": 3.899002602,
+    "ollama_after_load_s": 3.898623608,
+    "http_minus_ollama_s": 0.0013998810000002138,
+    "measurement_finalize_s": 0.065368322,
+    "postflight_residency_s": 0.001195744,
+    "observed_decision_to_response_s": 3.908455842,
+    "minimal_hot_route_path_s": 3.900406289,
+    "minimal_route_path_with_unload_s": 3.90142946
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total amount of line required based on the relationship between the length of the dock and the length of the line needed for it.\n\n1.  **Identify the given values:**\n    *   Length of dock ($L_{dock}$) = 200 feet.\n    *   Required ratio: 3 feet of line per foot of dock.\n    *   Initial amount of line available ($L_{line}$) = 6 feet.\n\n2.  **Calculate the total length of line needed:**\n    The problem states that for every 1 foot of dock, he needs 3 feet of line.\n    $$ \\text{Total Line Needed} = L_{dock} \\times 3 $$\n    $$ \\text{Total Line Needed} = 200 \\times 3 = 600 \\text{ feet} $$\n\n3.  **Calculate the total amount to buy:**\n    The problem asks for the total amount he needs to buy, which is the sum of the line needed and the line currently available.\n    $$ \\text{Total Amount to Buy} = \\text{Total Line Needed} + L_{line} $$\n    $$ \\text{Total Amount to Buy} = 600 + 6 = 606 \\text{ feet} $$\n\n4.  **Final Answer:**\n    The total amount of line he needs to buy is 606 feet.\n\nFINAL ANSWER: 606",
+  "latency_s": 3.900338649749756,
+  "ollama_load_duration_s": 0.000378994,
+  "ollama_total_duration_s": 3.899002602,
+  "prompt_tokens": 98,
+  "output_tokens": 319,
+  "attempt": 1,
+  "error": null
+}

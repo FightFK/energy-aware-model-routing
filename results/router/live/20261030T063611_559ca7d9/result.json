@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063611_559ca7d9",
+  "query_id": "gsm8k_6bd44ccbcb332868",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJason was told he could earn $3.00 for doing his laundry,  $1.50 for cleaning his room, $0.75 for taking the trash to the curb each week and $0.50 for emptying the dishwasher.  In a two week period, Jason emptied the dishwasher 6 times, did his laundry once, took the trash out twice and cleaned his room once.  How much money did Jason earn?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:11.056697+00:00",
+  "request_end": "2026-10-30T06:36:15.350037+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.294539708003867,
+    "cpu_package_energy_j": 90.44,
+    "cpu_core_energy_j": 82.72,
+    "cpu_package_avg_power_w": 21.059299983056196,
+    "cpu_core_avg_power_w": 19.261668449783375,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 337.3650572384787,
+    "gpu_avg_power_w": 78.55674418604652,
+    "gpu_peak_power_w": 85.1,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.77e-06,
+    "preflight_health_model_residency_s": 0.003830372,
+    "measurement_setup_s": 0.000594249,
+    "switch_unload_s": 0.000583737,
+    "request_wall_s": 4.293352499,
+    "ollama_load_s": 0.000548922,
+    "ollama_total_s": 4.292185769,
+    "ollama_after_load_s": 4.2916368469999995,
+    "http_minus_ollama_s": 0.0011667300000004488,
+    "measurement_finalize_s": 0.035713093,
+    "postflight_residency_s": 0.002608095,
+    "observed_decision_to_response_s": 4.298533834,
+    "minimal_hot_route_path_s": 4.293356269,
+    "minimal_route_path_with_unload_s": 4.293940006
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount of money Jason earned, we need to calculate the earnings for each activity separately and then sum them up.\n\n**1. Calculate earnings for Laundry:**\n*   Rate: $3.00 per week\n*   Frequency: 1 time (in a two-week period)\n*   Calculation: $3.00 \\times 1 = \\$3.00$\n\n**2. Calculate earnings for Cleaning the Room:**\n*   Rate: $1.50 per week\n*   Frequency: 1 time\n*   Calculation: $1.50 \\times 1 = \\$1.50$\n\n**3. Calculate earnings for Taking Trash to the Curb:**\n*   Rate: $0.75 per week\n*   Frequency: 2 times (in a two-week period)\n*   Calculation: $0.75 \\times 2 = \\$1.50$\n\n**4. Calculate earnings for Emptying the Dishwasher:**\n*   Rate: $0.50 per week\n*   Frequency: 6 times\n*   Calculation: $0.50 \\times 6 = \\$3.00$\n\n**5. Calculate Total Earnings:**\nNow, add all the calculated amounts together:\n$$Total = \\$3.00 + \\$1.50 + \\$1.50 + \\$3.00$$\n$$Total = \\$4.00 + \\$3.00 + \\$1.50$$\n$$Total = \\$7.00 + \\$1.50$$\n$$Total = \\$8.50$$\n\nFINAL ANSWER: 8.5",
+  "latency_s": 4.293295860290527,
+  "ollama_load_duration_s": 0.000548922,
+  "ollama_total_duration_s": 4.292185769,
+  "prompt_tokens": 128,
+  "output_tokens": 356,
+  "attempt": 1,
+  "error": null
+}

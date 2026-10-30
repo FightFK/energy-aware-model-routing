@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064618_75a37576",
+  "query_id": "squad_v2_bee84fcf058f569d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe addition of new rock units, both depositionally and intrusively, often occurs during deformation. Faulting and other deformational processes result in the creation of topographic gradients, causing material on the rock unit that is increasing in elevation to be eroded by hillslopes and channels. These sediments are deposited on the rock unit that is going down. Continual motion along the fault maintains the topographic gradient in spite of the movement of sediment, and continues to create accommodation space for the material to deposit. Deformational events are often also associated with volcanism and igneous activity. Volcanic ashes and lavas accumulate on the surface, and igneous intrusions enter from below. Dikes, long, planar igneous intrusions, enter along cracks, and therefore often form in large numbers in areas that are being actively deformed. This can result in the emplacement of dike swarms, such as those that are observable across the Canadian shield, or rings of dikes around the lava tube of a volcano.\n\nQuestion: What are two ways lava tubes are added during deformation?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:18.577567+00:00",
+  "request_end": "2026-10-30T06:46:19.573148+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.9971022820100188,
+    "cpu_package_energy_j": 31.38,
+    "cpu_core_energy_j": 29.58,
+    "cpu_package_avg_power_w": 31.471194646894503,
+    "cpu_core_avg_power_w": 29.665963596403422,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 72.26199658183009,
+    "gpu_avg_power_w": 72.47200000000001,
+    "gpu_peak_power_w": 79.23,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.877e-06,
+    "preflight_health_model_residency_s": 0.004027134,
+    "measurement_setup_s": 0.000605563,
+    "switch_unload_s": 0.000898467,
+    "request_wall_s": 0.995587076,
+    "ollama_load_s": 0.000385516,
+    "ollama_total_s": 0.994440858,
+    "ollama_after_load_s": 0.994055342,
+    "http_minus_ollama_s": 0.0011462179999999211,
+    "measurement_finalize_s": 0.03288175,
+    "postflight_residency_s": 0.00118104,
+    "observed_decision_to_response_s": 1.001299535,
+    "minimal_hot_route_path_s": 0.995590953,
+    "minimal_route_path_with_unload_s": 0.99648942
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text does not explicitly state how lava tubes are added during deformation. It mentions that volcanism and igneous activity occur, but it does not detail the specific mechanisms or methods by which lava tubes are formed or added to the rock units. Therefore, based strictly on the given context, the answer is not available.\n\nUNANSWERABLE",
+  "latency_s": 0.9955408573150635,
+  "ollama_load_duration_s": 0.000385516,
+  "ollama_total_duration_s": 0.994440858,
+  "prompt_tokens": 261,
+  "output_tokens": 70,
+  "attempt": 1,
+  "error": null
+}

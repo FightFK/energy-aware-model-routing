@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064145_a773ad64",
+  "query_id": "mbpp_624b60c58c9d8bfb",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count all the substrings starting and ending with same characters.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:45.459420+00:00",
+  "request_end": "2026-10-30T06:41:48.491487+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.0338907499972265,
+    "cpu_package_energy_j": 41.64,
+    "cpu_core_energy_j": 36.28,
+    "cpu_package_avg_power_w": 13.724950379323339,
+    "cpu_core_avg_power_w": 11.95824206920871,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 232.3110825087876,
+    "gpu_avg_power_w": 76.57199999999999,
+    "gpu_peak_power_w": 82.03,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.098e-06,
+    "preflight_health_model_residency_s": 0.005654128,
+    "measurement_setup_s": 0.000870134,
+    "switch_unload_s": 0.000938354,
+    "request_wall_s": 3.032072269,
+    "ollama_load_s": 0.000498008,
+    "ollama_total_s": 3.030857964,
+    "ollama_after_load_s": 3.030359956,
+    "http_minus_ollama_s": 0.001214304999999971,
+    "measurement_finalize_s": 0.012094345,
+    "postflight_residency_s": 0.004291434,
+    "observed_decision_to_response_s": 3.039779054,
+    "minimal_hot_route_path_s": 3.0320763669999997,
+    "minimal_route_path_with_unload_s": 3.033014721
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_substrings_with_same_chars(s):\n    \"\"\"\n    Count all substrings that start and end with the same character.\n    \n    Args:\n        s (str): Input string\n        \n    Returns:\n        int: Total count of such substrings\n    \"\"\"\n    if not s:\n        return 0\n    \n    n = len(s)\n    result = 0\n    \n    # Count occurrences of each character\n    char_counts = {}\n    for ch in s:\n        char_counts[ch] = char_counts.get(ch, 0) + 1\n    \n    # For each character, count how many times it appears as a start and end position\n    for ch, count in char_counts.items():\n        if count >= 2:\n            result += (count * (count - 1)) // 2\n    \n    return result\n\n# Example usage:\nif __name__ == \"__main__\":\n    test_strings = [\"abc\", \"abacaba\", \"aaaaa\", \"aaabbcc\"]\n    for s in test_strings:\n        print(f\"String '{s}': {count_substrings_with_same_chars(s)}\")",
+  "latency_s": 3.0320305824279785,
+  "ollama_load_duration_s": 0.000498008,
+  "ollama_total_duration_s": 3.030857964,
+  "prompt_tokens": 50,
+  "output_tokens": 244,
+  "attempt": 1,
+  "error": null
+}

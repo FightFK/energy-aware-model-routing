@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081331_b3422d9f",
+  "query_id": "squad_v2_11393c1bcf724eb4",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn cases where the criminalized behavior is pure speech, civil disobedience can consist simply of engaging in the forbidden speech. An example would be WBAI's broadcasting the track \"Filthy Words\" from a George Carlin comedy album, which eventually led to the 1978 Supreme Court case of FCC v. Pacifica Foundation. Threatening government officials is another classic way of expressing defiance toward the government and unwillingness to stand for its policies. For example, Joseph Haas was arrested for allegedly sending an email to the Lebanon, New Hampshire city councilors stating, \"Wise up or die.\"\n\nQuestion: What did Joseph Haas say in his email?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "short QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 763,
+      "prompt_word_count": 119,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 1,
+      "numeric_character_ratio": 0.005242463958060288,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:13:31.697025+00:00",
+  "request_end": "2026-10-27T08:13:36.436366+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 4.927884270000504,
+    "cpu_package_energy_j": 197.19,
+    "cpu_core_energy_j": 188.2,
+    "cpu_package_avg_power_w": 40.01514426798416,
+    "cpu_core_avg_power_w": 38.19083194500035,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 184.25975271065636,
+    "gpu_avg_power_w": 37.39125,
+    "gpu_peak_power_w": 40.76,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000156484,
+    "preflight_health_model_residency_s": 0.005407004,
+    "measurement_setup_s": 0.000967712,
+    "switch_unload_s": 0.187548595,
+    "request_wall_s": 4.739352791,
+    "ollama_load_s": 3.00722271,
+    "ollama_total_s": 4.737937546,
+    "ollama_after_load_s": 1.7307148360000002,
+    "http_minus_ollama_s": 0.0014152449999995653,
+    "measurement_finalize_s": 0.011810924,
+    "postflight_residency_s": 0.004063751,
+    "observed_decision_to_response_s": 4.93360605,
+    "minimal_hot_route_path_s": 4.739509275,
+    "minimal_route_path_with_unload_s": 4.92705787
+  },
+  "model_was_loaded_before": false,
+  "response": "\"Wise up or die.\"",
+  "latency_s": 4.739270210266113,
+  "ollama_load_duration_s": 3.00722271,
+  "ollama_total_duration_s": 4.737937546,
+  "prompt_tokens": 175,
+  "output_tokens": 8,
+  "attempt": 1,
+  "error": null
+}

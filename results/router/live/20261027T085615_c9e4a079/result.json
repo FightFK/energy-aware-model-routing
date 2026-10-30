@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085615_c9e4a079",
+  "query_id": "gsm8k_2d1007980f492153",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIndras has 6 letters in her name. Her sister's name has 4 more letters than half of the letters in Indras' name. How many letters are in Indras and her sister's names?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 272,
+      "prompt_word_count": 51,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.007352941176470588,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 34,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:56:15.608062+00:00",
+  "request_end": "2026-10-27T08:56:25.427415+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 9.981160559000273,
+    "cpu_package_energy_j": 219.6,
+    "cpu_core_energy_j": 201.48,
+    "cpu_package_avg_power_w": 22.001449500978215,
+    "cpu_core_avg_power_w": 20.1860293508975,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 580.4306996548087,
+    "gpu_avg_power_w": 58.15262626262626,
+    "gpu_peak_power_w": 86.65,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000185273,
+    "preflight_health_model_residency_s": 0.003982093,
+    "measurement_setup_s": 0.000877971,
+    "switch_unload_s": 0.160888881,
+    "request_wall_s": 9.819378399,
+    "ollama_load_s": 3.54895667,
+    "ollama_total_s": 9.81743522,
+    "ollama_after_load_s": 6.26847855,
+    "http_minus_ollama_s": 0.0019431789999995175,
+    "measurement_finalize_s": 0.065655184,
+    "postflight_residency_s": 0.001185363,
+    "observed_decision_to_response_s": 9.985492125,
+    "minimal_hot_route_path_s": 9.819563672,
+    "minimal_route_path_with_unload_s": 9.980452553
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the total number of letters in both names, we need to determine the length of each name step by step.\n\n1.  **Indras' name**: The problem states that Indras has **6** letters.\n2.  **Sister's name**: The problem states that her sister's name has 4 more letters than half of Indras' name.\n    *   First, calculate half of Indras' name: $6 / 2 = 3$.\n    *   Next, add 4 to this result: $3 + 4 = 7$.\n    *   So, the sister's name has **7** letters.\n3.  **Total number of letters**: Add the number of letters in Indras' name and her sister's name together.\n    *   $6 + 7 = 13$.\n\nFINAL ANSWER: 13",
+  "latency_s": 9.819257974624634,
+  "ollama_load_duration_s": 3.54895667,
+  "ollama_total_duration_s": 9.81743522,
+  "prompt_tokens": 79,
+  "output_tokens": 188,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064720_4fe8f2e0",
+  "query_id": "squad_v2_265dfa6431655b8f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn many countries, there is a Gender pay gap in favor of males in the labor market. Several factors other than discrimination may contribute to this gap. On average, women are more likely than men to consider factors other than pay when looking for work, and may be less willing to travel or relocate. Thomas Sowell, in his book Knowledge and Decisions, claims that this difference is due to women not taking jobs due to marriage or pregnancy, but income studies show that that does not explain the entire difference. A U.S. Census's report stated that in US once other factors are accounted for there is still a difference in earnings between women and men. The income gap in other countries ranges from 53% in Botswana to -40% in Bahrain.\n\nQuestion: Who does the wage gap between genders provide an advantage?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:47:20.418439+00:00",
+  "request_end": "2026-10-30T06:47:21.291694+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.8744650220032781,
+    "cpu_package_energy_j": 15.53,
+    "cpu_core_energy_j": 13.85,
+    "cpu_package_avg_power_w": 17.759429604654652,
+    "cpu_core_avg_power_w": 15.838254991916738,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 65.17387808990432,
+    "gpu_avg_power_w": 74.53,
+    "gpu_peak_power_w": 75.86,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.403e-06,
+    "preflight_health_model_residency_s": 0.004801241,
+    "measurement_setup_s": 0.000613548,
+    "switch_unload_s": 0.000586277,
+    "request_wall_s": 0.873256446,
+    "ollama_load_s": 0.000411127,
+    "ollama_total_s": 0.872504193,
+    "ollama_after_load_s": 0.872093066,
+    "http_minus_ollama_s": 0.000752252999999925,
+    "measurement_finalize_s": 0.118371885,
+    "postflight_residency_s": 0.003298835,
+    "observed_decision_to_response_s": 0.879432152,
+    "minimal_hot_route_path_s": 0.873259849,
+    "minimal_route_path_with_unload_s": 0.873846126
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that \"In many countries, there is a Gender pay gap in favor of males,\" but it does not explicitly name which specific country or region this refers to. Therefore, based strictly on the context provided, the answer cannot be determined.\n\nUNANSWERABLE",
+  "latency_s": 0.8732285499572754,
+  "ollama_load_duration_s": 0.000411127,
+  "ollama_total_duration_s": 0.872504193,
+  "prompt_tokens": 207,
+  "output_tokens": 57,
+  "attempt": 1,
+  "error": null
+}

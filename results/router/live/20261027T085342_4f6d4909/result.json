@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085342_4f6d4909",
+  "query_id": "gsm8k_0a5b046d07f6f971",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJohnny is picking up the toys on the floor of his room.  He'd dumped a lego boxed set with 500 pieces on the floor, and another one that had 3 times more pieces than the 500 piece one, and another one that had 1/4 the number of pieces.  How many blocks does Johnny pick up if he picks up all the legos?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 407,
+      "prompt_word_count": 81,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.022113022113022112,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 64,
+      "question_numeric_literal_count": 5
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:53:42.066226+00:00",
+  "request_end": "2026-10-27T08:54:04.328018+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 22.264062950000152,
+    "cpu_package_energy_j": 1761.32,
+    "cpu_core_energy_j": 1709.65,
+    "cpu_package_avg_power_w": 79.1104482571537,
+    "cpu_core_avg_power_w": 76.78966789841871,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 889.4051878808937,
+    "gpu_avg_power_w": 39.948018018018026,
+    "gpu_peak_power_w": 60.03,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000203415,
+    "preflight_health_model_residency_s": 0.00524342,
+    "measurement_setup_s": 0.001209276,
+    "switch_unload_s": 0.001047126,
+    "request_wall_s": 22.261794371,
+    "ollama_load_s": 0.000501631,
+    "ollama_total_s": 22.260682492,
+    "ollama_after_load_s": 22.260180861000002,
+    "http_minus_ollama_s": 0.0011118789999997603,
+    "measurement_finalize_s": 0.065362184,
+    "postflight_residency_s": 0.001056543,
+    "observed_decision_to_response_s": 22.269736706,
+    "minimal_hot_route_path_s": 22.261997786000002,
+    "minimal_route_path_with_unload_s": 22.263044912
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of Lego blocks Johnny picks up, let's break down the contents of each box:\n\n1.  **First Box**: The problem states there are **500** pieces.\n2.  **Second Box**: This box has 3 times more pieces than the first one.\n    *   Calculation: $500 \\times 3 = 1500$ pieces.\n3.  **Third Box**: This box has 1/4 the number of pieces as the first one.\n    *   Calculation: $500 \\times \\frac{1}{4} = 125$ pieces.\n\nNow, sum the pieces from all three boxes to get the total:\n$$Total = 500 + 1500 + 125$$\n$$Total = 2000 + 125$$\n$$Total = 2125$$\n\nFINAL ANSWER: 2125",
+  "latency_s": 22.261754989624023,
+  "ollama_load_duration_s": 0.000501631,
+  "ollama_total_duration_s": 22.260682492,
+  "prompt_tokens": 118,
+  "output_tokens": 208,
+  "attempt": 1,
+  "error": null
+}

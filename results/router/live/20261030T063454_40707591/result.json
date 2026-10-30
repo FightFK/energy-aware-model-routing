@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063454_40707591",
+  "query_id": "mbpp_d8d1790737d57ac4",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the sum of even numbers at even positions.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:54.237978+00:00",
+  "request_end": "2026-10-30T06:34:56.293333+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.0571728560025804,
+    "cpu_package_energy_j": 31.43,
+    "cpu_core_energy_j": 27.71,
+    "cpu_package_avg_power_w": 15.27824942288689,
+    "cpu_core_avg_power_w": 13.469942459694424,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 154.0842061268371,
+    "gpu_avg_power_w": 74.90095238095239,
+    "gpu_peak_power_w": 82.11,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.051e-06,
+    "preflight_health_model_residency_s": 0.005699437,
+    "measurement_setup_s": 0.000740371,
+    "switch_unload_s": 0.00105712,
+    "request_wall_s": 2.05536235,
+    "ollama_load_s": 0.000530582,
+    "ollama_total_s": 2.05397041,
+    "ollama_after_load_s": 2.0534398279999997,
+    "http_minus_ollama_s": 0.0013919399999999804,
+    "measurement_finalize_s": 0.06528879,
+    "postflight_residency_s": 0.001198889,
+    "observed_decision_to_response_s": 2.063120616,
+    "minimal_hot_route_path_s": 2.0553664009999997,
+    "minimal_route_path_with_unload_s": 2.0564235209999997
+  },
+  "model_was_loaded_before": true,
+  "response": "def sum_even_at_even_positions(n):\n    \"\"\"\n    Find the sum of even numbers at even positions (1-indexed) in a list.\n    \n    Parameters:\n        n (int): The total number of elements in the list.\n    \n    Returns:\n        int: Sum of even numbers at even positions.\n    \"\"\"\n    if n < 2:\n        return 0\n    \n    # Convert to 0-indexed for easier manipulation\n    arr = [x for x in range(n)]\n    \n    total_sum = 0\n    count = 0\n    \n    for i, num in enumerate(arr):\n        if i % 2 == 0 and num % 2 == 0:\n            total_sum += num\n            count += 1\n    \n    return total_sum",
+  "latency_s": 2.055300235748291,
+  "ollama_load_duration_s": 0.000530582,
+  "ollama_total_duration_s": 2.05397041,
+  "prompt_tokens": 48,
+  "output_tokens": 169,
+  "attempt": 1,
+  "error": null
+}

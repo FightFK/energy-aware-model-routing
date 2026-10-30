@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062826_cb49f265",
+  "query_id": "gsm8k_e5b861a6d8a966df",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nKaty makes coffee using teaspoons of sugar and cups of water in the ratio of 7:13. If she used a total of 120 teaspoons of sugar and cups of water, calculate the number of teaspoonfuls of sugar she used.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:26.364264+00:00",
+  "request_end": "2026-10-30T06:28:31.792966+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.430014403013047,
+    "cpu_package_energy_j": 81.17,
+    "cpu_core_energy_j": 71.56,
+    "cpu_package_avg_power_w": 14.948394972020662,
+    "cpu_core_avg_power_w": 13.178602244644555,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 436.60734698182347,
+    "gpu_avg_power_w": 80.40629629629629,
+    "gpu_peak_power_w": 83.07,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.43e-06,
+    "preflight_health_model_residency_s": 0.005485972,
+    "measurement_setup_s": 0.000595344,
+    "switch_unload_s": 0.000706823,
+    "request_wall_s": 5.428704129,
+    "ollama_load_s": 0.000457042,
+    "ollama_total_s": 5.427873132,
+    "ollama_after_load_s": 5.42741609,
+    "http_minus_ollama_s": 0.0008309969999995559,
+    "measurement_finalize_s": 0.068279706,
+    "postflight_residency_s": 0.003657222,
+    "observed_decision_to_response_s": 5.435673928,
+    "minimal_hot_route_path_s": 5.4287085589999995,
+    "minimal_route_path_with_unload_s": 5.429415382
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to find the number of teaspoons of sugar Katy used.\n\n**Step 1: Understand the ratio.**\nThe problem states that the ratio of teaspoons of sugar to cups of water is $7:13$. This means for every $7$ teaspoons of sugar, there are $13$ cups of water.\n\n**Step 2: Set up a variable and equation.**\nLet $x$ be the number of teaspoons of sugar Katy used.\nSince the ratio is $7:13$, the number of cups of water would be $\\frac{13}{7}x$.\n\n**Step 3: Use the total amount given.**\nWe are told that the total amount of sugar and water combined is $120$ teaspoons.\nSo, the equation is:\n$$x + \\frac{13}{7}x = 120$$\n\n**Step 4: Solve for $x$.**\nCombine the terms on the left side:\n$$\\left(1 + \\frac{13}{7}\\right)x = 120$$\n$$\\frac{7}{7} + \\frac{13}{7}x = 120$$\n$$\\frac{20}{7}x = 120$$\n\nDivide both sides by $\\frac{20}{7}$:\n$$x = 120 \\times \\frac{7}{20}$$\n$$x = \\frac{120}{20} \\times 7$$\n$$x = 6 \\times 7$$\n$$x = 42$$\n\n**Step 5: Verify the result.**\nIf Katy used $42$ teaspoons of sugar, then the cups of water would be $\\frac{13}{7} \\times 42 = 13 \\times 6 = 78$ cups.\nTotal amount = $42 + 78 = 120$. This matches the given total.\n\nThe number of teaspoonfuls of sugar she used is 42.\n\nFINAL ANSWER: 42",
+  "latency_s": 5.428677082061768,
+  "ollama_load_duration_s": 0.000457042,
+  "ollama_total_duration_s": 5.427873132,
+  "prompt_tokens": 88,
+  "output_tokens": 450,
+  "attempt": 1,
+  "error": null
+}

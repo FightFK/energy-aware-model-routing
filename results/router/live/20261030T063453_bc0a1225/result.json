@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063453_bc0a1225",
+  "query_id": "squad_v2_851338a2884c8ef5",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nOn 1 July 1851, writs were issued for the election of the first Victorian Legislative Council, and the absolute independence of Victoria from New South Wales was established proclaiming a new Colony of Victoria. Days later, still in 1851 gold was discovered near Ballarat, and subsequently at Bendigo. Later discoveries occurred at many sites across Victoria. This triggered one of the largest gold rushes the world has ever seen. The colony grew rapidly in both population and economic power. In ten years the population of Victoria increased sevenfold from 76,000 to 540,000. All sorts of gold records were produced including the \"richest shallow alluvial goldfield in the world\" and the largest gold nugget. Victoria produced in the decade 1851–1860 20 million ounces of gold, one third of the world's output[citation needed].\n\nQuestion: When was gold found near Birmingham?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:34:53.253365+00:00",
+  "request_end": "2026-10-30T06:34:53.451858+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2004278390086256,
+    "cpu_package_energy_j": 3.91,
+    "cpu_core_energy_j": 3.5,
+    "cpu_package_avg_power_w": 19.50826800977348,
+    "cpu_core_avg_power_w": 17.46264399851846,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.102237669299937,
+    "gpu_avg_power_w": 75.35,
+    "gpu_peak_power_w": 75.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.923e-06,
+    "preflight_health_model_residency_s": 0.005575204,
+    "measurement_setup_s": 0.000875321,
+    "switch_unload_s": 0.001039479,
+    "request_wall_s": 0.198499996,
+    "ollama_load_s": 0.000480694,
+    "ollama_total_s": 0.197230798,
+    "ollama_after_load_s": 0.196750104,
+    "http_minus_ollama_s": 0.0012691979999999992,
+    "measurement_finalize_s": 0.065511819,
+    "postflight_residency_s": 0.001240354,
+    "observed_decision_to_response_s": 0.206242645,
+    "minimal_hot_route_path_s": 0.198503919,
+    "minimal_route_path_with_unload_s": 0.199543398
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.19844436645507812,
+  "ollama_load_duration_s": 0.000480694,
+  "ollama_total_duration_s": 0.197230798,
+  "prompt_tokens": 241,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

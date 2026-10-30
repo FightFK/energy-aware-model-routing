@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064934_30d3f69c",
+  "query_id": "gsm8k_2c4cf65733783512",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nLucy sells apples from her orchard at $4 per piece. On Monday, she sold all the apples picked. On Tuesday, she picked 12 apples. Come Wednesday, Lucy picked double the number of apples she did the previous day. If Lucy got $56 from selling the apples picked on Monday, how many apples did she pick over the three days?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:49:34.992358+00:00",
+  "request_end": "2026-10-30T06:49:41.207306+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.216367632005131,
+    "cpu_package_energy_j": 145.19,
+    "cpu_core_energy_j": 133.95,
+    "cpu_package_avg_power_w": 23.35608326194955,
+    "cpu_core_avg_power_w": 21.547953391680846,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 497.7786460526328,
+    "gpu_avg_power_w": 80.07548387096774,
+    "gpu_peak_power_w": 83.64,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.957e-06,
+    "preflight_health_model_residency_s": 0.004791858,
+    "measurement_setup_s": 0.000606049,
+    "switch_unload_s": 0.000785415,
+    "request_wall_s": 6.214964513,
+    "ollama_load_s": 0.000445591,
+    "ollama_total_s": 6.213555511,
+    "ollama_after_load_s": 6.21310992,
+    "http_minus_ollama_s": 0.001409001999999937,
+    "measurement_finalize_s": 0.064966563,
+    "postflight_residency_s": 0.001267675,
+    "observed_decision_to_response_s": 6.221330011,
+    "minimal_hot_route_path_s": 6.21496847,
+    "minimal_route_path_with_unload_s": 6.215753885
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total number of apples Lucy picked over the three days (Monday, Tuesday, and Wednesday) based on the information provided.\n\n**Step 1: Analyze Monday's sales.**\n*   Price per apple: $4\n*   Total money earned: $56\n*   Number of apples sold on Monday = $\\frac{\\text{Total Money}}{\\text{Price per Apple}}$\n*   Calculation: $56 \\div 4 = 14$ apples.\n\n**Step 2: Analyze Tuesday's sales.**\n*   Number of apples picked: 12\n*   Total money earned on Tuesday (implied): The problem states \"Lucy got $56 from selling the apples picked on Monday\". It does not explicitly state how much she made on Tuesday, but we can infer it or calculate it if needed. However, looking at the structure of such problems, usually, the total amount is either given directly or derived from the previous day's sales. Let's re-read carefully: \"If Lucy got $56 from selling the apples picked on Monday...\" This implies the *total* revenue for the week (Monday + Tuesday + Wednesday) is $56.\n*   Wait, let's look at the wording again. \"Lucy sold all the apples picked on Monday... On Tuesday, she picked 12 apples... Come Wednesday, Lucy picked double the number of apples she did the previous day.\"\n*   If the total money earned over the three days is $56, then:\n    *   Monday's apples = $56 / $4 = 14.\n    *   Tuesday's apples = 12.\n    *   Wednesday's apples = Double (Tuesday's) = $12 \\times 2 = 24$.\n\n**Step 3: Calculate the total number of apples.**\n*   Total Apples = (Apples on Monday) + (Apples on Tuesday) + (Apples on Wednesday)\n*   Total Apples = $14 + 12 + 24$\n*   Total Apples = $26 + 24$\n*   Total Apples = $50$\n\n**Verification:**\n*   Monday: $14 \\text{ apples} \\times \\$4/\\text{apple} = \\$56$. (Matches the given total).\n*   Tuesday: $1",
+  "latency_s": 6.214891672134399,
+  "ollama_load_duration_s": 0.000445591,
+  "ollama_total_duration_s": 6.213555511,
+  "prompt_tokens": 111,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

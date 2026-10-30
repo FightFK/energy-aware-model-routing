@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061914_6aa7f673",
+  "query_id": "gsm8k_f57e5cb1f4532c00",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nPancho walks 20 miles a day. Except on weekends when he walks 10 miles. How many miles does he walk in a week?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:14.714701+00:00",
+  "request_end": "2026-10-30T06:19:17.705688+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.9927979200147092,
+    "cpu_package_energy_j": 40.82,
+    "cpu_core_energy_j": 35.5,
+    "cpu_package_avg_power_w": 13.639410708959385,
+    "cpu_core_avg_power_w": 11.861809901226316,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 229.8947650238499,
+    "gpu_avg_power_w": 76.816,
+    "gpu_peak_power_w": 80.97,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.004e-06,
+    "preflight_health_model_residency_s": 0.004985978,
+    "measurement_setup_s": 0.000754986,
+    "switch_unload_s": 0.001041973,
+    "request_wall_s": 2.990989305,
+    "ollama_load_s": 0.000529742,
+    "ollama_total_s": 2.989846719,
+    "ollama_after_load_s": 2.989316977,
+    "http_minus_ollama_s": 0.0011425859999998345,
+    "measurement_finalize_s": 0.068741948,
+    "postflight_residency_s": 0.004480935,
+    "observed_decision_to_response_s": 2.997961627,
+    "minimal_hot_route_path_s": 2.990993309,
+    "minimal_route_path_with_unload_s": 2.992035282
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total distance Pancho walks over a week based on his daily habits.\n\n**Step 1: Determine the number of days in a week.**\nThere are 7 days in a week.\n\n**Step 2: Calculate the distance walked on weekdays.**\nPancho walks 20 miles every day.\n$$20 \\text{ miles/day} \\times 7 \\text{ days/week} = 140 \\text{ miles}$$\n\n**Step 3: Calculate the distance walked on weekends.**\nOn weekends, he walks only 10 miles.\nThere are 5 days off (Monday to Friday) in a week.\n$$10 \\text{ miles/day} \\times 5 \\text{ days/week} = 50 \\text{ miles}$$\n\n**Step 4: Calculate the total distance walked.**\nAdd the weekday distance and weekend distance together.\n$$140 \\text{ miles} + 50 \\text{ miles} = 190 \\text{ miles}$$\n\nFinal Answer: 190",
+  "latency_s": 2.9909493923187256,
+  "ollama_load_duration_s": 0.000529742,
+  "ollama_total_duration_s": 2.989846719,
+  "prompt_tokens": 67,
+  "output_tokens": 238,
+  "attempt": 1,
+  "error": null
+}

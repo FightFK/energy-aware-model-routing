@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062555_afbe6680",
+  "query_id": "squad_v2_7c7310366aec958b",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn the early years, many Huguenots also settled in the area of present-day Charleston, South Carolina. In 1685, Rev. Elie Prioleau from the town of Pons in France, was among the first to settle there. He became pastor of the first Huguenot church in North America in that city. After the Revocation of the Edict of Nantes in 1685, several Huguenot families of Norman and Carolingian nobility and descent, including Edmund Bohun of Suffolk England from the Humphrey de Bohun line of French royalty descended from Charlemagne, Jean Postell of Dieppe France, Alexander Pepin, Antoine Poitevin of Orsement France, and Jacques de Bordeaux of Grenoble, immigrated to the Charleston Orange district. They were very successful at marriage and property speculation. After petitioning the British Crown in 1697 for the right to own land in the Baronies, they prospered as slave owners on the Cooper, Ashepoo, Ashley and Santee River plantations they purchased from the British Landgrave Edmund Bellinger. Some of their descendants moved into the Deep South and Texas, where they developed new plantations.\n\nQuestion: What French city was Alexander Pepin originally from?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:55.295024+00:00",
+  "request_end": "2026-10-30T06:25:55.529240+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.23553389598964714,
+    "cpu_package_energy_j": 13.16,
+    "cpu_core_energy_j": 12.57,
+    "cpu_package_avg_power_w": 55.873062111529144,
+    "cpu_core_avg_power_w": 53.36811479801834,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.79961374298553,
+    "gpu_avg_power_w": 67.08,
+    "gpu_peak_power_w": 68.98,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.862e-06,
+    "preflight_health_model_residency_s": 0.004934654,
+    "measurement_setup_s": 0.000654348,
+    "switch_unload_s": 0.000642564,
+    "request_wall_s": 0.234227865,
+    "ollama_load_s": 0.000371669,
+    "ollama_total_s": 0.232960129,
+    "ollama_after_load_s": 0.23258846,
+    "http_minus_ollama_s": 0.0012677360000000193,
+    "measurement_finalize_s": 0.114766841,
+    "postflight_residency_s": 0.000889016,
+    "observed_decision_to_response_s": 0.240652207,
+    "minimal_hot_route_path_s": 0.234231727,
+    "minimal_route_path_with_unload_s": 0.234874291
+  },
+  "model_was_loaded_before": true,
+  "response": "Grenoble",
+  "latency_s": 0.23416757583618164,
+  "ollama_load_duration_s": 0.000371669,
+  "ollama_total_duration_s": 0.232960129,
+  "prompt_tokens": 300,
+  "output_tokens": 4,
+  "attempt": 1,
+  "error": null
+}

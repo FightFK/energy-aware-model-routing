@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063939_b6038495",
+  "query_id": "squad_v2_b46781fa5b3fdcb6",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFor a long time, number theory in general, and the study of prime numbers in particular, was seen as the canonical example of pure mathematics, with no applications outside of the self-interest of studying the topic with the exception of use of prime numbered gear teeth to distribute wear evenly. In particular, number theorists such as British mathematician G. H. Hardy prided themselves on doing work that had absolutely no military significance. However, this vision was shattered in the 1970s, when it was publicly announced that prime numbers could be used as the basis for the creation of public key cryptography algorithms. Prime numbers are also used for hash tables and pseudorandom number generators.\n\nQuestion: When was it discovered that prime numbers could applied to the creation of public key cryptography algorithms?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:39.423626+00:00",
+  "request_end": "2026-10-30T06:39:39.629661+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20735026101465337,
+    "cpu_package_energy_j": 7.27,
+    "cpu_core_energy_j": 6.82,
+    "cpu_package_avg_power_w": 35.061446098137445,
+    "cpu_core_avg_power_w": 32.891205280508586,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.880956491112302,
+    "gpu_avg_power_w": 76.59,
+    "gpu_peak_power_w": 76.82,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.817e-06,
+    "preflight_health_model_residency_s": 0.003906842,
+    "measurement_setup_s": 0.000610754,
+    "switch_unload_s": 0.000681036,
+    "request_wall_s": 0.206049391,
+    "ollama_load_s": 0.000543907,
+    "ollama_total_s": 0.204734789,
+    "ollama_after_load_s": 0.204190882,
+    "http_minus_ollama_s": 0.001314601999999998,
+    "measurement_finalize_s": 0.065020078,
+    "postflight_residency_s": 0.000960249,
+    "observed_decision_to_response_s": 0.21141327,
+    "minimal_hot_route_path_s": 0.206053208,
+    "minimal_route_path_with_unload_s": 0.206734244
+  },
+  "model_was_loaded_before": true,
+  "response": "1970s",
+  "latency_s": 0.2059924602508545,
+  "ollama_load_duration_s": 0.000543907,
+  "ollama_total_duration_s": 0.204734789,
+  "prompt_tokens": 197,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

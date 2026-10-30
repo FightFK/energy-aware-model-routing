@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062131_ff532905",
+  "query_id": "squad_v2_2a021eb5db070c95",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn 2006, a toxic waste spill off the coast of Côte d'Ivoire, from a European ship, prompted the Commission to look into legislation against toxic waste. Environment Commissioner Stavros Dimas stated that \"Such highly toxic waste should never have left the European Union\". With countries such as Spain not even having a crime against shipping toxic waste, Franco Frattini, the Justice, Freedom and Security Commissioner, proposed with Dimas to create criminal sentences for \"ecological crimes\". The competence for the Union to do this was contested in 2005 at the Court of Justice resulting in a victory for the Commission. That ruling set a precedent that the Commission, on a supranational basis, may legislate in criminal law – something never done before. So far, the only other proposal has been the draft intellectual property rights directive. Motions were tabled in the European Parliament against that legislation on the basis that criminal law should not be an EU competence, but was rejected at vote. However, in October 2007, the Court of Justice ruled that the Commission could not propose what the criminal sanctions could be, only that there must be some.\n\nQuestion: In which year did a toxic waste spill from a European ship prompt the Commission to look into legislation against waste?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:31.840876+00:00",
+  "request_end": "2026-10-30T06:21:32.087222+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.24760779298958369,
+    "cpu_package_energy_j": 9.74,
+    "cpu_core_energy_j": 9.18,
+    "cpu_package_avg_power_w": 39.33640327875197,
+    "cpu_core_avg_power_w": 37.07476202247876,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 19.072402934677665,
+    "gpu_avg_power_w": 77.02666666666666,
+    "gpu_peak_power_w": 77.8,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.668e-06,
+    "preflight_health_model_residency_s": 0.004242208,
+    "measurement_setup_s": 0.000631644,
+    "switch_unload_s": 0.000619636,
+    "request_wall_s": 0.246348731,
+    "ollama_load_s": 0.000498718,
+    "ollama_total_s": 0.245624908,
+    "ollama_after_load_s": 0.24512619,
+    "http_minus_ollama_s": 0.0007238229999999846,
+    "measurement_finalize_s": 0.11853652,
+    "postflight_residency_s": 0.003453655,
+    "observed_decision_to_response_s": 0.25201221,
+    "minimal_hot_route_path_s": 0.246352399,
+    "minimal_route_path_with_unload_s": 0.24697203499999998
+  },
+  "model_was_loaded_before": true,
+  "response": "2006",
+  "latency_s": 0.2463228702545166,
+  "ollama_load_duration_s": 0.000498718,
+  "ollama_total_duration_s": 0.245624908,
+  "prompt_tokens": 302,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

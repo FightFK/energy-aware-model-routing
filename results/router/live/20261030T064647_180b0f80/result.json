@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064647_180b0f80",
+  "query_id": "squad_v2_94213dea369b1f60",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nWhen finally Edward the Confessor returned from his father's refuge in 1041, at the invitation of his half-brother Harthacnut, he brought with him a Norman-educated mind. He also brought many Norman counsellors and fighters, some of whom established an English cavalry force. This concept never really took root, but it is a typical example of the attitudes of Edward. He appointed Robert of Jumièges archbishop of Canterbury and made Ralph the Timid earl of Hereford. He invited his brother-in-law Eustace II, Count of Boulogne to his court in 1051, an event which resulted in the greatest of early conflicts between Saxon and Norman and ultimately resulted in the exile of Earl Godwin of Wessex.\n\nQuestion: Who did Edward make archbishop of Canterbury?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:47.038613+00:00",
+  "request_end": "2026-10-30T06:46:47.253662+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.21618807897903025,
+    "cpu_package_energy_j": 7.97,
+    "cpu_core_energy_j": 7.57,
+    "cpu_package_avg_power_w": 36.866047552848975,
+    "cpu_core_avg_power_w": 35.0158067722794,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.064115477980815,
+    "gpu_avg_power_w": 65.055,
+    "gpu_peak_power_w": 65.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.556e-06,
+    "preflight_health_model_residency_s": 0.00497063,
+    "measurement_setup_s": 0.000521754,
+    "switch_unload_s": 0.000605173,
+    "request_wall_s": 0.215052842,
+    "ollama_load_s": 0.000413992,
+    "ollama_total_s": 0.21429103,
+    "ollama_after_load_s": 0.213877038,
+    "http_minus_ollama_s": 0.0007618120000000006,
+    "measurement_finalize_s": 0.035858004,
+    "postflight_residency_s": 0.003382373,
+    "observed_decision_to_response_s": 0.221327829,
+    "minimal_hot_route_path_s": 0.21505639799999998,
+    "minimal_route_path_with_unload_s": 0.215661571
+  },
+  "model_was_loaded_before": true,
+  "response": "Robert of Jumièges",
+  "latency_s": 0.21502399444580078,
+  "ollama_load_duration_s": 0.000413992,
+  "ollama_total_duration_s": 0.21429103,
+  "prompt_tokens": 211,
+  "output_tokens": 7,
+  "attempt": 1,
+  "error": null
+}

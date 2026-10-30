@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063325_9fca1aa7",
+  "query_id": "gsm8k_f7961248034a58c4",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nEllen and her sister, Lani, went to the mall to buy presents for their mom. Ellen bought a pair of leggings for $100 and a photo frame for $5. Lani bought a pair of sunglasses at $30 and two bathrobes at $100 each. How much did they spend in all?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:25.474281+00:00",
+  "request_end": "2026-10-30T06:33:28.068802+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.5961638820008375,
+    "cpu_package_energy_j": 37.53,
+    "cpu_core_energy_j": 32.95,
+    "cpu_package_avg_power_w": 14.455944118241105,
+    "cpu_core_avg_power_w": 12.691802789662788,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 196.11022554806326,
+    "gpu_avg_power_w": 75.53846153846153,
+    "gpu_peak_power_w": 82.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.922e-06,
+    "preflight_health_model_residency_s": 0.005241979,
+    "measurement_setup_s": 0.000658226,
+    "switch_unload_s": 0.000969637,
+    "request_wall_s": 2.594526263,
+    "ollama_load_s": 0.000467881,
+    "ollama_total_s": 2.593639981,
+    "ollama_after_load_s": 2.5931721,
+    "http_minus_ollama_s": 0.0008862820000001825,
+    "measurement_finalize_s": 0.036658354,
+    "postflight_residency_s": 0.003527495,
+    "observed_decision_to_response_s": 2.601581068,
+    "minimal_hot_route_path_s": 2.594530185,
+    "minimal_route_path_with_unload_s": 2.5954998220000003
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total amount spent, we need to calculate the cost for each person separately and then add them together.\n\n**Step 1: Calculate Ellen's spending.**\n*   Leggings: $100\n*   Photo frame: $5\n*   Total Ellen = $100 + $5 = **$105**\n\n**Step 2: Calculate Lani's spending.**\n*   Sunglasses: $30\n*   Bathrobes (one): $100\n*   Bathrobes (two): $100 $\\times$ 2 = $200\n*   Total Lani = $30 + $100 + $200 = **$330**\n\n**Step 3: Calculate the total amount spent.**\n*   Total = Ellen's spending + Lani's spending\n*   Total = $105 + $330 = **$435**\n\nFINAL ANSWER: 435",
+  "latency_s": 2.594487428665161,
+  "ollama_load_duration_s": 0.000467881,
+  "ollama_total_duration_s": 2.593639981,
+  "prompt_tokens": 106,
+  "output_tokens": 212,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T080359_d67f32f1",
+  "query_id": "gsm8k_7b0838c2af7e6b1f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMadeline ate 6 grapes. Her brother wanted to make grape juice and used up 5 times as many grapes then Madeline to make a full glass. Their mother then used the remaining grapes to make 4 pies. How many grapes were there at the beginning if the pie recipe calls for 12 grapes per pie?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 388,
+      "prompt_word_count": 72,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.01288659793814433,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 55,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:03:59.275359+00:00",
+  "request_end": "2026-10-27T08:04:29.033608+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 29.7600511239998,
+    "cpu_package_energy_j": 2376.41,
+    "cpu_core_energy_j": 2307.15,
+    "cpu_package_avg_power_w": 79.85234938267828,
+    "cpu_core_avg_power_w": 77.52506843442261,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1188.874963548781,
+    "gpu_avg_power_w": 39.94868686868687,
+    "gpu_peak_power_w": 69.9,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000203583,
+    "preflight_health_model_residency_s": 0.005118369,
+    "measurement_setup_s": 0.000985275,
+    "switch_unload_s": 0.000802892,
+    "request_wall_s": 29.758252957,
+    "ollama_load_s": 0.000470754,
+    "ollama_total_s": 29.757379962,
+    "ollama_after_load_s": 29.756909208000003,
+    "http_minus_ollama_s": 0.0008729949999981557,
+    "measurement_finalize_s": 0.115222089,
+    "postflight_residency_s": 0.001115139,
+    "observed_decision_to_response_s": 29.765553775,
+    "minimal_hot_route_path_s": 29.75845654,
+    "minimal_route_path_with_unload_s": 29.759259432
+  },
+  "model_was_loaded_before": true,
+  "response": "Let's break down the problem step by step:\n\n1.  **Grapes eaten by Madeline**:\n    Madeline ate 6 grapes.\n    $$ \\text{Madeline's grapes} = 6 $$\n\n2.  **Grapes used for juice**:\n    Her brother used 5 times as many grapes as Madeline.\n    $$ \\text{Brother's grapes} = 5 \\times 6 = 30 $$\n\n3.  **Total grapes used so far**:\n    Add Madeline's and her brother's usage.\n    $$ \\text{Used total} = 6 + 30 = 36 $$\n\n4.  **Grapes used for pies**:\n    Their mother made 4 pies, and each pie requires 12 grapes.\n    $$ \\text{Pie grapes} = 4 \\times 12 = 48 $$\n\n5.  **Total grapes at the beginning**:\n    The initial amount is the sum of all grapes used (Madeline, brother, and mother).\n    $$ \\text{Initial total} = \\text{Used total} + \\text{Pie grapes} $$\n    $$ \\text{Initial total} = 36 + 48 = 84 $$\n\nFINAL ANSWER: 84",
+  "latency_s": 29.75821614265442,
+  "ollama_load_duration_s": 0.000470754,
+  "ollama_total_duration_s": 29.757379962,
+  "prompt_tokens": 102,
+  "output_tokens": 280,
+  "attempt": 1,
+  "error": null
+}

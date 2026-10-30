@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063615_8851d605",
+  "query_id": "gsm8k_b967fb22d506bda1",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe number of songs in a playlist is 300. If John has 20 such playlists, and each song is 10 hours long, how many hours will the 20 playlists last in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:15.519447+00:00",
+  "request_end": "2026-10-30T06:36:17.737943+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.2199527680058964,
+    "cpu_package_energy_j": 32.86,
+    "cpu_core_energy_j": 28.87,
+    "cpu_package_avg_power_w": 14.80211672679728,
+    "cpu_core_avg_power_w": 13.004781189976795,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 173.81422917934165,
+    "gpu_avg_power_w": 78.29636363636364,
+    "gpu_peak_power_w": 82.93,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4e-06,
+    "preflight_health_model_residency_s": 0.004937527,
+    "measurement_setup_s": 0.000604819,
+    "switch_unload_s": 0.000833187,
+    "request_wall_s": 2.2185021,
+    "ollama_load_s": 0.000430547,
+    "ollama_total_s": 2.217233212,
+    "ollama_after_load_s": 2.216802665,
+    "http_minus_ollama_s": 0.0012688879999998015,
+    "measurement_finalize_s": 0.065140025,
+    "postflight_residency_s": 0.001231383,
+    "observed_decision_to_response_s": 2.225069353,
+    "minimal_hot_route_path_s": 2.2185061,
+    "minimal_route_path_with_unload_s": 2.219339287
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total duration of the 20 playlists, we need to follow these steps:\n\n1.  **Calculate the total number of songs**:\n    The playlist size is 300 songs per playlist.\n    $$ \\text{Total Songs} = 300 \\times 20 = 6000 \\text{ songs} $$\n\n2.  **Calculate the total duration in hours**:\n    Each song lasts 10 hours.\n    $$ \\text{Total Hours} = 6000 \\text{ songs} \\times 10 \\text{ hours/song} = 60,000 \\text{ hours} $$\n\n3.  **Final Answer**:\n    The total duration is 60,000 hours.\n\nFINAL ANSWER: 60000",
+  "latency_s": 2.218447208404541,
+  "ollama_load_duration_s": 0.000430547,
+  "ollama_total_duration_s": 2.217233212,
+  "prompt_tokens": 81,
+  "output_tokens": 179,
+  "attempt": 1,
+  "error": null
+}

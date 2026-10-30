@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064647_23fdebe4",
+  "query_id": "squad_v2_afc42f97ea1bf4cb",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nJacksonville has suffered less damage from hurricanes than most other east coast cities, although the threat does exist for a direct hit by a major hurricane. The city has only received one direct hit from a hurricane since 1871; however, Jacksonville has experienced hurricane or near-hurricane conditions more than a dozen times due to storms crossing the state from the Gulf of Mexico to the Atlantic Ocean, or passing to the north or south in the Atlantic and brushing past the area. The strongest effect on Jacksonville was from Hurricane Dora in 1964, the only recorded storm to hit the First Coast with sustained hurricane-force winds. The eye crossed St. Augustine with winds that had just barely diminished to 110 mph (180 km/h), making it a strong Category 2 on the Saffir-Simpson Scale. Jacksonville also suffered damage from 2008's Tropical Storm Fay which crisscrossed the state, bringing parts of Jacksonville under darkness for four days. Similarly, four years prior to this, Jacksonville was inundated by Hurricane Frances and Hurricane Jeanne, which made landfall south of the area. These tropical cyclones were the costliest indirect hits to Jacksonville. Hurricane Floyd in 1999 caused damage mainly to Jacksonville Beach. During Floyd, the Jacksonville Beach pier was severely damaged, and later demolished. The rebuilt pier was later damaged by Fay, but not destroyed. Tropical Storm Bonnie would cause minor damage in 2004, spawning a minor tornado in the process. On May 28, 2012, Jacksonville was hit by Tropical Storm Beryl, packing winds up to 70 miles per hour (113 km/h) which made landfall near Jacksonville Beach.\n\nQuestion: Hurricane Dora caused a minor what?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:46:47.411996+00:00",
+  "request_end": "2026-10-30T06:46:47.651208+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.2404692339769099,
+    "cpu_package_energy_j": 10.59,
+    "cpu_core_energy_j": 10.04,
+    "cpu_package_avg_power_w": 44.0388977203498,
+    "cpu_core_avg_power_w": 41.75170284346667,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 15.296247973271237,
+    "gpu_avg_power_w": 63.60999999999999,
+    "gpu_peak_power_w": 67.96,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.667e-06,
+    "preflight_health_model_residency_s": 0.004879282,
+    "measurement_setup_s": 0.000630868,
+    "switch_unload_s": 0.000615028,
+    "request_wall_s": 0.239213464,
+    "ollama_load_s": 0.000452448,
+    "ollama_total_s": 0.238440798,
+    "ollama_after_load_s": 0.23798835000000002,
+    "http_minus_ollama_s": 0.0007726659999999774,
+    "measurement_finalize_s": 0.118584504,
+    "postflight_residency_s": 0.003332159,
+    "observed_decision_to_response_s": 0.245517251,
+    "minimal_hot_route_path_s": 0.239217131,
+    "minimal_route_path_with_unload_s": 0.239832159
+  },
+  "model_was_loaded_before": true,
+  "response": "Tornado",
+  "latency_s": 0.23918676376342773,
+  "ollama_load_duration_s": 0.000452448,
+  "ollama_total_duration_s": 0.238440798,
+  "prompt_tokens": 406,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T084129_fca2ffe8",
+  "query_id": "gsm8k_83f814f7a92e365c",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTwenty dozen cups cost $1200 less than the total cost of half a dozen plates sold at $6000 each. Calculate the total cost of buying each cup.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "short math question with few numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 246,
+      "prompt_word_count": 44,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.032520325203252036,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 27,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:41:29.416284+00:00",
+  "request_end": "2026-10-27T08:41:42.923806+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 13.700826106000022,
+    "cpu_package_energy_j": 279.81,
+    "cpu_core_energy_j": 254.91,
+    "cpu_package_avg_power_w": 20.42285609898095,
+    "cpu_core_avg_power_w": 18.605447440017276,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 897.5884666472219,
+    "gpu_avg_power_w": 65.51345588235294,
+    "gpu_peak_power_w": 86.61,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000180131,
+    "preflight_health_model_residency_s": 0.004987252,
+    "measurement_setup_s": 0.00095773,
+    "switch_unload_s": 0.192305838,
+    "request_wall_s": 13.50754622,
+    "ollama_load_s": 3.510086214,
+    "ollama_total_s": 13.504666019,
+    "ollama_after_load_s": 9.994579805,
+    "http_minus_ollama_s": 0.002880200999999971,
+    "measurement_finalize_s": 0.115524384,
+    "postflight_residency_s": 0.001299242,
+    "observed_decision_to_response_s": 13.706152297,
+    "minimal_hot_route_path_s": 13.507726351,
+    "minimal_route_path_with_unload_s": 13.700032189
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the total cost of buying each cup, we need to determine the price per cup based on the given relationship between the costs of cups and plates.\n\n**Step 1: Calculate the total cost of half a dozen plates.**\n*   Price per plate = $6000\n*   Number of plates = 0.5 dozen = 0.5 $\\times$ 12 = 6 plates\n*   Total cost of plates = $6 \\times 6000 = \\$36,000$\n\n**Step 2: Determine the total cost of twenty dozen cups.**\n*   The problem states that twenty dozen cups cost $1200 *less* than the total cost of half a dozen plates.\n*   Total cost of cups = (Total cost of plates) - ($1200)\n*   Total cost of cups = $36,000 - 1200 = \\$34,800$\n\n**Step 3: Calculate the number of cups.**\n*   Number of cups = 20 dozen = 20 $\\times$ 12 = 240 cups\n\n**Step 4: Calculate the cost per cup.**\n*   Cost per cup = (Total cost of cups) / (Number of cups)\n*   Cost per cup = $34,800 / 240$\n*   Calculation: $34800 \\div 240 = 145$\n\nThe total cost of buying each cup is $145.\n\nFINAL ANSWER: 145",
+  "latency_s": 13.507434368133545,
+  "ollama_load_duration_s": 3.510086214,
+  "ollama_total_duration_s": 13.504666019,
+  "prompt_tokens": 73,
+  "output_tokens": 344,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T082335_86003226",
+  "query_id": "gsm8k_c6bd343ae0007cdb",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nMary has 6 jars of sprinkles in her pantry. Each jar of sprinkles can decorate 8 cupcakes. Mary wants to bake enough cupcakes to use up all of her sprinkles. If each pan holds 12 cupcakes, how many pans worth of cupcakes should she bake?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 342,
+      "prompt_word_count": 62,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 3,
+      "numeric_character_ratio": 0.011695906432748537,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 45,
+      "question_numeric_literal_count": 3
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:23:35.844830+00:00",
+  "request_end": "2026-10-27T08:24:04.184375+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 28.4566612539993,
+    "cpu_package_energy_j": 2007.2,
+    "cpu_core_energy_j": 1944.21,
+    "cpu_package_avg_power_w": 70.5353302723772,
+    "cpu_core_avg_power_w": 68.32178879476807,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1117.6283567850205,
+    "gpu_avg_power_w": 39.27475352112676,
+    "gpu_peak_power_w": 80.92,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000202451,
+    "preflight_health_model_residency_s": 0.004846146,
+    "measurement_setup_s": 0.001122095,
+    "switch_unload_s": 0.11597795,
+    "request_wall_s": 28.33954732,
+    "ollama_load_s": 5.574187566,
+    "ollama_total_s": 28.338696775,
+    "ollama_after_load_s": 22.764509209,
+    "http_minus_ollama_s": 0.0008505450000022563,
+    "measurement_finalize_s": 0.115115625,
+    "postflight_residency_s": 0.000979082,
+    "observed_decision_to_response_s": 28.461950415,
+    "minimal_hot_route_path_s": 28.339749771,
+    "minimal_route_path_with_unload_s": 28.455727721000002
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the number of pans Mary needs to bake, let's break down the problem step by step:\n\n1.  **Calculate the total number of sprinkles:**\n    Mary has 6 jars, and each jar contains enough sprinkles for 8 cupcakes.\n    Total cupcakes needed = $6 \\text{ jars} \\times 8 \\text{ cupcakes/jar} = 48$ cupcakes.\n\n2.  **Calculate the number of pans required:**\n    Each pan holds 12 cupcakes, and she needs to bake 48 cupcakes.\n    Number of pans = $\\frac{\\text{Total cupcakes}}{\\text{Cupcakes per pan}} = \\frac{48}{12}$.\n\n3.  **Perform the division:**\n    $48 \\div 12 = 4$.\n\nSo, Mary needs to bake 4 pans worth of cupcakes.\n\nFINAL ANSWER: 4",
+  "latency_s": 28.339512825012207,
+  "ollama_load_duration_s": 5.574187566,
+  "ollama_total_duration_s": 28.338696775,
+  "prompt_tokens": 93,
+  "output_tokens": 196,
+  "attempt": 1,
+  "error": null
+}

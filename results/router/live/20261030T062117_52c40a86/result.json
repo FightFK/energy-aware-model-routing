@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062117_52c40a86",
+  "query_id": "squad_v2_057ea272300f751f",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Computer Science Network (CSNET) was a computer network funded by the U.S. National Science Foundation (NSF) that began operation in 1981. Its purpose was to extend networking benefits, for computer science departments at academic and research institutions that could not be directly connected to ARPANET, due to funding or authorization limitations. It played a significant role in spreading awareness of, and access to, national networking and was a major milestone on the path to development of the global Internet.\n\nQuestion: NSF was a major milestone for what?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:21:17.029475+00:00",
+  "request_end": "2026-10-30T06:21:18.375129+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.3475988740101457,
+    "cpu_package_energy_j": 19.81,
+    "cpu_core_energy_j": 17.48,
+    "cpu_package_avg_power_w": 14.700220059586407,
+    "cpu_core_avg_power_w": 12.971218911740051,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 97.33188359716046,
+    "gpu_avg_power_w": 72.22615384615384,
+    "gpu_peak_power_w": 82.33,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.315e-06,
+    "preflight_health_model_residency_s": 0.004939325,
+    "measurement_setup_s": 0.00087303,
+    "switch_unload_s": 0.001057095,
+    "request_wall_s": 1.345657638,
+    "ollama_load_s": 0.000462091,
+    "ollama_total_s": 1.344658554,
+    "ollama_after_load_s": 1.344196463,
+    "http_minus_ollama_s": 0.000999084000000039,
+    "measurement_finalize_s": 0.019243563,
+    "postflight_residency_s": 0.003577842,
+    "observed_decision_to_response_s": 1.352779662,
+    "minimal_hot_route_path_s": 1.345661953,
+    "minimal_route_path_with_unload_s": 1.346719048
+  },
+  "model_was_loaded_before": true,
+  "response": "The Computer Science Network (CSNET) was a computer network funded by the U.S. National Science Foundation (NSF) that began operation in 1981. Its purpose was to extend networking benefits, for computer science departments at academic and research institutions that could not be directly connected to ARPANET, due to funding or authorization limitations. It played a significant role in spreading awareness of, and access to, national networking and was a major milestone on the path to development of the global Internet.",
+  "latency_s": 1.3456192016601562,
+  "ollama_load_duration_s": 0.000462091,
+  "ollama_total_duration_s": 1.344658554,
+  "prompt_tokens": 151,
+  "output_tokens": 102,
+  "attempt": 1,
+  "error": null
+}

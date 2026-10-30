@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T085216_c19bdb90",
+  "query_id": "gsm8k_b50d427a71ef5f98",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nTo raise money for their class fund, each of the 30 students from one class sold lollipops that cost $0.8 per lollypop. On average, each student sold 10 lollipops. If they bought the lollipops for $0.5 each, how much money was the class able to raise from the profit of selling lollipops?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 393,
+      "prompt_word_count": 71,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.020356234096692113,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 54,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:52:16.304462+00:00",
+  "request_end": "2026-10-27T08:52:44.813904+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 28.51122114700047,
+    "cpu_package_energy_j": 2274.44,
+    "cpu_core_energy_j": 2208.29,
+    "cpu_package_avg_power_w": 79.77350350141994,
+    "cpu_core_avg_power_w": 77.45336436536054,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1113.436471675711,
+    "gpu_avg_power_w": 39.05257042253521,
+    "gpu_peak_power_w": 59.9,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000200032,
+    "preflight_health_model_residency_s": 0.004894966,
+    "measurement_setup_s": 0.001056813,
+    "switch_unload_s": 0.000710428,
+    "request_wall_s": 28.509445583,
+    "ollama_load_s": 0.000848793,
+    "ollama_total_s": 28.508713705,
+    "ollama_after_load_s": 28.507864912000002,
+    "http_minus_ollama_s": 0.0007318779999998526,
+    "measurement_finalize_s": 0.03284202,
+    "postflight_residency_s": 0.000990942,
+    "observed_decision_to_response_s": 28.516479348,
+    "minimal_hot_route_path_s": 28.509645615,
+    "minimal_route_path_with_unload_s": 28.510356043
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total profit raised by the class, we need to calculate the total revenue and subtract the total cost, or calculate the profit per lollipop and multiply it by the total number of lollipops sold.\n\n**Step 1: Calculate the total number of lollipops sold.**\nThere are 30 students, and each student sold an average of 10 lollipops.\n$$ \\text{Total Lollipops} = 30 \\text{ students} \\times 10 \\text{ lollipops/student} = 300 \\text{ lollipops} $$\n\n**Step 2: Calculate the profit per lollipop.**\nThe selling price is $\\$0.8$ and the cost price is $\\$0.5$.\n$$ \\text{Profit per Lollipop} = \\$0.8 - \\$0.5 = \\$0.3 $$\n\n**Step 3: Calculate the total profit.**\nMultiply the total number of lollipops by the profit per lollipop.\n$$ \\text{Total Profit} = 300 \\text{ lollipops} \\times \\$0.3/\\text{lollipop} = \\$90 $$\n\nFINAL ANSWER: 90",
+  "latency_s": 28.509415864944458,
+  "ollama_load_duration_s": 0.000848793,
+  "ollama_total_duration_s": 28.508713705,
+  "prompt_tokens": 118,
+  "output_tokens": 267,
+  "attempt": 1,
+  "error": null
+}

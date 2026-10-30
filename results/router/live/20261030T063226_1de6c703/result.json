@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063226_1de6c703",
+  "query_id": "gsm8k_d2e655334ee2e484",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA three-ounce box of flavored jello makes 10 small jello cups.  Greg wants to make small jello cups for his son's outdoor birthday party.  There will be 30 kids and he wants to have enough so that each kid can have 4 jello cups.  Jello is currently on sale for $1.25.  How much will he spend on jello?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:26.559112+00:00",
+  "request_end": "2026-10-30T06:32:31.781905+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.224281721981242,
+    "cpu_package_energy_j": 76.92,
+    "cpu_core_energy_j": 67.62,
+    "cpu_package_avg_power_w": 14.72355513990717,
+    "cpu_core_avg_power_w": 12.943406117531499,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 419.65951803981983,
+    "gpu_avg_power_w": 80.32865384615386,
+    "gpu_peak_power_w": 83.22,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.385e-06,
+    "preflight_health_model_residency_s": 0.005886585,
+    "measurement_setup_s": 0.000583013,
+    "switch_unload_s": 0.000883258,
+    "request_wall_s": 5.222801646,
+    "ollama_load_s": 0.000481267,
+    "ollama_total_s": 5.221304089,
+    "ollama_after_load_s": 5.220822822000001,
+    "http_minus_ollama_s": 0.0014975569999995386,
+    "measurement_finalize_s": 0.065203067,
+    "postflight_residency_s": 0.001254259,
+    "observed_decision_to_response_s": 5.230344491,
+    "minimal_hot_route_path_s": 5.222806031,
+    "minimal_route_path_with_unload_s": 5.223689289
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total number of jello cups Greg needs and then calculate the cost based on the price per cup.\n\n**Step 1: Calculate the total number of jello cups needed.**\n*   **Cups per box:** 10 small jello cups.\n*   **Number of kids:** 30.\n*   **Cups per kid:** 4.\n\nFirst, find out how many boxes Greg needs to buy:\n$$ \\text{Boxes needed} = \\frac{\\text{Total kids}}{\\text{Cups per kid}} = \\frac{30}{4} = 7.5 $$\n\nSince Greg cannot buy half a box of jello (he must buy whole units), he needs to round up to the next whole number.\n$$ \\text{Boxes needed} = 8 $$\n\nNow, calculate the total number of cups:\n$$ \\text{Total cups} = \\text{Boxes needed} \\times \\text{Cups per box} = 8 \\times 10 = 80 \\text{ cups} $$\n\n**Step 2: Calculate the total cost.**\n*   **Price per cup:** $1.25.\n*   **Total cups:** 80.\n\n$$ \\text{Total cost} = \\text{Total cups} \\times \\text{Price per cup} $$\n$$ \\text{Total cost} = 80 \\times 1.25 $$\n\nCalculation:\n$$ 80 \\times 1.25 = 80 \\times \\frac{5}{4} = \\frac{400}{4} = 100 $$\n\nAlternatively:\n$$ 80 \\times 1 = 80 $$\n$$ 80 \\times 0.25 = 20 $$\n$$ 80 + 20 = 100 $$\n\n**Conclusion:**\nGreg will spend $100 on jello.\n\nFINAL ANSWER: 100",
+  "latency_s": 5.222736120223999,
+  "ollama_load_duration_s": 0.000481267,
+  "ollama_total_duration_s": 5.221304089,
+  "prompt_tokens": 121,
+  "output_tokens": 435,
+  "attempt": 1,
+  "error": null
+}

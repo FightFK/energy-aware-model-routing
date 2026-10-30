@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T061911_1f72293a",
+  "query_id": "squad_v2_cbe3c209fa49ae45",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe complexity class P is often seen as a mathematical abstraction modeling those computational tasks that admit an efficient algorithm. This hypothesis is called the Cobham–Edmonds thesis. The complexity class NP, on the other hand, contains many problems that people would like to solve efficiently, but for which no efficient algorithm is known, such as the Boolean satisfiability problem, the Hamiltonian path problem and the vertex cover problem. Since deterministic Turing machines are special non-deterministic Turing machines, it is easily observed that each problem in P is also member of the class NP.\n\nQuestion: What ,theoretical machine did not confirm that a problem in P belies membership in the NX class?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:19:11.745507+00:00",
+  "request_end": "2026-10-30T06:19:11.939042+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1949193160107825,
+    "cpu_package_energy_j": 6.85,
+    "cpu_core_energy_j": 6.43,
+    "cpu_package_avg_power_w": 35.142745932994515,
+    "cpu_core_avg_power_w": 32.98800822615398,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.340214078913267,
+    "gpu_avg_power_w": 73.57,
+    "gpu_peak_power_w": 74.65,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.262e-06,
+    "preflight_health_model_residency_s": 0.003880737,
+    "measurement_setup_s": 0.000616418,
+    "switch_unload_s": 0.000756018,
+    "request_wall_s": 0.193538941,
+    "ollama_load_s": 0.000521433,
+    "ollama_total_s": 0.192780402,
+    "ollama_after_load_s": 0.192258969,
+    "http_minus_ollama_s": 0.0007585390000000025,
+    "measurement_finalize_s": 0.068192991,
+    "postflight_residency_s": 0.00326105,
+    "observed_decision_to_response_s": 0.198966834,
+    "minimal_hot_route_path_s": 0.193543203,
+    "minimal_route_path_with_unload_s": 0.194299221
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 0.193511962890625,
+  "ollama_load_duration_s": 0.000521433,
+  "ollama_total_duration_s": 0.192780402,
+  "prompt_tokens": 175,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

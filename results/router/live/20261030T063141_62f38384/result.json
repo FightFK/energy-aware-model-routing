@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063141_62f38384",
+  "query_id": "gsm8k_37b1267a4ff4e12d",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJohn buys a cassette with 2 songs.  The first song is 5 minutes and the second song is 60% longer.  How much time was the total cassette?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:41.117151+00:00",
+  "request_end": "2026-10-30T06:31:44.037411+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.9220714189868886,
+    "cpu_package_energy_j": 46.03,
+    "cpu_core_energy_j": 40.79,
+    "cpu_package_avg_power_w": 15.752523946166608,
+    "cpu_core_avg_power_w": 13.959275510843709,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 229.43399454301152,
+    "gpu_avg_power_w": 78.51758620689654,
+    "gpu_peak_power_w": 82.89,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.161e-06,
+    "preflight_health_model_residency_s": 0.005017811,
+    "measurement_setup_s": 0.000868481,
+    "switch_unload_s": 0.000920952,
+    "request_wall_s": 2.920268776,
+    "ollama_load_s": 0.000479083,
+    "ollama_total_s": 2.91884867,
+    "ollama_after_load_s": 2.918369587,
+    "http_minus_ollama_s": 0.0014201059999998655,
+    "measurement_finalize_s": 0.065510897,
+    "postflight_residency_s": 0.001201878,
+    "observed_decision_to_response_s": 2.927328074,
+    "minimal_hot_route_path_s": 2.920272937,
+    "minimal_route_path_with_unload_s": 2.921193889
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total time for the cassette, we need to calculate the duration of each song separately and then add them together.\n\n1.  **First Song Duration**: The problem states the first song is exactly **5 minutes**.\n    $$ \\text{Time}_1 = 5 \\text{ minutes} $$\n\n2.  **Second Song Duration**: The problem states the second song is \"60% longer\" than the first.\n    *   Calculate the increase: $60\\%$ of $5$ minutes.\n        $$ 0.60 \\times 5 = 3 \\text{ minutes} $$\n    *   Add this increase to the original duration:\n        $$ \\text{Time}_2 = 5 + 3 = 8 \\text{ minutes} $$\n\n3.  **Total Time**: Add the time of both songs together.\n    $$ \\text{Total Time} = \\text{Time}_1 + \\text{Time}_2 $$\n    $$ \\text{Total Time} = 5 + 8 = 13 \\text{ minutes} $$\n\nFINAL ANSWER: 13",
+  "latency_s": 2.9202067852020264,
+  "ollama_load_duration_s": 0.000479083,
+  "ollama_total_duration_s": 2.91884867,
+  "prompt_tokens": 73,
+  "output_tokens": 241,
+  "attempt": 1,
+  "error": null
+}

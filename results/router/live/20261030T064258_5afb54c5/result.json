@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064258_5afb54c5",
+  "query_id": "squad_v2_eba1b87646b5d626",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFor a long time, number theory in general, and the study of prime numbers in particular, was seen as the canonical example of pure mathematics, with no applications outside of the self-interest of studying the topic with the exception of use of prime numbered gear teeth to distribute wear evenly. In particular, number theorists such as British mathematician G. H. Hardy prided themselves on doing work that had absolutely no military significance. However, this vision was shattered in the 1970s, when it was publicly announced that prime numbers could be used as the basis for the creation of public key cryptography algorithms. Prime numbers are also used for hash tables and pseudorandom number generators.\n\nQuestion: What British mathematician took pride in doing work that he felt had no mathematical benefit?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:42:58.241276+00:00",
+  "request_end": "2026-10-30T06:42:58.448570+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.20910991402342916,
+    "cpu_package_energy_j": 2.68,
+    "cpu_core_energy_j": 2.3,
+    "cpu_package_avg_power_w": 12.816226397088599,
+    "cpu_core_avg_power_w": 10.999000266158125,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 12.295662944577634,
+    "gpu_avg_power_w": 58.8,
+    "gpu_peak_power_w": 58.97,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.855e-06,
+    "preflight_health_model_residency_s": 0.005233243,
+    "measurement_setup_s": 0.000868299,
+    "switch_unload_s": 0.000933501,
+    "request_wall_s": 0.207296983,
+    "ollama_load_s": 0.000479014,
+    "ollama_total_s": 0.206303633,
+    "ollama_after_load_s": 0.205824619,
+    "http_minus_ollama_s": 0.000993350000000004,
+    "measurement_finalize_s": 0.069260882,
+    "postflight_residency_s": 0.003673542,
+    "observed_decision_to_response_s": 0.214579801,
+    "minimal_hot_route_path_s": 0.207300838,
+    "minimal_route_path_with_unload_s": 0.208234339
+  },
+  "model_was_loaded_before": true,
+  "response": "G. H. Hardy",
+  "latency_s": 0.20725464820861816,
+  "ollama_load_duration_s": 0.000479014,
+  "ollama_total_duration_s": 0.206303633,
+  "prompt_tokens": 196,
+  "output_tokens": 6,
+  "attempt": 1,
+  "error": null
+}

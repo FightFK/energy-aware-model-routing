@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064130_19ef5770",
+  "query_id": "squad_v2_6c36c33f6d3150ca",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nNews of the two battles reached England in August. After several months of negotiations, the government of the Duke of Newcastle decided to send an army expedition the following year to dislodge the French. They chose Major General Edward Braddock to lead the expedition. Word of the British military plans leaked to France well before Braddock's departure for North America. In response, King Louis XV dispatched six regiments to New France under the command of Baron Dieskau in 1755. The British, intending to blockade French ports, sent out their fleet in February 1755, but the French fleet had already sailed. Admiral Edward Hawke detached a fast squadron to North America in an attempt to intercept the French.\n\nQuestion: What were British plans allied with the French?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:30.470487+00:00",
+  "request_end": "2026-10-30T06:41:31.396183+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.9268812509835698,
+    "cpu_package_energy_j": 18.93,
+    "cpu_core_energy_j": 17.28,
+    "cpu_package_avg_power_w": 20.423328209425136,
+    "cpu_core_avg_power_w": 18.643164894815975,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 71.06810498513688,
+    "gpu_avg_power_w": 76.67444444444445,
+    "gpu_peak_power_w": 77.01,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.911e-06,
+    "preflight_health_model_residency_s": 0.003750509,
+    "measurement_setup_s": 0.000545191,
+    "switch_unload_s": 0.000626906,
+    "request_wall_s": 0.925698678,
+    "ollama_load_s": 0.000387513,
+    "ollama_total_s": 0.925026873,
+    "ollama_after_load_s": 0.92463936,
+    "http_minus_ollama_s": 0.0006718050000000808,
+    "measurement_finalize_s": 0.035546164,
+    "postflight_residency_s": 0.003524568,
+    "observed_decision_to_response_s": 0.930803568,
+    "minimal_hot_route_path_s": 0.925702589,
+    "minimal_route_path_with_unload_s": 0.9263294950000001
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text does not contain information regarding British plans that were allied with the French. It only states that news of two battles reached England in August, negotiations led by the Duke of Newcastle to send an army expedition the following year, and details about King Louis XV dispatching regiments to New France in 1755.",
+  "latency_s": 0.9256734848022461,
+  "ollama_load_duration_s": 0.000387513,
+  "ollama_total_duration_s": 0.925026873,
+  "prompt_tokens": 196,
+  "output_tokens": 67,
+  "attempt": 1,
+  "error": null
+}

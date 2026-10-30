@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063218_4d845b5c",
+  "query_id": "squad_v2_bcca850d24d4c8b3",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nWarsaw's mixture of architectural styles reflects the turbulent history of the city and country. During the Second World War, Warsaw was razed to the ground by bombing raids and planned destruction. After liberation, rebuilding began as in other cities of the communist-ruled PRL. Most of the historical buildings were thoroughly reconstructed. However, some of the buildings from the 19th century that had been preserved in reasonably reconstructible form were nonetheless eradicated in the 1950s and 1960s (e.g. Leopold Kronenberg Palace). Mass residential blocks were erected, with basic design typical of Eastern bloc countries.\n\nQuestion: What does Warsaw's mixture of architectural styles reflect?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:18.381480+00:00",
+  "request_end": "2026-10-30T06:32:18.990665+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.6103033229883295,
+    "cpu_package_energy_j": 12.78,
+    "cpu_core_energy_j": 11.63,
+    "cpu_package_avg_power_w": 20.94040703796788,
+    "cpu_core_avg_power_w": 19.056098110451213,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 44.369051581251554,
+    "gpu_avg_power_w": 72.7,
+    "gpu_peak_power_w": 73.83,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.665e-06,
+    "preflight_health_model_residency_s": 0.004168646,
+    "measurement_setup_s": 0.000508671,
+    "switch_unload_s": 0.000599482,
+    "request_wall_s": 0.609186719,
+    "ollama_load_s": 0.000387964,
+    "ollama_total_s": 0.608461607,
+    "ollama_after_load_s": 0.608073643,
+    "http_minus_ollama_s": 0.0007251120000000277,
+    "measurement_finalize_s": 0.068153611,
+    "postflight_residency_s": 0.003488344,
+    "observed_decision_to_response_s": 0.614641497,
+    "minimal_hot_route_path_s": 0.609190384,
+    "minimal_route_path_with_unload_s": 0.609789866
+  },
+  "model_was_loaded_before": true,
+  "response": "The provided text states that \"Warsaw's mixture of architectural styles reflects the turbulent history of the city and country.\" Therefore, the answer is **the turbulent history of the city and country**.",
+  "latency_s": 0.6091625690460205,
+  "ollama_load_duration_s": 0.000387964,
+  "ollama_total_duration_s": 0.608461607,
+  "prompt_tokens": 182,
+  "output_tokens": 39,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062853_78baccef",
+  "query_id": "gsm8k_18beb4813723e788",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nFor each small task accomplished, Jairus gets $0.8 while Jenny gets $0.5. If each of them finished 20 tasks, how much more will Jairus get than Jenny?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:28:53.291845+00:00",
+  "request_end": "2026-10-30T06:28:56.486626+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.1967115120205563,
+    "cpu_package_energy_j": 50.57,
+    "cpu_core_energy_j": 44.89,
+    "cpu_package_avg_power_w": 15.819381827181537,
+    "cpu_core_avg_power_w": 14.042555867553475,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 254.7409455311806,
+    "gpu_avg_power_w": 79.6884375,
+    "gpu_peak_power_w": 83.1,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.015e-06,
+    "preflight_health_model_residency_s": 0.005218545,
+    "measurement_setup_s": 0.00088909,
+    "switch_unload_s": 0.001027694,
+    "request_wall_s": 3.194783332,
+    "ollama_load_s": 0.000468855,
+    "ollama_total_s": 3.193711661,
+    "ollama_after_load_s": 3.193242806,
+    "http_minus_ollama_s": 0.0010716710000000518,
+    "measurement_finalize_s": 0.068827391,
+    "postflight_residency_s": 0.004560201,
+    "observed_decision_to_response_s": 3.202172206,
+    "minimal_hot_route_path_s": 3.194787347,
+    "minimal_route_path_with_unload_s": 3.195815041
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total amount of money each person receives and then find the difference between their earnings.\n\n**Step 1: Calculate the earnings for each person.**\n*   **Jairus's Earnings:** Jairus gets $0.8 for every task he completes. Since he finished 20 tasks, his total earnings are:\n    $$ \\text{Jairus} = 20 \\times 0.8 = 16 $$\n\n*   **Jenny's Earnings:** Jenny gets $0.5 for every task she completes. Since she finished 20 tasks, her total earnings are:\n    $$ \\text{Jenny} = 20 \\times 0.5 = 10 $$\n\n**Step 2: Calculate the difference in earnings.**\nThe question asks how much *more* Jairus gets than Jenny. We subtract Jenny's earnings from Jairus's earnings:\n$$ \\text{Difference} = \\text{Jairus} - \\text{Jenny} $$\n$$ \\text{Difference} = 16 - 10 = 6 $$\n\n**Conclusion:**\nJairus will get $6 more than Jenny.\n\nFINAL ANSWER: 6",
+  "latency_s": 3.1947402954101562,
+  "ollama_load_duration_s": 0.000468855,
+  "ollama_total_duration_s": 3.193711661,
+  "prompt_tokens": 77,
+  "output_tokens": 264,
+  "attempt": 1,
+  "error": null
+}

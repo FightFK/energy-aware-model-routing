@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T082614_102d6ff2",
+  "query_id": "gsm8k_2fca346db6561871",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe Doubtfire sisters are driving home with 7 kittens adopted from the local animal shelter when their mother calls to inform them that their two house cats have just had kittens. She says that Patchy, the first cat, has had thrice the number of adopted kittens, while Trixie, the other cat, has had 12. How many kittens does the Doubtfire family now have?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 461,
+      "prompt_word_count": 80,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.006507592190889371,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 63,
+      "question_numeric_literal_count": 2
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:26:14.533640+00:00",
+  "request_end": "2026-10-27T08:26:36.759019+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 22.22753909199946,
+    "cpu_package_energy_j": 1847.27,
+    "cpu_core_energy_j": 1795.49,
+    "cpu_package_avg_power_w": 83.10726582705249,
+    "cpu_core_avg_power_w": 80.77772319142002,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 872.8824688263163,
+    "gpu_avg_power_w": 39.270315315315315,
+    "gpu_peak_power_w": 57.45,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000208376,
+    "preflight_health_model_residency_s": 0.005413057,
+    "measurement_setup_s": 0.001141073,
+    "switch_unload_s": 0.001007106,
+    "request_wall_s": 22.225379838,
+    "ollama_load_s": 0.000486957,
+    "ollama_total_s": 22.224422224,
+    "ollama_after_load_s": 22.223935267,
+    "http_minus_ollama_s": 0.0009576139999971645,
+    "measurement_finalize_s": 0.115132559,
+    "postflight_residency_s": 0.001023677,
+    "observed_decision_to_response_s": 22.233383376,
+    "minimal_hot_route_path_s": 22.225588214,
+    "minimal_route_path_with_unload_s": 22.226595319999998
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of kittens the Doubtfire family now has, let's break down the information given:\n\n1.  **Adopted kittens from the shelter:** The sisters are driving home with **7** kittens.\n2.  **Trixie's kittens:** Trixie has had **12** kittens.\n3.  **Patchy's kittens:** Patchy has had thrice (3 times) the number of adopted kittens.\n    *   Number of adopted kittens = 7\n    *   Patchy's kittens = $7 \\times 3 = 21$\n\nNow, we sum all the kittens together:\n$$ \\text{Total} = (\\text{Adopted}) + (\\text{Trixie's}) + (\\text{Patchy's}) $$\n$$ \\text{Total} = 7 + 12 + 21 $$\n$$ \\text{Total} = 40 $$\n\nFINAL ANSWER: 40",
+  "latency_s": 22.225348711013794,
+  "ollama_load_duration_s": 0.000486957,
+  "ollama_total_duration_s": 22.224422224,
+  "prompt_tokens": 117,
+  "output_tokens": 207,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064535_1e39c076",
+  "query_id": "mbpp_093434a3ee9e0a01",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count numbers whose oth and nth bits are set.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:45:35.451731+00:00",
+  "request_end": "2026-10-30T06:45:38.796315+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.346449053991819,
+    "cpu_package_energy_j": 55.28,
+    "cpu_core_energy_j": 49.37,
+    "cpu_package_avg_power_w": 16.51900241363577,
+    "cpu_core_avg_power_w": 14.752951323465956,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 259.816276400983,
+    "gpu_avg_power_w": 77.63939393939394,
+    "gpu_peak_power_w": 82.48,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.132e-06,
+    "preflight_health_model_residency_s": 0.0053637,
+    "measurement_setup_s": 0.000807442,
+    "switch_unload_s": 0.001036356,
+    "request_wall_s": 3.344592409,
+    "ollama_load_s": 0.000523346,
+    "ollama_total_s": 3.34318573,
+    "ollama_after_load_s": 3.342662384,
+    "http_minus_ollama_s": 0.0014066790000000218,
+    "measurement_finalize_s": 0.019647826,
+    "postflight_residency_s": 0.003683346,
+    "observed_decision_to_response_s": 3.352052109,
+    "minimal_hot_route_path_s": 3.344596541,
+    "minimal_route_path_with_unload_s": 3.345632897
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_set_bits(n):\n    \"\"\"\n    Count how many numbers in the range [0, n] have both the 'oth' and 'nth' bits set.\n    \n    Parameters:\n        n (int): The upper bound of the range to check.\n        \n    Returns:\n        int: The count of numbers with both bits set.\n    \"\"\"\n    if n < 0:\n        return 0\n    \n    # Count numbers where bit 'oth' is set and bit 'nth' is set\n    # We can do this by iterating through all possible values from 0 to n\n    # and checking the condition. However, a more efficient approach is to use bitwise operations.\n    \n    # The number of bits in n determines how many iterations we need\n    num_bits = 0\n    temp_n = n\n    while temp_n > 0:\n        if (temp_n & 1) == 1:\n            num_bits += 1\n        temp_n >>= 1\n    \n    # Now, for each bit position from 'oth' to 'nth', check if it's set\n    count = 0\n    for i in range(num_bits):\n        if (n >> i) & 1:\n            count += 1\n            \n    return count",
+  "latency_s": 3.344529628753662,
+  "ollama_load_duration_s": 0.000523346,
+  "ollama_total_duration_s": 3.34318573,
+  "prompt_tokens": 49,
+  "output_tokens": 273,
+  "attempt": 1,
+  "error": null
+}

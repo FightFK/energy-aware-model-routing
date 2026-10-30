@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T075814_ff32fa33",
+  "query_id": "mbpp_02cca3803b564ede",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to print check if the triangle is isosceles or not.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 174,
+      "prompt_word_count": 29,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T07:58:14.337767+00:00",
+  "request_end": "2026-10-27T07:58:22.354843+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.186566221000248,
+    "cpu_package_energy_j": 207.42,
+    "cpu_core_energy_j": 193.09,
+    "cpu_package_avg_power_w": 25.336630084042376,
+    "cpu_core_avg_power_w": 23.58620144117126,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 418.4982759047204,
+    "gpu_avg_power_w": 51.12012345679012,
+    "gpu_peak_power_w": 87.07,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000124571,
+    "preflight_health_model_residency_s": 0.004599564,
+    "measurement_setup_s": 0.000976242,
+    "switch_unload_s": 0.168502261,
+    "request_wall_s": 8.017075608,
+    "ollama_load_s": 3.502659749,
+    "ollama_total_s": 8.016261145,
+    "ollama_after_load_s": 4.513601395999999,
+    "http_minus_ollama_s": 0.0008144630000010977,
+    "measurement_finalize_s": 0.036223404,
+    "postflight_residency_s": 0.003600111,
+    "observed_decision_to_response_s": 8.191509994,
+    "minimal_hot_route_path_s": 8.017200179000001,
+    "minimal_route_path_with_unload_s": 8.18570244
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef is_isosceles(a, b, c):\n    sides = sorted([a, b, c])\n    return sides[0] == sides[1]\n\n# Example usage:\nprint(is_isosceles(3, 4, 5))  # False (scalene)\nprint(is_isosceles(3, 3, 4))  # True (isosceles)\nprint(is_isosceles(5, 5, 5))  # True (equilateral is also isosceles)\n```",
+  "latency_s": 8.017043590545654,
+  "ollama_load_duration_s": 3.502659749,
+  "ollama_total_duration_s": 8.016261145,
+  "prompt_tokens": 50,
+  "output_tokens": 123,
+  "attempt": 1,
+  "error": null
+}

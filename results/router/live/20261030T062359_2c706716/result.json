@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062359_2c706716",
+  "query_id": "squad_v2_032d0768b85d8e4a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe dominant economic sectors in the Middle Rhine area are viniculture and tourism. The Rhine Gorge between Rüdesheim am Rhein and Koblenz is listed as a UNESCO World Heritage Site. Near Sankt Goarshausen, the Rhine flows around the famous rock Lorelei. With its outstanding architectural monuments, the slopes full of vines, settlements crowded on the narrow river banks and scores of castles lined up along the top of the steep slopes, the Middle Rhine Valley can be considered the epitome of the Rhine romanticism.\n\nQuestion: The Rhine Gorge is between Koblenz and what other city?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:59.572527+00:00",
+  "request_end": "2026-10-30T06:23:59.768561+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1973611900175456,
+    "cpu_package_energy_j": 6.58,
+    "cpu_core_energy_j": 6.15,
+    "cpu_package_avg_power_w": 33.339888148298215,
+    "cpu_core_avg_power_w": 31.16114165836383,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 14.271187650168722,
+    "gpu_avg_power_w": 72.31,
+    "gpu_peak_power_w": 73.79,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.358e-06,
+    "preflight_health_model_residency_s": 0.004205484,
+    "measurement_setup_s": 0.000662625,
+    "switch_unload_s": 0.000654442,
+    "request_wall_s": 0.196036058,
+    "ollama_load_s": 0.000635648,
+    "ollama_total_s": 0.195325803,
+    "ollama_after_load_s": 0.194690155,
+    "http_minus_ollama_s": 0.0007102550000000207,
+    "measurement_finalize_s": 0.068401296,
+    "postflight_residency_s": 0.003722116,
+    "observed_decision_to_response_s": 0.201733223,
+    "minimal_hot_route_path_s": 0.19604041600000002,
+    "minimal_route_path_with_unload_s": 0.196694858
+  },
+  "model_was_loaded_before": true,
+  "response": "Koblenz",
+  "latency_s": 0.19601011276245117,
+  "ollama_load_duration_s": 0.000635648,
+  "ollama_total_duration_s": 0.195325803,
+  "prompt_tokens": 170,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080429_f4fd346a",
+  "query_id": "mbpp_c2356069e9d1e79c",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to convert the given binary number to its decimal equivalent.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 184,
+      "prompt_word_count": 29,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:4b-bf16"
+  ],
+  "request_start": "2026-10-27T08:04:29.443292+00:00",
+  "request_end": "2026-10-27T08:04:36.827417+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 7.5689181050001935,
+    "cpu_package_energy_j": 210.51,
+    "cpu_core_energy_j": 196.56,
+    "cpu_package_avg_power_w": 27.812429343228388,
+    "cpu_core_avg_power_w": 25.969365406417616,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 351.11403737831364,
+    "gpu_avg_power_w": 46.388933333333334,
+    "gpu_peak_power_w": 85.08,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000117999,
+    "preflight_health_model_residency_s": 0.005748987,
+    "measurement_setup_s": 0.000877831,
+    "switch_unload_s": 0.183873374,
+    "request_wall_s": 7.384150213,
+    "ollama_load_s": 3.504746674,
+    "ollama_total_s": 7.381996356,
+    "ollama_after_load_s": 3.877249682,
+    "http_minus_ollama_s": 0.0021538569999997037,
+    "measurement_finalize_s": 0.065499863,
+    "postflight_residency_s": 0.001098492,
+    "observed_decision_to_response_s": 7.574935103,
+    "minimal_hot_route_path_s": 7.384268212,
+    "minimal_route_path_with_unload_s": 7.568141585999999
+  },
+  "model_was_loaded_before": false,
+  "response": "```python\ndef binary_to_decimal(binary_str):\n    \"\"\"Convert a binary string to its decimal integer value.\"\"\"\n    if not binary_str:\n        raise ValueError(\"Input cannot be empty\")\n    \n    # Handle negative numbers by checking for a minus sign\n    if binary_str.startswith('-'):\n        return -binary_str[1:].zfill(len(binary_str))\n    \n    # Convert binary string to integer\n    return int(binary_str, 2)\n```",
+  "latency_s": 7.384038209915161,
+  "ollama_load_duration_s": 3.504746674,
+  "ollama_total_duration_s": 7.381996356,
+  "prompt_tokens": 47,
+  "output_tokens": 98,
+  "attempt": 1,
+  "error": null
+}

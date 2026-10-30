@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080446_a9bc6abc",
+  "query_id": "mbpp_2ab0ce7632a611e9",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a function to find the maximum element of all the given tuple records.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "medium",
+    "model": "qwen3.5:2b-bf16",
+    "reason": "code profile: 4B has no aggregate Pass@1 gain over 2B",
+    "features": {
+      "dataset": "mbpp",
+      "prompt_char_count": 182,
+      "prompt_word_count": 30,
+      "prompt_line_count": 4,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": true,
+      "contains_context": false,
+      "task_family": "code_generation"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:04:46.778144+00:00",
+  "request_end": "2026-10-27T08:04:51.852119+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:2b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.0756142680002085,
+    "cpu_package_energy_j": 46.54,
+    "cpu_core_energy_j": 37.5,
+    "cpu_package_avg_power_w": 9.169333511692715,
+    "cpu_core_avg_power_w": 7.388268300139166,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 428.17583399304584,
+    "gpu_avg_power_w": 84.35941176470588,
+    "gpu_peak_power_w": 86.07,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000113074,
+    "preflight_health_model_residency_s": 0.004009014,
+    "measurement_setup_s": 0.000900262,
+    "switch_unload_s": 0.000725715,
+    "request_wall_s": 5.073979783,
+    "ollama_load_s": 0.000573581,
+    "ollama_total_s": 5.073165811,
+    "ollama_after_load_s": 5.07259223,
+    "http_minus_ollama_s": 0.0008139720000004402,
+    "measurement_finalize_s": 0.118266014,
+    "postflight_residency_s": 0.003151425,
+    "observed_decision_to_response_s": 5.079893683,
+    "minimal_hot_route_path_s": 5.074092857,
+    "minimal_route_path_with_unload_s": 5.074818572000001
+  },
+  "model_was_loaded_before": true,
+  "response": "```python\ndef max_element_of_records(records):\n    \"\"\"\n    Find the maximum element among all elements in the given list of tuples.\n\n    Parameters:\n        records (list[tuple]): List of tuples where each tuple contains at least one element.\n\n    Returns:\n        The largest value found across all elements in the records.\n\n    Raises:\n        ValueError: If the input is empty or contains no valid tuples with elements.\n    \"\"\"\n    if not records:\n        raise ValueError(\"Input list of records cannot be empty.\")\n\n    max_val = None\n    for record in records:\n        if not isinstance(record, tuple):\n            raise ValueError(\"All records must be tuples.\")\n        if len(record) == 0:\n            raise ValueError(\"Each record must contain at least one element.\")\n        val = record[0]\n        if max_val is None or val > max_val:\n            max_val = val\n\n    return max_val\n```",
+  "latency_s": 5.073949337005615,
+  "ollama_load_duration_s": 0.000573581,
+  "ollama_total_duration_s": 5.073165811,
+  "prompt_tokens": 48,
+  "output_tokens": 205,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063638_18f88b15",
+  "query_id": "gsm8k_2397346b45823e07",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJohn collects peaches for 3 hours.  He can collect 2 peaches a minute.  How many peaches does he collect?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:36:38.299573+00:00",
+  "request_end": "2026-10-30T06:36:41.094244+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.7965890979976393,
+    "cpu_package_energy_j": 40.36,
+    "cpu_core_energy_j": 35.31,
+    "cpu_package_avg_power_w": 14.431866314896887,
+    "cpu_core_avg_power_w": 12.626095133275745,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 221.38298690659673,
+    "gpu_avg_power_w": 79.16178571428573,
+    "gpu_peak_power_w": 82.29,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.066e-06,
+    "preflight_health_model_residency_s": 0.005826937,
+    "measurement_setup_s": 0.000822963,
+    "switch_unload_s": 0.001084977,
+    "request_wall_s": 2.794669197,
+    "ollama_load_s": 0.000477752,
+    "ollama_total_s": 2.793706474,
+    "ollama_after_load_s": 2.793228722,
+    "http_minus_ollama_s": 0.0009627230000002207,
+    "measurement_finalize_s": 0.118152307,
+    "postflight_residency_s": 0.003679363,
+    "observed_decision_to_response_s": 2.802665725,
+    "minimal_hot_route_path_s": 2.794673263,
+    "minimal_route_path_with_unload_s": 2.79575824
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to calculate the total number of peaches John collects over the given time period.\n\n1.  **Identify the rate**: John collects 2 peaches per minute.\n2.  **Identify the duration**: The collection takes 3 hours.\n3.  **Convert units**: Since the rate is in minutes, we must convert the time from hours to minutes.\n    *   There are 60 minutes in 1 hour.\n    *   $3 \\text{ hours} \\times 60 \\text{ minutes/hour} = 180 \\text{ minutes}$.\n4.  **Calculate the total**: Multiply the rate by the number of minutes collected.\n    *   $\\text{Total peaches} = 2 \\text{ peaches/minute} \\times 180 \\text{ minutes}$.\n    *   $\\text{Total peaches} = 360$.\n\nThe total number of peaches John collects is 360.\n\nFINAL ANSWER: 360",
+  "latency_s": 2.7946391105651855,
+  "ollama_load_duration_s": 0.000477752,
+  "ollama_total_duration_s": 2.793706474,
+  "prompt_tokens": 65,
+  "output_tokens": 228,
+  "attempt": 1,
+  "error": null
+}

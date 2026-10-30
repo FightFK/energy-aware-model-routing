@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063837_4ec58f93",
+  "query_id": "gsm8k_2f74d62c5e51079f",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nThe combined age of Peter, Paul and Jean is 100 years old. Find the age of Peter knowing that Paul is 10 years older than John and that Peter’s age is equal to the sum of Paul and John's age.",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:37.337629+00:00",
+  "request_end": "2026-10-30T06:38:43.464618+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.128145302005578,
+    "cpu_package_energy_j": 92.76,
+    "cpu_core_energy_j": 81.85,
+    "cpu_package_avg_power_w": 15.136716808859305,
+    "cpu_core_avg_power_w": 13.35640654166811,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 492.79329753980267,
+    "gpu_avg_power_w": 80.41475409836066,
+    "gpu_peak_power_w": 83.08,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.514e-06,
+    "preflight_health_model_residency_s": 0.004585391,
+    "measurement_setup_s": 0.000466962,
+    "switch_unload_s": 0.000667341,
+    "request_wall_s": 6.127000621,
+    "ollama_load_s": 0.000475594,
+    "ollama_total_s": 6.125837264,
+    "ollama_after_load_s": 6.12536167,
+    "http_minus_ollama_s": 0.0011633569999993654,
+    "measurement_finalize_s": 0.065515006,
+    "postflight_residency_s": 0.001219063,
+    "observed_decision_to_response_s": 6.132896894,
+    "minimal_hot_route_path_s": 6.127004135,
+    "minimal_route_path_with_unload_s": 6.127671476
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's define the variables for the ages of the three individuals: Peter ($P$), Paul ($P_{Paul}$), and Jean ($J$).\n\n**1. Translate the given information into equations:**\n\n*   **Given:** The combined age of Peter, Paul, and Jean is 100 years old.\n    $$P + P_{Paul} + J = 100$$\n\n*   **Given:** Paul is 10 years older than John.\n    $$P_{Paul} = J + 10$$\n\n*   **Given:** Peter's age is equal to the sum of Paul and John's age.\n    $$P = P_{Paul} + J$$\n\n**2. Substitute and simplify:**\n\nSubstitute the expression for $P_{Paul}$ from the second equation into the third equation:\n$$P = (J + 10) + J$$\n$$P = 2J + 10$$\n\nNow, substitute this expression for $P$ into the first equation:\n$$(2J + 10) + P_{Paul} + J = 100$$\n\nCombine like terms ($2J$ and $J$):\n$$3J + 10 + P_{Paul} = 100$$\n\nSubtract 10 from both sides:\n$$3J + P_{Paul} = 90$$\n\n**3. Solve for the variables:**\n\nWe know that $P_{Paul} = J + 10$. Substitute this into the simplified equation:\n$$3J + (J + 10) = 90$$\n$$4J + 10 = 90$$\n\nSubtract 10 from both sides:\n$$4J = 80$$\n\nDivide by 4:\n$$J = 20$$\n\nSo, Jean is 20 years old.\n\n**4. Calculate the ages of Peter and Paul:**\n\nNow find $P_{Paul}$ using the relationship $P_{Paul} = J + 10$:\n$$P_{Paul} = 20 + 10 = 30$$\n\nFinally, calculate Peter's age ($P$) using the equation $P = P_{Paul} + J$:\n$$P = 30 + 20 = 50$$\n\n**5. Verify the solution:**\n*   Combined",
+  "latency_s": 6.126943826675415,
+  "ollama_load_duration_s": 0.000475594,
+  "ollama_total_duration_s": 6.125837264,
+  "prompt_tokens": 86,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T082412_61a4c70c",
+  "query_id": "gsm8k_6fc8f95bc6465849",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nElise is learning to write and decides to keep re-writing the alphabet until she knows it. She writes it in full twice, writes half of it once, then re-writes everything she has already written. How many letters has Elise written in total?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 344,
+      "prompt_word_count": 61,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 44,
+      "question_numeric_literal_count": 0
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:24:12.393141+00:00",
+  "request_end": "2026-10-27T08:24:53.105107+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 40.823863016999894,
+    "cpu_package_energy_j": 2985.39,
+    "cpu_core_energy_j": 2893.77,
+    "cpu_package_avg_power_w": 73.12855225770335,
+    "cpu_core_avg_power_w": 70.88427664954135,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1572.0201171431895,
+    "gpu_avg_power_w": 38.507382716049385,
+    "gpu_peak_power_w": 75.48,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000179532,
+    "preflight_health_model_residency_s": 0.003792017,
+    "measurement_setup_s": 0.000867769,
+    "switch_unload_s": 0.111015119,
+    "request_wall_s": 40.711967028,
+    "ollama_load_s": 5.622358842,
+    "ollama_total_s": 40.710961822,
+    "ollama_after_load_s": 35.088602980000005,
+    "http_minus_ollama_s": 0.0010052059999949847,
+    "measurement_finalize_s": 0.008837749,
+    "postflight_residency_s": 0.001534568,
+    "observed_decision_to_response_s": 40.82799018,
+    "minimal_hot_route_path_s": 40.712146559999994,
+    "minimal_route_path_with_unload_s": 40.823161678999995
+  },
+  "model_was_loaded_before": false,
+  "response": "To find the total number of letters Elise has written, let's break down her process step by step:\n\n1.  **The Alphabet**: There are 26 letters in the English alphabet.\n2.  **First Action**: She writes it in full twice.\n    *   Calculation: $26 \\times 2 = 52$ letters.\n3.  **Second Action**: She writes half of it once.\n    *   Half of the alphabet is $26 / 2 = 13$ letters.\n    *   Calculation: $13 \\times 1 = 13$ letters.\n4.  **Third Action**: She re-writes everything she has already written.\n    *   \"Everything she has already written\" refers to the sum of the letters from the first two actions.\n    *   Total so far: $52 + 13 = 65$ letters.\n    *   She writes this entire amount again: $65 \\times 1 = 65$ letters.\n\n**Total Calculation**:\n$$ \\text{Total} = (\\text{First Action}) + (\\text{Second Action}) + (\\text{Third Action}) $$\n$$ \\text{Total} = 52 + 13 + 65 $$\n$$ \\text{Total} = 65 + 65 $$\n$$ \\text{Total} = 130 $$\n\nFINAL ANSWER: 130",
+  "latency_s": 40.71192717552185,
+  "ollama_load_duration_s": 5.622358842,
+  "ollama_total_duration_s": 40.710961822,
+  "prompt_tokens": 88,
+  "output_tokens": 315,
+  "attempt": 1,
+  "error": null
+}

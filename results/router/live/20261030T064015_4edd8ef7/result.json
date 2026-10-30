@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064015_4edd8ef7",
+  "query_id": "squad_v2_bdd19174dfa2e36a",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nPharmacists provide direct patient care services that optimizes the use of medication and promotes health, wellness, and disease prevention. Clinical pharmacists care for patients in all health care settings, but the clinical pharmacy movement initially began inside hospitals and clinics. Clinical pharmacists often collaborate with physicians and other healthcare professionals to improve pharmaceutical care. Clinical pharmacists are now an integral part of the interdisciplinary approach to patient care. They often participate in patient care rounds drug product selection.\n\nQuestion: Where do clinical pharmacists work with patients?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:40:15.115462+00:00",
+  "request_end": "2026-10-30T06:40:15.447686+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.333523184992373,
+    "cpu_package_energy_j": 9.03,
+    "cpu_core_energy_j": 8.42,
+    "cpu_package_avg_power_w": 27.07457953847046,
+    "cpu_core_avg_power_w": 25.24562123077755,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 24.333851577043532,
+    "gpu_avg_power_w": 72.96,
+    "gpu_peak_power_w": 73.14,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.814e-06,
+    "preflight_health_model_residency_s": 0.005219464,
+    "measurement_setup_s": 0.000612233,
+    "switch_unload_s": 0.000675732,
+    "request_wall_s": 0.332227192,
+    "ollama_load_s": 0.00061615,
+    "ollama_total_s": 0.33147873,
+    "ollama_after_load_s": 0.33086258,
+    "http_minus_ollama_s": 0.0007484620000000053,
+    "measurement_finalize_s": 0.035315734,
+    "postflight_residency_s": 0.001535777,
+    "observed_decision_to_response_s": 0.33890552,
+    "minimal_hot_route_path_s": 0.332231006,
+    "minimal_route_path_with_unload_s": 0.332906738
+  },
+  "model_was_loaded_before": true,
+  "response": "Clinical pharmacists work with patients in all health care settings, including hospitals and clinics.",
+  "latency_s": 0.3322005271911621,
+  "ollama_load_duration_s": 0.00061615,
+  "ollama_total_duration_s": 0.33147873,
+  "prompt_tokens": 143,
+  "output_tokens": 18,
+  "attempt": 1,
+  "error": null
+}

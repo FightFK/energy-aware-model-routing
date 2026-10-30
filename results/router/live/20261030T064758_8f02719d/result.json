@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064758_8f02719d",
+  "query_id": "gsm8k_4a44dc15364204a8",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nA new program had 60 downloads in the first month. The number of downloads in the second month was three times as many as the downloads in the first month, but then reduced by 30% in the third month. How many downloads did the program have total over the three months?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:47:58.256961+00:00",
+  "request_end": "2026-10-30T06:48:04.021881+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.766844430996571,
+    "cpu_package_energy_j": 90.21,
+    "cpu_core_energy_j": 79.86,
+    "cpu_package_avg_power_w": 15.642870391149215,
+    "cpu_core_avg_power_w": 13.848128028346927,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 461.9401474591867,
+    "gpu_avg_power_w": 80.10275862068966,
+    "gpu_peak_power_w": 82.93,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.107e-06,
+    "preflight_health_model_residency_s": 0.005505377,
+    "measurement_setup_s": 0.000892675,
+    "switch_unload_s": 0.001009767,
+    "request_wall_s": 5.764927211,
+    "ollama_load_s": 0.000585798,
+    "ollama_total_s": 5.763469833,
+    "ollama_after_load_s": 5.762884035,
+    "http_minus_ollama_s": 0.001457377999999565,
+    "measurement_finalize_s": 0.115296659,
+    "postflight_residency_s": 0.00113102,
+    "observed_decision_to_response_s": 5.772590121,
+    "minimal_hot_route_path_s": 5.7649313179999995,
+    "minimal_route_path_with_unload_s": 5.765941085
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total number of downloads over the three months, we will calculate the number of downloads for each month step by step and then sum them up.\n\n**Step 1: Calculate the number of downloads in the first month.**\nThe problem states that there were 60 downloads in the first month.\n$$ \\text{Downloads}_{\\text{month 1}} = 60 $$\n\n**Step 2: Calculate the number of downloads in the second month.**\nThe problem states that the number of downloads in the second month was three times as many as the downloads in the first month.\n$$ \\text{Downloads}_{\\text{month 2}} = 3 \\times \\text{Downloads}_{\\text{month 1}} $$\n$$ \\text{Downloads}_{\\text{month 2}} = 3 \\times 60 = 180 $$\n\n**Step 3: Calculate the number of downloads in the third month.**\nThe problem states that the downloads were reduced by 30% in the third month. This means we need to find $70\\%$ of the second month's amount (since $100\\% - 30\\% = 70\\%$).\n$$ \\text{Downloads}_{\\text{month 3}} = 70\\% \\times \\text{Downloads}_{\\text{month 2}} $$\n$$ \\text{Downloads}_{\\text{month 3}} = 0.70 \\times 180 $$\n$$ \\text{Downloads}_{\\text{month 3}} = 126 $$\n\n**Step 4: Calculate the total number of downloads.**\nNow, we sum the downloads from all three months.\n$$ \\text{Total Downloads} = \\text{Downloads}_{\\text{month 1}} + \\text{Downloads}_{\\text{month 2}} + \\text{Downloads}_{\\text{month 3}} $$\n$$ \\text{Total Downloads} = 60 + 180 + 126 $$\n$$ \\text{Total Downloads} = 240 + 126 $$\n$$ \\text{Total Downloads} = 366 $$\n\nFINAL ANSWER: 366",
+  "latency_s": 5.76486611366272,
+  "ollama_load_duration_s": 0.000585798,
+  "ollama_total_duration_s": 5.763469833,
+  "prompt_tokens": 96,
+  "output_tokens": 480,
+  "attempt": 1,
+  "error": null
+}

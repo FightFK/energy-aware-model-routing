@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063724_42ed8326",
+  "query_id": "gsm8k_02f99d2002c703f1",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nJennifer bought 12 oranges from the market, she gave her three daughters 2 oranges each, and her only boy got 3 oranges. How many oranges did she remain with?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:37:24.650630+00:00",
+  "request_end": "2026-10-30T06:37:26.899984+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.2507077920017764,
+    "cpu_package_energy_j": 36.78,
+    "cpu_core_energy_j": 32.68,
+    "cpu_package_avg_power_w": 16.34152604380861,
+    "cpu_core_avg_power_w": 14.519876865461265,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 174.47193233016208,
+    "gpu_avg_power_w": 77.51869565217392,
+    "gpu_peak_power_w": 82.22,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.856e-06,
+    "preflight_health_model_residency_s": 0.003920998,
+    "measurement_setup_s": 0.000641211,
+    "switch_unload_s": 0.00070149,
+    "request_wall_s": 2.249356589,
+    "ollama_load_s": 0.000508985,
+    "ollama_total_s": 2.248624764,
+    "ollama_after_load_s": 2.248115779,
+    "http_minus_ollama_s": 0.0007318249999999082,
+    "measurement_finalize_s": 0.118599025,
+    "postflight_residency_s": 0.003714563,
+    "observed_decision_to_response_s": 2.254813267,
+    "minimal_hot_route_path_s": 2.249360445,
+    "minimal_route_path_with_unload_s": 2.250061935
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the distribution of oranges step by step:\n\n1.  **Total number of oranges**: Jennifer starts with **12** oranges.\n2.  **Distribution to daughters**: She gives her three daughters 2 oranges each.\n    *   Calculation: $3 \\text{ daughters} \\times 2 \\text{ oranges/dad} = 6$ oranges.\n3.  **Distribution to the boy**: Her only boy gets 3 oranges.\n    *   Calculation: $1 \\text{ boy} \\times 3 \\text{ oranges} = 3$ oranges.\n4.  **Remaining oranges**: Subtract the amounts given away from the total.\n    *   Calculation: $12 - 6 - 3 = 3$.\n\nJennifer has 3 oranges remaining.\n\nFINAL ANSWER: 3",
+  "latency_s": 2.24932861328125,
+  "ollama_load_duration_s": 0.000508985,
+  "ollama_total_duration_s": 2.248624764,
+  "prompt_tokens": 73,
+  "output_tokens": 183,
+  "attempt": 1,
+  "error": null
+}

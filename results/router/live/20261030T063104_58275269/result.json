@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063104_58275269",
+  "query_id": "gsm8k_b22eb34537f6f675",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nAlex, Stan, and Adelwolfe are trying to catch them all, Pokemon that is.  Together they have caught 339 Pokemon.  Alex has caught 5 more than Stan, and Stan has caught 13 less than 4 times as many as Adelwolfe has caught. How many Pokemon has Stan caught?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:04.765404+00:00",
+  "request_end": "2026-10-30T06:31:10.875494+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.111420931993052,
+    "cpu_package_energy_j": 92.49,
+    "cpu_core_energy_j": 81.63,
+    "cpu_package_avg_power_w": 15.133960011790126,
+    "cpu_core_avg_power_w": 13.356959193020089,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 493.95008653077684,
+    "gpu_avg_power_w": 80.82409836065574,
+    "gpu_peak_power_w": 83.11,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.289e-06,
+    "preflight_health_model_residency_s": 0.005944802,
+    "measurement_setup_s": 0.00057887,
+    "switch_unload_s": 0.000741596,
+    "request_wall_s": 6.110090368,
+    "ollama_load_s": 0.000432934,
+    "ollama_total_s": 6.109354245,
+    "ollama_after_load_s": 6.108921311,
+    "http_minus_ollama_s": 0.000736123000000255,
+    "measurement_finalize_s": 0.068134311,
+    "postflight_residency_s": 0.003569515,
+    "observed_decision_to_response_s": 6.117545944,
+    "minimal_hot_route_path_s": 6.110094656999999,
+    "minimal_route_path_with_unload_s": 6.1108362529999996
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's define the number of Pokemon caught by each person using variables.\n\n**Step 1: Define variables**\nLet $A$ be the number of Pokemon Alex caught.\nLet $S$ be the number of Pokemon Stan caught.\nLet $E$ be the number of Pokemon Adelwolfe caught.\n\n**Step 2: Translate the given information into equations.**\n1.  \"Together they have caught 339 Pokemon.\"\n    $$A + S + E = 339$$\n\n2.  \"Alex has caught 5 more than Stan.\"\n    $$A = S + 5$$\n\n3.  \"Stan has caught 13 less than 4 times as many as Adelwolfe has caught.\"\n    This translates to: $S = 4E - 13$\n\n**Step 3: Solve the system of equations.**\nWe have a system of three linear equations with three variables ($A, S, E$). We can solve for $S$ by substituting the expressions from the first two equations into the third.\n\nFrom equation (2), substitute $A$ in equation (1):\n$$S + 5 + S + E = 339$$\nCombine like terms:\n$$2S + E + 5 = 339$$\nSubtract 5 from both sides:\n$$2S + E = 334 \\quad \\text{--- (Equation A)}$$\n\nNow, substitute the expression for $E$ from equation (3) into Equation A.\nFrom equation (3), we have $E = \\frac{S + 13}{4}$.\n\nSubstitute this into Equation A:\n$$2S + \\left(\\frac{S + 13}{4}\\right) = 334$$\n\nMultiply the entire equation by 4 to eliminate the fraction:\n$$8S + (S + 13) = 1336$$\nCombine like terms ($8S$ and $S$):\n$$9S + 13 = 1336$$\n\nSubtract 13 from both sides:\n$$9S = 1323$$\n\nDivide by 9 to solve for $S$:\n$$S = \\frac{1323}{9}$$\n$$S = 147$$\n\n**Step 4:",
+  "latency_s": 6.1100616455078125,
+  "ollama_load_duration_s": 0.000432934,
+  "ollama_total_duration_s": 6.109354245,
+  "prompt_tokens": 104,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

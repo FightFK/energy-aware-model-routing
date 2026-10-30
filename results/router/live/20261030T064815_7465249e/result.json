@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064815_7465249e",
+  "query_id": "gsm8k_1d28c120568c10e1",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nDebra is monitoring a beehive to see how many bees come and go in a day. She sees 30 bees leave the hive in the first 6 hours, and then she sees 1/2 that many bees return in the next 6 hours. She sees two times as many bees as she saw first leave the hive fly from the hive and leave in the next 6 hours. Then every bee that left before that hadn't already returned returns to the hive in the next 6 hours. How many bees did Debra see return to the hive in the last 6 hours of the day?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:48:15.641834+00:00",
+  "request_end": "2026-10-30T06:48:21.958949+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 6.318313181982376,
+    "cpu_package_energy_j": 93.95,
+    "cpu_core_energy_j": 82.71,
+    "cpu_package_avg_power_w": 14.869475015564696,
+    "cpu_core_avg_power_w": 13.090519196778667,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 507.66142056946967,
+    "gpu_avg_power_w": 80.34761904761905,
+    "gpu_peak_power_w": 82.7,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.228e-06,
+    "preflight_health_model_residency_s": 0.00400254,
+    "measurement_setup_s": 0.000522927,
+    "switch_unload_s": 0.000651807,
+    "request_wall_s": 6.317128948,
+    "ollama_load_s": 0.000394592,
+    "ollama_total_s": 6.315948266,
+    "ollama_after_load_s": 6.315553674,
+    "http_minus_ollama_s": 0.0011806819999993223,
+    "measurement_finalize_s": 0.065564533,
+    "postflight_residency_s": 0.001267666,
+    "observed_decision_to_response_s": 6.32248006,
+    "minimal_hot_route_path_s": 6.317133176,
+    "minimal_route_path_with_unload_s": 6.317784983
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, let's break down the timeline and track the number of bees entering and leaving the hive hour by hour.\n\n**1. Define Variables:**\nLet $x$ be the total number of bees that left the hive in the first 6 hours.\nLet $y$ be the total number of bees that returned to the hive in the next 6 hours (the \"return\" phase).\n\n**2. Analyze the First Phase (First 6 Hours):**\n*   **Bees leaving:** The problem states she sees $x$ bees leave.\n    *   So, $x = \\text{leaves}_1$.\n*   **Bees returning:** She sees $\\frac{1}{2}x$ bees return in the next 6 hours.\n    *   So, $y = \\frac{1}{2}x$.\n\n**3. Analyze the Second Phase (Next 6 Hours):**\n*   **Bees leaving:** The problem states she sees \"two times as many bees\" as she saw first leave.\n    *   Leaves$_2 = 2 \\times x$.\n*   **Bees returning:** The problem states, \"Then every bee that left before that hadn't already returned returns to the hive in the next 6 hours.\"\n    *   This means all bees leaving in this period ($2x$) are new arrivals.\n    *   So, $y = \\text{leaves}_2$.\n\n**4. Analyze the Third Phase (Last 6 Hours):**\n*   **Bees leaving:** The problem states, \"How many bees did Debra see return to the hive in the last 6 hours of the day?\"\n    *   Let this be $z$.\n    *   So, $z = \\text{leaves}_3$.\n\n**5. Set up Equations based on Total Bees:**\nThe total number of bees ($T$) is the sum of all leaves and returns over the entire 12-hour period (6 hours + 6 hours).\n$$T = \\text{leaves}_1 + y + \\text{leaves}_2 + z$$\n\nSubstitute the known values in terms of $x$:\n*   $\\text{leaves}_1 = x$\n*   $y = \\frac{1}{2}x$\n*   $\\text{leaves}_2 = 2x$",
+  "latency_s": 6.317065477371216,
+  "ollama_load_duration_s": 0.000394592,
+  "ollama_total_duration_s": 6.315948266,
+  "prompt_tokens": 161,
+  "output_tokens": 512,
+  "attempt": 1,
+  "error": null
+}

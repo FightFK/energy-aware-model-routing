@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062221_242369f1",
+  "query_id": "mbpp_48ce32e8ec774159",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the first natural number whose factorial is divisible by x.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:22:21.189400+00:00",
+  "request_end": "2026-10-30T06:22:24.977077+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.789667832024861,
+    "cpu_package_energy_j": 57.79,
+    "cpu_core_energy_j": 50.99,
+    "cpu_package_avg_power_w": 15.249357611672833,
+    "cpu_core_avg_power_w": 13.45500509809998,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 303.1275516356012,
+    "gpu_avg_power_w": 79.98789473684211,
+    "gpu_peak_power_w": 82.95,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.321e-06,
+    "preflight_health_model_residency_s": 0.005332037,
+    "measurement_setup_s": 0.000924075,
+    "switch_unload_s": 0.001051504,
+    "request_wall_s": 3.787680109,
+    "ollama_load_s": 0.000510248,
+    "ollama_total_s": 3.786619629,
+    "ollama_after_load_s": 3.786109381,
+    "http_minus_ollama_s": 0.0010604800000000303,
+    "measurement_finalize_s": 0.118189389,
+    "postflight_residency_s": 0.004024228,
+    "observed_decision_to_response_s": 3.795234136,
+    "minimal_hot_route_path_s": 3.78768443,
+    "minimal_route_path_with_unload_s": 3.788735934
+  },
+  "model_was_loaded_before": true,
+  "response": "def get_first_factorial_multiple(x):\n    \"\"\"\n    Find the smallest positive integer n such that n! is divisible by x.\n    \n    This works because if n! is divisible by x, then x must be a divisor of n!.\n    The first such n is guaranteed to exist for any positive integer x >= 1.\n    \n    Parameters:\n        x (int): A positive integer\n    \n    Returns:\n        int: The smallest natural number whose factorial is divisible by x\n    \n    Raises:\n        ValueError: If x is not a positive integer\n    \"\"\"\n    if not isinstance(x, int) or x <= 0:\n        raise ValueError(\"x must be a positive integer\")\n    \n    # Start checking from n = 1 up to the smallest possible value\n    for n in range(1, 200):  # Safety limit to avoid infinite loops\n        if factorial(n) % x == 0:\n            return n\n    \n    raise ValueError(\"No such natural number exists\")\n\ndef factorial(n):\n    \"\"\"Calculate n! (n factorial).\"\"\"\n    result = 1\n    for i in range(2, n + 1):\n        result *= i\n    return result\n\nif __name__ == \"__main__\":\n    # Example usage\n    try:\n        print(get_first_factorial_multiple(6))  # Should output 3 (3! = 6)\n    except ValueError as e:\n        print(e)",
+  "latency_s": 3.7876079082489014,
+  "ollama_load_duration_s": 0.000510248,
+  "ollama_total_duration_s": 3.786619629,
+  "prompt_tokens": 50,
+  "output_tokens": 314,
+  "attempt": 1,
+  "error": null
+}

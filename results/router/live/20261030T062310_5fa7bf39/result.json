@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062310_5fa7bf39",
+  "query_id": "squad_v2_856650864bfa941d",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nFor most of human history higher material living standards – full stomachs, access to clean water and warmth from fuel – led to better health and longer lives. This pattern of higher incomes-longer lives still holds among poorer countries, where life expectancy increases rapidly as per capita income increases, but in recent decades it has slowed down among middle income countries and plateaued among the richest thirty or so countries in the world. Americans live no longer on average (about 77 years in 2004) than Greeks (78 years) or New Zealanders (78), though the USA has a higher GDP per capita. Life expectancy in Sweden (80 years) and Japan (82) – where income was more equally distributed – was longer.\n\nQuestion: How are incomes distributed in Sweden?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:23:10.563771+00:00",
+  "request_end": "2026-10-30T06:23:11.389486+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.8268244600039907,
+    "cpu_package_energy_j": 17.39,
+    "cpu_core_energy_j": 15.89,
+    "cpu_package_avg_power_w": 21.032275702046924,
+    "cpu_core_avg_power_w": 19.218105860007224,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 64.4571678407611,
+    "gpu_avg_power_w": 77.9575,
+    "gpu_peak_power_w": 79.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.463e-06,
+    "preflight_health_model_residency_s": 0.004384769,
+    "measurement_setup_s": 0.00051624,
+    "switch_unload_s": 0.000572158,
+    "request_wall_s": 0.825726429,
+    "ollama_load_s": 0.000462822,
+    "ollama_total_s": 0.824615684,
+    "ollama_after_load_s": 0.8241528619999999,
+    "http_minus_ollama_s": 0.0011107450000000796,
+    "measurement_finalize_s": 0.035696655,
+    "postflight_residency_s": 0.002016754,
+    "observed_decision_to_response_s": 0.831371366,
+    "minimal_hot_route_path_s": 0.825729892,
+    "minimal_route_path_with_unload_s": 0.82630205
+  },
+  "model_was_loaded_before": true,
+  "response": "Sweden lives with a higher level of material living standards than most other countries, but the text does not explicitly state how these incomes are *distributed* (i.e., whether they are equal or unequal). It only notes that income was \"more equally distributed\" in Sweden compared to Japan.",
+  "latency_s": 0.8256707191467285,
+  "ollama_load_duration_s": 0.000462822,
+  "ollama_total_duration_s": 0.824615684,
+  "prompt_tokens": 201,
+  "output_tokens": 58,
+  "attempt": 1,
+  "error": null
+}

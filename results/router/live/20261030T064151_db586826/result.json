@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T064151_db586826",
+  "query_id": "squad_v2_3ad9f00fed2c75d2",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn the laboratory, stratigraphers analyze samples of stratigraphic sections that can be returned from the field, such as those from drill cores. Stratigraphers also analyze data from geophysical surveys that show the locations of stratigraphic units in the subsurface. Geophysical data and well logs can be combined to produce a better view of the subsurface, and stratigraphers often use computer programs to do this in three dimensions. Stratigraphers can then use these data to reconstruct ancient processes occurring on the surface of the Earth, interpret past environments, and locate areas for water, coal, and hydrocarbon extraction.\n\nQuestion: What are ancient processes used to do?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:41:51.270013+00:00",
+  "request_end": "2026-10-30T06:41:51.644442+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.37578099299571477,
+    "cpu_package_energy_j": 5.61,
+    "cpu_core_energy_j": 4.92,
+    "cpu_package_avg_power_w": 14.928908339076038,
+    "cpu_core_avg_power_w": 13.092732447104117,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 24.061256981515616,
+    "gpu_avg_power_w": 64.03,
+    "gpu_peak_power_w": 64.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.777e-06,
+    "preflight_health_model_residency_s": 0.005085637,
+    "measurement_setup_s": 0.000636686,
+    "switch_unload_s": 0.000694536,
+    "request_wall_s": 0.374439846,
+    "ollama_load_s": 0.000360758,
+    "ollama_total_s": 0.373254008,
+    "ollama_after_load_s": 0.37289325,
+    "http_minus_ollama_s": 0.0011858379999999946,
+    "measurement_finalize_s": 0.06521711,
+    "postflight_residency_s": 0.000872957,
+    "observed_decision_to_response_s": 0.381041534,
+    "minimal_hot_route_path_s": 0.374443623,
+    "minimal_route_path_with_unload_s": 0.375138159
+  },
+  "model_was_loaded_before": true,
+  "response": "stratigraphers often use these data to reconstruct ancient processes occurring on the surface of the Earth.",
+  "latency_s": 0.3743858337402344,
+  "ollama_load_duration_s": 0.000360758,
+  "ollama_total_duration_s": 0.373254008,
+  "prompt_tokens": 174,
+  "output_tokens": 21,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063234_323fb207",
+  "query_id": "squad_v2_922ac6e9c96f3623",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe first buildings of the University of Chicago campus, which make up what is now known as the Main Quadrangles, were part of a \"master plan\" conceived by two University of Chicago trustees and plotted by Chicago architect Henry Ives Cobb. The Main Quadrangles consist of six quadrangles, each surrounded by buildings, bordering one larger quadrangle. The buildings of the Main Quadrangles were designed by Cobb, Shepley, Rutan and Coolidge, Holabird & Roche, and other architectural firms in a mixture of the Victorian Gothic and Collegiate Gothic styles, patterned on the colleges of the University of Oxford. (Mitchell Tower, for example, is modeled after Oxford's Magdalen Tower, and the university Commons, Hutchinson Hall, replicates Christ Church Hall.)\n\nQuestion: The Mitchell Tower is designed to look like what Oxford tower?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:34.776975+00:00",
+  "request_end": "2026-10-30T06:32:35.289727+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.5138453039980959,
+    "cpu_package_energy_j": 14.1,
+    "cpu_core_energy_j": 13.1,
+    "cpu_package_avg_power_w": 27.440165143656248,
+    "cpu_core_avg_power_w": 25.49405414056006,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 38.539425490465185,
+    "gpu_avg_power_w": 75.002,
+    "gpu_peak_power_w": 75.79,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.772e-06,
+    "preflight_health_model_residency_s": 0.004553137,
+    "measurement_setup_s": 0.000536374,
+    "switch_unload_s": 0.000538743,
+    "request_wall_s": 0.512760772,
+    "ollama_load_s": 0.000331921,
+    "ollama_total_s": 0.51173917,
+    "ollama_after_load_s": 0.511407249,
+    "http_minus_ollama_s": 0.0010216020000000103,
+    "measurement_finalize_s": 0.064855313,
+    "postflight_residency_s": 0.00121805,
+    "observed_decision_to_response_s": 0.518569221,
+    "minimal_hot_route_path_s": 0.512764544,
+    "minimal_route_path_with_unload_s": 0.513303287
+  },
+  "model_was_loaded_before": true,
+  "response": "The context states that \"Mitchell Tower, for example, is modeled after Oxford's Magdalen Tower.\" Therefore, it looks like the Oxford tower.",
+  "latency_s": 0.5127143859863281,
+  "ollama_load_duration_s": 0.000331921,
+  "ollama_total_duration_s": 0.51173917,
+  "prompt_tokens": 212,
+  "output_tokens": 32,
+  "attempt": 1,
+  "error": null
+}

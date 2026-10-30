@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T090002_c5056cb7",
+  "query_id": "squad_v2_194e0cb4280a7a95",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nThe Maroons compete in the NCAA's Division III as members of the University Athletic Association (UAA). The university was a founding member of the Big Ten Conference and participated in the NCAA Division I Men's Basketball and Football and was a regular participant in the Men's Basketball tournament. In 1935, the University of Chicago reached the Sweet Sixteen. In 1935, Chicago Maroons football player Jay Berwanger became the first winner of the Heisman Trophy. However, the university chose to withdraw from the conference in 1946 after University President Robert Maynard Hutchins de-emphasized varsity athletics in 1939 and dropped football. (In 1969, Chicago reinstated football as a Division III team, resuming playing its home games at the new Stagg Field.)\n\nQuestion: The Maroons compete in what league division?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 935,
+      "prompt_word_count": 147,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 5,
+      "numeric_character_ratio": 0.0213903743315508,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "request_start": "2026-10-27T09:00:02.502324+00:00",
+  "request_end": "2026-10-27T09:00:10.867454+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 8.430703754000206,
+    "cpu_package_energy_j": 347.16,
+    "cpu_core_energy_j": 331.06,
+    "cpu_package_avg_power_w": 41.1780570317489,
+    "cpu_core_avg_power_w": 39.26837066750429,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 349.24748962037984,
+    "gpu_avg_power_w": 41.42566265060241,
+    "gpu_peak_power_w": 59.15,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000152217,
+    "preflight_health_model_residency_s": 0.00438772,
+    "measurement_setup_s": 0.000920558,
+    "switch_unload_s": 0.064638838,
+    "request_wall_s": 8.365133503,
+    "ollama_load_s": 5.633529232,
+    "ollama_total_s": 8.364277849,
+    "ollama_after_load_s": 2.7307486170000006,
+    "http_minus_ollama_s": 0.0008556539999986512,
+    "measurement_finalize_s": 0.064741954,
+    "postflight_residency_s": 0.00092084,
+    "observed_decision_to_response_s": 8.435410887,
+    "minimal_hot_route_path_s": 8.36528572,
+    "minimal_route_path_with_unload_s": 8.429924558
+  },
+  "model_was_loaded_before": false,
+  "response": "Division III",
+  "latency_s": 8.365097999572754,
+  "ollama_load_duration_s": 5.633529232,
+  "ollama_total_duration_s": 8.364277849,
+  "prompt_tokens": 222,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

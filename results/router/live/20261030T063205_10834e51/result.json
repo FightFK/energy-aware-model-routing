@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063205_10834e51",
+  "query_id": "mbpp_20e9c64c05a54d19",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to set the left most unset bit.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:32:05.116081+00:00",
+  "request_end": "2026-10-30T06:32:07.379467+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.2646613199904095,
+    "cpu_package_energy_j": 36.4,
+    "cpu_core_energy_j": 32.22,
+    "cpu_package_avg_power_w": 16.073043540194412,
+    "cpu_core_avg_power_w": 14.227292935853404,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 177.3820594766401,
+    "gpu_avg_power_w": 78.32608695652173,
+    "gpu_peak_power_w": 82.18,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.293e-06,
+    "preflight_health_model_residency_s": 0.005694181,
+    "measurement_setup_s": 0.000600619,
+    "switch_unload_s": 0.000655641,
+    "request_wall_s": 2.263394848,
+    "ollama_load_s": 0.000433351,
+    "ollama_total_s": 2.262343668,
+    "ollama_after_load_s": 2.2619103170000003,
+    "http_minus_ollama_s": 0.0010511799999997073,
+    "measurement_finalize_s": 0.11502287,
+    "postflight_residency_s": 0.000914539,
+    "observed_decision_to_response_s": 2.270535669,
+    "minimal_hot_route_path_s": 2.263399141,
+    "minimal_route_path_with_unload_s": 2.264054782
+  },
+  "model_was_loaded_before": true,
+  "response": "def find_leftmost_unset_bit(n):\n    \"\"\"\n    Returns the index of the leftmost unset bit in the binary representation of n.\n    \n    Parameters:\n        n (int): A non-negative integer.\n        \n    Returns:\n        int: The index of the leftmost unset bit, or -1 if n is 0.\n    \"\"\"\n    # Handle edge case where n is 0\n    if n == 0:\n        return -1\n    \n    # Convert to binary string and find the first '1' from the right\n    binary_str = bin(n)[2:]  # Remove '0b' prefix\n    index = binary_str.rfind('1')\n    \n    # If no '1' is found, it means n was 0 (handled above)\n    if index == -1:\n        return -1\n    \n    return index",
+  "latency_s": 2.2633464336395264,
+  "ollama_load_duration_s": 0.000433351,
+  "ollama_total_duration_s": 2.262343668,
+  "prompt_tokens": 45,
+  "output_tokens": 185,
+  "attempt": 1,
+  "error": null
+}

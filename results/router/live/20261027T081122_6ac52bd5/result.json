@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T081122_6ac52bd5",
+  "query_id": "squad_v2_255c1f6d4ec46608",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nConservative researchers have argued that income inequality is not significant because consumption, rather than income should be the measure of inequality, and inequality of consumption is less extreme than inequality of income in the US. Will Wilkinson of the libertarian Cato Institute states that \"the weight of the evidence shows that the run-up in consumption inequality has been considerably less dramatic than the rise in income inequality,\" and consumption is more important than income. According to Johnson, Smeeding, and Tory, consumption inequality was actually lower in 2001 than it was in 1986. The debate is summarized in \"The Hidden Prosperity of the Poor\" by journalist Thomas B. Edsall. Other studies have not found consumption inequality less dramatic than household income inequality, and the CBO's study found consumption data not \"adequately\" capturing \"consumption by high-income households\" as it does their income, though it did agree that household consumption numbers show more equal distribution than household income.\n\nQuestion: What political leaning does the Cato Institute not have?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1225,
+      "prompt_word_count": 184,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 2,
+      "numeric_character_ratio": 0.006530612244897959,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:11:22.697560+00:00",
+  "request_end": "2026-10-27T08:11:23.992869+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 1.2973173320006026,
+    "cpu_package_energy_j": 81.69,
+    "cpu_core_energy_j": 78.94,
+    "cpu_package_avg_power_w": 62.96840255269329,
+    "cpu_core_avg_power_w": 60.84864362234801,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 89.88113857022942,
+    "gpu_avg_power_w": 69.28230769230768,
+    "gpu_peak_power_w": 79.07,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000168813,
+    "preflight_health_model_residency_s": 0.005558981,
+    "measurement_setup_s": 0.001102881,
+    "switch_unload_s": 0.000893904,
+    "request_wall_s": 1.295311761,
+    "ollama_load_s": 0.000422716,
+    "ollama_total_s": 1.294547975,
+    "ollama_after_load_s": 1.2941252589999999,
+    "http_minus_ollama_s": 0.000763786000000044,
+    "measurement_finalize_s": 0.064696153,
+    "postflight_residency_s": 0.001036629,
+    "observed_decision_to_response_s": 1.303266758,
+    "minimal_hot_route_path_s": 1.295480574,
+    "minimal_route_path_with_unload_s": 1.296374478
+  },
+  "model_was_loaded_before": true,
+  "response": "UNANSWERABLE",
+  "latency_s": 1.2952840328216553,
+  "ollama_load_duration_s": 0.000422716,
+  "ollama_total_duration_s": 1.294547975,
+  "prompt_tokens": 251,
+  "output_tokens": 5,
+  "attempt": 1,
+  "error": null
+}

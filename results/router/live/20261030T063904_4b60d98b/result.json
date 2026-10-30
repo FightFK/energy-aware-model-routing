@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063904_4b60d98b",
+  "query_id": "gsm8k_3c15285c04fff400",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIn his training as a professional athlete, Tyson runs 5000 meters every day. His coach, however, wants him to run 1/5 times more meters in a day. If he took the coach's advice and trained for a month, what is the total distance he covered in June?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:39:04.277464+00:00",
+  "request_end": "2026-10-30T06:39:07.850480+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 3.5743840000068303,
+    "cpu_package_energy_j": 47.82,
+    "cpu_core_energy_j": 41.43,
+    "cpu_package_avg_power_w": 13.378528999656618,
+    "cpu_core_avg_power_w": 11.590808374231989,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 281.4996190360935,
+    "gpu_avg_power_w": 78.75472222222223,
+    "gpu_peak_power_w": 81.2,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 4.338e-06,
+    "preflight_health_model_residency_s": 0.004903805,
+    "measurement_setup_s": 0.000599768,
+    "switch_unload_s": 0.000756549,
+    "request_wall_s": 3.573017621,
+    "ollama_load_s": 0.000461417,
+    "ollama_total_s": 3.572282934,
+    "ollama_after_load_s": 3.571821517,
+    "http_minus_ollama_s": 0.0007346870000000116,
+    "measurement_finalize_s": 0.118386037,
+    "postflight_residency_s": 0.003545984,
+    "observed_decision_to_response_s": 3.579462696,
+    "minimal_hot_route_path_s": 3.573021959,
+    "minimal_route_path_with_unload_s": 3.573778508
+  },
+  "model_was_loaded_before": true,
+  "response": "To solve this problem, we need to determine the total distance Tyson runs over a month based on the increase in his daily running distance.\n\n**Step 1: Calculate the new daily distance.**\nTyson's original daily distance is $5000$ meters.\nThe coach advises him to run $\\frac{1}{5}$ times more meters than before.\n$$ \\text{New Daily Distance} = 5000 + \\left( \\frac{1}{5} \\times 5000 \\right) $$\n$$ \\text{New Daily Distance} = 5000 + 1000 = 6000 \\text{ meters} $$\n\n**Step 2: Calculate the total distance for a month.**\nA month typically consists of $30$ days.\n$$ \\text{Total Distance} = \\text{New Daily Distance} \\times 30 $$\n$$ \\text{Total Distance} = 6000 \\times 30 $$\n$$ \\text{Total Distance} = 180,000 \\text{ meters} $$\n\n**Step 3: Format the final answer.**\nThe question asks for the total distance covered in June. The result is $180,000$.\n\nFINAL ANSWER: 180000",
+  "latency_s": 3.5729897022247314,
+  "ollama_load_duration_s": 0.000461417,
+  "ollama_total_duration_s": 3.572282934,
+  "prompt_tokens": 98,
+  "output_tokens": 284,
+  "attempt": 1,
+  "error": null
+}

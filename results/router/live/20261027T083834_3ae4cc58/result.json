@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T083834_3ae4cc58",
+  "query_id": "squad_v2_1b2a2fbebb0795b9",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nSince ~3000 yr BP (= years Before Present), human impact is seen in the delta. As a result of increasing land clearance (Bronze Age agriculture), in the upland areas (central Germany), the sediment load of the Rhine has strongly increased and delta growth has sped up. This caused increased flooding and sedimentation, ending peat formation in the delta. The shifting of river channels to new locations, on the floodplain (termed avulsion), was the main process distributing sediment across the subrecent delta. Over the past 6000 years, approximately 80 avulsions have occurred. Direct human impact in the delta started with peat mining, for salt and fuel, from Roman times onward. This was followed by embankment, of the major distributaries and damming of minor distributaries, which took place in the 11–13th century AD. Thereafter, canals were dug, bends were short cut and groynes were built, to prevent the river's channels from migrating or silting up.\n\nQuestion: How long have humans been impacting the delta for?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 1133,
+      "prompt_word_count": 180,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.01235657546337158,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:38:34.175010+00:00",
+  "request_end": "2026-10-27T08:38:36.540932+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.3682207919991924,
+    "cpu_package_energy_j": 147.1,
+    "cpu_core_energy_j": 142.21,
+    "cpu_package_avg_power_w": 62.11414091834819,
+    "cpu_core_avg_power_w": 60.0492996600836,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 143.66910110529435,
+    "gpu_avg_power_w": 60.665416666666665,
+    "gpu_peak_power_w": 81.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000190426,
+    "preflight_health_model_residency_s": 0.005252488,
+    "measurement_setup_s": 0.001220675,
+    "switch_unload_s": 0.001062822,
+    "request_wall_s": 2.365924675,
+    "ollama_load_s": 0.000485678,
+    "ollama_total_s": 2.364828615,
+    "ollama_after_load_s": 2.364342937,
+    "http_minus_ollama_s": 0.0010960600000000653,
+    "measurement_finalize_s": 0.11541227,
+    "postflight_residency_s": 0.001167911,
+    "observed_decision_to_response_s": 2.373890552,
+    "minimal_hot_route_path_s": 2.366115101,
+    "minimal_route_path_with_unload_s": 2.367177923
+  },
+  "model_was_loaded_before": true,
+  "response": "Since ~3000 yr BP",
+  "latency_s": 2.365882635116577,
+  "ollama_load_duration_s": 0.000485678,
+  "ollama_total_duration_s": 2.364828615,
+  "prompt_tokens": 270,
+  "output_tokens": 9,
+  "attempt": 1,
+  "error": null
+}

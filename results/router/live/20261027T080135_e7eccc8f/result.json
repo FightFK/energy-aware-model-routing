@@ -1,0 +1,77 @@
+{
+  "run_id": "20261027T080135_e7eccc8f",
+  "query_id": "squad_v2_55ebc09396610219",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nIn contrast, during wake periods differentiated effector cells, such as cytotoxic natural killer cells and CTLs (cytotoxic T lymphocytes), peak in order to elicit an effective response against any intruding pathogens. As well during awake active times, anti-inflammatory molecules, such as cortisol and catecholamines, peak. There are two theories as to why the pro-inflammatory state is reserved for sleep time. First, inflammation would cause serious cognitive and physical impairments if it were to occur during wake times. Second, inflammation may occur during sleep times due to the presence of melatonin. Inflammation causes a great deal of oxidative stress and the presence of melatonin during sleep times could actively counteract free radical production during this time.\n\nQuestion: What molecules that promote inflammation peak during waking hours? \nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "long QA prompt",
+    "features": {
+      "dataset": "squad_v2",
+      "prompt_char_count": 970,
+      "prompt_word_count": 143,
+      "prompt_line_count": 7,
+      "numeric_literal_count": 0,
+      "numeric_character_ratio": 0.0,
+      "contains_code_cue": false,
+      "contains_context": true,
+      "task_family": "extractive_qa"
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [
+    "qwen3.5:2b-bf16"
+  ],
+  "request_start": "2026-10-27T08:01:36.028843+00:00",
+  "request_end": "2026-10-27T08:01:45.265160+00:00",
+  "loaded_models_before": [
+    "qwen3.5:2b-bf16"
+  ],
+  "loaded_models_after_unload": [],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 9.347332647000258,
+    "cpu_package_energy_j": 401.26,
+    "cpu_core_energy_j": 383.09,
+    "cpu_package_avg_power_w": 42.92775438229132,
+    "cpu_core_avg_power_w": 40.98388433014001,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 399.5476699383534,
+    "gpu_avg_power_w": 42.744565217391305,
+    "gpu_peak_power_w": 71.66,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000156263,
+    "preflight_health_model_residency_s": 0.004708061,
+    "measurement_setup_s": 0.000878383,
+    "switch_unload_s": 0.110123302,
+    "request_wall_s": 9.236318278,
+    "ollama_load_s": 5.5793573,
+    "ollama_total_s": 9.23517747,
+    "ollama_after_load_s": 3.65582017,
+    "http_minus_ollama_s": 0.0011408080000006038,
+    "measurement_finalize_s": 0.032866438,
+    "postflight_residency_s": 0.000910952,
+    "observed_decision_to_response_s": 9.352354105,
+    "minimal_hot_route_path_s": 9.236474541,
+    "minimal_route_path_with_unload_s": 9.346597843000001
+  },
+  "model_was_loaded_before": false,
+  "response": "anti-inflammatory molecules, such as cortisol and catecholamines",
+  "latency_s": 9.236271142959595,
+  "ollama_load_duration_s": 5.5793573,
+  "ollama_total_duration_s": 9.23517747,
+  "prompt_tokens": 200,
+  "output_tokens": 12,
+  "attempt": 1,
+  "error": null
+}

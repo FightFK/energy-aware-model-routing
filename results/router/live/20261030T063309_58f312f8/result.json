@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063309_58f312f8",
+  "query_id": "mbpp_4a30a219a9d7663f",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to check whether the triangle is valid or not if 3 points are given.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:33:09.205560+00:00",
+  "request_end": "2026-10-30T06:33:14.720019+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 5.515867301990511,
+    "cpu_package_energy_j": 84.51,
+    "cpu_core_energy_j": 74.68,
+    "cpu_package_avg_power_w": 15.321253281329463,
+    "cpu_core_avg_power_w": 13.539121938820072,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 448.5693838121843,
+    "gpu_avg_power_w": 81.32345454545454,
+    "gpu_peak_power_w": 82.97,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.932e-06,
+    "preflight_health_model_residency_s": 0.003978167,
+    "measurement_setup_s": 0.000583759,
+    "switch_unload_s": 0.000806033,
+    "request_wall_s": 5.514468304,
+    "ollama_load_s": 0.000467466,
+    "ollama_total_s": 5.513274275,
+    "ollama_after_load_s": 5.512806809,
+    "http_minus_ollama_s": 0.0011940290000005405,
+    "measurement_finalize_s": 0.065327735,
+    "postflight_residency_s": 0.001041788,
+    "observed_decision_to_response_s": 5.520003739,
+    "minimal_hot_route_path_s": 5.5144722360000005,
+    "minimal_route_path_with_unload_s": 5.515278269
+  },
+  "model_was_loaded_before": true,
+  "response": "def is_valid_triangle(p1, p2, p3):\n    \"\"\"\n    Check if three points form a valid (non-degenerate) triangle.\n    \n    A triangle is valid if:\n    - The three points are not collinear (area > 0)\n    - The side lengths satisfy the triangle inequality:\n        a + b > c, b + c > a, and c + a > b\n    \n    Parameters:\n        p1, p2, p3: List of tuples representing coordinates (x, y) for each point.\n    \n    Returns:\n        bool: True if valid, False otherwise.\n    \"\"\"\n    # Convert to 2D lists for easier indexing\n    x1, y1 = p1[0], p1[1]\n    x2, y2 = p2[0], p2[1]\n    x3, y3 = p3[0], p3[1]\n\n    # Calculate side lengths squared (to avoid square root issues)\n    a = (x2 - x1)**2 + (y2 - y1)**2  # Side opposite to angle at p1\n    b = (x3 - x1)**2 + (y3 - y1)**2  # Side opposite to angle at p2\n    c = (x1 - x3)**2 + (y1 - y3)**2  # Side opposite to angle at p3\n\n    # Check for collinearity: area of triangle should be > 0\n    # Using cross product method for area\n    def cross_product(o, a, b):\n        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])\n\n    area = abs(cross_product(p1, p2, p3)) / 2.0\n    if area <= 0:\n        return False\n\n    # Check triangle inequality for all sides\n    if a + b <= c or a + c <= b or b + c <= a:\n        return False\n\n    return True",
+  "latency_s": 5.514413595199585,
+  "ollama_load_duration_s": 0.000467466,
+  "ollama_total_duration_s": 5.513274275,
+  "prompt_tokens": 53,
+  "output_tokens": 462,
+  "attempt": 1,
+  "error": null
+}

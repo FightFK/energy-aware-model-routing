@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063111_842ec8f1",
+  "query_id": "mbpp_bbb965ab0c80d653",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to find the character made by adding all the characters of the given string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:31:11.573165+00:00",
+  "request_end": "2026-10-30T06:31:13.660536+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 2.0885567009972874,
+    "cpu_package_energy_j": 30.99,
+    "cpu_core_energy_j": 27.18,
+    "cpu_package_avg_power_w": 14.837997927086322,
+    "cpu_core_avg_power_w": 13.013771657250928,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 157.087311337676,
+    "gpu_avg_power_w": 75.21333333333334,
+    "gpu_peak_power_w": 81.44,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.749e-06,
+    "preflight_health_model_residency_s": 0.004503494,
+    "measurement_setup_s": 0.000579853,
+    "switch_unload_s": 0.000595284,
+    "request_wall_s": 2.08737333,
+    "ollama_load_s": 0.000432129,
+    "ollama_total_s": 2.086608181,
+    "ollama_after_load_s": 2.086176052,
+    "http_minus_ollama_s": 0.0007651490000002426,
+    "measurement_finalize_s": 0.118335654,
+    "postflight_residency_s": 0.003507993,
+    "observed_decision_to_response_s": 2.093228747,
+    "minimal_hot_route_path_s": 2.0873770790000004,
+    "minimal_route_path_with_unload_s": 2.087972363
+  },
+  "model_was_loaded_before": true,
+  "response": "def get_char_sum(s):\n    \"\"\"\n    Returns the sum of all characters in the input string s.\n    \n    Parameters:\n        s (str): The input string containing any printable ASCII characters.\n        \n    Returns:\n        int: The sum of all characters in the string.\n        \n    Raises:\n        ValueError: If the input is not a string or contains non-ASCII characters.\n    \"\"\"\n    if not isinstance(s, str):\n        raise TypeError(\"Input must be a string.\")\n    \n    # Check for non-ASCII characters (e.g., control characters)\n    try:\n        ord_chars = [ord(c) for c in s]\n        return sum(ord_chars)\n    except UnicodeEncodeError:\n        raise ValueError(\"Input contains non-ASCII characters.\")",
+  "latency_s": 2.0873444080352783,
+  "ollama_load_duration_s": 0.000432129,
+  "ollama_total_duration_s": 2.086608181,
+  "prompt_tokens": 52,
+  "output_tokens": 169,
+  "attempt": 1,
+  "error": null
+}

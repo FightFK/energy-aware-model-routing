@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T063813_68945270",
+  "query_id": "mbpp_de482c7ed5ca67ae",
+  "prompt": "Write executable Python code defining the function required by this task. Return only Python code.\n\nTask:\nWrite a python function to count the upper case characters in a given string.",
+  "decision": {
+    "task_family": "code_generation",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:38:13.358694+00:00",
+  "request_end": "2026-10-30T06:38:13.686377+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.329544086009264,
+    "cpu_package_energy_j": 4.7,
+    "cpu_core_energy_j": 4.11,
+    "cpu_package_avg_power_w": 14.262128193275712,
+    "cpu_core_avg_power_w": 12.47177593071557,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 20.86892848667999,
+    "gpu_avg_power_w": 63.32666666666666,
+    "gpu_peak_power_w": 66.55,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.787e-06,
+    "preflight_health_model_residency_s": 0.004938083,
+    "measurement_setup_s": 0.000795169,
+    "switch_unload_s": 0.001055605,
+    "request_wall_s": 0.327682276,
+    "ollama_load_s": 0.000513859,
+    "ollama_total_s": 0.326852841,
+    "ollama_after_load_s": 0.326338982,
+    "http_minus_ollama_s": 0.0008294349999999895,
+    "measurement_finalize_s": 0.035583264,
+    "postflight_residency_s": 0.003807039,
+    "observed_decision_to_response_s": 0.334654989,
+    "minimal_hot_route_path_s": 0.32768606299999997,
+    "minimal_route_path_with_unload_s": 0.328741668
+  },
+  "model_was_loaded_before": true,
+  "response": "def count_uppercase(s):\n    return sum(1 for c in s if c.isupper())",
+  "latency_s": 0.3276543617248535,
+  "ollama_load_duration_s": 0.000513859,
+  "ollama_total_duration_s": 0.326852841,
+  "prompt_tokens": 48,
+  "output_tokens": 22,
+  "attempt": 1,
+  "error": null
+}

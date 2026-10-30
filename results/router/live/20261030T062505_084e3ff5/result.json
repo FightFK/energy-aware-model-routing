@@ -1,0 +1,67 @@
+{
+  "run_id": "20261030T062505_084e3ff5",
+  "query_id": "squad_v2_3f459076e4362cbe",
+  "prompt": "Answer using only the provided context. If the answer is absent, reply exactly UNANSWERABLE.\n\nContext:\nA number of researchers (David Rodda, Jacob Vigdor, and Janna Matlack), argue that a shortage of affordable housing – at least in the US – is caused in part by income inequality. David Rodda noted that from 1984 and 1991, the number of quality rental units decreased as the demand for higher quality housing increased (Rhoda 1994:148). Through gentrification of older neighbourhoods, for example, in East New York, rental prices increased rapidly as landlords found new residents willing to pay higher market rate for housing and left lower income families without rental units. The ad valorem property tax policy combined with rising prices made it difficult or impossible for low income residents to keep pace.\n\nQuestion: What do a number of researchers think a shortage of is caused in part by income inequality?\nAnswer:",
+  "decision": {
+    "task_family": "extractive_qa",
+    "model_key": "small",
+    "model": "qwen3.5:0.8b-bf16",
+    "reason": "fixed-model baseline",
+    "features": {}
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "aeee2f975100c010350b0d4593ade1014d7687c942150122568d534485492024",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-30T06:25:05.262969+00:00",
+  "request_end": "2026-10-30T06:25:05.446466+00:00",
+  "loaded_models_before": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:0.8b-bf16"
+  ],
+  "measurement": {
+    "window_s": 0.1852939829987008,
+    "cpu_package_energy_j": 3.31,
+    "cpu_core_energy_j": 2.93,
+    "cpu_package_avg_power_w": 17.86350504443098,
+    "cpu_core_avg_power_w": 15.812709903378481,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 13.534798988140102,
+    "gpu_avg_power_w": 73.045,
+    "gpu_peak_power_w": 73.53,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 3.837e-06,
+    "preflight_health_model_residency_s": 0.005400441,
+    "measurement_setup_s": 0.000796136,
+    "switch_unload_s": 0.000976264,
+    "request_wall_s": 0.183508027,
+    "ollama_load_s": 0.000488376,
+    "ollama_total_s": 0.18209516,
+    "ollama_after_load_s": 0.181606784,
+    "http_minus_ollama_s": 0.0014128669999999843,
+    "measurement_finalize_s": 0.065591308,
+    "postflight_residency_s": 0.001165281,
+    "observed_decision_to_response_s": 0.190942904,
+    "minimal_hot_route_path_s": 0.183511864,
+    "minimal_route_path_with_unload_s": 0.184488128
+  },
+  "model_was_loaded_before": true,
+  "response": "income inequality",
+  "latency_s": 0.1834425926208496,
+  "ollama_load_duration_s": 0.000488376,
+  "ollama_total_duration_s": 0.18209516,
+  "prompt_tokens": 214,
+  "output_tokens": 3,
+  "attempt": 1,
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261027T082258_4e3fe889",
+  "query_id": "gsm8k_065f4fa6723db908",
+  "prompt": "Solve this mathematical word problem. Give your final result on its own line as FINAL ANSWER: <number>.\n\nIn a family, there are 2 brothers and 3 sisters. All sisters are the same age, which is 16. One of the brothers is 12 years old, which is half the age of the older brother. What is the total age of all these siblings?",
+  "decision": {
+    "task_family": "math_reasoning",
+    "model_key": "large",
+    "model": "qwen3.5:4b-bf16",
+    "reason": "math question with more text or numbers",
+    "features": {
+      "dataset": "gsm8k",
+      "prompt_char_count": 322,
+      "prompt_word_count": 62,
+      "prompt_line_count": 3,
+      "numeric_literal_count": 4,
+      "numeric_character_ratio": 0.018633540372670808,
+      "contains_code_cue": false,
+      "contains_context": false,
+      "task_family": "math_reasoning",
+      "question_word_count": 45,
+      "question_numeric_literal_count": 4
+    }
+  },
+  "policy_checksum": "00523cf6b587d23f9d919373d1751cd7c7a0e85497cbd6d0519d738bbae68b62",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "residency_policy": "single_model",
+  "unloaded_models": [],
+  "request_start": "2026-10-27T08:22:58.197177+00:00",
+  "request_end": "2026-10-27T08:23:24.620284+00:00",
+  "loaded_models_before": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after_unload": [
+    "qwen3.5:4b-bf16"
+  ],
+  "loaded_models_after": [
+    "qwen3.5:4b-bf16"
+  ],
+  "measurement": {
+    "window_s": 26.42460473400024,
+    "cpu_package_energy_j": 2262.55,
+    "cpu_core_energy_j": 2200.79,
+    "cpu_package_avg_power_w": 85.62285123185978,
+    "cpu_core_avg_power_w": 83.28563557161816,
+    "ram_energy_j": null,
+    "gpu_device_energy_j": 1052.6761780427696,
+    "gpu_avg_power_w": 39.836969696969696,
+    "gpu_peak_power_w": 65.48,
+    "cpu_scope": "system package/core RAPL",
+    "ram_scope": "unsupported: no DRAM RAPL event exposed",
+    "gpu_scope": "whole NVIDIA device from nvidia-smi",
+    "status": "valid_system_window"
+  },
+  "timing_breakdown": {
+    "decision_s": 0.000189347,
+    "preflight_health_model_residency_s": 0.005360275,
+    "measurement_setup_s": 0.000883966,
+    "switch_unload_s": 0.000599424,
+    "request_wall_s": 26.423111707,
+    "ollama_load_s": 0.000474014,
+    "ollama_total_s": 26.422194661,
+    "ollama_after_load_s": 26.421720646999997,
+    "http_minus_ollama_s": 0.0009170460000014202,
+    "measurement_finalize_s": 0.115474819,
+    "postflight_residency_s": 0.00125369,
+    "observed_decision_to_response_s": 26.430312979,
+    "minimal_hot_route_path_s": 26.423301054,
+    "minimal_route_path_with_unload_s": 26.423900478
+  },
+  "model_was_loaded_before": true,
+  "response": "To find the total age of all the siblings, let's break down the information given:\n\n1.  **Sisters**: There are 3 sisters, and they are all the same age.\n    *   Age of one sister = 16 years.\n    *   Total age of sisters = $3 \\times 16 = 48$ years.\n\n2.  **Brothers**: There are 2 brothers.\n    *   The younger brother is 12 years old.\n    *   The problem states that the younger brother's age (12) is half the age of the older brother.\n    *   Therefore, the age of the older brother = $12 \\times 2 = 24$ years.\n    *   Total age of brothers = $12 + 24 = 36$ years.\n\n3.  **Total Age**: Sum the ages of all siblings (sisters and brothers).\n    *   Total age = (Total age of sisters) + (Total age of brothers)\n    *   Total age = $48 + 36 = 84$.\n\nFINAL ANSWER: 84",
+  "latency_s": 26.423075199127197,
+  "ollama_load_duration_s": 0.000474014,
+  "ollama_total_duration_s": 26.422194661,
+  "prompt_tokens": 94,
+  "output_tokens": 249,
+  "attempt": 1,
+  "error": null
+}
