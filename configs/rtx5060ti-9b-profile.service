@@ -1,0 +1,15 @@
+[Unit]
+Description=RTX 5060 Ti Qwen 9B BF16 profile
+ConditionPathExists=!/home/chinnapong/fight/experiment/results/gpu_refresh/rtx5060ti_qwen35_9b_20261109/completed.marker
+
+[Service]
+Type=simple
+WorkingDirectory=/home/chinnapong/fight/experiment
+ExecStart=/usr/bin/python3 -u /home/chinnapong/fight/experiment/scripts/run_rtx5060ti_9b_profile.py
+Restart=on-failure
+RestartSec=60s
+StandardOutput=append:/home/chinnapong/fight/experiment/results/gpu_refresh/rtx5060ti_qwen35_9b_20261109/service.log
+StandardError=append:/home/chinnapong/fight/experiment/results/gpu_refresh/rtx5060ti_qwen35_9b_20261109/service.log
+
+[Install]
+WantedBy=default.target

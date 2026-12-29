@@ -1,0 +1,338 @@
+[
+  {
+    "dataset": "squad_v2",
+    "queries": 300,
+    "successful_inference": 300,
+    "latency": {
+      "n": 300,
+      "mean": 0.48895235379536944,
+      "median": 0.3406333923339844,
+      "p95": 1.0580401420593262,
+      "std": 0.3978698931524644
+    },
+    "prompt_tokens": {
+      "n": 300,
+      "mean": 218.32,
+      "median": 209.5,
+      "p95": 326.0,
+      "std": 57.565297517348675
+    },
+    "output_tokens": {
+      "n": 300,
+      "mean": 9.37,
+      "median": 5.0,
+      "p95": 24.0,
+      "std": 14.455783117902657
+    },
+    "cpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "gpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ram_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ollama_attributed_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "valid_energy_measurements": 0,
+    "cpu_package_power": {
+      "n": 300,
+      "mean": 60.03622504500353,
+      "median": 60.32292154385889,
+      "p95": 70.07946211778659,
+      "std": 7.4022174024823215
+    },
+    "cpu_core_power": {
+      "n": 300,
+      "mean": 57.92148555545595,
+      "median": 58.15239505164819,
+      "p95": 68.12181399147683,
+      "std": 7.292734316717014
+    },
+    "gpu_device_power": {
+      "n": 300,
+      "mean": 76.90880056743366,
+      "median": 78.5,
+      "p95": 103.72,
+      "std": 15.701757338880059
+    },
+    "gpu_device_peak_power": {
+      "n": 300,
+      "mean": 78.84776666666667,
+      "median": 78.99000000000001,
+      "p95": 107.18,
+      "std": 16.352397715596705
+    },
+    "cpu_package_energy": {
+      "n": 300,
+      "mean": 29.2588,
+      "median": 19.6,
+      "p95": 60.83,
+      "std": 22.67263169520958
+    },
+    "cpu_core_energy": {
+      "n": 300,
+      "mean": 28.26493333333333,
+      "median": 18.84,
+      "p95": 58.97,
+      "std": 21.975248214963422
+    },
+    "gpu_device_energy": {
+      "n": 300,
+      "mean": 37.09030328628756,
+      "median": 28.72846976168067,
+      "p95": 73.73538814587829,
+      "std": 36.3554993798917
+    },
+    "ram_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "valid_active_hardware_measurements": 300
+  },
+  {
+    "dataset": "mbpp",
+    "queries": 300,
+    "successful_inference": 300,
+    "latency": {
+      "n": 300,
+      "mean": 4.3645062549908955,
+      "median": 3.8466938734054565,
+      "p95": 9.915767192840576,
+      "std": 2.891747466421388
+    },
+    "prompt_tokens": {
+      "n": 300,
+      "mean": 48.51,
+      "median": 48.0,
+      "p95": 55.0,
+      "std": 4.2955098279801724
+    },
+    "output_tokens": {
+      "n": 300,
+      "mean": 165.63,
+      "median": 148.0,
+      "p95": 361.0,
+      "std": 107.87308177935425
+    },
+    "cpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "gpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ram_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ollama_attributed_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "valid_energy_measurements": 0,
+    "cpu_package_power": {
+      "n": 300,
+      "mean": 52.22255115422466,
+      "median": 49.60497984210471,
+      "p95": 63.406604960800486,
+      "std": 5.939935252773399
+    },
+    "cpu_core_power": {
+      "n": 300,
+      "mean": 50.41618708813071,
+      "median": 47.81764348503047,
+      "p95": 61.5851584942701,
+      "std": 5.933048719292655
+    },
+    "gpu_device_power": {
+      "n": 300,
+      "mean": 109.74106486701186,
+      "median": 114.30547101449275,
+      "p95": 120.89361111111111,
+      "std": 11.355693189468097
+    },
+    "gpu_device_peak_power": {
+      "n": 300,
+      "mean": 117.43303333333333,
+      "median": 122.89500000000001,
+      "p95": 124.25,
+      "std": 8.508999866493252
+    },
+    "cpu_package_energy": {
+      "n": 300,
+      "mean": 227.16096666666667,
+      "median": 200.66,
+      "p95": 530.39,
+      "std": 154.48673094105874
+    },
+    "cpu_core_energy": {
+      "n": 300,
+      "mean": 219.43203333333332,
+      "median": 194.53,
+      "p95": 515.18,
+      "std": 149.70252271942766
+    },
+    "gpu_device_energy": {
+      "n": 300,
+      "mean": 476.35311625874385,
+      "median": 424.80546915596227,
+      "p95": 1071.1212321507448,
+      "std": 310.71103108779323
+    },
+    "ram_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "valid_active_hardware_measurements": 300
+  },
+  {
+    "dataset": "gsm8k",
+    "queries": 300,
+    "successful_inference": 300,
+    "latency": {
+      "n": 300,
+      "mean": 6.754439155260722,
+      "median": 6.0822354555130005,
+      "p95": 11.906808376312256,
+      "std": 2.4676784624905537
+    },
+    "prompt_tokens": {
+      "n": 300,
+      "mean": 97.38,
+      "median": 94.5,
+      "p95": 127.0,
+      "std": 19.801074258888583
+    },
+    "output_tokens": {
+      "n": 300,
+      "mean": 287.91,
+      "median": 258.5,
+      "p95": 512.0,
+      "std": 107.36697564052915
+    },
+    "cpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "gpu_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ram_process_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "ollama_attributed_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "valid_energy_measurements": 0,
+    "cpu_package_power": {
+      "n": 300,
+      "mean": 49.09287686520145,
+      "median": 48.901249201988065,
+      "p95": 50.89258298151677,
+      "std": 1.150526902713789
+    },
+    "cpu_core_power": {
+      "n": 300,
+      "mean": 47.309772891220156,
+      "median": 47.11764454069419,
+      "p95": 49.09960911961406,
+      "std": 1.1466488632533207
+    },
+    "gpu_device_power": {
+      "n": 300,
+      "mean": 120.26236750860494,
+      "median": 120.56581787260359,
+      "p95": 122.24722689075631,
+      "std": 1.5881955977224143
+    },
+    "gpu_device_peak_power": {
+      "n": 300,
+      "mean": 124.11643333333333,
+      "median": 124.17,
+      "p95": 124.83,
+      "std": 0.4986392308044094
+    },
+    "cpu_package_energy": {
+      "n": 300,
+      "mean": 331.4612666666667,
+      "median": 298.81,
+      "p95": 577.63,
+      "std": 120.68479270824609
+    },
+    "cpu_core_energy": {
+      "n": 300,
+      "mean": 319.4291,
+      "median": 288.25,
+      "p95": 556.39,
+      "std": 116.3380162498046
+    },
+    "gpu_device_energy": {
+      "n": 300,
+      "mean": 815.2856226908501,
+      "median": 725.1403488091469,
+      "p95": 1450.6334746937894,
+      "std": 305.5434272799627
+    },
+    "ram_energy": {
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "p95": null,
+      "std": null
+    },
+    "valid_active_hardware_measurements": 300
+  }
+]

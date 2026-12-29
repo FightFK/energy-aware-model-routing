@@ -1,0 +1,17 @@
+[Unit]
+Description=RTX 5060 Ti Qwen 0.8B 2B 4B profile refresh
+StartLimitIntervalSec=3600
+StartLimitBurst=3
+ConditionPathExists=!/home/chinnapong/fight/experiment/results/gpu_refresh/rtx5060ti_profiles_20261030/completed.marker
+
+[Service]
+Type=simple
+WorkingDirectory=/home/chinnapong/fight/experiment
+ExecStart=/home/chinnapong/miniconda3/bin/python3 -u /home/chinnapong/fight/experiment/scripts/run_rtx5060ti_profiles.py
+Restart=on-failure
+RestartSec=60s
+StandardOutput=append:/home/chinnapong/fight/experiment/results/gpu_refresh/rtx5060ti_profiles_20261030/service.log
+StandardError=append:/home/chinnapong/fight/experiment/results/gpu_refresh/rtx5060ti_profiles_20261030/service.log
+
+[Install]
+WantedBy=default.target

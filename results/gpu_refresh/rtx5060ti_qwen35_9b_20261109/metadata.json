@@ -1,0 +1,31 @@
+{
+  "run_id": "rtx5060ti_qwen35_9b_20261109",
+  "created_at": "2026-11-09T07:46:29.287252+00:00",
+  "purpose": "repeat original 300-query x 3-repetition profile for 9B BF16 on RTX 5060 Ti",
+  "manifest_checksum": "092f2f7770309b8e11cbe7749e99a4ffb884524a9662aefa029659b61a738303",
+  "config": {
+    "experiment_id": "rtx5060ti_qwen35_9b_profile_20261109",
+    "model": "qwen3.5:9b-bf16",
+    "ollama_url": "http://127.0.0.1:11434",
+    "temperature": 0,
+    "think": false,
+    "num_ctx": 4096,
+    "num_predict": 512,
+    "keep_alive": -1,
+    "concurrent_requests": 1,
+    "repetitions": 3,
+    "seed": 42,
+    "timeout_s": 900,
+    "measurement": {
+      "mode": "active_hardware_window",
+      "active_hardware_window": true,
+      "gpu_interval_ms": 100,
+      "components": [],
+      "interval_ms": 100,
+      "note": "CPU is system package/core RAPL; GPU is whole-device nvidia-smi; RAM is null because no DRAM RAPL event is exposed. 9B BF16 placement must be recorded from ollama ps and is expected to be CPU/GPU mixed on 16 GB VRAM."
+    }
+  },
+  "host": "Linux-5.15.0-127-generic-x86_64-with-glibc2.35",
+  "energy_scope": "CPU system package RAPL and whole NVIDIA GPU; RAM unavailable; not process energy",
+  "placement_requirement": "record actual CPU/GPU placement; do not label device energy as process energy"
+}

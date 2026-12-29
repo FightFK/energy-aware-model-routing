@@ -1,0 +1,22 @@
+{
+  "squad_v2": {
+    "n": 300,
+    "exact_match_mean": 0.23,
+    "f1_mean": 0.4549590603034876,
+    "no_answer_accuracy": 0.61
+  },
+  "gsm8k": {
+    "n": 300,
+    "numeric_accuracy": 0.7,
+    "extraction_success_rate": 0.85
+  },
+  "mbpp": {
+    "n": 300,
+    "pass_at_1": 0.04,
+    "statuses": {
+      "failed": 279,
+      "passed": 12,
+      "syntax_error": 9
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "rtx5060ti_profiles_20261030",
+  "phases": {},
+  "state": "complete",
+  "updated_at": "2026-11-09T06:33:31.258409+00:00",
+  "active_phase": null,
+  "completed_records": 900,
+  "result_id": "rtx5060ti_qwen35_4b_20261030",
+  "completed_phase": "4b"
+}

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/chinnapong/fight/experiment/scripts/run_rtx5060ti_9b_profile.py", line 121, in <module>
+    main()
+  File "/home/chinnapong/fight/experiment/scripts/run_rtx5060ti_9b_profile.py", line 100, in main
+    unload_loaded_models(cfg["ollama_url"])
+  File "/home/chinnapong/fight/experiment/scripts/run_rtx5060ti_9b_profile.py", line 44, in unload_loaded_models
+    names = [model.get("name") for model in loaded_models(base_url, 60) if model.get("name")]
+  File "/home/chinnapong/fight/experiment/scripts/run_rtx5060ti_9b_profile.py", line 44, in <listcomp>
+    names = [model.get("name") for model in loaded_models(base_url, 60) if model.get("name")]
+AttributeError: 'str' object has no attribute 'get'
+results/raw/rtx5060ti_qwen35_9b_20261109.jsonl
+/home/chinnapong/fight/experiment/results/evaluations/rtx5060ti_qwen35_9b_20261109/evaluated_fixed.jsonl
+results/summaries/rtx5060ti_qwen35_9b_20261109
